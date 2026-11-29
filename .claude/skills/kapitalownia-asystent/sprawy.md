@@ -247,6 +247,10 @@ Przed odpowiedzią zawsze czytasz całą rozmowę na Messengerze, bo stan mógł
 - 21 leadów: zimny 10, cena 5, kwalifikacja 4, do odpisania 2; linków 0, płatności 0.
 - Agnieszka Kiełtyka (telefon, 32 h) i Joanna Komendecka (27 h) bez odpowiedzi, okna zamknięte.
 
+### 29.11 (stan wieczorem, leady.py 3 dni)
+- 14 leadów: kwalifikacja 4, zimny 4, cena 4, do odpisania 2; linków 0, płatności 0. Bez nowych wiadomości w niedzielę.
+- Kiełtyka (56 h) i Komendecka (51 h) nadal bez odpowiedzi.
+
 ## Gmail (wersje robocze, niewysłane)
 
 - **PROŚBA O TELEFON: Monika B** (bm1000455@gmail.com, mail 26.10 18:08). Prosi o kontakt telefoniczny i podała numer w mailu. 27.10 o 8:20 z kontakt@ odpisano, że zadzwonimy, i zapytano o start czy rozwój i województwo. Właściciel musi zadzwonić.
