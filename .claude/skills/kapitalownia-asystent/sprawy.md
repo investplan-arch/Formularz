@@ -251,6 +251,13 @@ Przed odpowiedzią zawsze czytasz całą rozmowę na Messengerze, bo stan mógł
 - 14 leadów: kwalifikacja 4, zimny 4, cena 4, do odpisania 2; linków 0, płatności 0. Bez nowych wiadomości w niedzielę.
 - Kiełtyka (56 h) i Komendecka (51 h) nadal bez odpowiedzi.
 
+### 30.11 (stan wieczorem, leady.py 3 dni)
+- Łukasz Matusik (Fundacja Instytut Dialogu, NIW PROO 1a i NOWEFIO, nabór do 16.12): przysłał dwa gotowe opisy (docx). Ocena: ten sam sprzęt w obu budżetach (podwójne finansowanie), NOWEFIO słabo pasuje do Priorytetu 2, leasing ok. 40% dotacji i zobowiązanie po projekcie, kwota 300 tys. zł bez potwierdzonego przychodu, wynagrodzenia zarządu, robocze notatki w tekście. Wersja robocza w Gmailu (r-8198513973592534059) z krótkim wskazaniem błędów, prośbą o potwierdzenie przelewu 2150 zł, telefonem w środę 2.12 o 16.00 i dokumentacją w ciągu tygodnia od wpłaty. Czeka na wysłanie przez właściciela. Wpłaty brak.
+- Borys Pardus: pisze, że nie dostał informacji zwrotnej w sprawie wniosku. Do odpisania przez główną sesję albo telefon.
+- Miłosz Karpowicz: „Jasne dziękuję” po cenie, okno otwarte.
+- Magdalena Fudali-Machyńska (NIW 2027, chce telefonu): okno zamknięte od dawna.
+- Lejek 3 dni: 6 leadów, 0 linków, 0 zgłoszonych płatności.
+
 ## Gmail (wersje robocze, niewysłane)
 
 - **PROŚBA O TELEFON: Monika B** (bm1000455@gmail.com, mail 26.10 18:08). Prosi o kontakt telefoniczny i podała numer w mailu. 27.10 o 8:20 z kontakt@ odpisano, że zadzwonimy, i zapytano o start czy rozwój i województwo. Właściciel musi zadzwonić.
