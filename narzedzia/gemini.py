@@ -46,7 +46,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--pytanie", required=True)
     ap.add_argument("--plik", action="append", default=[], help="plik z kontekstem, można wiele")
-    ap.add_argument("--model", default="gemini-3.8-flash")
+    ap.add_argument("--model", default="gemini-4-neon")
     a = ap.parse_args()
 
     klucz = os.environ.get("GEMINI_API_KEY", "")
@@ -62,7 +62,7 @@ def main() -> int:
         "contents": [{"role": "user", "parts": [{"text": "\n\n".join(czesci)}]}],
         "generationConfig": {"temperature": 0.2},
     }
-    modele = [a.model] + [m for m in ("gemini-3.8-flash", "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite") if m != a.model]
+    modele = [a.model] + [m for m in ("gemini-4-neon", "gemini-3.8-flash", "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite") if m != a.model]
     d, ostatni = None, ""
     for model in modele:
         for proba in range(3):
