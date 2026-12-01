@@ -258,6 +258,11 @@ Przed odpowiedzią zawsze czytasz całą rozmowę na Messengerze, bo stan mógł
 - Magdalena Fudali-Machyńska (NIW 2027, chce telefonu): okno zamknięte od dawna.
 - Lejek 3 dni: 6 leadów, 0 linków, 0 zgłoszonych płatności.
 
+### 1.12 Fundacja Wysłuchani (KRS 0001109434, Justyna Żuk, prezeska)
+- Formularz 1.12, PROO 1a ścieżka 1 (wpis 12.06.2024), przychód do 30 tys. zł. Oferta 650 zł na start + 850 zł po przyznaniu (jak Jemielnickie). Klientka odpisała „Tak, zaczynamy”.
+- 1.12 o 14.10 wysłana umowa PROO 1a (druga część 850 zł zamiast 1,5%), dane do przelewu 650 zł i lista informacji do 4.12. Na polecenie właściciela z tej sesji.
+- Pyta o przychód do NOWEFIO. Jeśli w 2024 albo 2025 r. ponad 30 tys. zł, możliwy też NOWEFIO (dotacja do 100 tys. zł), wtedy osobna propozycja. Czeka na podpis, przelew i przychód.
+
 ## Gmail (wersje robocze, niewysłane)
 
 - **PROŚBA O TELEFON: Monika B** (bm1000455@gmail.com, mail 26.10 18:08). Prosi o kontakt telefoniczny i podała numer w mailu. 27.10 o 8:20 z kontakt@ odpisano, że zadzwonimy, i zapytano o start czy rozwój i województwo. Właściciel musi zadzwonić.
