@@ -263,6 +263,12 @@ Przed odpowiedzią zawsze czytasz całą rozmowę na Messengerze, bo stan mógł
 - 1.12 o 14.10 wysłana umowa PROO 1a (druga część 850 zł zamiast 1,5%), dane do przelewu 650 zł i lista informacji do 4.12. Na polecenie właściciela z tej sesji.
 - Pyta o przychód do NOWEFIO. Jeśli w 2024 albo 2025 r. ponad 30 tys. zł, możliwy też NOWEFIO (dotacja do 100 tys. zł), wtedy osobna propozycja. Czeka na podpis, przelew i przychód.
 
+### 1.12 (stan wieczorem)
+- Matusik: potwierdzenie przelewu 2150 zł przysłał 30.11 o 12.58 (wczorajszy raport tego nie wychwycił), do sprawdzenia na koncie. Telefon przeniesiony na czwartek 3.12 o 14.00. 1.12 odpisaliśmy w sprawie leasingu operacyjnego.
+- Fundacja Dla Was (Jolanta Bielecka, NOWEFIO 2026, 187 pkt, lista rezerwowa): prosi o sprawdzenie wniosku nr 97843. Odpisaliśmy 1.12, czekamy na wniosek i kartę oceny. Analiza bezpłatna.
+- Jemielnickie Stowarzyszenie Muzyczne: oferta PROO 1a 650 + 850 wysłana 1.12 rano, bez odpowiedzi.
+- Leady Messenger: Karpowicz bez odpowiedzi ponad 24 h, Pardus dostał przeprosiny i zapowiedź pierwszej wersji wniosku, Fudali-Machyńska dostała informację o NOWEFIO (PROO 1a odpada, wpis z maja 2025).
+
 ## Gmail (wersje robocze, niewysłane)
 
 - **PROŚBA O TELEFON: Monika B** (bm1000455@gmail.com, mail 26.10 18:08). Prosi o kontakt telefoniczny i podała numer w mailu. 27.10 o 8:20 z kontakt@ odpisano, że zadzwonimy, i zapytano o start czy rozwój i województwo. Właściciel musi zadzwonić.
