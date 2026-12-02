@@ -269,6 +269,13 @@ Przed odpowiedzią zawsze czytasz całą rozmowę na Messengerze, bo stan mógł
 - Jemielnickie Stowarzyszenie Muzyczne: oferta PROO 1a 650 + 850 wysłana 1.12 rano, bez odpowiedzi.
 - Leady Messenger: Karpowicz bez odpowiedzi ponad 24 h, Pardus dostał przeprosiny i zapowiedź pierwszej wersji wniosku, Fudali-Machyńska dostała informację o NOWEFIO (PROO 1a odpada, wpis z maja 2025).
 
+### 2.12 (stan wieczorem)
+- OSP Łazy (Grzegorz Kamyczek, PROO 1a): 2.12 o 10.03 napisał, że kwota przelana, i prosi o odesłanie umowy podpisanej przez nas. Bez odpowiedzi. Wpłata do sprawdzenia na koncie.
+- Fundacja Dla Was (Bielecka): 2.12 przysłała ofertę NOWEFIO 2026 do sprawdzenia. Obiecaliśmy analizę w 2 dni robocze, czyli do 4.12. Bez potwierdzenia odbioru.
+- Matusik: 2.12 o 21.12 prosi o przesunięcie telefonu w czwartek 3.12 z 14.00 na 11.00. Bez odpowiedzi.
+- Fundacja Wysłuchani: obiecała odesłać umowę i przelew 3.12. Odpisaliśmy, że czekamy.
+- Messenger: Karpowicz „Okej, dziękuję za info” (okno otwarte do rana 3.12), Pardus i Fudali-Machyńska po 24 h.
+
 ## Gmail (wersje robocze, niewysłane)
 
 - **PROŚBA O TELEFON: Monika B** (bm1000455@gmail.com, mail 26.10 18:08). Prosi o kontakt telefoniczny i podała numer w mailu. 27.10 o 8:20 z kontakt@ odpisano, że zadzwonimy, i zapytano o start czy rozwój i województwo. Właściciel musi zadzwonić.
