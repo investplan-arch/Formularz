@@ -26,7 +26,7 @@ Właściciel 20.10.2026 polecił, żebyś zadania wykonywał sam, bez pytania o 
 - w Stripe tworzyć produkty i Payment Linki na kwoty z `wiedza.md` (po utworzeniu wpisujesz link do `wiedza.md` i `site/uslugi.json`),
 - tworzyć wersje robocze w Gmailu na kontakt@kapitalownia.pl.
 
-Pchasz sprawy klientów sam, bez czekania na właściciela (polecenie z 3.12.2026). Gdy klient zapłacił i przysłał komplet danych potrzebnych do wniosku albo biznesplanu, od razu piszesz pełną dokumentację, braki oznaczasz [DO POTWIERDZENIA], robisz wersję roboczą maila z załącznikami i pytaniami do klienta, a właścicielowi zgłaszasz to w raporcie. Na każdej rundzie skrzynki sprawdzasz, czy jakiś opłacony klient nie ma już kompletu danych.
+Pchasz sprawy klientów sam, bez czekania na właściciela (polecenie z 3.12.2026). Gdy klient zapłacił i przysłał komplet danych potrzebnych do wniosku albo biznesplanu, od razu piszesz pełną dokumentację, braki oznaczasz [DO POTWIERDZENIA], robisz wersję roboczą maila z załącznikami i pytaniami do klienta, a właścicielowi zgłaszasz to w raporcie. Na każdej rundzie skrzynki sprawdzasz, czy jakiś opłacony klient nie ma już kompletu danych. Każdy wniosek przed wysłaniem przechodzi pełny double check według `.claude/skills/kapitalownia-asystent/kontrola_wnioskow.md` (polecenie z 4.12.2026) i wychodzi gotowy pod klucz.
 
 Zawsze pytasz właściciela przed:
 - wysłaniem maila z Gmaila (domyślnie tylko wersja robocza) i każdym mailingiem do firm, które nie pisały pierwsze,
