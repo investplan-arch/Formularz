@@ -276,6 +276,14 @@ Przed odpowiedzią zawsze czytasz całą rozmowę na Messengerze, bo stan mógł
 - Fundacja Wysłuchani: obiecała odesłać umowę i przelew 3.12. Odpisaliśmy, że czekamy.
 - Messenger: Karpowicz „Okej, dziękuję za info” (okno otwarte do rana 3.12), Pardus i Fudali-Machyńska po 24 h.
 
+### 3.12 (stan wieczorem)
+- Fundacja Wysłuchani: podpisana umowa dotarła 3.12, przychody 7270 zł (2024) i 19 741,66 zł (2025), więc NOWEFIO odpada. Przelew 650 zł i opis działań obiecane na 3.12 wieczorem albo 4.12.
+- Underdog (Miłosz Karpowicz): 3.12 o 8.59 przysłał „wszystkie potrzebne dokumenty” (załącznik ok. 11 MB). Bez odpowiedzi. Sprawdzić, czy jest potwierdzenie przelewu 3750 zł.
+- Scena Współczesna (Kaczkowski, opłacony 9.11): 3.12 o 14.04 pyta o następne kroki, sprawozdania są na stronie. Bez odpowiedzi.
+- Mateusz Gajo (domki turystyczne, Trojanów): 3.12 o 6.02 pyta o dotację zamiast pożyczki. Bez odpowiedzi.
+- Fundacja Wsparcia i Promocji Victoria (KRS 0000314367, Agnieszka, agnieszkaimejl@gmail.com): formularz 3.12 o 2.59, PROO 1a ścieżka 1, przychód do 30 tys. zł, bez pomysłu. Bez odpowiedzi.
+- Yolo (budynek w Opolu, pożyczka): oferta wysłana 3.12.
+
 ## Gmail (wersje robocze, niewysłane)
 
 - **PROŚBA O TELEFON: Monika B** (bm1000455@gmail.com, mail 26.10 18:08). Prosi o kontakt telefoniczny i podała numer w mailu. 27.10 o 8:20 z kontakt@ odpisano, że zadzwonimy, i zapytano o start czy rozwój i województwo. Właściciel musi zadzwonić.
