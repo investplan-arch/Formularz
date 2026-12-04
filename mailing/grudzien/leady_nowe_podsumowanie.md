@@ -8,46 +8,46 @@ Stan na 04.12.2026. Plik z adresami e-mail jest tylko lokalnie w scratchpadzie s
 
 ## Ile leadów
 - Kandydaci (unikalne KRS ze wszystkich źródeł): 13228
-- Sprawdzeni w API KRS: 4452 (bez danych jeszcze 8776)
-- **Leady z e-mailem w KRS, po wszystkich wykluczeniach: 1523**
+- Sprawdzeni w API KRS: 13137 (bez danych jeszcze 91)
+- **Leady z e-mailem w KRS, po wszystkich wykluczeniach: 4038**
 - Priorytet 1 (listy rezerwowe NIW 2026, lista wstępna 2027): 531
-- Priorytet 2 (wnioski negatywne merytorycznie 2025 i 2026, rezerwa 2025, wnioskodawcy SPLOT GD 2025): 992
-- Priorytet 3 (tylko wykaz OPP 2026): 0
-- W tym wnioskodawcy SPLOT GD 2025 bez grantu, dopasowani po nazwie: 94
+- Priorytet 2 (wnioski negatywne merytorycznie 2025 i 2026, rezerwa 2025, wnioskodawcy SPLOT GD 2025): 1007
+- Priorytet 3 (tylko wykaz OPP 2026): 2500
+- W tym wnioskodawcy SPLOT GD 2025 bez grantu, dopasowani po nazwie: 109
 
 ## Na program (organizacja może łapać się na kilka)
-- PROO 1a ś1: 1341
-- PROO 1a ś2/ś3: 1196
-- NOWEFIO 2027: 1435
-- SPLOT 2.0: 1459
+- PROO 1a ś1: 3842
+- PROO 1a ś2/ś3: 3692
+- NOWEFIO 2027: 3927
+- SPLOT 2.0: 3965
 
 ## Na województwo
 | województwo | razem | PROO 1a ś1 | NOWEFIO 2027 | SPLOT 2.0 |
 |---|---|---|---|---|
-| dolnośląskie | 147 | 129 | 138 | 136 |
-| kujawsko-pomorskie | 57 | 51 | 54 | 55 |
-| lubelskie | 94 | 84 | 86 | 89 |
-| lubuskie | 34 | 31 | 29 | 34 |
-| mazowieckie | 290 | 255 | 274 | 276 |
-| małopolskie | 169 | 153 | 158 | 161 |
-| opolskie | 22 | 19 | 22 | 21 |
-| podkarpackie | 61 | 53 | 59 | 59 |
-| podlaskie | 52 | 47 | 49 | 52 |
-| pomorskie | 107 | 89 | 97 | 106 |
-| warmińsko-mazurskie | 69 | 60 | 66 | 68 |
-| wielkopolskie | 103 | 92 | 100 | 99 |
-| zachodniopomorskie | 41 | 33 | 40 | 36 |
-| łódzkie | 71 | 62 | 63 | 67 |
-| śląskie | 158 | 138 | 155 | 153 |
-| świętokrzyskie | 48 | 45 | 45 | 47 |
+| dolnośląskie | 368 | 348 | 357 | 357 |
+| kujawsko-pomorskie | 172 | 166 | 169 | 169 |
+| lubelskie | 197 | 187 | 189 | 192 |
+| lubuskie | 108 | 105 | 102 | 108 |
+| mazowieckie | 709 | 671 | 687 | 695 |
+| małopolskie | 398 | 379 | 386 | 390 |
+| opolskie | 106 | 103 | 105 | 105 |
+| podkarpackie | 193 | 185 | 191 | 191 |
+| podlaskie | 129 | 124 | 126 | 129 |
+| pomorskie | 312 | 294 | 301 | 310 |
+| warmińsko-mazurskie | 143 | 134 | 140 | 142 |
+| wielkopolskie | 298 | 286 | 294 | 294 |
+| zachodniopomorskie | 148 | 139 | 144 | 142 |
+| łódzkie | 169 | 157 | 159 | 164 |
+| śląskie | 473 | 452 | 466 | 463 |
+| świętokrzyskie | 115 | 112 | 111 | 114 |
 
 ## Wykluczenia
-- brak e-maila w KRS: 2743
-- forma nieuprawniona/niepewna: 112
+- brak e-maila w KRS: 8775
+- forma nieuprawniona/niepewna: 228
 - mailing A już wysłany: 57
-- likwidacja/wykreślenie: 14
+- likwidacja/wykreślenie: 35
+- cech/izba/zw. zawodowy: 2
 - nie łapie się na żaden program: 2
-- cech/izba/zw. zawodowy: 1
 
 
 ## Źródła
