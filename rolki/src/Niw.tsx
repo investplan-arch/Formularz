@@ -13,14 +13,14 @@ const s = (sec: number) => Math.round(sec * FPS);
 type Slowo = { w: string; s: number; e: number };
 
 const SCENY = [
-  { od: 0, do: 2.69 },
-  { od: 2.69, do: 9.31 },
-  { od: 9.31, do: 14.11 },
-  { od: 14.11, do: 20.25 },
-  { od: 20.25, do: 24.14 },
+  { od: 0, do: 3.83 },
+  { od: 3.83, do: 12.27 },
+  { od: 12.27, do: 19.3 },
+  { od: 19.3, do: 28.64 },
+  { od: 28.64, do: 33.41 },
 ];
-const KONIEC = 24.14;
-export const NIW_DLUGOSC = s(25.8);
+const KONIEC = 33.41;
+export const NIW_DLUGOSC = s(35.1);
 
 const fontCss = `
 @font-face { font-family: "Geist"; src: url(${staticFile('fonts/geist-latin-wght-normal.woff2')}) format("woff2"); font-weight: 100 900; }
@@ -78,7 +78,7 @@ const Kalendarz: React.FC = () => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const p = pop(f, 4, fps);
-  const zegar = pop(f, s(3.6), fps);
+  const zegar = pop(f, s(6.68), fps);
   return (
     <AbsoluteFill style={{ alignItems: 'center', paddingTop: 300, flexDirection: 'column' }}>
       <Etykieta tekst="NABÓR NIW" />
@@ -95,7 +95,7 @@ const Kalendarz: React.FC = () => {
 const Licznik: React.FC = () => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const od = s(0.6), doo = s(2.2);
+  const od = s(0.4), doo = s(3.1);
   const v = interpolate(f, [od, doo], [0, 50000], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic) });
   const done = f >= doo;
   return (
@@ -112,7 +112,7 @@ const Licznik: React.FC = () => {
 const Warunki: React.FC = () => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const punkty: [string, number][] = [['Rejestracja przed 1.11.2024', 0.3], ['Bez progu przychodu', 3.4]];
+  const punkty: [string, number][] = [['Rejestracja przed 1.11.2024', 0.3], ['Bez progu przychodu', 7.1]];
   return (
     <AbsoluteFill style={{ paddingTop: 400, paddingLeft: 90, paddingRight: 70, flexDirection: 'column', gap: 40 }}>
       {punkty.map(([t, kiedy]) => {
