@@ -76,4 +76,6 @@ Oceniający czytają wiele wniosków. Wygrywają te, w których wszystkie częś
 ## Źródła grantów
 
 Organizacje mogą korzystać z programów rządowych, samorządowych, funduszy europejskich, naborów LGD oraz konkursów fundacji prywatnych. Terminy i zasady zmieniają się co roku, dlatego przy każdym zgłoszeniu sprawdzamy aktualne ogłoszenia.
+
+W grudniu 2026 trwają trzy nabory dla organizacji. PROO 1a i NOWEFIO 2027 z Narodowego Instytutu Wolności przyjmują wnioski do 16 grudnia 2026 r. do 12.00, a SPLOT Wartości 2.0 na granty od 10 do 15 tys. euro do 28 grudnia 2026 r. do 12.00. W dwie minuty sprawdzisz, czy Twoja organizacja spełnia warunki. [Test PROO 1a i NOWEFIO](https://formularz.kapitalownia.pl/niw/) albo [test SPLOT 2.0](https://formularz.kapitalownia.pl/splot/).
 :::
