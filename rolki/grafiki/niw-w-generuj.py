@@ -27,12 +27,12 @@ body{background:#e9e4da;background-image:radial-gradient(circle at 30% 20%,#f3ef
 .bot h1{font-size:54px;line-height:1.08;letter-spacing:-1.5px;font-weight:800}
 .bot h1 span{color:#c8312b}
 .bot .r{display:flex;justify-content:space-between;align-items:center;margin-top:26px}
-.bot .cta{font-size:30px;font-weight:700;background:#10192b;color:#fff;padding:16px 26px}
+.bot .cta{font-size:28px;font-weight:700;background:#10192b;color:#fff;padding:16px 24px}
 '''
 b1='''<div class="cal"><div class="rings"><i></i><i></i><i></i></div><div class="head">GRUDZIEŃ</div><div class="d">16</div><div class="w">ŚRODA</div></div>
 <svg class="circle" viewBox="0 0 740 520"><path d="M120 300 C 90 130, 330 40, 470 70 C 640 105, 690 260, 600 380 C 520 480, 250 500, 150 410 C 100 360, 110 300, 180 250" fill="none" stroke="#1d4ed8" stroke-width="11" stroke-linecap="round"/></svg>
 <div class="note">wniosek NIW<br>do 12.00 !!</div>
-<div class="bot"><h1>Fundacje i stowarzyszenia, zakreślcie ten dzień. Wtedy mija termin na <span>nawet 500&nbsp;tys.&nbsp;zł</span> z&nbsp;NIW</h1><div class="r">MARKA<span class="cta">Napisz „NIW” w komentarzu</span></div></div>'''.replace("MARKA",marka("#10192b"))
+<div class="bot"><h1>Fundacje i stowarzyszenia, zakreślcie ten dzień. Wtedy mija termin na <span>nawet 500&nbsp;tys.&nbsp;zł</span> z&nbsp;NIW</h1><div class="r">MARKA<span class="cta">Bezpłatna weryfikacja, link w komentarzu ↓</span></div></div>'''.replace("MARKA",marka("#10192b"))
 
 # 2 KARTKA Z NOTESU / CHECKLISTA
 c2=MK+'''
@@ -98,7 +98,7 @@ b4=f'''<div class="top">{marka("#faf7f2")}<b>NIW 2027</b></div>
 <div class="pi b"><p class="k">większa organizacja</p><p class="v">500 tys.</p><p class="m">na rozwój, przy przychodzie od 500 tys.</p></div>
 <div class="pi c"><p class="k">projekt na 2 albo 3 lata</p><p class="v">300 tys.</p><p class="m">NOWEFIO, bez wkładu własnego</p></div>
 <div class="pi d"><p class="k">termin</p><p class="v">16.12</p><p class="m">do godz. 12.00<br>zostało 11 dni</p></div>
-<div class="bot"><h1>Która karteczka jest Twoja?</h1><p>Napisz NIW w komentarzu, sprawdzimy bezpłatnie</p></div>'''
+<div class="bot"><h1>Która karteczka jest Twoja?</h1><p>Sprawdź bezpłatnie, link w pierwszym komentarzu ↓</p></div>'''
 
 for n,(c,b) in enumerate([(c1,b1),(c2,b2),(c3,b3),(c4,b4)],1):
     open(f'niw-w{n}.html','w').write(page(c,b))
