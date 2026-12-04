@@ -1,3 +1,18 @@
+// Zdarzenia analityki (Plausible). Bez skryptu Plausible nic się nie dzieje.
+window.kapZdarzenie = function (nazwa, cechy) {
+  try { if (typeof window.plausible === 'function') window.plausible(nazwa, { props: cechy || {} }); } catch (e) {}
+};
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href]');
+  if (!a) return;
+  var h = a.getAttribute('href');
+  var gdzie = location.pathname;
+  if (/m\.me\/|messenger\.com/.test(h)) window.kapZdarzenie('Messenger', { strona: gdzie });
+  else if (/buy\.stripe\.com|\/platnosc\//.test(h)) window.kapZdarzenie('Platnosc', { strona: gdzie });
+  else if (/formularz\.kapitalownia\.pl/.test(h)) window.kapZdarzenie('Formularz klienta', { strona: gdzie });
+  else if (/^mailto:/.test(h)) window.kapZdarzenie('Email', { strona: gdzie });
+});
+
 (function () {
   'use strict';
 
@@ -348,6 +363,8 @@
       if (r.res.ok && r.data && r.data.ok) {
         success.querySelector('[data-email]').textContent = form.elements.email.value.trim();
         clearDraft();
+        var rodzajZgl = form.querySelector('input[name="rodzaj"]:checked');
+        window.kapZdarzenie('Zgloszenie', { rodzaj: rodzajZgl ? rodzajZgl.value : 'brak', strona: location.pathname });
         form.hidden = true;
         success.hidden = false;
         success.focus();

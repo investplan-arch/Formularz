@@ -446,3 +446,18 @@ test('usługi z ceną pokazują opłatę początkową, success fee i łączny ko
     assert.ok(card.includes(u.stripe ? `href="${u.stripe}"` : `href="/kontakt/?usluga=${u.id}"`));
   }
 });
+
+test('analityka Plausible: domyślnie wyłączona, po wpisaniu domeny skrypt i CSP', () => {
+  assert.doesNotMatch(readFileSync(join(dist, 'index.html'), 'utf8'), /plausible\.io/);
+  const cfg = JSON.parse(readFileSync(join(root, 'site/site.json'), 'utf8'));
+  cfg.analityka = { plausible: 'kapitalownia.pl' };
+  const f = join(tmp, 'site-plausible.json');
+  writeFileSync(f, JSON.stringify(cfg));
+  const out = join(tmp, 'z-analityka');
+  execFileSync('node', [join(root, 'site/build.mjs'), '--mode=production', '--local', `--out=${out}`], { stdio: 'pipe', env: { ...process.env, KAP_SITE_JSON: f } });
+  assert.match(readFileSync(join(out, 'index.html'), 'utf8'), /<script defer data-domain="kapitalownia.pl" src="https:\/\/plausible.io\/js\/script.outbound-links.js"><\/script>/);
+  const ht = readFileSync(join(out, '.htaccess'), 'utf8');
+  assert.match(ht, /script-src 'self' https:\/\/plausible.io/);
+  assert.match(ht, /connect-src 'self' https:\/\/plausible.io/);
+  assert.match(readFileSync(join(root, 'formularz-zasoby/analityka.js'), 'utf8'), /var DOMENA = '';/);
+});

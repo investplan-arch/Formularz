@@ -8,6 +8,7 @@
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#f7f6f3">
 <link rel="icon" href="../formularz-zasoby/favicon.svg" type="image/svg+xml">
+<script src="../formularz-zasoby/analityka.js"></script>
 <link rel="preload" href="../formularz-zasoby/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../formularz-zasoby/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -693,7 +694,8 @@ input[aria-invalid="true"] { border-color: var(--danger); }
     new FormData(form).forEach(function (v, k) { if (k === '_next') return; k = k.replace('[]', ''); dane[k] = dane[k] ? dane[k] + ', ' + v : v; });
     dane._subject = 'NIW 2027, ' + (lista.length ? nazwy.join(' + ') : 'NIW nie, inne: ' + (poza.length ? poza.slice(0, 2).map(function (p) { return p.n.split(',')[0]; }).join(' + ') : 'brak')) + ', ' + nazwa + (krsPobrany ? ', KRS ' + krsPobrany : '');
     var btn = document.getElementById('wyslij'); btn.disabled = true;
-    function udane() { info.hidden = false; info.className = 'sent'; info.textContent = 'Zgłoszenie jest u nas. Odezwiemy się ' + (email ? 'e-mailem' : 'telefonicznie') + ' najpóźniej w następny dzień roboczy.'; }
+    function udane() {
+      window.kapZdarzenie && window.kapZdarzenie('Zgloszenie', { strona: 'niw', wynik: String(status) }); info.hidden = false; info.className = 'sent'; info.textContent = 'Zgłoszenie jest u nas. Odezwiemy się ' + (email ? 'e-mailem' : 'telefonicznie') + ' najpóźniej w następny dzień roboczy.'; }
     // Zapasowa droga przez serwer kapitalownia.pl, gdy FormSubmit nie odpowiada.
     function zapas() {
       var opisMail = dane._subject + '\n\n' + dane.wynik + '\n\nKRS: ' + (dane.krs_dane || 'nie podano') + '\nInne programy: ' + (dane.inne_programy || '') + '\nObszar: ' + (dane.obszar || '') + '\n\nOrganizacja: ' + nazwa + '\nTelefon: ' + (tel || 'nie podano') + '\nE-mail: ' + (email || 'nie podano, tylko telefon') +

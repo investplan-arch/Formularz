@@ -52,6 +52,10 @@
       "label": "pracujemy zdalnie z każdym regionem"
     }
   ],
+  "analityka": {
+    "_opis": "Plausible (bez cookies, bez banera zgód). Wpisz domenę z panelu Plausible, np. kapitalownia.pl. Puste = brak skryptu. Formularz na formularz.kapitalownia.pl ma osobny przełącznik w formularz-zasoby/analityka.js.",
+    "plausible": ""
+  },
   "weryfikacja": {
     "_opis": "Kody weryfikacyjne Google Search Console i Bing Webmaster Tools. Tag trafia na stronę główną tylko wtedy, gdy kod jest wpisany.",
     "google": "",

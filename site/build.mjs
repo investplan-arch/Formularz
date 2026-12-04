@@ -403,6 +403,9 @@ function layout(page, bodyHtml, extraHead = '') {
   })}</script>` : '';
   const verify = isHome && mode === 'production' ? Object.entries({ 'google-site-verification': site.weryfikacja?.google, 'msvalidate.01': site.weryfikacja?.bing })
     .filter(([, v]) => v).map(([k, v]) => `<meta name="${k}" content="${esc(v)}">`).join('\n') : '';
+  // Analityka tylko w produkcji i tylko gdy w site.json jest domena Plausible
+  const analytics = mode === 'production' && site.analityka?.plausible
+    ? `<script defer data-domain="${esc(site.analityka.plausible)}" src="https://plausible.io/js/script.outbound-links.js"></script>` : '';
   const previewBar = mode === 'preview' ? '<div class="preview-bar" role="note">Wersja robocza do akceptacji. Formularz i płatności w podglądzie nie działają.</div>' : '';
   const fbIcon = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H8v3h2.4V21z"/></svg>';
 
@@ -432,6 +435,7 @@ ${page.noindex ? '' : `<link rel="canonical" href="${canonical}">`}
 <noscript><link rel="stylesheet" href="/assets/noscript.css"></noscript>
 ${extraHead}
 ${orgLd}${crumbLd}${serviceLd}
+${analytics}
 </head>
 <body class="page-${page.layout || 'default'}">
 <a class="skip" href="#tresc">Przejdź do treści</a>
@@ -634,6 +638,13 @@ if (!flat) cpSync(join(root, 'public'), out, { recursive: true });
 if (mode === 'production') {
   writeFileSync(join(out, 'robots.txt'), `User-agent: *\nDisallow: /api/\n\nSitemap: ${site.url}/sitemap.xml\n`);
   const urls = pages.filter(p => !p.noindex).map(p => `  <url><loc>${site.url}${p.path}</loc><lastmod>${p.lastmod}</lastmod></url>`).join('\n');
+  if (site.analityka?.plausible && !flat) {
+    // CSP musi wpuścić skrypt i wysyłkę zdarzeń do plausible.io
+    const ht = join(out, '.htaccess');
+    writeFileSync(ht, readFileSync(ht, 'utf8')
+      .replace("script-src 'self'", "script-src 'self' https://plausible.io")
+      .replace("img-src 'self' data:;", "img-src 'self' data:; connect-src 'self' https://plausible.io;"));
+  }
   writeFileSync(join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);
 } else {
   writeFileSync(join(out, 'robots.txt'), 'User-agent: *\nDisallow: /\n');
