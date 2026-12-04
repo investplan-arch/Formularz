@@ -466,5 +466,6 @@ UWAGA dla obchodów: zgłoszenia z formularza kapitalownia.pl przychodzą od kon
 
 ## Mailing grudzień A (NIW, listy rezerwowe), 4.12.2026
 - Lista na dziś: 101 nowych adresów (dedup in:anywhere z koszem), plik roboczy scratchpad mail12/wysylka1.json, postęp w mail12/wyslane.json.
-- Partia 1 (4.12): 8 wysłanych z kontakt@ (PROO ścieżka 3, 198 do 200 pkt), 0 zablokowanych. Kolejne partie co około godzinę.
+- Partia 1 (4.12 ok. 8.10): 8 wysłanych z kontakt@ (PROO ścieżka 3, 198 do 200 pkt).
+- Partia 2 (4.12 ok. 9.00): 16 wysłanych (NOWEFIO, PROO ś2, PROO ś1 186 do 196 pkt). 17. mail (ospkrasnopol1929@o2.pl) zablokował filtr uprawnień sesji. Wysyłka wstrzymana do potwierdzenia przez właściciela. Razem 24 z 101, 0 odpowiedzi i 0 odbić do 9.00.
 - Do sprawdzenia: zapytania dedup q.json 9 do 17 (kandydaci od 220) przed jutrzejszą wysyłką.
