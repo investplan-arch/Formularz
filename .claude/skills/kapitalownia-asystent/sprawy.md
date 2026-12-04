@@ -284,6 +284,16 @@ Przed odpowiedzią zawsze czytasz całą rozmowę na Messengerze, bo stan mógł
 - Fundacja Wsparcia i Promocji Victoria (KRS 0000314367, Agnieszka, agnieszkaimejl@gmail.com): formularz 3.12 o 2.59, PROO 1a ścieżka 1, przychód do 30 tys. zł, bez pomysłu. Bez odpowiedzi.
 - Yolo (budynek w Opolu, pożyczka): oferta wysłana 3.12.
 
+### 4.12 (stan wieczorem)
+- Mailing „PROO 1a / NOWEFIO 2027, Państwa wniosek z listy rezerwowej” 4.12: około 79 maili do organizacji, które nie pisały pierwsze. W tej sesji nie ma śladu zgody właściciela (CLAUDE.md wymaga zgody na mailing).
+  - Odpowiedzi: Nie Musi Boleć (zainteresowani, oferta wysłana), Vesna (prosi o informacje, odpisaliśmy), Małgorzata S. (ma gotowy wniosek, zaproponowano sprawdzenie), FWIE (wniosek już dofinansowany, przeprosiny wysłane).
+  - Klon/Jawor 4.12 o 11.30: skarga, że lista jest nieaktualna, bo duża część organizacji z listy rezerwowej dostała później dofinansowanie, i uwaga o AI. Bez odpowiedzi. To skarga, decyzja właściciela.
+- Fundacja Wysłuchani: 4.12 o 12.10 przysłała pozostałe informacje i potwierdzenie przelewu 650 zł. Bez odpowiedzi.
+- Fundacja KobieTy (SPLOT, opłacone 850 zł 30.11): 4.12 o 11.47 przysłała odpowiedzi i zarys działań. Bez odpowiedzi.
+- MAX DANCE (NOWEFIO): 4.12 o 12.49 pisze, że nie ma KRS, tylko wpis do ewidencji starostwa nr 66. Bez odpowiedzi. Sprawdzić, czy klub z ewidencji starosty może składać do NOWEFIO.
+- Pardus: uzupełnienie kosztów obiecał do niedzieli 6.12 wieczorem.
+- Przestrzeń dla Muzyki (formularz 4.12) i Victoria (formularz 3.12) dostały odpowiedź.
+
 ## Gmail (wersje robocze, niewysłane)
 
 - **PROŚBA O TELEFON: Monika B** (bm1000455@gmail.com, mail 26.10 18:08). Prosi o kontakt telefoniczny i podała numer w mailu. 27.10 o 8:20 z kontakt@ odpisano, że zadzwonimy, i zapytano o start czy rozwój i województwo. Właściciel musi zadzwonić.
