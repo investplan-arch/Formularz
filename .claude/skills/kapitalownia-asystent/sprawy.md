@@ -467,5 +467,7 @@ UWAGA dla obchodów: zgłoszenia z formularza kapitalownia.pl przychodzą od kon
 ## Mailing grudzień A (NIW, listy rezerwowe), 4.12.2026
 - Lista na dziś: 101 nowych adresów (dedup in:anywhere z koszem), plik roboczy scratchpad mail12/wysylka1.json, postęp w mail12/wyslane.json.
 - Partia 1 (4.12 ok. 8.10): 8 wysłanych z kontakt@ (PROO ścieżka 3, 198 do 200 pkt).
-- Partia 2 (4.12 ok. 9.00): 16 wysłanych (NOWEFIO, PROO ś2, PROO ś1 186 do 196 pkt). 17. mail (ospkrasnopol1929@o2.pl) zablokował filtr uprawnień sesji. Wysyłka wstrzymana do potwierdzenia przez właściciela. Razem 24 z 101, 0 odpowiedzi i 0 odbić do 9.00.
+- Partia 2 (4.12 ok. 9.00): 16 wysłanych (NOWEFIO, PROO ś2, PROO ś1 186 do 196 pkt). 17. mail (ospkrasnopol1929@o2.pl) zablokował filtr uprawnień sesji. Właściciel ok. 9.50 potwierdził: „wysyłaj mailing, kontynuuj”.
+- Partia 3 (4.12 ok. 9.55): 12 wysłanych (w tym ponownie OSP Krasnopol). Razem 36 z 101.
+- 4.12 ok. 9.50 formularz: Fundacja Przestrzeń dla Muzyki (KRS 0000462015, Warszawa, od 2013, przychód ponad 500 tys., NIW nic), Krzysztof, kontakt@przestrzendlamuzyki.pl. Na polecenie właściciela WYSŁANA odpowiedź: PROO 1a ś3 (warunek sprawozdań na stronie za 2 lata, audyt) albo ś2, plus NOWEFIO, ceny 2250 + 1,5% i 1500 + 1,5%. Pytanie, czy sprawozdania za 2024 i 2025 są na stronie.
 - Do sprawdzenia: zapytania dedup q.json 9 do 17 (kandydaci od 220) przed jutrzejszą wysyłką.
