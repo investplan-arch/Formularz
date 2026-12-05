@@ -294,6 +294,13 @@ Przed odpowiedzią zawsze czytasz całą rozmowę na Messengerze, bo stan mógł
 - Pardus: uzupełnienie kosztów obiecał do niedzieli 6.12 wieczorem.
 - Przestrzeń dla Muzyki (formularz 4.12) i Victoria (formularz 3.12) dostały odpowiedź.
 
+### 5.12 (stan wieczorem, sobota)
+- Wikingowie (Marek Karlsbad, PROO 1a, opłacone 20.11): 5.12 akceptuje pierwszą wersję wniosku, dopisał braki na czerwono, przysłał statut i odpis KRS. Bez odpowiedzi.
+- MAX DANCE: 5.12 dostali drugą wersję oferty (brak KRS nie przeszkadza). O 14.53 pytają o VAT, bo nie odliczają, a nie ma ich w wykazie MF. Bez odpowiedzi.
+- Kaczkowski: odpowiedź wysłana 5.12.
+- Nadal bez odpowiedzi od 4.12: Wysłuchani (przelew 650 zł i komplet informacji), KobieTy (odpowiedzi do SPLOT), skarga Klon/Jawor.
+- Nowa oferta: Dom zakonny św. Krzyża (NIW 2027), wysłana 5.12.
+
 ## Gmail (wersje robocze, niewysłane)
 
 - **PROŚBA O TELEFON: Monika B** (bm1000455@gmail.com, mail 26.10 18:08). Prosi o kontakt telefoniczny i podała numer w mailu. 27.10 o 8:20 z kontakt@ odpisano, że zadzwonimy, i zapytano o start czy rozwój i województwo. Właściciel musi zadzwonić.
