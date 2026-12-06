@@ -301,6 +301,11 @@ Przed odpowiedzią zawsze czytasz całą rozmowę na Messengerze, bo stan mógł
 - Nadal bez odpowiedzi od 4.12: Wysłuchani (przelew 650 zł i komplet informacji), KobieTy (odpowiedzi do SPLOT), skarga Klon/Jawor.
 - Nowa oferta: Dom zakonny św. Krzyża (NIW 2027), wysłana 5.12.
 
+### 6.12 (niedziela, podsumowanie tygodnia 30.11 do 6.12)
+- Brak nowych maili od klientów i formularzy. Pardus nie przysłał jeszcze obiecanego uzupełnienia kosztów.
+- Wpłaty w tygodniu zgłoszone przez klientów: Matusik 2150 zł (30.11), Fundacja KobieTy 850 zł SPLOT (30.11, wcześniej nie liczona w raportach), OSP Łazy (2.12), Wysłuchani 650 zł (4.12), prawdopodobnie Underdog 3750 zł (3.12, dokumenty). Do sprawdzenia na koncie.
+- Nadal bez odpowiedzi: Wysłuchani, KobieTy, Wikingowie, MAX DANCE (VAT), skarga Klon/Jawor.
+
 ## Gmail (wersje robocze, niewysłane)
 
 - **PROŚBA O TELEFON: Monika B** (bm1000455@gmail.com, mail 26.10 18:08). Prosi o kontakt telefoniczny i podała numer w mailu. 27.10 o 8:20 z kontakt@ odpisano, że zadzwonimy, i zapytano o start czy rozwój i województwo. Właściciel musi zadzwonić.
