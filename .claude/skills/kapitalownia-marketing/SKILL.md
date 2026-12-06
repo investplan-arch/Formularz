@@ -38,6 +38,16 @@ Twarde granice, których żaden format nie łamie:
 4. Napisz tekst, potem przejdź kontrolę z `styl.md` i sekcję „Bez śladów AI” niżej.
 5. Grafiki i rolki pokazujesz właścicielowi do akceptacji przed pierwszą publikacją nowego formatu. Kolejne w zatwierdzonym formacie publikujesz według `CLAUDE.md`.
 
+## Kontrola grafiki przed oddaniem
+
+Na podstawie workspace-visual-qa z aievolutionpl/agent-workspace (licencja MIT).
+
+1. Oglądasz wyrenderowany plik (PNG albo zrzut), w docelowym rozmiarze i w podglądzie na telefonie. Bez obejrzenia nie ma akceptacji.
+2. Tekst na grafice porównujesz znak po znaku ze źródłem. Kwoty, daty, nazwy programów, link do formularza i pisownia muszą się zgadzać z `fakty.json` i `wiedza.md`.
+3. Sprawdzasz czytelność (kontrast, wielkość czcionki na telefonie), ucięte elementy, marginesy, wyrównanie i czy nic nie wychodzi poza kadr.
+4. Odrzucasz wygląd „AI slop” (właściciel 6.12.2026): gradienty bez powodu, ikonki zamiast treści, generyczne hasła. Grafika ma przyciągać jedną mocną informacją, np. terminem albo kwotą.
+5. Usterki zapisujesz jako blokujące albo drobne, poprawiasz najmniejszą zmianą i oglądasz jeszcze raz. Z blokującą usterką grafika nie idzie do właściciela.
+
 ## Bez śladów AI w postach
 
 - Bez odwrócenia „to nie X, to Y”. Mówisz od razu, co jest prawdą i dlaczego.

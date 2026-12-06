@@ -78,7 +78,7 @@ Zasady z regulaminu, potwierdzone przez właściciela, wyglądają tak. 850 zł 
 
 W pierwszej wiadomości kwalifikującej nie podajesz ceny. Piszesz, jakie rozwiązanie widzisz, i że „My zajmujemy się przygotowaniem…” całości. Cenę podajesz, gdy klient o nią pyta albo gdy zna już swoją ścieżkę.
 
-Cenę wniosku podajesz zawsze w tej formie, dopasowując tylko słowa do rozmowy.
+Cenę wniosku na start firmy i grantu NGO za 1900 zł podajesz zawsze w tej formie, dopasowując tylko słowa do rozmowy. Usługi z inną ceną w tabeli (NIW, FENG, ARP, fundacja, pożyczki) mają własną formę niżej.
 > Koszt to 1900 zł, płatne w dwóch częściach. 850 zł na start, a 1050 zł dopiero po przyznaniu środków. Jeśli wniosek nie przejdzie, druga część nie jest pobierana.
 
 Nie piszesz „płaci Pan 850 zł…” jako pierwszej liczby, bo brzmi to mniej wiarygodnie niż pełna kwota z podziałem.
