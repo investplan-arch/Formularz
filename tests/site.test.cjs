@@ -244,9 +244,9 @@ test('menu mobilne otwiera się i zamyka klawiszem Escape', async () => {
   const p = await browser.newPage({ viewport: { width: 390, height: 844 } });
   try {
     await p.goto(base + '/');
-    assert.equal(await p.isVisible('#menu a[href="/wspolpraca/"]'), false);
+    assert.equal(await p.isVisible('#menu a[href="/o-nas/"]'), false);
     await p.click('.nav-toggle');
-    assert.ok(await p.isVisible('#menu a[href="/wspolpraca/"]'));
+    assert.ok(await p.isVisible('#menu a[href="/o-nas/"]'));
     await p.keyboard.press('Escape');
     assert.equal(await p.getAttribute('.nav-toggle', 'aria-expanded'), 'false');
     const overflow = await p.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
@@ -392,7 +392,7 @@ test('bez JavaScriptu formularz pokazuje wszystkie sekcje i da się go wysłać'
     await p.goto(base + '/kontakt/');
     for (const t of ['start', 'firma', 'rolnik', 'ngo', 'inne']) assert.ok(await p.isVisible(`fieldset[data-type="${t}"]`), t);
     await p.setViewportSize({ width: 390, height: 844 });
-    assert.ok(await p.isVisible('#menu a[href="/wspolpraca/"]'), 'menu bez JavaScriptu jest rozwinięte');
+    assert.ok(await p.isVisible('#menu a[href="/o-nas/"]'), 'menu bez JavaScriptu jest rozwinięte');
     await p.setViewportSize({ width: 1280, height: 900 });
     await p.check('input[value="inne"]', { force: true });
     await p.fill('#f-inne_kto', 'Spółdzielnia');

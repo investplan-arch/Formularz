@@ -181,6 +181,21 @@ const heroLimity = [
   { nazwa: 'Środki PFRON', x: 15, link: '/finansowanie-na-start/#program-pfron', opis: 'bezzwrotnie, dla osób z orzeczeniem o niepełnosprawności' },
   { nazwa: 'Pożyczka Wsparcie w starcie', x: 20, link: '/wsparcie-w-starcie/', opis: '0,25% rocznie, także dla pracujących z zarobkami do średniej krajowej' }
 ];
+function proofHtml() {
+  const stat = (v, l) => `<li><span class="proof__value">${v}</span><span class="proof__label">${l}</span></li>`;
+  const ocena = opinie.length ? stat('5/5', `<a href="#opinie">średnia ocen w opiniach klientów</a>`) : '';
+  return `<section class="proof" aria-label="Doświadczenie Kapitałowni">
+    <div class="wrap">
+      <ul class="proof__list">
+        ${stat('4 lata', 'przygotowujemy wnioski i biznesplany')}
+        ${stat('211', 'wniosków z przyznanym dofinansowaniem')}
+        ${stat('86%', 'skuteczności złożonych wniosków')}
+        ${ocena}
+      </ul>
+      <p class="proof__note">Pracujemy zdalnie z klientami z całej Polski. Firma wpisana do CEIDG${firmaFooter ? `, ${esc(firmaFooter)}` : ''}.</p>
+    </div>
+  </section>`;
+}
 function homeHeroHtml(hero) {
   const stat = (v, l) => `<li><span class="proof__value">${v}</span><span class="proof__label">${l}</span></li>`;
   const ocena = opinie.length ? stat('5/5', `<a href="#opinie">średnia ocen w opiniach klientów</a>`) : '';
@@ -193,17 +208,7 @@ function homeHeroHtml(hero) {
       <p class="hero__actions"><a class="btn btn--light btn--large" href="${hero.ctaHref || '/ocena-szans/'}">${esc(hero.cta || 'Bezpłatna ocena szans')}</a><a class="btn btn--outline-light btn--large" href="/nabory/">Zobacz aktualne nabory</a></p>
     </div>
   </section>
-  <section class="proof" aria-label="Doświadczenie Kapitałowni">
-    <div class="wrap">
-      <ul class="proof__list">
-        ${stat('4 lata', 'przygotowujemy wnioski i biznesplany')}
-        ${stat('211', 'wniosków z przyznanym dofinansowaniem')}
-        ${stat('86%', 'skuteczności złożonych wniosków')}
-        ${ocena}
-      </ul>
-      <p class="proof__note">Pracujemy zdalnie z klientami z całej Polski. Firma wpisana do CEIDG${firmaFooter ? `, ${esc(firmaFooter)}` : ''}.</p>
-    </div>
-  </section>`;
+  ${proofHtml()}`;
 }
 function kalkulatorHtml() {
   const rows = limity.map(l => `<tr data-limit="${(l.x * wyn.kwota).toFixed(2)}">
@@ -308,6 +313,7 @@ function renderBlock(type, extra, md) {
   if (cond === 'bez-platnosci' && payments) return '';
   const cls = extra ? ' ' + extra.split(/\s+/).filter(x => !x.includes('=')).map(x => `section--${x}`).join(' ') : '';
   if (type === 'nabory') return nb ? `<section class="section section--nabory-home${cls}"><div class="wrap">${sectionHead(md)}${nb.wkrotce(4)}<p class="nb-home__more"><a class="btn btn--ghost" href="/nabory/">Zobacz wszystkie nabory na mapie</a></p></div></section>` : '';
+  if (type === 'proof') return proofHtml();
   if (type === 'stats') return `<section class="section section--stats"><div class="wrap">${sectionHead(md)}${statsHtml()}</div></section>`;
   if (type === 'programs') {
     const ids = (extra.match(/ids=([\w,-]+)/) || [])[1];
@@ -467,7 +473,10 @@ ${previewBar}
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu"><span class="nav-toggle__bar" aria-hidden="true"></span><span class="nav-toggle__label">Menu</span></button>
     <nav class="site-nav" id="menu" aria-label="Główne menu">
       <ul>${nav}</ul>
-      <a class="btn btn--primary btn--small" href="/ocena-szans/"${path === '/ocena-szans/' ? ' aria-current="page"' : ''}>Bezpłatna ocena szans</a>
+      <span class="site-nav__social">
+        ${site.facebook ? `<a class="icon-link" href="${esc(site.facebook)}" rel="noopener" aria-label="Kapitałownia na Facebooku">${fbIcon}</a>` : ''}
+        ${site.messenger ? `<a class="icon-link" href="${esc(site.messenger)}" rel="noopener" aria-label="Napisz na Messengerze"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.4 2 2 6.1 2 11.6c0 2.9 1.2 5.4 3.1 7.1v3.3l3-1.7c1.2.3 2.5.5 3.9.5 5.6 0 10-4.1 10-9.6S17.6 2 12 2zm1 12.9-2.5-2.7-5 2.7 5.5-5.8 2.6 2.7 4.9-2.7z"/></svg></a>` : ''}
+      </span>
     </nav>
   </div>
 </header>
