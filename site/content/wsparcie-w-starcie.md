@@ -9,8 +9,9 @@ hero:
   lead: Preferencyjna pożyczka z Banku Gospodarstwa Krajowego dla osób, które chcą założyć własną firmę. Pomagamy sprawdzić, czy możesz z niej skorzystać, i przygotowujemy biznesplan oraz dokumenty dla pośrednika.
   cta: Sprawdź, czy się kwalifikujesz
   ctaHref: /kontakt/?usluga=wws
-  secondary: Cena i zamówienie
-  secondaryHref: /zamow/#usluga-wws
+  secondary: Napisz na Messengerze
+  secondaryHref: https://m.me/1235937636280516
+  image: spotkanie
 ---
 
 ::: section

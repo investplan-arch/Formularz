@@ -5,3 +5,5 @@ organizacje: https://unsplash.com/photos/1556761175-5973dc0f32e7
 rozwoj-firmy: https://unsplash.com/photos/1486406146926-c627a92ad1ab
 rolnicy: https://unsplash.com/photos/1500382017468-9049fed747ef
 wspolpraca: https://unsplash.com/photos/1577415124269-fc1140a69e91
+spotkanie: https://unsplash.com/photos/1600880292203-757bb62b4baf
+zespol: https://unsplash.com/photos/1521737604893-d14cc237f11d

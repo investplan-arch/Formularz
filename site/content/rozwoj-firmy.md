@@ -6,11 +6,12 @@ path: /rozwoj-firmy/
 hero:
   eyebrow: Rozwój firmy
   title: Środki na inwestycje i rozwój firmy
-  lead: Gdy firma działa i chcesz zrobić kolejny krok, warto sprawdzić, czy część wydatków może pokryć dotacja albo tańsza pożyczka. Pomagamy to ocenić i przygotować dokumentację. Większą część wynagrodzenia płacisz dopiero po przyznaniu środków.
+  lead: Gdy firma działa i chcesz zrobić kolejny krok, warto sprawdzić, czy część wydatków może pokryć dotacja albo tańsza pożyczka. Pomagamy to ocenić i przygotować dokumentację.
   cta: Opisz inwestycję, odpiszemy z programem
   ctaHref: /kontakt/
   secondary: Napisz na Messengerze
   secondaryHref: https://m.me/1235937636280516
+  image: rozwoj-firmy
 ---
 
 ::: services ids=pozyczka-rozwojowa,digit,kfs,feng

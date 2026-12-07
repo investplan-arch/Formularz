@@ -6,6 +6,11 @@ hero:
   eyebrow: Oferta
   title: Zakres naszej pomocy
   lead: Zajmujemy się całą drogą od pomysłu do kompletnego wniosku. Możesz zlecić nam pełną dokumentację albo wybrany jej element.
+  cta: Bezpłatna ocena szans
+  ctaHref: /ocena-szans/
+  secondary: Napisz do nas
+  secondaryHref: /kontakt/
+  image: zespol
 ---
 
 ::: cards services

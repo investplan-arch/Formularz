@@ -9,8 +9,9 @@ hero:
   lead: Jednorazowe środki na podjęcie działalności gospodarczej to najpopularniejsza bezzwrotna pomoc na start. Sprawdzamy zasady Twojego urzędu i przygotowujemy wniosek razem z biznesplanem.
   cta: Sprawdź, czy się kwalifikujesz
   ctaHref: /kontakt/?usluga=pup
-  secondary: Cena i zamówienie
-  secondaryHref: /zamow/#usluga-pup
+  secondary: Napisz na Messengerze
+  secondaryHref: https://m.me/1235937636280516
+  image: start-firmy
 ---
 
 ::: section

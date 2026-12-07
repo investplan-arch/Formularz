@@ -411,7 +411,15 @@ function layout(page, bodyHtml, extraHead = '') {
   const nav = site.nav.map(n => `<li><a href="${n.href}"${path.startsWith(n.href) ? ' aria-current="page"' : ''}>${n.label}</a></li>`).join('');
   const hero = page.hero || {};
   const isHome = page.layout === 'home';
-  const heroHtml = isHome ? homeHeroHtml(hero) : page.noHero ? '' : `<section class="hero">
+  const heroHtml = isHome ? homeHeroHtml(hero) : page.noHero ? '' : hero.image ? `<section class="hero hero--photo hero--sub">
+    <img class="hero__bg" src="/assets/foto/${hero.image}-1600.webp" alt="" width="1600" height="1067" fetchpriority="high" decoding="async">
+    <div class="wrap hero__inner">
+      ${hero.eyebrow ? `<p class="eyebrow">${esc(hero.eyebrow)}</p>` : ''}
+      <h1 class="hero__title">${esc(hero.title || page.title)}</h1>
+      ${hero.lead ? `<p class="lead">${esc(hero.lead)}</p>` : ''}
+      ${hero.cta ? `<p class="hero__actions"><a class="btn btn--light btn--large" href="${hero.ctaHref || '/ocena-szans/'}">${esc(hero.cta)}</a>${hero.secondary ? `<a class="btn btn--outline-light btn--large" href="${hero.secondaryHref}">${esc(hero.secondary)}</a>` : ''}</p>` : ''}
+    </div>
+  </section>` : `<section class="hero">
     <div class="wrap">
       <div class="hero__text">
         <h1>${esc(hero.title || page.title)}</h1>

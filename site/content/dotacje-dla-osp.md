@@ -9,8 +9,9 @@ hero:
   lead: Sprzęt ratowniczy, umundurowanie i szkolenia kosztują więcej, niż pozwala budżet jednostki. Pomagamy OSP znaleźć program, przygotować projekt i napisać wniosek, który spełni wymagania grantodawcy.
   cta: Opisz potrzeby jednostki
   ctaHref: /kontakt/?usluga=ngo
-  secondary: Cena i zamówienie
-  secondaryHref: /zamow/#usluga-ngo
+  secondary: Napisz na Messengerze
+  secondaryHref: https://m.me/1235937636280516
+  image: zespol
 ---
 
 ::: section
