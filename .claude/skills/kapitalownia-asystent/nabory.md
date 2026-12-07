@@ -77,6 +77,8 @@ Każda LGD ma własny harmonogram. W 2026 r. większość naborów na założeni
 
 **KFS jesienią 2026.** Trwają nabory uzupełniające, np. Pszczyna 19–23.10, Pyrzyce 20–26.10 (21 tys. zł), Jelenia Góra 22–28.10, Zamość 23–29.10, Wąbrzeźno 26–30.10 (20 tys. zł, szkolenia między 12.11 a 11.12.2026). Główne nabory na 2027 r. ruszają zwykle w styczniu–marcu po ogłoszeniu limitów i priorytetów.
 
+**FEnIKS dla przychodni POZ (NFZ).** 3. i ostatni nabór grantów od 7.12.2026 do 7.01.2027, do 300, 450 albo 600 tys. zł zależnie od liczby pacjentów. Wszystko o naborze, konkurencji i cenie w `feniks_poz.md` (cena czeka na decyzję właściciela).
+
 **Energia w firmach.** Nabory FEnIKS na efektywność energetyczną dużych i średnich firm (pożyczka z umorzeniem do 30% albo 49%) zakończyły się w lutym i marcu 2026. NFOŚiGW zapowiada kolejne nabory na OZE, magazyny energii i ciepłownictwo, jeden do 31.03.2027. Przed rozmową sprawdzasz aktualne ogłoszenia na gov.pl/web/nfosigw.
 
 ## C. Rolnicy (ARiMR, orientacyjnie według harmonogramu)
