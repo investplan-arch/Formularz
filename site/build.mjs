@@ -148,11 +148,12 @@ function sourcesHtml() {
 // Cennik nie jest publiczny: ceny pokazujemy tylko na niezindeksowanej stronie /zamow/ (właściciel 7.12.2026)
 let cenyWidoczne = false;
 function serviceCard(u) {
-  if (!cenyWidoczne) return `<article class="service" id="usluga-${u.id}">
+  if (!cenyWidoczne) return `<article class="service service--lekka" id="usluga-${u.id}">
+    <span class="card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${IKONY_USLUG[u.id] || ikonaKarty(u.nazwa)}</svg></span>
     <h3>${esc(u.nazwa)}</h3>
     <p>${esc(u.opis)}</p>
     <ul class="checklist">${u.zakres.map(z => `<li>${esc(z)}</li>`).join('')}</ul>
-    <div class="service__foot"><p class="service__price service__price--quote">Wycena po krótkim opisie sprawy</p><a class="btn btn--primary" href="/kontakt/?usluga=${u.id}">Zapytaj o wycenę</a></div>
+    <a class="card__link service__link" href="/kontakt/?usluga=${u.id}">Zapytaj o wycenę${arrow}</a>
   </article>`;
   const priced = typeof u.cena === 'number';
   const buy = buyable(u);
@@ -358,6 +359,18 @@ const IKONY = [
   [/kalkul|kwot|policz/i, '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h2M8 15h2M12 15h2M16 11v4"/>'],
   [/zakład|start|pierwsz/i, '<path d="M12 3c3 2 5 6 5 10l-2 3H9l-2-3c0-4 2-8 5-10z"/><path d="M9 19h6M10 22h4"/>']
 ];
+const IKONY_USLUG = {
+  fundacja: '<path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/>',
+  'fundacja-grant': '<path d="M12 3c3 2 5 6 5 10l-2 3H9l-2-3c0-4 2-8 5-10z"/><path d="M9 19h6M10 22h4"/>',
+  ngo: '<path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 14l2 2 4-4"/>',
+  'pozyczka-rozwojowa': '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>',
+  digit: '<rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/>',
+  kfs: '<path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11v5c3 2 7 2 10 0v-5"/>',
+  feng: '<path d="M4 19h16M7 16l4-5 3 3 5-7"/>',
+  biznesplan: '<path d="M4 19h16M7 16V10M12 16V6M17 16v-4"/>',
+  sprawdzenie: '<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/>',
+  konsultacja: '<path d="M4 5h16v11H9l-5 4z"/>'
+};
 function ikonaKarty(t) {
   return (IKONY.find(([re]) => re.test(t)) || [, '<path d="M5 12l4 4L19 6"/>'])[1];
 }

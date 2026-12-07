@@ -837,3 +837,22 @@ h1, h2, h3 { font-family: var(--sans); }
 
 .section--steps ol + p, .section--steps ol ~ p { margin-top: 36px; max-width: 760px; color: #c3cce0; }
 .section--steps ol ~ p a { color: #fff; }
+
+/* Karty usług, wzór U2: bez tła, ikona, niebieska linia u góry i link */
+.service--lekka { background: transparent; border: 0; border-top: 2px solid var(--blue); border-radius: 0; box-shadow: none; padding: 28px 4px 8px; display: flex; flex-direction: column; gap: 10px; }
+.section--white .service--lekka { background: transparent; }
+.service--lekka .card__icon { margin-bottom: 6px; }
+.service--lekka h3 { margin: 0; }
+.service--lekka p { margin: 0; color: var(--muted); }
+.service--lekka .checklist { margin: 4px 0 8px; }
+.service__link { margin-top: auto; color: var(--blue-ink); font-weight: 600; text-decoration: none; }
+.service__link:hover { text-decoration: underline; }
+.services { gap: 28px 32px; }
+/* Ramki informacyjne, wzór N3: granatowy pasek z białym tekstem */
+.note { background: linear-gradient(120deg, #0b1430, #14306e); border: 0; border-radius: 16px; color: #c3cce0; box-shadow: 0 18px 40px -26px rgba(11, 20, 48, .8); }
+.section--white .note { background: linear-gradient(120deg, #0b1430, #14306e); }
+.note::before { background-color: rgba(255, 255, 255, .1); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 24 24' fill='none' stroke='%239db8ff' stroke-width='1.8' stroke-linejoin='round'%3E%3Cpath d='M12 3l8 4v5c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V7z'/%3E%3Cpath d='M9 12l2 2 4-4'/%3E%3C/svg%3E"); }
+.note h2 { color: #fff; }
+.note p, .note li { color: #c3cce0; }
+.note a { color: #fff; }
+.note strong { color: #fff; }
