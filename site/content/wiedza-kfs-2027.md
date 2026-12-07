@@ -74,7 +74,7 @@ Najczęstszy powód odrzucenia to ogólne uzasadnienie, na przykład „rozwój 
 
 ## Jak możemy pomóc
 
-Przygotowujemy wniosek pracodawcy o środki KFS razem z uzasadnieniem pod priorytety 2027 roku. [Zobacz cenę w cenniku](/zamow/#usluga-kfs) albo [wyślij krótkie zgłoszenie](/kontakt/?usluga=kfs), a sprawdzimy, czy szkolenie pasuje do priorytetów i kiedy rusza nabór w Twoim urzędzie.
+Przygotowujemy wniosek pracodawcy o środki KFS razem z uzasadnieniem pod priorytety 2027 roku. [Wyślij krótkie zgłoszenie](/kontakt/?usluga=kfs), a sprawdzimy, czy szkolenie pasuje do priorytetów i kiedy rusza nabór w Twoim urzędzie.
 
 ## Źródła
 

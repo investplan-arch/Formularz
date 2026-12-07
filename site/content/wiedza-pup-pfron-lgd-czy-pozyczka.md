@@ -117,7 +117,7 @@ Częsty błąd to założenie firmy zaraz po otrzymaniu pierwszych środków i d
 
 ## Jak możemy pomóc
 
-Pomagamy wybrać źródło finansowania i przygotowujemy wnioski do PUP, PFRON, LGD oraz dokumenty do pożyczki Wsparcie w starcie. Płacisz 850 zł przy zamówieniu i 1050 zł po przyznaniu środków. Jeśli wahasz się między kilkoma programami, zacznij od [konsultacji](/zamow/#usluga-konsultacja), na której przejdziemy przez Twoją sytuację. Decyzję o przyznaniu środków zawsze podejmuje instytucja.
+Pomagamy wybrać źródło finansowania i przygotowujemy wnioski do PUP, PFRON, LGD oraz dokumenty do pożyczki Wsparcie w starcie. Część wynagrodzenia płacisz dopiero po przyznaniu środków. Jeśli wahasz się między kilkoma programami, zacznij od [konsultacji](/kontakt/?usluga=konsultacja), na której przejdziemy przez Twoją sytuację. Decyzję o przyznaniu środków zawsze podejmuje instytucja.
 
 ## Źródła
 

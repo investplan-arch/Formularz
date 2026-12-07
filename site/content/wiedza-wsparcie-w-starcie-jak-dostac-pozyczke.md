@@ -146,7 +146,7 @@ Przed decyzją uczciwie oceń ryzyko. Pożyczkę spłaca się niezależnie od te
 
 ## Jak możemy pomóc
 
-Przygotowujemy biznesplan z prognozą spłaty, wniosek i listę załączników według wzoru Twojego pośrednika. Płacisz 850 zł przy zamówieniu i 1050 zł dopiero po przyznaniu pożyczki. Decyzję podejmuje pośrednik, my odpowiadamy za jakość i kompletność dokumentów. Jeśli nie masz pewności, czy pożyczka to dobry wybór, zacznij od [oceny szans](/ocena-szans/) albo zajrzyj na stronę [Wsparcie w starcie](/wsparcie-w-starcie/).
+Przygotowujemy biznesplan z prognozą spłaty, wniosek i listę załączników według wzoru Twojego pośrednika. Część wynagrodzenia płacisz dopiero po przyznaniu pożyczki. Decyzję podejmuje pośrednik, my odpowiadamy za jakość i kompletność dokumentów. Jeśli nie masz pewności, czy pożyczka to dobry wybór, zacznij od [oceny szans](/ocena-szans/) albo zajrzyj na stronę [Wsparcie w starcie](/wsparcie-w-starcie/).
 
 ## Źródła
 

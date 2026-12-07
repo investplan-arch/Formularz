@@ -141,8 +141,8 @@
       var best = out[0];
       // Pewny wynik przy usłudze na start prowadzi od razu do zamówienia
       var start = best.o === 'tak' && /^(pup|pfron|wws|lgd)$/.test(best.u);
-      cta.href = start ? '/platnosc/' : best.o === 'nie' ? '/kontakt/' : '/kontakt/?usluga=' + best.u;
-      cta.textContent = start ? 'Zamawiam wniosek, 850 zł na start' : 'Poproś o bezpłatną ocenę';
+      cta.href = best.o === 'nie' ? '/kontakt/' : '/kontakt/?usluga=' + best.u;
+      cta.textContent = start ? 'Chcę złożyć wniosek, poproś o wycenę' : 'Poproś o bezpłatną ocenę';
       if (cena) cena.hidden = !start;
       wynik.hidden = false;
       wynik.focus();

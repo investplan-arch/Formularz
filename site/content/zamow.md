@@ -2,6 +2,7 @@
 title: Cennik usług, wnioski i biznesplany | Kapitałownia
 description: Zamów przygotowanie wniosku o dotację, dokumentów do pożyczki, biznesplanu albo wniosku grantowego. Płatność online przez Stripe lub wycena indywidualna.
 path: /zamow/
+noindex: true
 layout: shop
 hero:
   eyebrow: Cennik i zamówienie

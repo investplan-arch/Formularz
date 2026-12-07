@@ -132,7 +132,7 @@ Przed rozpoczęciem pracy nad wnioskiem przejdź przez tę listę.
 
 ## Jak możemy pomóc
 
-Kapitałownia przygotowuje wnioski o dotację z urzędu pracy dla klientów z całej Polski, zgodnie ze wzorem i regulaminem konkretnego urzędu. Koszt to 850 zł przy zamówieniu i 1050 zł po przyznaniu środków, a przy odmowie płacisz tylko 850 zł. Decyzję zawsze podejmuje urząd. Jeśli chcesz najpierw sprawdzić swoją sytuację, skorzystaj z [oceny szans](/ocena-szans/).
+Kapitałownia przygotowuje wnioski o dotację z urzędu pracy dla klientów z całej Polski, zgodnie ze wzorem i regulaminem konkretnego urzędu. Część wynagrodzenia płacisz dopiero po przyznaniu środków, a przy odmowie jej nie płacisz. Decyzję zawsze podejmuje urząd. Jeśli chcesz najpierw sprawdzić swoją sytuację, skorzystaj z [oceny szans](/ocena-szans/).
 
 ## Źródła
 

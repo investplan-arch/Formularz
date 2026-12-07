@@ -117,7 +117,7 @@ function programCard(g) {
     </dl>
     <div class="program__actions">
       <a class="btn btn--primary" href="/kontakt/?usluga=${g.usluga}">Sprawdź kwalifikację</a>
-      ${uslugi.some(u => u.id === g.usluga && buyable(u)) ? `<a class="btn btn--ghost" href="/zamow/#usluga-${g.usluga}">Zamów wniosek</a>` : ''}
+      ${uslugi.some(u => u.id === g.usluga) ? `<a class="btn btn--ghost" href="/kontakt/?usluga=${g.usluga}">Zapytaj o wniosek</a>` : ''}
     </div>
     ${g.link ? `<p class="program__more"><a class="textlink" href="${g.link}">Wszystko o programie${arrow}</a></p>` : ''}
   </article>`;
@@ -142,7 +142,15 @@ function sourcesHtml() {
   </aside>`;
 }
 
+// Cennik nie jest publiczny: ceny pokazujemy tylko na niezindeksowanej stronie /zamow/ (właściciel 7.12.2026)
+let cenyWidoczne = false;
 function serviceCard(u) {
+  if (!cenyWidoczne) return `<article class="service" id="usluga-${u.id}">
+    <h3>${esc(u.nazwa)}</h3>
+    <p>${esc(u.opis)}</p>
+    <ul class="checklist">${u.zakres.map(z => `<li>${esc(z)}</li>`).join('')}</ul>
+    <div class="service__foot"><p class="service__price service__price--quote">Wycena po krótkim opisie sprawy</p><a class="btn btn--primary" href="/kontakt/?usluga=${u.id}">Zapytaj o wycenę</a></div>
+  </article>`;
   const priced = typeof u.cena === 'number';
   const buy = buyable(u);
   const fee = typeof u.successFee === 'number' ? u.successFee : 0;
@@ -290,7 +298,7 @@ function ocenaHtml() {
     <p class="quiz__summary" id="ocena-suma"></p>
     <ul class="quiz__list" id="ocena-lista"></ul>
     <p class="quiz__disclaimer">To wstępna ocena na podstawie ogólnych warunków programów. Ostateczne zasady określa regulamin konkretnego urzędu, LGD albo pośrednika, dlatego przed zamówieniem sprawdzamy je w Twoim przypadku.</p>
-    ${(() => { const s = uslugi.find(u => u.id === 'pup'); return s && s.successFee ? `<p class="quiz__price" id="ocena-cena" hidden>Biznesplan i wniosek przygotujemy za ${pln(s.cena + s.successFee)}. ${pln(s.cena)} płacisz na start, a ${pln(s.successFee)} dopiero po przyznaniu środków. Jeśli wniosek nie przejdzie, drugiej części nie płacisz. Dokumenty dostajesz w ciągu 7 dni od wypełnienia formularza.</p>` : ''; })()}
+    <p class="quiz__price" id="ocena-cena" hidden>Wniosek z biznesplanem przygotujemy w ciągu 7 dni od wypełnienia formularza. Część wynagrodzenia płacisz dopiero po przyznaniu środków, a jeśli wniosek nie przejdzie, drugiej części nie płacisz.</p>
     <p class="hero__actions"><a class="btn btn--primary btn--large" id="ocena-cta" href="/kontakt/">Poproś o bezpłatną ocenę</a>${site.messenger ? `<a class="btn btn--ghost btn--large" href="${esc(site.messenger)}" rel="noopener">Napisz na Messengerze</a>` : ''}</p>
     <form class="quiz__zapis" id="ocena-zapis" novalidate>
       <h3>Wyślij mi wynik i sprawdź nabór w moim powiecie</h3>
@@ -461,7 +469,6 @@ function layout(page, bodyHtml, extraHead = '') {
     knowsAbout: ['dotacja z urzędu pracy', 'środki PFRON na działalność', 'pożyczka BGK Pierwszy biznes - Wsparcie w starcie', 'premia z Lokalnej Grupy Działania', 'biznesplan', 'wnioski grantowe dla NGO', 'dotacje dla OSP'],
     hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Usługi Kapitałowni', itemListElement: uslugi.map(u => ({
       '@type': 'Offer', itemOffered: { '@type': 'Service', name: u.nazwa, description: u.opis },
-      ...(typeof u.cena === 'number' ? { price: u.cena, priceCurrency: 'PLN' } : {})
     })) },
     ...(site.facebook ? { sameAs: [site.facebook] } : {})
   })}</script>` : '';
@@ -552,7 +559,6 @@ ${ctaBand}
       <div>
         <p class="site-footer__head">Współpraca</p>
         <ul class="site-footer__links">
-          <li><a href="/zamow/">Cennik i zamówienie</a></li>
           <li><a href="/wspolpraca/">Jak pracujemy</a></li>
           <li><a href="/faq/">Częste pytania</a></li>
           <li><a href="/wiedza/">Poradniki</a></li>
@@ -643,6 +649,7 @@ const pages = [];
 for (const file of readdirSync(join(root, 'content')).filter(f => f.endsWith('.md'))) {
   const { data, content } = matter(readFileSync(join(root, 'content', file), 'utf8'));
   const page = { ...data, source: file };
+  cenyWidoczne = page.path === '/zamow/';
   todos += (content.match(/<!--\s*TODO/g) || []).length;
   page.lastmod = lastmodOf([join('content', file), ...deps(content)]);
   const body = content

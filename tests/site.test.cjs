@@ -502,3 +502,15 @@ test('mapa naborów: województwo z mapy filtruje listę, a każdy nabór ma pod
     assert.match(p.url(), /#woj-lubelskie$/);
   } finally { await p.close(); }
 });
+
+test('cennik nie jest publiczny: poza stroną zamówienia i płatności nie ma naszych cen ani linków do cennika', () => {
+  const ceny = /(?:^|[^\d])(850|1050|1900|1490|249|149|690|1290|2490|3900|990|3100|650|2250)(?:\s|&nbsp;| )?zł/;
+  for (const f of htmlFiles()) {
+    if (/[\\/](zamow|platnosc|regulamin|nabory)[\\/]/.test(f)) continue;
+    const h = readFileSync(f, 'utf8');
+    const text = h.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ');
+    assert.doesNotMatch(text, ceny, `cena w ${f}`);
+    assert.doesNotMatch(h, /href="\/zamow\//, `link do cennika w ${f}`);
+  }
+  assert.match(readFileSync(join(dist, 'zamow', 'index.html'), 'utf8'), /noindex/);
+});

@@ -89,9 +89,9 @@ Biznesplan opieramy na Twoich danych. Nie dopisujemy klientów, zamówień ani d
 :::
 
 ::: services ids=wws
-## Ile kosztuje przygotowanie dokumentów
+## Jak się rozliczamy
 
-Płacisz 850 zł przy zamówieniu. Jeśli pośrednik przyzna Ci pożyczkę, dopłacasz 1050 zł. Jeśli nie, na tym kończą się Twoje koszty.
+Wynagrodzenie dzielimy na dwie części. Drugą płacisz dopiero wtedy, gdy pośrednik przyzna Ci pożyczkę, a przy odmowie jej nie płacisz. Wycenę dostajesz po krótkim opisie sprawy.
 :::
 
 ::: section note

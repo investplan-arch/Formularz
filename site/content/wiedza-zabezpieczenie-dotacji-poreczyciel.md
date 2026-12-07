@@ -126,7 +126,7 @@ Uczciwa rozmowa z poręczycielem o biznesplanie i o tym, co się stanie przy prz
 
 ## Jak możemy pomóc
 
-Kapitałownia przygotowuje kompletne wnioski do PUP i pomaga dobrać formę zabezpieczenia do regulaminu Twojego urzędu. Decyzję o przyznaniu środków i akceptacji zabezpieczenia zawsze podejmuje urząd. Jeśli nie wiesz, czy Twoi poręczyciele spełnią wymagania, zacznij od [oceny szans](/ocena-szans/) albo umów [konsultację](/zamow/#usluga-konsultacja).
+Kapitałownia przygotowuje kompletne wnioski do PUP i pomaga dobrać formę zabezpieczenia do regulaminu Twojego urzędu. Decyzję o przyznaniu środków i akceptacji zabezpieczenia zawsze podejmuje urząd. Jeśli nie wiesz, czy Twoi poręczyciele spełnią wymagania, zacznij od [oceny szans](/ocena-szans/) albo umów [konsultację](/kontakt/?usluga=konsultacja).
 
 ## Źródła
 

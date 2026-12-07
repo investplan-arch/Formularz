@@ -75,9 +75,9 @@ Wniosek składa jednostka, bo to ona odpowiada za jego treść i realizację pro
 :::
 
 ::: section note
-## Cena i zamówienie
+## Wycena
 
-Wycenę przygotowania wniosku dla OSP ustalamy po rozmowie, bo zakres zależy od programu i wymagań regulaminu. Opisz potrzeby jednostki w [formularzu](/kontakt/?usluga=ngo), a odpiszemy z propozycją. Zasady współpracy z organizacjami znajdziesz też w [cenniku](/zamow/#usluga-ngo) i na stronie dla [fundacji i stowarzyszeń](/fundacje-i-stowarzyszenia/).
+Wycenę przygotowania wniosku dla OSP ustalamy po rozmowie, bo zakres zależy od programu i wymagań regulaminu. Opisz potrzeby jednostki w [formularzu](/kontakt/?usluga=ngo), a odpiszemy z propozycją. Więcej o pracy z organizacjami znajdziesz na stronie dla [fundacji i stowarzyszeń](/fundacje-i-stowarzyszenia/).
 
 <!-- TODO: potwierdź cenę dla OSP. Czy obowiązuje 850 zł + 1050 zł po przyznaniu środków, czy wycena indywidualna? Sprawdź też, czy regulamin programu pozwala opłacić przygotowanie wniosku z grantu albo wynagrodzenie za sukces. -->
 

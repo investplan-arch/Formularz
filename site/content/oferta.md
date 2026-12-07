@@ -57,5 +57,5 @@ Pomagamy jednostkom OSP pozyskać środki na sprzęt, wyposażenie i szkolenia, 
 ::: section note
 ## O cenach
 
-Ceny usług znajdziesz w [cenniku](/zamow/), gdzie możesz też zamówić usługę i zapłacić online. Przy nietypowym zakresie przygotowujemy wycenę indywidualną, zanim zaczniemy pracę.
+Każdą usługę wyceniamy po krótkim opisie sprawy, zanim zaczniemy pracę. [Napisz do nas](/kontakt/), a odpiszemy z propozycją zakresu i wyceną.
 :::

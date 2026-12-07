@@ -117,7 +117,7 @@ Zgodnie z rozporządzeniem z 2025 r. rozliczenie otrzymanych środków składasz
 
 ## Jak możemy pomóc
 
-Kapitałownia przygotowuje wnioski do PUP razem ze specyfikacją wydatków dopasowaną do regulaminu Twojego urzędu. Decyzję o przyznaniu dotacji i akceptacji wydatków zawsze podejmuje urząd. Jeśli masz już gotowy wniosek, możemy go [sprawdzić](/zamow/#usluga-sprawdzenie) i przekazać uwagi w ciągu 3 dni roboczych.
+Kapitałownia przygotowuje wnioski do PUP razem ze specyfikacją wydatków dopasowaną do regulaminu Twojego urzędu. Decyzję o przyznaniu dotacji i akceptacji wydatków zawsze podejmuje urząd. Jeśli masz już gotowy wniosek, możemy go [sprawdzić](/kontakt/?usluga=sprawdzenie) i przekazać uwagi w ciągu 3 dni roboczych.
 
 ## Źródła
 

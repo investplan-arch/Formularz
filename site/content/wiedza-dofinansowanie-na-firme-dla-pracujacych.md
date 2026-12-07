@@ -68,7 +68,7 @@ Zanim złożysz wypowiedzenie, sprawdź, czy w Twoim urzędzie pracy jest otwart
 
 ## Jak możemy pomóc
 
-Sprawdzamy, które źródła są dla Ciebie otwarte przy obecnej pracy, i przygotowujemy biznesplan oraz wniosek do pośrednika Wsparcia w starcie, LGD albo urzędu pracy. Płacisz 850 zł przy zamówieniu i 1050 zł po przyznaniu środków. Jeśli nie wiesz jeszcze, czy odejść z pracy, zacznij od [bezpłatnej oceny szans](/ocena-szans/). Decyzję o przyznaniu środków zawsze podejmuje instytucja.
+Sprawdzamy, które źródła są dla Ciebie otwarte przy obecnej pracy, i przygotowujemy biznesplan oraz wniosek do pośrednika Wsparcia w starcie, LGD albo urzędu pracy. Wycenę przygotowujemy po krótkim opisie Twojej sprawy, a część wynagrodzenia płacisz dopiero po przyznaniu środków. Jeśli nie wiesz jeszcze, czy odejść z pracy, zacznij od [bezpłatnej oceny szans](/ocena-szans/). Decyzję o przyznaniu środków zawsze podejmuje instytucja.
 
 ## Źródła
 
