@@ -38,8 +38,8 @@ Wysokość wsparcia zależy od tego, na jak długo zobowiązujesz się prowadzi�
 
 | Zobowiązanie | Górny limit z ustawy | Kwota przy wynagrodzeniu za II kw. 2026 |
 |---|---|---|
-| Prowadzenie firmy co najmniej 12 miesięcy | do 6-krotności | do 55 398,78 zł |
-| Prowadzenie firmy co najmniej 24 miesiące | do 15-krotności | do 138 496,95 zł |
+| Prowadzenie firmy co najmniej 12 miesięcy | do 6-krotności | do 55 902,06 zł |
+| Prowadzenie firmy co najmniej 24 miesiące | do 15-krotności | do 139 755,15 zł |
 
 To górne granice z ustawy. Starosta ustala własne limity w ogłoszeniu o naborze i bywają one wyraźnie niższe. Przykładowo PUP w Czarnkowie w naborze z maja 2026 r. podawał maksymalnie 40 000 zł. Inne urzędy mogą mieć inne kwoty, dlatego zawsze czytaj ogłoszenie swojego powiatu. Aktualne limity orientacyjnie policzysz w [kalkulatorze dotacji](/kalkulator-dotacji/).
 

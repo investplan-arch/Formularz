@@ -147,7 +147,63 @@
       wynik.hidden = false;
       wynik.focus();
       wynik.scrollIntoView({ block: 'start' });
+      ostatniWynik = {
+        status: (quiz.querySelector('input[name="status"]:checked + .choice__body') || {}).textContent || s,
+        odpowiedzi: names.map(function (n) { var r = quiz.querySelector('input[name="' + n + '"]:checked'); var b = r && r.parentNode.querySelector('.choice__body'); return n + ': ' + (b ? b.textContent : val(n)); }).join('\n'),
+        wynik: suma.textContent + '\n' + out.map(function (r) { return '- ' + label[r.o] + ': ' + r.p; }).join('\n')
+      };
+      if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'ocena-szans-wynik', title: 'Wynik oceny szans', event: true });
     });
+
+    // Zapis wyniku: kontakt, powiat i zgoda na powiadomienia o naborach
+    var ostatniWynik = null;
+    var zapis = document.getElementById('ocena-zapis');
+    if (zapis) {
+      var zStatus = document.getElementById('ocena-zapis-status');
+      var zStart = String(Date.now());
+      var bladPola = function (id, msg) {
+        var el = document.getElementById(id), err = document.getElementById(id + '-error');
+        if (!el || !err) return;
+        if (msg) { el.setAttribute('aria-invalid', 'true'); err.textContent = msg; err.hidden = false; }
+        else { el.removeAttribute('aria-invalid'); err.hidden = true; err.textContent = ''; }
+      };
+      zapis.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var email = zapis.elements.email.value.trim();
+        var bledy = [];
+        bladPola('z-email', /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) ? '' : (bledy.push('z-email'), 'Sprawdź adres, np. nazwa@domena.pl.'));
+        bladPola('z-woj', zapis.elements.wojewodztwo.value ? '' : (bledy.push('z-woj'), 'Wybierz województwo.'));
+        bladPola('z-miejsce', zapis.elements.miejscowosc.value.trim() ? '' : (bledy.push('z-miejsce'), 'Wpisz powiat albo miejscowość.'));
+        bladPola('z-zgoda', zapis.elements.zgoda.checked ? '' : (bledy.push('z-zgoda'), 'Zaznacz to pole, żebyśmy mogli odpowiedzieć.'));
+        if (bledy.length) { document.getElementById(bledy[0]).focus(); return; }
+        var fd = new FormData(zapis);
+        fd.set('rodzaj', 'start');
+        fd.set('zrodlo', 'ocena-szans');
+        fd.set('t', zStart);
+        fd.set('start_status', ostatniWynik ? ostatniWynik.status : 'nie podano');
+        if (!fd.get('start_branza')) fd.set('start_branza', 'nie podano');
+        fd.set('opis', 'Wynik oceny szans ze strony.\n\n' + (ostatniWynik ? ostatniWynik.wynik + '\n\nOdpowiedzi:\n' + ostatniWynik.odpowiedzi : 'Brak wyniku.'));
+        var btn = zapis.querySelector('[type="submit"]');
+        btn.disabled = true;
+        zStatus.hidden = true;
+        fetch('/api/formularz.php', { method: 'POST', headers: { Accept: 'application/json' }, body: fd })
+          .then(function (r) { return r.json().catch(function () { return { ok: false }; }); })
+          .then(function (d) {
+            if (!d.ok) throw new Error(d.message || 'blad');
+            zStatus.className = 'form-status form-status--ok';
+            zStatus.textContent = 'Dziękujemy. Sprawdzimy nabór w Twoim powiecie i odpiszemy na ' + email + ', zwykle tego samego dnia roboczego.';
+            zStatus.hidden = false;
+            zapis.querySelectorAll('input, select, button').forEach(function (el) { el.disabled = true; });
+            if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'ocena-szans-zapis', title: 'Zapis wyniku oceny szans', event: true });
+          })
+          .catch(function () {
+            btn.disabled = false;
+            zStatus.className = 'form-status form-status--error';
+            zStatus.innerHTML = 'Nie udało się wysłać. Spróbuj ponownie albo napisz na <a href="mailto:kontakt@kapitalownia.pl">kontakt@kapitalownia.pl</a>.';
+            zStatus.hidden = false;
+          });
+      });
+    }
   }
 
   var form = document.getElementById('formularz');

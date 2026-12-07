@@ -14,7 +14,7 @@ Dotację z urzędu pracy możesz wydać na to, co jest niezbędne do uruchomieni
 
 ## Skąd biorą się zasady
 
-Podstawą jest ustawa z 20 marca 2025 r. o rynku pracy i służbach zatrudnienia. Art. 147 przewiduje dofinansowanie podjęcia działalności gospodarczej do 6-krotności przeciętnego wynagrodzenia, w tym na koszty pomocy prawnej, konsultacji i doradztwa. Przy przeciętnym wynagrodzeniu za II kwartał 2026 r. (9233,13 zł według komunikatu Prezesa GUS) daje to 55 398,78 zł, przy czym kwota zmienia się co kwartał. Urzędy ustalają własne limity, w naborach 2026 najczęściej w granicach 30-40 tys. zł. PUP w Poznaniu ogłosił dofinansowania do 31 000 zł, a PUP w Gdyni planował 38 000 zł na osobę.
+Podstawą jest ustawa z 20 marca 2025 r. o rynku pracy i służbach zatrudnienia. Art. 147 przewiduje dofinansowanie podjęcia działalności gospodarczej do 6-krotności przeciętnego wynagrodzenia, w tym na koszty pomocy prawnej, konsultacji i doradztwa. Przy przeciętnym wynagrodzeniu za III kwartał 2026 r. (9317,01 zł według komunikatu Prezesa GUS) daje to 55 902,06 zł, przy czym kwota zmienia się co kwartał. Urzędy ustalają własne limity, w naborach 2026 najczęściej w granicach 30-40 tys. zł. PUP w Poznaniu ogłosił dofinansowania do 31 000 zł, a PUP w Gdyni planował 38 000 zł na osobę.
 
 Szczegóły rozliczania reguluje rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z 21 listopada 2025 r. (Dz.U. 2025 poz. 1645). Lista wydatków dozwolonych i wyłączonych pochodzi jednak głównie z regulaminu urzędu. Art. 147 ust. 2 ustawy pozwala starostom określać dodatkowe warunki dotyczące rodzaju działalności lub kategorii osób, więc katalogi różnią się między powiatami. Więcej o samym programie przeczytasz na stronie [dotacja z urzędu pracy](/dotacja-z-urzedu-pracy/).
 

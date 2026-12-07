@@ -239,6 +239,8 @@ const pytania = [
   { name: 'srodki', q: 'Czy w przeszłości przyznano Ci bezzwrotne środki publiczne na założenie firmy?', opts: [['nie', 'Nie'], ['tak', 'Tak'], ['niewiem', 'Nie wiem']] },
   { name: 'miejsce', q: 'Gdzie chcesz prowadzić firmę?', opts: [['wies', 'Na wsi albo w mniejszej miejscowości'], ['miasto', 'W dużym mieście'], ['niewiem', 'Jeszcze nie wiem']] }
 ];
+const gc = /^[a-z0-9-]{2,40}$/.test(site.statystyki?.goatcounter || '') ? site.statystyki.goatcounter : '';
+const WOJ_OCENA = ['dolnośląskie', 'kujawsko-pomorskie', 'lubelskie', 'lubuskie', 'łódzkie', 'małopolskie', 'mazowieckie', 'opolskie', 'podkarpackie', 'podlaskie', 'pomorskie', 'śląskie', 'świętokrzyskie', 'warmińsko-mazurskie', 'wielkopolskie', 'zachodniopomorskie'];
 function ocenaHtml() {
   const fs = pytania.map((p, i) => `<fieldset class="quiz__q" id="q-${p.name}">
       <legend><span class="quiz__n">${i + 1} z ${pytania.length}</span>${esc(p.q)}</legend>
@@ -260,6 +262,24 @@ function ocenaHtml() {
     <p class="quiz__disclaimer">To wstępna ocena na podstawie ogólnych warunków programów. Ostateczne zasady określa regulamin konkretnego urzędu, LGD albo pośrednika, dlatego przed zamówieniem sprawdzamy je w Twoim przypadku.</p>
     ${(() => { const s = uslugi.find(u => u.id === 'pup'); return s && s.successFee ? `<p class="quiz__price" id="ocena-cena" hidden>Biznesplan i wniosek przygotujemy za ${pln(s.cena + s.successFee)}. ${pln(s.cena)} płacisz na start, a ${pln(s.successFee)} dopiero po przyznaniu środków. Jeśli wniosek nie przejdzie, drugiej części nie płacisz. Dokumenty dostajesz w ciągu 7 dni od wypełnienia formularza.</p>` : ''; })()}
     <p class="hero__actions"><a class="btn btn--primary btn--large" id="ocena-cta" href="/kontakt/">Poproś o bezpłatną ocenę</a>${site.messenger ? `<a class="btn btn--ghost btn--large" href="${esc(site.messenger)}" rel="noopener">Napisz na Messengerze</a>` : ''}</p>
+    <form class="quiz__zapis" id="ocena-zapis" novalidate>
+      <h3>Wyślij mi wynik i sprawdź nabór w moim powiecie</h3>
+      <p>Sprawdzimy, czy Twój urząd pracy albo LGD ma ogłoszony nabór, i odpiszemy e-mailem z konkretną kwotą. Bezpłatnie i bez zobowiązań.</p>
+      <div class="field-row">
+        <div class="field"><label for="z-imie">Imię <span class="optional">(opcjonalnie)</span></label><input id="z-imie" name="imie" type="text" maxlength="80" autocomplete="given-name"></div>
+        <div class="field"><label for="z-email">Adres e-mail</label><input id="z-email" name="email" type="email" required maxlength="160" autocomplete="email" inputmode="email" spellcheck="false" autocapitalize="off"><p class="field__error" id="z-email-error" hidden></p></div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label for="z-woj">Województwo</label><select id="z-woj" name="wojewodztwo" required><option value="">Wybierz</option>${WOJ_OCENA.map(w => `<option value="${w}">${w}</option>`).join('')}</select><p class="field__error" id="z-woj-error" hidden></p></div>
+        <div class="field"><label for="z-miejsce">Powiat albo miejscowość</label><input id="z-miejsce" name="miejscowosc" type="text" required maxlength="100" autocomplete="address-level2"><p class="field__error" id="z-miejsce-error" hidden></p></div>
+      </div>
+      <div class="field"><label for="z-branza">Jaką firmę chcesz założyć? <span class="optional">(opcjonalnie)</span></label><input id="z-branza" name="start_branza" type="text" maxlength="200" autocomplete="off"></div>
+      <div class="field field--consent"><label class="check"><input type="checkbox" name="zgoda" value="tak" id="z-zgoda" required> Zapoznałem(-am) się z <a href="/polityka-prywatnosci/">polityką prywatności</a> i chcę otrzymać odpowiedź z oceną.</label><p class="field__error" id="z-zgoda-error" hidden></p></div>
+      <div class="field field--consent"><label class="check"><input type="checkbox" name="powiadomienia" value="tak" id="z-powiadomienia"> Chcę dostawać od Kapitałowni e-mailem informacje o naborach dotacji w moim powiecie. Zgodę mogę wycofać w każdej chwili. <span class="optional">(opcjonalnie)</span></label></div>
+      <div class="hp" aria-hidden="true"><label for="z-www">Nie wypełniaj tego pola</label><input id="z-www" name="www" type="text" tabindex="-1" autocomplete="off"></div>
+      <p class="quiz__actions"><button class="btn btn--primary btn--large" type="submit">Wyślij mi wynik</button></p>
+      <p class="form-status" id="ocena-zapis-status" role="status" hidden></p>
+    </form>
   </section>
   <noscript><p class="note">Ocena działa w przeglądarce z włączonym JavaScriptem. Możesz od razu wypełnić <a href="/kontakt/">formularz kwalifikacyjny</a>, a ocenimy Twoją sytuację e-mailem.</p></noscript>`;
 }
@@ -401,6 +421,7 @@ function layout(page, bodyHtml, extraHead = '') {
     })) },
     ...(site.facebook ? { sameAs: [site.facebook] } : {})
   })}</script>` : '';
+  const gcTag = gc && mode === 'production' ? `<script data-goatcounter="https://${gc}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>` : '';
   const verify = isHome && mode === 'production' ? Object.entries({ 'google-site-verification': site.weryfikacja?.google, 'msvalidate.01': site.weryfikacja?.bing })
     .filter(([, v]) => v).map(([k, v]) => `<meta name="${k}" content="${esc(v)}">`).join('\n') : '';
   const previewBar = mode === 'preview' ? '<div class="preview-bar" role="note">Wersja robocza do akceptacji. Formularz i płatności w podglądzie nie działają.</div>' : '';
@@ -415,6 +436,7 @@ function layout(page, bodyHtml, extraHead = '') {
 <meta name="description" content="${esc(page.description)}">
 ${robots}
 ${verify}
+${gcTag}
 ${page.noindex ? '' : `<link rel="canonical" href="${canonical}">`}
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
@@ -579,7 +601,10 @@ for (const file of readdirSync(join(root, 'content')).filter(f => f.endsWith('.m
   const body = content
     .replaceAll('{{firma}}', firmaText)
     .replaceAll('{{email}}', site.email)
-    .replaceAll('{{updated}}', updatedText);
+    .replaceAll('{{updated}}', updatedText)
+    .replaceAll('{{statystyki}}', gc
+      ? 'Strona nie używa plików cookies ani pikseli reklamowych. Liczbę odwiedzin mierzymy narzędziem GoatCounter, które nie zapisuje plików cookies, nie śledzi Cię między stronami i nie przechowuje adresu IP, a dane przechowuje zbiorczo.'
+      : 'Strona nie używa plików cookies, narzędzi analitycznych, pikseli reklamowych ani zewnętrznych czcionek.');
   let html, extraHead = '';
   if (page.layout === 'faq') {
     const faq = renderFaq(body);
@@ -632,6 +657,11 @@ for (const file of readdirSync(join(root, 'content')).filter(f => f.endsWith('.m
 // Pliki publiczne: .htaccess, obsługa formularza, robots, sitemap
 if (!flat) cpSync(join(root, 'public'), out, { recursive: true });
 if (mode === 'production') {
+  if (gc && !flat) {
+    // Licznik GoatCounter wymaga poluzowania CSP tylko o jego dwa adresy
+    const ht = join(out, '.htaccess');
+    writeFileSync(ht, readFileSync(ht, 'utf8').replace("script-src 'self';", "script-src 'self' https://gc.zgo.at; connect-src 'self' https://" + gc + ".goatcounter.com;").replace("img-src 'self' data:;", "img-src 'self' data: https://" + gc + ".goatcounter.com;"));
+  }
   writeFileSync(join(out, 'robots.txt'), `User-agent: *\nDisallow: /api/\n\nSitemap: ${site.url}/sitemap.xml\n`);
   const urls = pages.filter(p => !p.noindex).map(p => `  <url><loc>${site.url}${p.path}</loc><lastmod>${p.lastmod}</lastmod></url>`).join('\n');
   writeFileSync(join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);

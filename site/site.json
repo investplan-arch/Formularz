@@ -56,5 +56,9 @@
     "_opis": "Kody weryfikacyjne Google Search Console i Bing Webmaster Tools. Tag trafia na stronę główną tylko wtedy, gdy kod jest wpisany.",
     "google": "",
     "bing": ""
+  },
+  "statystyki": {
+    "_opis": "Licznik odwiedzin GoatCounter (bez ciasteczek, bez banera zgody). Wpisz sam kod konta, np. kapitalownia dla kapitalownia.goatcounter.com. Pusty kod wyłącza licznik.",
+    "goatcounter": "dawid02"
   }
 }

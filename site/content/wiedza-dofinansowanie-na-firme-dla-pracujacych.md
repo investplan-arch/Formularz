@@ -26,12 +26,12 @@ To główne źródło dla osób pracujących. Program prowadzi BGK, a pożyczki 
 
 | Parametr | Wartość |
 |---|---|
-| Kwota | do 20-krotności przeciętnego wynagrodzenia, przy danych za II kw. 2026 r. 184 662,60 zł |
+| Kwota | do 20-krotności przeciętnego wynagrodzenia, przy danych za III kw. 2026 r. 186 340,20 zł |
 | Oprocentowanie | 0,25% w skali roku |
 | Spłata | do 7 lat, karencja do 12 miesięcy |
 | Opłaty i prowizje | brak |
 
-Osoba pracująca kwalifikuje się, gdy jej średni miesięczny przychód z ostatnich 3 miesięcy nie przekracza przeciętnego wynagrodzenia. Liczy się suma przychodów, czyli wynagrodzenie, zlecenia, zasiłki i inne wpływy. Przeciętne wynagrodzenie za II kwartał 2026 roku według komunikatu Prezesa GUS z 10 sierpnia 2026 roku to 9233,13 zł.
+Osoba pracująca kwalifikuje się, gdy jej średni miesięczny przychód z ostatnich 3 miesięcy nie przekracza przeciętnego wynagrodzenia. Liczy się suma przychodów, czyli wynagrodzenie, zlecenia, zasiłki i inne wpływy. Przeciętne wynagrodzenie za III kwartał 2026 roku według komunikatu Prezesa GUS z 9 listopada 2026 roku to 9317,01 zł.
 
 Jest jedna ważna różnica. Umorzenie części pożyczki, do 6-krotności przeciętnego wynagrodzenia i nie więcej niż 50% kwoty, przysługuje osobom, które mogłyby dostać dotację z urzędu pracy, na przykład bezrobotnym. Osoba, która dostała pożyczkę wyłącznie z powodu niskiego przychodu, spłaca całość. Dlatego w biznesplanie dla pracującego zakładamy pełną spłatę od pierwszego miesiąca po karencji.
 

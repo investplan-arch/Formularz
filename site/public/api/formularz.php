@@ -119,6 +119,10 @@ if (!in_array($woj, $wojewodztwa, true)) $errors['wojewodztwo'] = 'Wybierz wojew
 else $rows['Województwo'] = $woj;
 if (($m = oneLine(clean('miejscowosc', 100))) !== '') $rows['Miejscowość lub powiat'] = $m;
 
+$zrodlo = oneLine(clean('zrodlo', 40));
+if ($zrodlo !== '') $rows['Źródło zgłoszenia'] = $zrodlo;
+if (($_POST['powiadomienia'] ?? '') === 'tak') $rows['Zgoda na e-maile o naborach w powiecie'] = 'TAK (zaznaczona przez klienta)';
+
 $budzet = oneLine(clean('budzet', 40));
 if ($budzet !== '') $rows['Budżet'] = $budzet;
 if (($term = oneLine(clean('termin', 40))) !== '') $rows['Termin'] = $term;
@@ -139,7 +143,7 @@ if ($errors) {
 // Zgłoszenia testowe oznacza się słowem TEST na początku opisu
 $isTest = str_starts_with(mb_strtoupper($opis), 'TEST') || str_starts_with(mb_strtoupper($imie), 'TEST');
 
-$subject = ($isTest ? '[TEST] ' : '') . ($isOrder ? '[ZAMÓWIENIE] Ankieta po płatności: ' : 'Zgłoszenie ze strony: ') . $types[$type] . ', ' . $woj;
+$subject = ($isTest ? '[TEST] ' : '') . ($isOrder ? '[ZAMÓWIENIE] Ankieta po płatności: ' : ($zrodlo === 'ocena-szans' ? 'Ocena szans ze strony: ' : 'Zgłoszenie ze strony: ')) . $types[$type] . ', ' . $woj;
 $lines = [$isOrder ? 'Ankieta po opłaceniu zamówienia. Sprawdź płatność w panelu Stripe po adresie e-mail klienta.' : 'Nowe zgłoszenie z formularza na kapitalownia.pl', ''];
 if ($imie !== '') $lines[] = 'Imię: ' . $imie;
 $lines[] = 'E-mail: ' . $email;
