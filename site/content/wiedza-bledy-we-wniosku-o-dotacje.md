@@ -1,5 +1,5 @@
 ---
-title: Błędy we wniosku o dotację. Dlaczego wnioski wracają | Kapitałownia
+title: Błędy we wniosku o dotację z PUP | Kapitałownia
 description: Najczęstsze błędy we wniosku o dotację z PUP, PFRON i LGD. Formalne, merytoryczne i proceduralne pułapki oraz lista kontrolna przed złożeniem wniosku.
 path: /wiedza/bledy-we-wniosku-o-dotacje/
 layout: article

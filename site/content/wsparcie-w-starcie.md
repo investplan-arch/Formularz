@@ -1,6 +1,6 @@
 ---
-title: Pożyczka Wsparcie w starcie 2026 i 2027, umorzenie i biznesplan | Kapitałownia
-description: Pożyczka Wsparcie w starcie z BGK do 186 tys. zł na 0,25%, z umorzeniem do 50%. Kto może ją dostać, jak wygląda spłata i jak przygotować biznesplan dla pośrednika.
+title: Wsparcie w starcie 2027, do 186 tys. zł | Kapitałownia
+description: Pożyczka BGK Wsparcie w starcie do 186 340 zł na 0,25% rocznie, z umorzeniem do połowy. Kto ją dostanie, także pracując na etacie, i jak napisać biznesplan.
 service: Biznesplan i wniosek o pożyczkę Wsparcie w starcie
 path: /wsparcie-w-starcie/
 hero:

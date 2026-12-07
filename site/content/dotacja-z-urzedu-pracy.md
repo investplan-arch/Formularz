@@ -1,6 +1,6 @@
 ---
-title: Dotacja z urzędu pracy 2026 i 2027 na założenie firmy | Kapitałownia
-description: Jednorazowe środki z powiatowego urzędu pracy na podjęcie działalności. Kto może je dostać, ile wynoszą, jakie są warunki i jak przygotować wniosek z biznesplanem.
+title: Dotacja z urzędu pracy 2027, do 55 902 zł | Kapitałownia
+description: Dotacja z urzędu pracy na założenie firmy do 55 902 zł bez zwrotu. Kto ją dostanie, ile realnie dają urzędy i jak przygotować wniosek z biznesplanem.
 service: Przygotowanie wniosku o dotację z urzędu pracy z biznesplanem
 path: /dotacja-z-urzedu-pracy/
 hero:

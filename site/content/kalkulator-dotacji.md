@@ -1,6 +1,6 @@
 ---
-title: Kalkulator dotacji na start firmy 2026 | Kapitałownia
-description: Sprawdź, ile maksymalnie możesz dostać z urzędu pracy, PFRON i pożyczki BGK Wsparcie w starcie. Kwoty liczone od aktualnego przeciętnego wynagrodzenia z komunikatu GUS.
+title: Kalkulator dotacji na start firmy 2027 | Kapitałownia
+description: Sprawdź, ile możesz dostać z urzędu pracy, PFRON i pożyczki BGK Wsparcie w starcie. Kwoty liczone od aktualnego przeciętnego wynagrodzenia GUS.
 path: /kalkulator-dotacji/
 hero:
   eyebrow: Kalkulator

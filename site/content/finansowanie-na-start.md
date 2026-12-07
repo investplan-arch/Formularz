@@ -1,6 +1,6 @@
 ---
-title: Dofinansowanie na otwarcie firmy 2026 i 2027, PUP, PFRON, BGK | Kapitałownia
-description: Dotacja z urzędu pracy, środki z LGD i PFRON oraz pożyczka BGK Pierwszy biznes - Wsparcie w starcie. Pomagamy wybrać źródło finansowania i przygotować wniosek z biznesplanem.
+title: Dofinansowanie na otwarcie firmy 2027 | Kapitałownia
+description: Dotacja z urzędu pracy, środki PFRON, premia z LGD i pożyczka BGK Wsparcie w starcie. Porównujemy kwoty i warunki, a wniosek z biznesplanem piszemy za Ciebie.
 service: Wnioski o dofinansowanie na założenie firmy
 path: /finansowanie-na-start/
 hero:

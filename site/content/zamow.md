@@ -20,13 +20,13 @@ hero:
 ::: services ids=pozyczka-rozwojowa,digit,kfs,feng
 ## Dla działających firm
 
-Ceny netto. Na start płacisz za przygotowanie dokumentów, a wynagrodzenie za sukces dopiero po podpisaniu umowy pożyczki albo wypłacie grantu.
+Zasady dofinansowania szkoleń opisujemy w poradniku [KFS 2027](/wiedza/kfs-2027/). Ceny netto. Na start płacisz za przygotowanie dokumentów, a wynagrodzenie za sukces dopiero po podpisaniu umowy pożyczki albo wypłacie grantu.
 :::
 
 ::: services ids=fundacja,fundacja-grant,ngo
 ## Dla fundacji i stowarzyszeń
 
-Zakładamy fundacje od statutu po wpis do KRS. Drugą część opłaty płacisz dopiero po wpisie fundacji do rejestru.
+Zakładamy fundacje od statutu po wpis do KRS. Drugą część opłaty płacisz dopiero po wpisie fundacji do rejestru. Opłaty sądowe i notarialne opisujemy w poradniku [ile kosztuje założenie fundacji](/wiedza/jak-zalozyc-fundacje/).
 :::
 
 ::: services ids=sprawdzenie,konsultacja

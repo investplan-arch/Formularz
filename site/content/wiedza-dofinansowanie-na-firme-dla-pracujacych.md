@@ -1,6 +1,6 @@
 ---
-title: Dotacja na firmę dla pracujących na etacie 2027, co dostaniesz | Kapitałownia
-description: Pracujesz na etacie albo zleceniu? Pożyczka Wsparcie w starcie do 186 tys. zł bez rezygnacji z pracy i premia z LGD są dla Ciebie otwarte. Sprawdź, co wymaga odejścia z pracy.
+title: Dotacja na firmę dla pracujących na etacie 2027
+description: Pracujesz na etacie albo zleceniu? Pożyczka Wsparcie w starcie do 186 tys. zł bez odchodzenia z pracy i premia z LGD są dla Ciebie. Sprawdź warunki.
 path: /wiedza/dofinansowanie-na-firme-dla-pracujacych/
 layout: article
 date: 2026-10-22
