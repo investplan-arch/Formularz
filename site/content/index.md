@@ -34,6 +34,12 @@ Rozwój gospodarstwa albo działalność pozarolnicza. Sprawdzamy nabory dostęp
 :::
 
 
+::: nabory
+## Nabory, które kończą się wkrótce
+
+Robot codziennie sprawdza strony urzędów pracy, NIW, NFZ i programów unijnych. Tu widzisz najbliższe terminy, a pełna lista z mapą województw jest w zakładce Nabory.
+:::
+
 ::: section note
 ## Fundacje, stowarzyszenia, OSP i koła gospodyń
 

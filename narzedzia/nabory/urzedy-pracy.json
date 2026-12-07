@@ -1,0 +1,1705 @@
+{
+"opis": "Strony powiatowych urzędów pracy na praca.gov.pl, adresy sprawdzone przez DNS 7.12.2026. Siedziby powiatów z Wikipedii (Lista powiatów w Polsce).",
+"urzedy": [
+{
+"sub": "aleksandrowkujawski",
+"nazwa": "Aleksandrów Kujawski",
+"woj": "kujawsko-pomorskie"
+},
+{
+"sub": "augustow",
+"nazwa": "Augustów",
+"woj": "podlaskie"
+},
+{
+"sub": "bartoszyce",
+"nazwa": "Bartoszyce",
+"woj": "warminsko-mazurskie"
+},
+{
+"sub": "bedzin",
+"nazwa": "Będzin",
+"woj": "slaskie"
+},
+{
+"sub": "belchatow",
+"nazwa": "Bełchatów",
+"woj": "lodzkie"
+},
+{
+"sub": "bialapodlaska",
+"nazwa": "Biała Podlaska",
+"woj": "lubelskie"
+},
+{
+"sub": "bialobrzegi",
+"nazwa": "Białobrzegi",
+"woj": "mazowieckie"
+},
+{
+"sub": "bialogard",
+"nazwa": "Białogard",
+"woj": "zachodniopomorskie"
+},
+{
+"sub": "bialystok",
+"nazwa": "Białystok",
+"woj": "podlaskie"
+},
+{
+"sub": "bielskpodlaski",
+"nazwa": "Bielsk Podlaski",
+"woj": "podlaskie"
+},
+{
+"sub": "bilgoraj",
+"nazwa": "Biłgoraj",
+"woj": "lubelskie"
+},
+{
+"sub": "bochnia",
+"nazwa": "Bochnia",
+"woj": "malopolskie"
+},
+{
+"sub": "boleslawiec",
+"nazwa": "Bolesławiec",
+"woj": "dolnoslaskie"
+},
+{
+"sub": "braniewo",
+"nazwa": "Braniewo",
+"woj": "warminsko-mazurskie"
+},
+{
+"sub": "brodnica",
+"nazwa": "Brodnica",
+"woj": "kujawsko-pomorskie"
+},
+{
+"sub": "brzeg",
+"nazwa": "Brzeg",
+"woj": "opolskie"
+},
+{
+"sub": "brzesko",
+"nazwa": "Brzesko",
+"woj": "malopolskie"
+},
+{
+"sub": "brzeziny",
+"nazwa": "Brzeziny",
+"woj": "lodzkie"
+},
+{
+"sub": "brzozow",
+"nazwa": "Brzozów",
+"woj": "podkarpackie"
+},
+{
+"sub": "busko",
+"nazwa": "Busko-Zdrój",
+"woj": "swietokrzyskie"
+},
+{
+"sub": "bydgoszcz",
+"nazwa": "Bydgoszcz",
+"woj": "kujawsko-pomorskie"
+},
+{
+"sub": "bytom",
+"nazwa": "Bytom",
+"woj": "slaskie"
+},
+{
+"sub": "bytow",
+"nazwa": "Bytów",
+"woj": "pomorskie"
+},
+{
+"sub": "chelm",
+"nazwa": "Chełm",
+"woj": "lubelskie"
+},
+{
+"sub": "chelmno",
+"nazwa": "Chełmno",
+"woj": "kujawsko-pomorskie"
+},
+{
+"sub": "chodziez",
+"nazwa": "Chodzież",
+"woj": "wielkopolskie"
+},
+{
+"sub": "chojnice",
+"nazwa": "Chojnice",
+"woj": "pomorskie"
+},
+{
+"sub": "chorzow",
+"nazwa": "Chorzów",
+"woj": "slaskie"
+},
+{
+"sub": "choszczno",
+"nazwa": "Choszczno",
+"woj": "zachodniopomorskie"
+},
+{
+"sub": "chrzanow",
+"nazwa": "Chrzanów",
+"woj": "malopolskie"
+},
+{
+"sub": "ciechanow",
+"nazwa": "Ciechanów",
+"woj": "mazowieckie"
+},
+{
+"sub": "cieszyn",
+"nazwa": "Cieszyn",
+"woj": "slaskie"
+},
+{
+"sub": "czarnkow",
+"nazwa": "Czarnków",
+"woj": "wielkopolskie"
+},
+{
+"sub": "czestochowa",
+"nazwa": "Częstochowa",
+"woj": "slaskie"
+},
+{
+"sub": "czluchow",
+"nazwa": "Człuchów",
+"woj": "pomorskie"
+},
+{
+"sub": "dabrowagornicza",
+"nazwa": "Dąbrowa Górnicza",
+"woj": "slaskie"
+},
+{
+"sub": "dabrowatarnowska",
+"nazwa": "Dąbrowa Tarnowska",
+"woj": "malopolskie"
+},
+{
+"sub": "debica",
+"nazwa": "Dębica",
+"woj": "podkarpackie"
+},
+{
+"sub": "drawskopomorskie",
+"nazwa": "Drawsko Pomorskie",
+"woj": "zachodniopomorskie"
+},
+{
+"sub": "dzialdowo",
+"nazwa": "Działdowo",
+"woj": "warminsko-mazurskie"
+},
+{
+"sub": "dzierzoniow",
+"nazwa": "Dzierżoniów",
+"woj": "dolnoslaskie"
+},
+{
+"sub": "elblag",
+"nazwa": "Elbląg",
+"woj": "warminsko-mazurskie"
+},
+{
+"sub": "elk",
+"nazwa": "Ełk",
+"woj": "warminsko-mazurskie"
+},
+{
+"sub": "garwolin",
+"nazwa": "Garwolin",
+"woj": "mazowieckie"
+},
+{
+"sub": "gdansk",
+"nazwa": "Gdańsk",
+"woj": "pomorskie"
+},
+{
+"sub": "gdynia",
+"nazwa": "Gdynia",
+"woj": "pomorskie"
+},
+{
+"sub": "gizycko",
+"nazwa": "Giżycko",
+"woj": "warminsko-mazurskie"
+},
+{
+"sub": "gliwice",
+"nazwa": "Gliwice",
+"woj": "slaskie"
+},
+{
+"sub": "glogow",
+"nazwa": "Głogów",
+"woj": "dolnoslaskie"
+},
+{
+"sub": "glubczyce",
+"nazwa": "Głubczyce",
+"woj": "opolskie"
+},
+{
+"sub": "gniezno",
+"nazwa": "Gniezno",
+"woj": "wielkopolskie"
+},
+{
+"sub": "goldap",
+"nazwa": "Gołdap",
+"woj": "warminsko-mazurskie"
+},
+{
+"sub": "goleniow",
+"nazwa": "Goleniów",
+"woj": "zachodniopomorskie"
+},
+{
+"sub": "gora",
+"nazwa": "Góra",
+"woj": "dolnoslaskie"
+},
+{
+"sub": "gorlice",
+"nazwa": "Gorlice",
+"woj": "malopolskie"
+},
+{
+"sub": "gorzow",
+"nazwa": "Gorzów Wielkopolski",
+"woj": "lubuskie"
+},
+{
+"sub": "gorzowwielkopolski",
+"nazwa": "Gorzów Wielkopolski",
+"woj": "lubuskie"
+},
+{
+"sub": "gostyn",
+"nazwa": "Gostyń",
+"woj": "wielkopolskie"
+},
+{
+"sub": "gostynin",
+"nazwa": "Gostynin",
+"woj": "mazowieckie"
+},
+{
+"sub": "grajewo",
+"nazwa": "Grajewo",
+"woj": "podlaskie"
+},
+{
+"sub": "grodziskmazowiecki",
+"nazwa": "Grodzisk Mazowiecki",
+"woj": "mazowieckie"
+},
+{
+"sub": "grodziskwielkopolski",
+"nazwa": "Grodzisk Wielkopolski",
+"woj": "wielkopolskie"
+},
+{
+"sub": "grojec",
+"nazwa": "Grójec",
+"woj": "mazowieckie"
+},
+{
+"sub": "grudziadz",
+"nazwa": "Grudziądz",
+"woj": "kujawsko-pomorskie"
+},
+{
+"sub": "gryfice",
+"nazwa": "Gryfice",
+"woj": "zachodniopomorskie"
+},
+{
+"sub": "gryfino",
+"nazwa": "Gryfino",
+"woj": "zachodniopomorskie"
+},
+{
+"sub": "gupkrakow",
+"nazwa": "Kraków",
+"woj": "malopolskie"
+},
+{
+"sub": "hajnowka",
+"nazwa": "Hajnówka",
+"woj": "podlaskie"
+},
+{
+"sub": "hrubieszow",
+"nazwa": "Hrubieszów",
+"woj": "lubelskie"
+},
+{
+"sub": "ilawa",
+"nazwa": "Iława",
+"woj": "warminsko-mazurskie"
+},
+{
+"sub": "inowroclaw",
+"nazwa": "Inowrocław",
+"woj": "kujawsko-pomorskie"
+},
+{
+"sub": "janowlubelski",
+"nazwa": "Janów Lubelski",
+"woj": "lubelskie"
+},
+{
+"sub": "jarocin",
+"nazwa": "Jarocin",
+"woj": "wielkopolskie"
+},
+{
+"sub": "jaroslaw",
+"nazwa": "Jarosław",
+"woj": "podkarpackie"
+},
+{
+"sub": "jaslo",
+"nazwa": "Jasło",
+"woj": "podkarpackie"
+},
+{
+"sub": "jastrzebiezdroj",
+"nazwa": "Jastrzębie-Zdrój",
+"woj": "slaskie"
+},
+{
+"sub": "jawor",
+"nazwa": "Jawor",
+"woj": "dolnoslaskie"
+},
+{
+"sub": "jaworzno",
+"nazwa": "Jaworzno",
+"woj": "slaskie"
+},
+{
+"sub": "jedrzejow",
+"nazwa": "Jędrzejów",
+"woj": "swietokrzyskie"
+},
+{
+"sub": "jeleniagora",
+"nazwa": "Jelenia Góra",
+"woj": "dolnoslaskie"
+},
+{
+"sub": "kalisz",
+"nazwa": "Kalisz",
+"woj": "wielkopolskie"
+},
+{
+"sub": "kamiennagora",
+"nazwa": "Kamienna Góra",
+"woj": "dolnoslaskie"
+},
+{
+"sub": "kamienpomorski",
+"nazwa": "Kamień Pomorski",
+"woj": "zachodniopomorskie"
+},
+{
+"sub": "kartuzy",
+"nazwa": "Kartuzy",
+"woj": "pomorskie"
+},
+{
+"sub": "katowice",
+"nazwa": "Katowice",
+"woj": "slaskie"
+},
+{
+"sub": "kazimierzawielka",
+"nazwa": "Kazimierza Wielka",
+"woj": "swietokrzyskie"
+},
+{
+"sub": "kepno",
+"nazwa": "Kępno",
+"woj": "wielkopolskie"
+},
+{
+"sub": "ketrzyn",
+"nazwa": "Kętrzyn",
+"woj": "warminsko-mazurskie"
+},
+{
+"sub": "kielce",
+"nazwa": "Kielce",
+"woj": "swietokrzyskie"
+},
+{
+"sub": "klobuck",
+"nazwa": "Kłobuck",
+"woj": "slaskie"
+},
+{
+"sub": "klodzko",
+"nazwa": "Kłodzko",
+"woj": "dolnoslaskie"
+},
+{
+"sub": "kluczbork",
+"nazwa": "Kluczbork",
+"woj": "opolskie"
+},
+{
+"sub": "kolbuszowa",
+"nazwa": "Kolbuszowa",
+"woj": "podkarpackie"
+},
+{
+"sub": "kolno",
+"nazwa": "Kolno",
+"woj": "podlaskie"
+},
+{
+"sub": "kolo",
+"nazwa": "Koło",
+"woj": "wielkopolskie"
+},
+{
+"sub": "kolobrzeg",
+"nazwa": "Kołobrzeg",
+"woj": "zachodniopomorskie"
+},
+{
+"sub": "konin",
+"nazwa": "Konin",
+"woj": "wielkopolskie"
+},
+{
+"sub": "konskie",
+"nazwa": "Końskie",
+"woj": "swietokrzyskie"
+},
+{
+"sub": "koscian",
+"nazwa": "Kościan",
+"woj": "wielkopolskie"
+},
+{
+"sub": "koscierzyna",
+"nazwa": "Kościerzyna",
+"woj": "pomorskie"
+},
+{
+"sub": "koszalin",
+"nazwa": "Koszalin",
+"woj": "zachodniopomorskie"
+},
+{
+"sub": "kozienice",
+"nazwa": "Kozienice",
+"woj": "mazowieckie"
+},
+{
+"sub": "krapkowice",
+"nazwa": "Krapkowice",
+"woj": "opolskie"
+},
+{
+"sub": "krasnik",
+"nazwa": "Kraśnik",
+"woj": "lubelskie"
+},
+{
+"sub": "krasnystaw",
+"nazwa": "Krasnystaw",
+"woj": "lubelskie"
+},
+{
+"sub": "krosno",
+"nazwa": "Krosno",
+"woj": "podkarpackie"
+},
+{
+"sub": "krosnoodrzanskie",
+"nazwa": "Krosno Odrzańskie",
+"woj": "lubuskie"
+},
+{
+"sub": "krotoszyn",
+"nazwa": "Krotoszyn",
+"woj": "wielkopolskie"
+},
+{
+"sub": "kutno",
+"nazwa": "Kutno",
+"woj": "lodzkie"
+},
+{
+"sub": "kwidzyn",
+"nazwa": "Kwidzyn",
+"woj": "pomorskie"
+},
+{
+"sub": "lancut",
+"nazwa": "Łańcut",
+"woj": "podkarpackie"
+},
+{
+"sub": "lask",
+"nazwa": "Łask",
+"woj": "lodzkie"
+},
+{
+"sub": "lebork",
+"nazwa": "Lębork",
+"woj": "pomorskie"
+},
+{
+"sub": "leczna",
+"nazwa": "Łęczna",
+"woj": "lubelskie"
+},
+{
+"sub": "leczyca",
+"nazwa": "Łęczyca",
+"woj": "lodzkie"
+},
+{
+"sub": "legionowo",
+"nazwa": "Legionowo",
+"woj": "mazowieckie"
+},
+{
+"sub": "legnica",
+"nazwa": "Legnica",
+"woj": "dolnoslaskie"
+},
+{
+"sub": "lesko",
+"nazwa": "Lesko",
+"woj": "podkarpackie"
+},
+{
+"sub": "leszno",
+"nazwa": "Leszno",
+"woj": "wielkopolskie"
+},
+{
+"sub": "lezajsk",
+"nazwa": "Leżajsk",
+"woj": "podkarpackie"
+},
+{
+"sub": "lidzbarkwarminski",
+"nazwa": "Lidzbark Warmiński",
+"woj": "warminsko-mazurskie"
+},
+{
+"sub": "limanowa",
+"nazwa": "Limanowa",
+"woj": "malopolskie"
+},
+{
+"sub": "lipno",
+"nazwa": "Lipno",
+"woj": "kujawsko-pomorskie"
+},
+{
+"sub": "lipsko",
+"nazwa": "Lipsko",
+"woj": "mazowieckie"
+},
+{
+"sub": "lobez",
+"nazwa": "Łobez",
+"woj": "zachodniopomorskie"
+},
+{
+"sub": "lodz",
+"nazwa": "Łódź",
+"woj": "lodzkie"
+},
+{
+"sub": "lomza",
+"nazwa": "Łomża",
+"woj": "podlaskie"
+},
+{
+"sub": "losice",
+"nazwa": "Łosice",
+"woj": "mazowieckie"
+},
+{
+"sub": "lowicz",
+"nazwa": "Łowicz",
+"woj": "lodzkie"
+},
+{
+"sub": "lubaczow",
+"nazwa": "Lubaczów",
+"woj": "podkarpackie"
+},
+{
+"sub": "luban",
+"nazwa": "Lubań",
+"woj": "dolnoslaskie"
+},
+{
+"sub": "lubartow",
+"nazwa": "Lubartów",
+"woj": "lubelskie"
+},
+{
+"sub": "lubin",
+"nazwa": "Lubin",
+"woj": "dolnoslaskie"
+},
+{
+"sub": "lublin",
+"nazwa": "Lublin",
+"woj": "lubelskie"
+},
+{
+"sub": "lubliniec",
+"nazwa": "Lubliniec",
+"woj": "slaskie"
+},
+{
+"sub": "lukow",
+"nazwa": "Łuków",
+"woj": "lubelskie"
+},
+{
+"sub": "lwowekslaski",
+"nazwa": "Lwówek Śląski",
+"woj": "dolnoslaskie"
+},
+{
+"sub": "makowmazowiecki",
+"nazwa": "Maków Mazowiecki",
+"woj": "mazowieckie"
+},
+{
+"sub": "malbork",
+"nazwa": "Malbork",
+"woj": "pomorskie"
+},
+{
+"sub": "miechow",
+"nazwa": "Miechów",
+"woj": "malopolskie"
+},
+{
+"sub": "miedzychod",
+"nazwa": "Międzychód",
+"woj": "wielkopolskie"
+},
+{
+"sub": "miedzyrzecz",
+"nazwa": "Międzyrzecz",
+"woj": "lubuskie"
+},
+{
+"sub": "mielec",
+"nazwa": "Mielec",
+"woj": "podkarpackie"
+},
+{
+"sub": "mikolow",
+"nazwa": "Mikołów",
+"woj": "slaskie"
+},
+{
+"sub": "milicz",
+"nazwa": "Milicz",
+"woj": "dolnoslaskie"
+},
+{
+"sub": "minskmazowiecki",
+"nazwa": "Mińsk Mazowiecki",
+"woj": "mazowieckie"
+},
+{
+"sub": "mlawa",
+"nazwa": "Mława",
+"woj": "mazowieckie"
+},
+{
+"sub": "mogilno",
+"nazwa": "Mogilno",
+"woj": "kujawsko-pomorskie"
+},
+{
+"sub": "monki",
+"nazwa": "Mońki",
+"woj": "podlaskie"
+},
+{
+"sub": "mragowo",
+"nazwa": "Mrągowo",
+"woj": "warminsko-mazurskie"
+},
+{
+"sub": "mupkielce",
+"nazwa": "Kielce",
+"woj": "swietokrzyskie"
+},
+{
+"sub": "muplublin",
+"nazwa": "Lublin",
+"woj": "lubelskie"
+},
+{
+"sub": "mupolsztyn",
+"nazwa": "Olsztyn",
+"woj": "warminsko-mazurskie"
+},
+{
+"sub": "mupplock",
+"nazwa": "Płock",
+"woj": "mazowieckie"
+},
+{
+"sub": "mupradom",
+"nazwa": "Radom",
+"woj": "mazowieckie"
+},
+{
+"sub": "muptorun",
+"nazwa": "Toruń",
+"woj": "kujawsko-pomorskie"
+},
+{
+"sub": "myslenice",
+"nazwa": "Myślenice",
+"woj": "malopolskie"
+},
+{
+"sub": "mysliborz",
+"nazwa": "Myślibórz",
+"woj": "zachodniopomorskie"
+},
+{
+"sub": "myslowice",
+"nazwa": "Mysłowice",
+"woj": "slaskie"
+},
+{
+"sub": "myszkow",
+"nazwa": "Myszków",
+"woj": "slaskie"
+},
+{
+"sub": "naklo",
+"nazwa": "Nakło nad Notecią",
+"woj": "kujawsko-pomorskie"
+},
+{
+"sub": "namyslow",
+"nazwa": "Namysłów",
+"woj": "opolskie"
+},
+{
+"sub": "nidzica",
+"nazwa": "Nidzica",
+"woj": "warminsko-mazurskie"
+},
+{
+"sub": "nisko",
+"nazwa": "Nisko",
+"woj": "podkarpackie"
+},
+{
+"sub": "nowasol",
+"nazwa": "Nowa Sól",
+"woj": "lubuskie"
+},
+{
+"sub": "nowemiastolubawskie",
+"nazwa": "Nowe Miasto Lubawskie",
+"woj": "warminsko-mazurskie"
+},
+{
+"sub": "nowydworgdanski",
+"nazwa": "Nowy Dwór Gdański",
+"woj": "pomorskie"
+},
+{
+"sub": "nowysacz",
+"nazwa": "Nowy Sącz",
+"woj": "malopolskie"
+},
+{
+"sub": "nowytarg",
+"nazwa": "Nowy Targ",
+"woj": "malopolskie"
+},
+{
+"sub": "nowytomysl",
+"nazwa": "Nowy Tomyśl",
+"woj": "wielkopolskie"
+},
+{
+"sub": "nysa",
+"nazwa": "Nysa",
+"woj": "opolskie"
+},
+{
+"sub": "oborniki",
+"nazwa": "Oborniki",
+"woj": "wielkopolskie"
+},
+{
+"sub": "olawa",
+"nazwa": "Oława",
+"woj": "dolnoslaskie"
+},
+{
+"sub": "olecko",
+"nazwa": "Olecko",
+"woj": "warminsko-mazurskie"
+},
+{
+"sub": "olesnica",
+"nazwa": "Oleśnica",
+"woj": "dolnoslaskie"
+},
+{
+"sub": "olesno",
+"nazwa": "Olesno",
+"woj": "opolskie"
+},
+{
+"sub": "olkusz",
+"nazwa": "Olkusz",
+"woj": "malopolskie"
+},
+{
+"sub": "olsztyn",
+"nazwa": "Olsztyn",
+"woj": "warminsko-mazurskie"
+},
+{
+"sub": "opatow",
+"nazwa": "Opatów",
+"woj": "swietokrzyskie"
+},
+{
+"sub": "opoczno",
+"nazwa": "Opoczno",
+"woj": "lodzkie"
+},
+{
+"sub": "opole",
+"nazwa": "Opole",
+"woj": "opolskie"
+},
+{
+"sub": "opolelubelskie",
+"nazwa": "Opole Lubelskie",
+"woj": "lubelskie"
+},
+{
+"sub": "ostroda",
+"nazwa": "Ostróda",
+"woj": "warminsko-mazurskie"
+},
+{
+"sub": "ostroleka",
+"nazwa": "Ostrołęka",
+"woj": "mazowieckie"
+},
+{
+"sub": "ostrowiecswietokrzyski",
+"nazwa": "Ostrowiec Świętokrzyski",
+"woj": "swietokrzyskie"
+},
+{
+"sub": "ostrowmazowiecka",
+"nazwa": "Ostrów Mazowiecka",
+"woj": "mazowieckie"
+},
+{
+"sub": "ostrowwielkopolski",
+"nazwa": "Ostrów Wielkopolski",
+"woj": "wielkopolskie"
+},
+{
+"sub": "ostrzeszow",
+"nazwa": "Ostrzeszów",
+"woj": "wielkopolskie"
+},
+{
+"sub": "oswiecim",
+"nazwa": "Oświęcim",
+"woj": "malopolskie"
+},
+{
+"sub": "otwock",
+"nazwa": "Otwock",
+"woj": "mazowieckie"
+},
+{
+"sub": "ozarowmazowiecki",
+"nazwa": "Ożarów Mazowiecki",
+"woj": "mazowieckie"
+},
+{
+"sub": "pabianice",
+"nazwa": "Pabianice",
+"woj": "lodzkie"
+},
+{
+"sub": "pajeczno",
+"nazwa": "Pajęczno",
+"woj": "lodzkie"
+},
+{
+"sub": "parczew",
+"nazwa": "Parczew",
+"woj": "lubelskie"
+},
+{
+"sub": "piaseczno",
+"nazwa": "Piaseczno",
+"woj": "mazowieckie"
+},
+{
+"sub": "piekaryslaskie",
+"nazwa": "Piekary Śląskie",
+"woj": "slaskie"
+},
+{
+"sub": "pila",
+"nazwa": "Piła",
+"woj": "wielkopolskie"
+},
+{
+"sub": "pinczow",
+"nazwa": "Pińczów",
+"woj": "swietokrzyskie"
+},
+{
+"sub": "piotrkowtrybunalski",
+"nazwa": "Piotrków Trybunalski",
+"woj": "lodzkie"
+},
+{
+"sub": "pisz",
+"nazwa": "Pisz",
+"woj": "warminsko-mazurskie"
+},
+{
+"sub": "pleszew",
+"nazwa": "Pleszew",
+"woj": "wielkopolskie"
+},
+{
+"sub": "plock",
+"nazwa": "Płock",
+"woj": "mazowieckie"
+},
+{
+"sub": "plonsk",
+"nazwa": "Płońsk",
+"woj": "mazowieckie"
+},
+{
+"sub": "poddebice",
+"nazwa": "Poddębice",
+"woj": "lodzkie"
+},
+{
+"sub": "police",
+"nazwa": "Police",
+"woj": "zachodniopomorskie"
+},
+{
+"sub": "polkowice",
+"nazwa": "Polkowice",
+"woj": "dolnoslaskie"
+},
+{
+"sub": "poznan",
+"nazwa": "Poznań",
+"woj": "wielkopolskie"
+},
+{
+"sub": "proszowice",
+"nazwa": "Proszowice",
+"woj": "malopolskie"
+},
+{
+"sub": "prudnik",
+"nazwa": "Prudnik",
+"woj": "opolskie"
+},
+{
+"sub": "pruszkow",
+"nazwa": "Pruszków",
+"woj": "mazowieckie"
+},
+{
+"sub": "przasnysz",
+"nazwa": "Przasnysz",
+"woj": "mazowieckie"
+},
+{
+"sub": "przemysl",
+"nazwa": "Przemyśl",
+"woj": "podkarpackie"
+},
+{
+"sub": "przeworsk",
+"nazwa": "Przeworsk",
+"woj": "podkarpackie"
+},
+{
+"sub": "przysucha",
+"nazwa": "Przysucha",
+"woj": "mazowieckie"
+},
+{
+"sub": "pszczyna",
+"nazwa": "Pszczyna",
+"woj": "slaskie"
+},
+{
+"sub": "puck",
+"nazwa": "Puck",
+"woj": "pomorskie"
+},
+{
+"sub": "pulawy",
+"nazwa": "Puławy",
+"woj": "lubelskie"
+},
+{
+"sub": "pultusk",
+"nazwa": "Pułtusk",
+"woj": "mazowieckie"
+},
+{
+"sub": "pupbydgoszcz",
+"nazwa": "Bydgoszcz",
+"woj": "kujawsko-pomorskie"
+},
+{
+"sub": "pupbytom",
+"nazwa": "Bytom",
+"woj": "slaskie"
+},
+{
+"sub": "pupdabrowagornicza",
+"nazwa": "Dąbrowa Górnicza",
+"woj": "slaskie"
+},
+{
+"sub": "pupostroleka",
+"nazwa": "Ostrołęka",
+"woj": "mazowieckie"
+},
+{
+"sub": "puptarnobrzeg",
+"nazwa": "Tarnobrzeg",
+"woj": "podkarpackie"
+},
+{
+"sub": "pyrzyce",
+"nazwa": "Pyrzyce",
+"woj": "zachodniopomorskie"
+},
+{
+"sub": "raciborz",
+"nazwa": "Racibórz",
+"woj": "slaskie"
+},
+{
+"sub": "radom",
+"nazwa": "Radom",
+"woj": "mazowieckie"
+},
+{
+"sub": "radomsko",
+"nazwa": "Radomsko",
+"woj": "lodzkie"
+},
+{
+"sub": "radziejow",
+"nazwa": "Radziejów",
+"woj": "kujawsko-pomorskie"
+},
+{
+"sub": "radzynpodlaski",
+"nazwa": "Radzyń Podlaski",
+"woj": "lubelskie"
+},
+{
+"sub": "rawamazowiecka",
+"nazwa": "Rawa Mazowiecka",
+"woj": "lodzkie"
+},
+{
+"sub": "rawicz",
+"nazwa": "Rawicz",
+"woj": "wielkopolskie"
+},
+{
+"sub": "ropczyce",
+"nazwa": "Ropczyce",
+"woj": "podkarpackie"
+},
+{
+"sub": "rudaslaska",
+"nazwa": "Ruda Śląska",
+"woj": "slaskie"
+},
+{
+"sub": "rybnik",
+"nazwa": "Rybnik",
+"woj": "slaskie"
+},
+{
+"sub": "ryki",
+"nazwa": "Ryki",
+"woj": "lubelskie"
+},
+{
+"sub": "rypin",
+"nazwa": "Rypin",
+"woj": "kujawsko-pomorskie"
+},
+{
+"sub": "rzeszow",
+"nazwa": "Rzeszów",
+"woj": "podkarpackie"
+},
+{
+"sub": "sandomierz",
+"nazwa": "Sandomierz",
+"woj": "swietokrzyskie"
+},
+{
+"sub": "sanok",
+"nazwa": "Sanok",
+"woj": "podkarpackie"
+},
+{
+"sub": "sejny",
+"nazwa": "Sejny",
+"woj": "podlaskie"
+},
+{
+"sub": "sepolnokrajenskie",
+"nazwa": "Sępólno Krajeńskie",
+"woj": "kujawsko-pomorskie"
+},
+{
+"sub": "siedlce",
+"nazwa": "Siedlce",
+"woj": "mazowieckie"
+},
+{
+"sub": "siemianowiceslaskie",
+"nazwa": "Siemianowice Śląskie",
+"woj": "slaskie"
+},
+{
+"sub": "siemiatycze",
+"nazwa": "Siemiatycze",
+"woj": "podlaskie"
+},
+{
+"sub": "sieradz",
+"nazwa": "Sieradz",
+"woj": "lodzkie"
+},
+{
+"sub": "sierpc",
+"nazwa": "Sierpc",
+"woj": "mazowieckie"
+},
+{
+"sub": "skarzysko",
+"nazwa": "Skarżysko-Kamienna",
+"woj": "swietokrzyskie"
+},
+{
+"sub": "skierniewice",
+"nazwa": "Skierniewice",
+"woj": "lodzkie"
+},
+{
+"sub": "slawno",
+"nazwa": "Sławno",
+"woj": "zachodniopomorskie"
+},
+{
+"sub": "slubice",
+"nazwa": "Słubice",
+"woj": "lubuskie"
+},
+{
+"sub": "slupca",
+"nazwa": "Słupca",
+"woj": "wielkopolskie"
+},
+{
+"sub": "slupsk",
+"nazwa": "Słupsk",
+"woj": "pomorskie"
+},
+{
+"sub": "sochaczew",
+"nazwa": "Sochaczew",
+"woj": "mazowieckie"
+},
+{
+"sub": "sokolka",
+"nazwa": "Sokółka",
+"woj": "podlaskie"
+},
+{
+"sub": "sokolowpodlaski",
+"nazwa": "Sokołów Podlaski",
+"woj": "mazowieckie"
+},
+{
+"sub": "sosnowiec",
+"nazwa": "Sosnowiec",
+"woj": "slaskie"
+},
+{
+"sub": "srem",
+"nazwa": "Śrem",
+"woj": "wielkopolskie"
+},
+{
+"sub": "srodaslaska",
+"nazwa": "Środa Śląska",
+"woj": "dolnoslaskie"
+},
+{
+"sub": "srodawielkopolska",
+"nazwa": "Środa Wielkopolska",
+"woj": "wielkopolskie"
+},
+{
+"sub": "stalowawola",
+"nazwa": "Stalowa Wola",
+"woj": "podkarpackie"
+},
+{
+"sub": "starachowice",
+"nazwa": "Starachowice",
+"woj": "swietokrzyskie"
+},
+{
+"sub": "stargard",
+"nazwa": "Stargard",
+"woj": "zachodniopomorskie"
+},
+{
+"sub": "starogardgdanski",
+"nazwa": "Starogard Gdański",
+"woj": "pomorskie"
+},
+{
+"sub": "staszow",
+"nazwa": "Staszów",
+"woj": "swietokrzyskie"
+},
+{
+"sub": "strzelcekrajenskie",
+"nazwa": "Strzelce Krajeńskie",
+"woj": "lubuskie"
+},
+{
+"sub": "strzelceopolskie",
+"nazwa": "Strzelce Opolskie",
+"woj": "opolskie"
+},
+{
+"sub": "strzelin",
+"nazwa": "Strzelin",
+"woj": "dolnoslaskie"
+},
+{
+"sub": "strzyzow",
+"nazwa": "Strzyżów",
+"woj": "podkarpackie"
+},
+{
+"sub": "suchabeskidzka",
+"nazwa": "Sucha Beskidzka",
+"woj": "malopolskie"
+},
+{
+"sub": "sulecin",
+"nazwa": "Sulęcin",
+"woj": "lubuskie"
+},
+{
+"sub": "suwalki",
+"nazwa": "Suwałki",
+"woj": "podlaskie"
+},
+{
+"sub": "swidnica",
+"nazwa": "Świdnica",
+"woj": "dolnoslaskie"
+},
+{
+"sub": "swidnik",
+"nazwa": "Świdnik",
+"woj": "lubelskie"
+},
+{
+"sub": "swidwin",
+"nazwa": "Świdwin",
+"woj": "zachodniopomorskie"
+},
+{
+"sub": "swiebodzin",
+"nazwa": "Świebodzin",
+"woj": "lubuskie"
+},
+{
+"sub": "swiecie",
+"nazwa": "Świecie",
+"woj": "kujawsko-pomorskie"
+},
+{
+"sub": "swietochlowice",
+"nazwa": "Świętochłowice",
+"woj": "slaskie"
+},
+{
+"sub": "swinoujscie",
+"nazwa": "Świnoujście",
+"woj": "zachodniopomorskie"
+},
+{
+"sub": "szamotuly",
+"nazwa": "Szamotuły",
+"woj": "wielkopolskie"
+},
+{
+"sub": "szczecin",
+"nazwa": "Szczecin",
+"woj": "zachodniopomorskie"
+},
+{
+"sub": "szczecinek",
+"nazwa": "Szczecinek",
+"woj": "zachodniopomorskie"
+},
+{
+"sub": "szczytno",
+"nazwa": "Szczytno",
+"woj": "warminsko-mazurskie"
+},
+{
+"sub": "sztum",
+"nazwa": "Sztum",
+"woj": "pomorskie"
+},
+{
+"sub": "szydlowiec",
+"nazwa": "Szydłowiec",
+"woj": "mazowieckie"
+},
+{
+"sub": "tarnobrzeg",
+"nazwa": "Tarnobrzeg",
+"woj": "podkarpackie"
+},
+{
+"sub": "tarnow",
+"nazwa": "Tarnów",
+"woj": "malopolskie"
+},
+{
+"sub": "tarnowskiegory",
+"nazwa": "Tarnowskie Góry",
+"woj": "slaskie"
+},
+{
+"sub": "tczew",
+"nazwa": "Tczew",
+"woj": "pomorskie"
+},
+{
+"sub": "tomaszowlubelski",
+"nazwa": "Tomaszów Lubelski",
+"woj": "lubelskie"
+},
+{
+"sub": "tomaszowmazowiecki",
+"nazwa": "Tomaszów Mazowiecki",
+"woj": "lodzkie"
+},
+{
+"sub": "torun",
+"nazwa": "Toruń",
+"woj": "kujawsko-pomorskie"
+},
+{
+"sub": "trzebnica",
+"nazwa": "Trzebnica",
+"woj": "dolnoslaskie"
+},
+{
+"sub": "tuchola",
+"nazwa": "Tuchola",
+"woj": "kujawsko-pomorskie"
+},
+{
+"sub": "turek",
+"nazwa": "Turek",
+"woj": "wielkopolskie"
+},
+{
+"sub": "tychy",
+"nazwa": "Tychy",
+"woj": "slaskie"
+},
+{
+"sub": "ustrzykidolne",
+"nazwa": "Ustrzyki Dolne",
+"woj": "podkarpackie"
+},
+{
+"sub": "wabrzezno",
+"nazwa": "Wąbrzeźno",
+"woj": "kujawsko-pomorskie"
+},
+{
+"sub": "wadowice",
+"nazwa": "Wadowice",
+"woj": "malopolskie"
+},
+{
+"sub": "wagrowiec",
+"nazwa": "Wągrowiec",
+"woj": "wielkopolskie"
+},
+{
+"sub": "walbrzych",
+"nazwa": "Wałbrzych",
+"woj": "dolnoslaskie"
+},
+{
+"sub": "walcz",
+"nazwa": "Wałcz",
+"woj": "zachodniopomorskie"
+},
+{
+"sub": "warszawa",
+"nazwa": "Warszawa",
+"woj": "mazowieckie"
+},
+{
+"sub": "wegorzewo",
+"nazwa": "Węgorzewo",
+"woj": "warminsko-mazurskie"
+},
+{
+"sub": "wegrow",
+"nazwa": "Węgrów",
+"woj": "mazowieckie"
+},
+{
+"sub": "wejherowo",
+"nazwa": "Wejherowo",
+"woj": "pomorskie"
+},
+{
+"sub": "wieliczka",
+"nazwa": "Wieliczka",
+"woj": "malopolskie"
+},
+{
+"sub": "wielun",
+"nazwa": "Wieluń",
+"woj": "lodzkie"
+},
+{
+"sub": "wieruszow",
+"nazwa": "Wieruszów",
+"woj": "lodzkie"
+},
+{
+"sub": "wloclawek",
+"nazwa": "Włocławek",
+"woj": "kujawsko-pomorskie"
+},
+{
+"sub": "wlodawa",
+"nazwa": "Włodawa",
+"woj": "lubelskie"
+},
+{
+"sub": "wloszczowa",
+"nazwa": "Włoszczowa",
+"woj": "swietokrzyskie"
+},
+{
+"sub": "wodzislawslaski",
+"nazwa": "Wodzisław Śląski",
+"woj": "slaskie"
+},
+{
+"sub": "wolomin",
+"nazwa": "Wołomin",
+"woj": "mazowieckie"
+},
+{
+"sub": "wolow",
+"nazwa": "Wołów",
+"woj": "dolnoslaskie"
+},
+{
+"sub": "wolsztyn",
+"nazwa": "Wolsztyn",
+"woj": "wielkopolskie"
+},
+{
+"sub": "wroclaw",
+"nazwa": "Wrocław",
+"woj": "dolnoslaskie"
+},
+{
+"sub": "wrzesnia",
+"nazwa": "Września",
+"woj": "wielkopolskie"
+},
+{
+"sub": "wschowa",
+"nazwa": "Wschowa",
+"woj": "lubuskie"
+},
+{
+"sub": "wysokiemazowieckie",
+"nazwa": "Wysokie Mazowieckie",
+"woj": "podlaskie"
+},
+{
+"sub": "wyszkow",
+"nazwa": "Wyszków",
+"woj": "mazowieckie"
+},
+{
+"sub": "zabkowiceslaskie",
+"nazwa": "Ząbkowice Śląskie",
+"woj": "dolnoslaskie"
+},
+{
+"sub": "zabrze",
+"nazwa": "Zabrze",
+"woj": "slaskie"
+},
+{
+"sub": "zagan",
+"nazwa": "Żagań",
+"woj": "lubuskie"
+},
+{
+"sub": "zakopane",
+"nazwa": "Zakopane",
+"woj": "malopolskie"
+},
+{
+"sub": "zambrow",
+"nazwa": "Zambrów",
+"woj": "podlaskie"
+},
+{
+"sub": "zamosc",
+"nazwa": "Zamość",
+"woj": "lubelskie"
+},
+{
+"sub": "zary",
+"nazwa": "Żary",
+"woj": "lubuskie"
+},
+{
+"sub": "zawiercie",
+"nazwa": "Zawiercie",
+"woj": "slaskie"
+},
+{
+"sub": "zdunskawola",
+"nazwa": "Zduńska Wola",
+"woj": "lodzkie"
+},
+{
+"sub": "zgierz",
+"nazwa": "Zgierz",
+"woj": "lodzkie"
+},
+{
+"sub": "zgorzelec",
+"nazwa": "Zgorzelec",
+"woj": "dolnoslaskie"
+},
+{
+"sub": "zielonagora",
+"nazwa": "Zielona Góra",
+"woj": "lubuskie"
+},
+{
+"sub": "zlotoryja",
+"nazwa": "Złotoryja",
+"woj": "dolnoslaskie"
+},
+{
+"sub": "zlotow",
+"nazwa": "Złotów",
+"woj": "wielkopolskie"
+},
+{
+"sub": "znin",
+"nazwa": "Żnin",
+"woj": "kujawsko-pomorskie"
+},
+{
+"sub": "zory",
+"nazwa": "Żory",
+"woj": "slaskie"
+},
+{
+"sub": "zuromin",
+"nazwa": "Żuromin",
+"woj": "mazowieckie"
+},
+{
+"sub": "zwolen",
+"nazwa": "Zwoleń",
+"woj": "mazowieckie"
+},
+{
+"sub": "zyrardow",
+"nazwa": "Żyrardów",
+"woj": "mazowieckie"
+},
+{
+"sub": "zywiec",
+"nazwa": "Żywiec",
+"woj": "slaskie"
+}
+]
+}

@@ -207,6 +207,57 @@
   }
 
   var form = document.getElementById('formularz');
+  // Mapa naborów: filtry, mapa województw, adres z filtrami (#woj-mazowieckie, ?kto=ngo)
+  var nbForm = document.getElementById('nb-filtry');
+  if (nbForm) {
+    var nbList = document.getElementById('nb-lista');
+    var nbItems = Array.prototype.slice.call(nbList.children);
+    var nbCount = document.getElementById('nb-licznik');
+    var nbEmpty = document.getElementById('nb-pusto');
+    var nbMap = Array.prototype.slice.call(document.querySelectorAll('.pl-map__woj'));
+    var odmiana = function (n) { return n === 1 ? 'nabór' : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 'nabory' : 'naborów'; };
+    var nbApply = function (push) {
+      var f = nbForm.elements, q = f.q.value.trim().toLowerCase(), woj = f.woj.value, kto = f.kto.value, forma = f.forma.value, st = f.status.value;
+      var shown = 0;
+      nbItems.forEach(function (li) {
+        var d = li.dataset;
+        var ok = (!woj || (' ' + d.woj + ' ').indexOf(' ' + woj + ' ') > -1 || d.woj.indexOf('polska') > -1) &&
+          (!kto || (' ' + d.kto + ' ').indexOf(' ' + kto + ' ') > -1) &&
+          (!forma || d.forma === forma) &&
+          (st === '' || (st === 'aktywne' ? d.status !== 'zakonczony' : d.status === st)) &&
+          (!q || q.split(/\s+/).every(function (w) { return d.szukaj.indexOf(w) > -1; }));
+        li.hidden = !ok; if (ok) shown++;
+      });
+      var sorted = nbItems.slice().sort(f.sort.value === 'nowe'
+        ? function (a, b) { return nbItems.indexOf(b) - nbItems.indexOf(a); }
+        : function (a, b) { return a.dataset.do < b.dataset.do ? -1 : a.dataset.do > b.dataset.do ? 1 : 0; });
+      sorted.forEach(function (li) { nbList.appendChild(li); });
+      nbCount.textContent = 'Znaleziono ' + shown + ' ' + odmiana(shown) + (woj ? ' w województwie ' + f.woj.options[f.woj.selectedIndex].text : '');
+      nbEmpty.hidden = shown > 0;
+      nbMap.forEach(function (a) { a.classList.toggle('is-active', a.dataset.woj === woj); });
+      if (push && window.history.replaceState) {
+        var p = new URLSearchParams();
+        ['q', 'kto', 'forma'].forEach(function (k) { if (f[k].value) p.set(k, f[k].value); });
+        if (st !== 'aktywne') p.set('status', st);
+        window.history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : '') + (woj ? '#woj-' + woj : ''));
+      }
+    };
+    var init = new URLSearchParams(location.search);
+    ['q', 'kto', 'forma', 'status'].forEach(function (k) { if (init.has(k) && nbForm.elements[k]) nbForm.elements[k].value = init.get(k); });
+    var h = location.hash.match(/^#woj-([a-z-]+)$/); if (h) nbForm.elements.woj.value = h[1];
+    nbForm.addEventListener('input', function () { nbApply(true); });
+    nbForm.addEventListener('submit', function (e) { e.preventDefault(); });
+    nbMap.forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        e.preventDefault();
+        nbForm.elements.woj.value = nbForm.elements.woj.value === a.dataset.woj ? '' : a.dataset.woj;
+        nbApply(true);
+        document.getElementById('lista').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+    nbApply(false);
+  }
+
   if (!form) return;
 
   // Usługa wybrana na stronie programu lub cennika

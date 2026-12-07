@@ -12,6 +12,7 @@ import { execFileSync } from 'node:child_process';
 import matter from 'gray-matter';
 import { marked } from 'marked';
 import { formHtml } from './templates/form.mjs';
+import { naboryModul } from './templates/nabory.mjs';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const args = Object.fromEntries(process.argv.slice(2).map(a => {
@@ -53,6 +54,9 @@ const firmaText = firmaFilled
 const firmaFooter = firmaFilled ? `NIP ${firma.nip}` : '';
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+// Mapa naborów (dane robota narzedzia/nabory): potrzebne na stronie głównej i w /nabory/
+const naboryDane = existsSync(join(root, 'nabory.json')) ? readJson('nabory.json').nabory : [];
+const nb = naboryDane.length ? naboryModul({ nabory: naboryDane, ...readJson('wojewodztwa.json'), esc, dzis: updated }) : null;
 const pln = n => n.toLocaleString('pl-PL').replace(/ /g, ' ') + ' zł';
 const zl = n => n.toLocaleString('pl-PL', { minimumFractionDigits: 2, maximumFractionDigits: 2 }).replace(/\s/g, '\u00a0') + '\u00a0zł';
 
@@ -308,6 +312,7 @@ function renderBlock(type, extra, md) {
   if (cond === 'platnosci' && !payments) return '';
   if (cond === 'bez-platnosci' && payments) return '';
   const cls = extra ? ' ' + extra.split(/\s+/).filter(x => !x.includes('=')).map(x => `section--${x}`).join(' ') : '';
+  if (type === 'nabory') return nb ? `<section class="section section--nabory-home${cls}"><div class="wrap">${sectionHead(md)}${nb.wkrotce(4)}<p class="nb-home__more"><a class="btn btn--ghost" href="/nabory/">Zobacz wszystkie nabory na mapie</a></p></div></section>` : '';
   if (type === 'stats') return `<section class="section section--stats"><div class="wrap">${sectionHead(md)}${statsHtml()}</div></section>`;
   if (type === 'programs') {
     const ids = (extra.match(/ids=([\w,-]+)/) || [])[1];
@@ -376,7 +381,7 @@ function layout(page, bodyHtml, extraHead = '') {
   const nav = site.nav.map(n => `<li><a href="${n.href}"${path.startsWith(n.href) ? ' aria-current="page"' : ''}>${n.label}</a></li>`).join('');
   const hero = page.hero || {};
   const isHome = page.layout === 'home';
-  const heroHtml = isHome ? homeHeroHtml(hero) : `<section class="hero">
+  const heroHtml = isHome ? homeHeroHtml(hero) : page.noHero ? '' : `<section class="hero">
     <div class="wrap">
       <div class="hero__text">
         <h1>${esc(hero.title || page.title)}</h1>
@@ -399,7 +404,8 @@ function layout(page, bodyHtml, extraHead = '') {
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Strona główna', item: site.url + '/' },
       ...(page.layout === 'article' ? [{ '@type': 'ListItem', position: 2, name: 'Poradniki', item: site.url + '/wiedza/' }] : []),
-      { '@type': 'ListItem', position: page.layout === 'article' ? 3 : 2, name: hero.title || page.title, item: canonical }
+      ...(page.crumb ? [{ '@type': 'ListItem', position: 2, name: page.crumb.name, item: site.url + page.crumb.item }] : []),
+      { '@type': 'ListItem', position: page.layout === 'article' || page.crumb ? 3 : 2, name: hero.title || page.title, item: canonical }
     ]
   })}</script>` : '';
   // Strony usług: Service powiązany z organizacją ze strony głównej
@@ -652,6 +658,31 @@ for (const file of readdirSync(join(root, 'content')).filter(f => f.endsWith('.m
   const target = join(out, fileFor(page.path));
   mkdirSync(dirname(target), { recursive: true });
   writeFileSync(target, layout(page, html, extraHead));
+}
+
+// Mapa naborów: /nabory/ i podstrona dla każdego naboru (dane z robota narzedzia/nabory)
+if (nb) {
+  const nabory = naboryDane;
+  const zapisz = (page, html) => {
+    page.lastmod = updated; pages.push(page);
+    const target = join(out, fileFor(page.path));
+    mkdirSync(dirname(target), { recursive: true });
+    writeFileSync(target, layout(page, html));
+  };
+  zapisz({ path: '/nabory/', layout: 'nabory', title: 'Aktualne nabory dotacji i pożyczek, mapa naborów | Kapitałownia',
+    description: `Mapa naborów: ${nb.aktywne.length} trwających i nadchodzących naborów dotacji, grantów i pożyczek z funduszy UE, urzędów pracy, NIW, NFZ i BGK. Filtry po województwie i odbiorcy, aktualizacja codziennie.`,
+    hero: { title: 'Mapa naborów' }, noHero: true }, nb.strona);
+  const tytuly = new Set();
+  for (const n of nabory) {
+    const d = nb.szczegoly(n);
+    let t = n.tytul.length > 80 ? n.tytul.slice(0, 80).replace(/[\s,]+\S*$/, '') : n.tytul;
+    if (tytuly.has(t)) t += `, ${n.numer || n.powiat || n.slug}`;
+    if (tytuly.has(t)) t += ` (${n.slug})`;
+    tytuly.add(t);
+    zapisz({ path: `/nabory/${n.slug}/`, layout: 'nabor', title: `${t} | Nabory Kapitałownia`, description: nb.opis(n),
+      hero: { title: n.tytul }, crumb: { name: 'Mapa naborów', item: '/nabory/' }, noindex: n.status === 'zakonczony' }, d.html);
+  }
+  console.log(`Mapa naborów: ${nabory.length} naborów, ${nb.aktywne.length} aktywnych`);
 }
 
 // Pliki publiczne: .htaccess, obsługa formularza, robots, sitemap
