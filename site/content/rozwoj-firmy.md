@@ -14,7 +14,7 @@ hero:
   image: rozwoj-firmy
 ---
 
-::: services ids=pozyczka-rozwojowa,digit,kfs,feng
+::: services ids=pozyczka-rozwojowa,kfs,feng
 ## Programy dla działających firm
 
 Na start płacisz za przygotowanie dokumentów. Wynagrodzenie za sukces należy się dopiero po podpisaniu umowy pożyczki albo po wypłacie grantu.

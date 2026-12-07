@@ -100,9 +100,12 @@ function opinieHtml() {
   </figure>`).join('')}</div>`;
 }
 
+const programFoto = { pup: 'start-firmy', pfron: 'spotkanie', wws: 'pozyczka', lgd: 'rolnicy' };
 function programCard(g) {
   const row = (label, value) => `<div class="program__row"><dt>${label}</dt><dd>${value}</dd></div>`;
+  const foto = programFoto[g.id] || 'zespol';
   return `<article class="program" id="program-${g.id}">
+    <img class="program__img" src="/assets/foto/${foto}-800.webp" alt="" width="800" height="533" loading="lazy" decoding="async">
     <header class="program__head">
       <p class="program__type"><span class="tag${g.typ.startsWith('Pożyczka') ? ' tag--yellow' : g.typ === 'Premia' ? ' tag--green' : ''}">${esc(g.typ)}</span></p>
       <h3>${esc(g.nazwa)}</h3>
@@ -145,11 +148,12 @@ function sourcesHtml() {
 // Cennik nie jest publiczny: ceny pokazujemy tylko na niezindeksowanej stronie /zamow/ (właściciel 7.12.2026)
 let cenyWidoczne = false;
 function serviceCard(u) {
-  if (!cenyWidoczne) return `<article class="service" id="usluga-${u.id}">
+  if (!cenyWidoczne) return `<article class="service service--lekka" id="usluga-${u.id}">
+    <span class="card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${IKONY_USLUG[u.id] || ikonaKarty(u.nazwa)}</svg></span>
     <h3>${esc(u.nazwa)}</h3>
     <p>${esc(u.opis)}</p>
     <ul class="checklist">${u.zakres.map(z => `<li>${esc(z)}</li>`).join('')}</ul>
-    <div class="service__foot"><p class="service__price service__price--quote">Wycena po krótkim opisie sprawy</p><a class="btn btn--primary" href="/kontakt/?usluga=${u.id}">Zapytaj o wycenę</a></div>
+    <a class="card__link service__link" href="/kontakt/?usluga=${u.id}">Zapytaj o wycenę${arrow}</a>
   </article>`;
   const priced = typeof u.cena === 'number';
   const buy = buyable(u);
@@ -206,12 +210,13 @@ function proofHtml(wariant = 'a') {
   const lista = `<ul class="proof__list">${dane.map(([k, v, l]) => `<li>${wariant === 'b' ? ikona(k) : ''}<span class="proof__value">${v}</span><span class="proof__label">${l}</span></li>`).join('')}</ul>`;
   if (wariant === 'b') return `<section class="proof proof--b" aria-labelledby="liczby-h"><div class="wrap">
       <h2 id="liczby-h">Kapitałownia w liczbach</h2>
-      <p class="proof__sub">Od 4 lat pomagamy zdobyć pieniądze z programów publicznych osobom zakładającym firmę, przedsiębiorcom i organizacjom z całej Polski.</p>
+      <p class="proof__sub">Pracujemy zdalnie z klientami z całej Polski. Firma wpisana do CEIDG${firmaFooter ? `, ${esc(firmaFooter)}` : ''}.</p>
       ${lista}
     </div></section>`;
   return `<section class="proof proof--a" aria-label="Doświadczenie Kapitałowni"><div class="wrap">
       ${lista}
       <p class="proof__note">Pracujemy zdalnie z klientami z całej Polski. Firma wpisana do CEIDG${firmaFooter ? `, ${esc(firmaFooter)}` : ''}.</p>
+      <div class="programs-strip"><p class="programs-strip__label">Przygotowujemy wnioski do programów</p><ul>${['Narodowy Instytut Wolności', 'Fundusze Europejskie', 'PFRON', 'Bank Gospodarstwa Krajowego', 'Urzędy pracy', 'Lokalne Grupy Działania', 'Krajowy Fundusz Szkoleniowy', 'Konkursy samorządów'].map(n => `<li>${n}</li>`).join('')}</ul></div>
     </div></section>`;
 }
 // Dane firmy i uczciwie o szansach w dwóch kolumnach (strona O nas)
@@ -341,6 +346,34 @@ function renderPlain(md) {
 function sectionHead(md) {
   return md.trim() ? `<div class="section__head prose">${md2html(md)}</div>` : '';
 }
+// Ikona karty dobierana po słowach w tytule
+const IKONY = [
+  [/niw|instytut|organizac|fundacj|stowarzysz|społeczn/i, '<path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/>'],
+  [/europ|fundusz|program/i, '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18"/>'],
+  [/konkurs|samorząd|minister|grant/i, '<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/>'],
+  [/infrastruk|wyposaż|inwestyc|remont/i, '<path d="M3 21h18M6 21V8l6-4 6 4v13"/><path d="M10 12h4M10 16h4"/>'],
+  [/prywat|korporac|firm/i, '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>'],
+  [/rozw|strateg/i, '<path d="M4 19h16M7 16l4-5 3 3 5-7"/>'],
+  [/region|lokal|mapa|nabor/i, '<path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>'],
+  [/ocen|szans|sprawdz/i, '<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/>'],
+  [/kalkul|kwot|policz/i, '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h2M8 15h2M12 15h2M16 11v4"/>'],
+  [/zakład|start|pierwsz/i, '<path d="M12 3c3 2 5 6 5 10l-2 3H9l-2-3c0-4 2-8 5-10z"/><path d="M9 19h6M10 22h4"/>']
+];
+const IKONY_USLUG = {
+  fundacja: '<path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/>',
+  'fundacja-grant': '<path d="M12 3c3 2 5 6 5 10l-2 3H9l-2-3c0-4 2-8 5-10z"/><path d="M9 19h6M10 22h4"/>',
+  ngo: '<path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 14l2 2 4-4"/>',
+  'pozyczka-rozwojowa': '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>',
+  digit: '<rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/>',
+  kfs: '<path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11v5c3 2 7 2 10 0v-5"/>',
+  feng: '<path d="M4 19h16M7 16l4-5 3 3 5-7"/>',
+  biznesplan: '<path d="M4 19h16M7 16V10M12 16V6M17 16v-4"/>',
+  sprawdzenie: '<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/>',
+  konsultacja: '<path d="M4 5h16v11H9l-5 4z"/>'
+};
+function ikonaKarty(t) {
+  return (IKONY.find(([re]) => re.test(t)) || [, '<path d="M5 12l4 4L19 6"/>'])[1];
+}
 function renderBlock(type, extra, md) {
   const cond = (extra.match(/if=([\w-]+)/) || [])[1];
   if (cond === 'platnosci' && !payments) return '';
@@ -363,6 +396,8 @@ function renderBlock(type, extra, md) {
     const list = ids ? ids.split(',').map(id => uslugi.find(u => u.id === id)).filter(Boolean) : uslugi;
     return `<section class="section section--services"><div class="wrap">${sectionHead(md)}<div class="services${list.length === 1 ? ' services--single' : ''}">${list.map(serviceCard).join('')}</div></div></section>`;
   }
+  // Sekcja z podtytułami ### to w praktyce lista kart: pokazujemy ją jako karty z ikonami
+  if (type === 'section' && !extra.trim() && /^### /m.test(md)) return renderBlock('cards', '', md);
   if (type === 'cards') {
     const [intro, ...items] = md.split(/^### /m);
     const cards = items.map(item => {
@@ -372,7 +407,8 @@ function renderBlock(type, extra, md) {
       if (lm) { rest.pop(); link = `<a class="card__link" href="${lm[2]}">${lm[1]}${arrow}</a>`; }
       const im = rest.length && rest[0].trim().match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
       const img = im ? (rest.shift(), `<img class="card__img" src="${im[2]}" alt="${esc(im[1])}" width="900" height="600" loading="lazy" decoding="async">`) : '';
-      return `<article class="card${img ? ' card--foto' : ''}">${img}<h3>${title.trim()}</h3>${md2html(rest.join('\n'))}${link}</article>`;
+      const ico = img ? '' : `<span class="card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ikonaKarty(title)}</svg></span>`;
+      return `<article class="card${img ? ' card--foto' : ' card--ikona'}">${img}${ico}<h3>${title.trim()}</h3>${md2html(rest.join('\n'))}${link}</article>`;
     }).join('');
     const cols = items.length % 3 === 0 ? 3 : items.length === 4 ? 4 : 2;
     return `<section class="section${cls}"><div class="wrap">${sectionHead(intro)}<div class="cards cards--${cols}">${cards}</div></div></section>`;
@@ -552,7 +588,7 @@ ${ctaBand}
         <ul class="site-footer__links">
           <li><a href="/rozwoj-firmy/">Rozwój firmy</a></li>
           <li><a href="/oferta/#rolnicy">Rolnicy</a></li>
-          <li><a href="/fundacje-i-stowarzyszenia/">Fundacje i stowarzyszenia</a></li>
+          <li><a href="/fundacje-i-stowarzyszenia/">Fundacje i stowarzyszenia</a></li><li><a href="/duze-projekty/">Duże projekty grantowe</a></li>
           <li><a href="/dotacje-dla-osp/">Dotacje dla OSP</a></li>
         </ul>
       </div>
@@ -619,8 +655,9 @@ const articles = readdirSync(join(root, 'content')).filter(f => f.endsWith('.md'
   const words = stripComments(content).replace(/[#*|>\[\]()-]/g, ' ').split(/\s+/).filter(Boolean).length;
   return { ...data, words, minutes: Math.max(1, Math.round(words / 200)) };
 }).filter(Boolean).sort((a, b) => String(b.date).localeCompare(String(a.date)) || a.hero.title.localeCompare(b.hero.title, 'pl'));
-const articleCard = a => `<a class="acard" href="${a.path}">
-    <span class="acard__meta">${a.minutes} min czytania</span>
+const articleCard = a => `<a class="acard${a.hero.image ? ' acard--foto' : ''}" href="${a.path}">
+    ${a.hero.image ? `<img class="acard__img" src="/assets/foto/${a.hero.image}-800.webp" alt="" width="800" height="533" loading="lazy" decoding="async">` : ''}
+    <span class="acard__meta">${a.hero.eyebrow && a.hero.eyebrow !== 'Wiedza' ? esc(a.hero.eyebrow) + ' · ' : ''}${a.minutes} min czytania</span>
     <span class="acard__title">${esc(a.hero.title)}</span>
     <span class="acard__desc">${esc(a.description)}</span>
     <span class="acard__more">Czytaj${arrow}</span>
@@ -637,7 +674,7 @@ function articleHtml(page, body) {
   const related = articles.filter(a => a.path !== page.path).slice(0, 3);
   const tocHtml = toc.length > 2 ? `<nav class="toc" aria-label="Spis treści"><p class="toc__title">W tym artykule</p><ol>${toc.filter(([id]) => !/^(zrodla|jak-mozemy-pomoc)$/.test(id)).map(([id, t]) => `<li><a href="#${id}">${t}</a></li>`).join('')}</ol></nav>` : '';
   return `<section class="section"><div class="wrap article">
-      <aside class="article__aside">${tocHtml}</aside>
+      <aside class="article__aside">${tocHtml}<div class="aside-cta"><p class="aside-cta__title">Potrzebujesz pomocy z wnioskiem?</p><p>Sprawdzimy, czy program pasuje do Twojej sytuacji. Ocena jest bezpłatna.</p><a class="btn btn--primary btn--small" href="/ocena-szans/">Bezpłatna ocena szans</a></div></aside>
       <div class="article__main">
         <p class="article__meta">Aktualizacja ${plDate(page.updated || page.date)} · ${me.minutes} min czytania · Kapitałownia</p>
         <div class="prose article__body">${html}</div>
@@ -665,7 +702,7 @@ for (const file of readdirSync(join(root, 'content')).filter(f => f.endsWith('.m
     html = faq.html;
     extraHead = `<script type="application/ld+json">${JSON.stringify(faq.ld)}</script>`;
   } else if (page.layout === 'contact') {
-    const options = uslugi.map(u => [u.id, u.nazwa]);
+    const options = uslugi.filter(u => !u.nieaktywna).map(u => [u.id, u.nazwa]);
     const ico = {
       mail: '<path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5zm2.2.5 6.8 5.2L18.8 7zM19 8.9l-6.4 4.9a1 1 0 0 1-1.2 0L5 8.9V17h14z"/>',
       fb: '<path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H8v3h2.4V21z"/>',

@@ -8,6 +8,7 @@ hero:
   eyebrow: Wiedza
   title: Dotacja z PUP, PFRON, LGD czy pożyczka BGK, co wybrać na start?
   lead: Cztery najczęstsze źródła pieniędzy na założenie firmy różnią się kwotą, warunkami i tym, czy trzeba je oddać. Porównujemy je i podpowiadamy, w jakiej kolejności działać, jeśli chcesz skorzystać z dwóch.
+  image: porownanie
 ---
 
 Najlepsze źródło finansowania na start zależy od Twojego statusu i potrzeb. Dotacja z urzędu pracy jest dla osób bezrobotnych i kilku innych grup, środki PFRON dla osób z orzeczoną niepełnosprawnością, premia z LGD dla mieszkańców obszarów objętych lokalną strategią rozwoju, a pożyczka „Pierwszy biznes - Wsparcie w starcie” dla osób, które potrzebują wyższej kwoty i są w stanie ją spłacić. Dwa źródła bezzwrotne na ten sam cel zwykle się wykluczają, a łączenie dotacji z pożyczką wymaga ostrożności i sprawdzenia regulaminów. Poniżej porównanie i praktyczna kolejność działań.

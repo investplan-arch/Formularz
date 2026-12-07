@@ -28,7 +28,7 @@ Dotacje i preferencyjne pożyczki na maszyny, wyposażenie, cyfryzację i nowe u
 
 ### Działasz w organizacji
 ![Spotkanie zespołu organizacji](/assets/foto/organizacje-900.webp)
-Wnioski do Narodowego Instytutu Wolności, programu SPLOT i konkursów gmin dla fundacji, stowarzyszeń, kół gospodyń wiejskich i OSP. Zakładamy też fundacje.
+Wnioski do Narodowego Instytutu Wolności, funduszy europejskich i konkursów samorządów, od pierwszego grantu po duże projekty wieloletnie. Dla fundacji, stowarzyszeń, kół gospodyń i OSP.
 [Wsparcie organizacji](/fundacje-i-stowarzyszenia/)
 
 ### Prowadzisz gospodarstwo

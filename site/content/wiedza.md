@@ -7,4 +7,5 @@ hero:
   eyebrow: Wiedza
   title: Poradniki o finansowaniu na start
   lead: Wszystko, co warto wiedzieć przed złożeniem wniosku o dotację, środki PFRON, premię z LGD albo pożyczkę na start. Piszemy na podstawie przepisów i regulaminów, z podaniem źródeł.
+  image: rozwoj-firmy
 ---

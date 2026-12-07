@@ -757,3 +757,102 @@ h2 { font-size: clamp(1.7rem, 1.3rem + 1.4vw, 2.4rem); }
 /* Podstrony usług: pierwszy ekran ze zdjęciem, niższy niż na stronie głównej */
 .hero--sub { min-height: min(62vh, 560px); }
 .hero--sub .hero__title { font-size: clamp(2rem, 1.3rem + 2.6vw, 3.4rem); max-width: 20ch; }
+
+/* Odświeżenie: jeden krój bezszeryfowy w całym serwisie */
+:root { --serif: "Geist", "Helvetica Neue", Arial, system-ui, sans-serif; --radius: 10px; }
+h1, h2, h3 { font-family: var(--sans); }
+.review__text, .review__text p { font-family: var(--sans); font-size: 1rem; }
+/* Karty programów: zdjęcie u góry, zaokrąglenia i cień */
+.program { border: 0; border-radius: 14px; overflow: hidden; box-shadow: 0 12px 32px -22px rgba(16, 25, 43, .45); }
+.program__img { width: 100%; aspect-ratio: 16 / 7; object-fit: cover; display: block; }
+.program__head h3 { font: 700 1.5rem/1.2 var(--sans); letter-spacing: -.02em; }
+.program__amount { background: var(--tag-blue-bg); border-left: 4px solid var(--blue); }
+.program__amount strong { color: var(--navy); }
+.card, .service, .pcompact, .review, .stat { border-radius: 12px; }
+.service { box-shadow: 0 10px 28px -22px rgba(16, 25, 43, .45); }
+/* Poradniki: karty z okładką */
+.acards { gap: 22px; }
+.acard--foto { padding: 0 0 24px; overflow: hidden; border-radius: 14px; background: #fff; box-shadow: 0 12px 30px -22px rgba(16, 25, 43, .45); }
+.acard--foto:hover { background: #fff; box-shadow: 0 18px 36px -20px rgba(16, 25, 43, .5); transform: translateY(-2px); }
+.acard { transition: box-shadow .2s, transform .2s; }
+.acard__img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; margin-bottom: 8px; }
+.acard--foto > span { padding: 0 24px; }
+.acard__meta { color: var(--blue-ink); font-weight: 600; font-size: .8rem; letter-spacing: .02em; }
+.acard__title { font: 700 1.18rem/1.3 var(--sans); letter-spacing: -.01em; }
+.page-wiedza .acards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.page-wiedza .acard--foto:first-child { grid-column: 1 / -1; display: grid; grid-template-columns: 1.2fr 1fr; grid-template-rows: auto auto 1fr auto; column-gap: 32px; padding: 0; }
+.page-wiedza .acard--foto:first-child .acard__img { grid-row: 1 / 5; height: 100%; aspect-ratio: auto; margin: 0; }
+.page-wiedza .acard--foto:first-child > span { padding: 0 32px 0 0; }
+.page-wiedza .acard--foto:first-child .acard__meta { padding-top: 36px; }
+.page-wiedza .acard--foto:first-child .acard__title { font-size: 1.8rem; }
+.page-wiedza .acard--foto:first-child .acard__more { padding-bottom: 36px; }
+/* Artykuł: czytelna treść, akcenty, tabela i ramka z zachętą */
+.article { grid-template-columns: 260px minmax(0, 1fr); }
+.article__body { font-size: 1.08rem; line-height: 1.75; max-width: 740px; }
+.article__body h2 { font-size: clamp(1.5rem, 1.25rem + .8vw, 1.9rem); padding-top: 18px; position: relative; }
+.article__body h2::before { content: ""; position: absolute; top: 0; left: 0; width: 44px; height: 4px; border-radius: 2px; background: var(--blue); }
+.article__body h3 { font-size: 1.2rem; }
+.article__body ul li::marker, .article__body ol li::marker { color: var(--blue); font-weight: 700; }
+.article__body blockquote { margin: 1.5em 0; padding: 18px 22px; background: var(--tag-blue-bg); border-left: 4px solid var(--blue); border-radius: 8px; }
+.article__body strong { color: var(--ink); }
+.prose-table { border-collapse: separate; border-spacing: 0; width: 100%; background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 28px -24px rgba(16, 25, 43, .5); }
+.prose-table th { background: var(--navy); color: #fff; font-weight: 600; text-align: left; }
+.prose-table th, .prose-table td { padding: 12px 16px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.prose-table tr:nth-child(even) td { background: #f8f9fb; }
+.article__meta { display: inline-flex; gap: 8px; padding: 8px 14px; background: #fff; border-radius: 999px; font-weight: 500; box-shadow: 0 6px 18px -14px rgba(16, 25, 43, .5); }
+.toc { background: #fff; border-radius: 12px; padding: 20px; box-shadow: 0 10px 28px -24px rgba(16, 25, 43, .5); }
+.toc ol { border-left: 2px solid var(--tag-blue-bg); }
+.aside-cta { margin-top: 20px; background: var(--navy); color: #c3cce0; border-radius: 12px; padding: 22px; font-size: .94rem; }
+.aside-cta__title { color: #fff; font-weight: 700; font-size: 1.05rem; margin-bottom: 6px; }
+.aside-cta .btn--primary { background: #fff; color: var(--navy); margin-top: 6px; }
+@media (max-width: 960px) {
+  .page-wiedza .acards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .page-wiedza .acard--foto:first-child { display: flex; padding-bottom: 24px; }
+  .page-wiedza .acard--foto:first-child > span { padding: 0 24px; }
+  .page-wiedza .acard--foto:first-child .acard__img { height: auto; aspect-ratio: 16 / 9; }
+  .page-wiedza .acard--foto:first-child .acard__meta { padding-top: 0; }
+  .page-wiedza .acard--foto:first-child .acard__more { padding-bottom: 0; }
+  .aside-cta { display: none; }
+}
+@media (max-width: 640px) { .page-wiedza .acards { grid-template-columns: minmax(0, 1fr); } .page-wiedza .acard--foto:first-child .acard__title { font-size: 1.35rem; } }
+
+/* Pasek programów pod liczbami */
+.programs-strip { margin: 8px 0 0; padding: 22px 0 6px; text-align: center; }
+.programs-strip__label { font-size: .78rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0 0 14px; }
+.programs-strip ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.programs-strip li { margin: 0; padding: 9px 16px; border-radius: 999px; background: #fff; color: var(--navy); font-weight: 600; font-size: .92rem; box-shadow: 0 6px 18px -14px rgba(16, 25, 43, .55); }
+
+/* Karty bez szarych prostokątów: ikona, linia akcentu, biała karta z cieniem po najechaniu */
+.card--ikona { background: transparent; border: 0; border-top: 2px solid var(--line); border-radius: 0; padding: 28px 4px 8px; box-shadow: none; transition: border-color .2s; }
+.card--ikona:hover { border-top-color: var(--blue); }
+.section--white .card--ikona { background: transparent; }
+.card__icon { width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; margin-bottom: 18px; color: #fff; background: linear-gradient(135deg, var(--blue), #1a3a9e); box-shadow: 0 10px 20px -12px rgba(34, 86, 238, .8); }
+.card--ikona h3 { font-size: 1.15rem; margin-bottom: 8px; }
+.card--ikona p { color: var(--muted); }
+.card--ikona .card__link { color: var(--blue-ink); }
+.cards { gap: 28px 32px; }
+.card--foto { background: #fff; border: 0; box-shadow: 0 14px 32px -22px rgba(16, 25, 43, .5); transition: transform .2s, box-shadow .2s; }
+.card--foto:hover { transform: translateY(-3px); box-shadow: 0 20px 38px -20px rgba(16, 25, 43, .55); }
+.section--white .card--foto { background: #fff; }
+
+.section--steps ol + p, .section--steps ol ~ p { margin-top: 36px; max-width: 760px; color: #c3cce0; }
+.section--steps ol ~ p a { color: #fff; }
+
+/* Karty usług, wzór U2: bez tła, ikona, niebieska linia u góry i link */
+.service--lekka { background: transparent; border: 0; border-top: 2px solid var(--blue); border-radius: 0; box-shadow: none; padding: 28px 4px 8px; display: flex; flex-direction: column; gap: 10px; }
+.section--white .service--lekka { background: transparent; }
+.service--lekka .card__icon { margin-bottom: 6px; }
+.service--lekka h3 { margin: 0; }
+.service--lekka p { margin: 0; color: var(--muted); }
+.service--lekka .checklist { margin: 4px 0 8px; }
+.service__link { margin-top: auto; color: var(--blue-ink); font-weight: 600; text-decoration: none; }
+.service__link:hover { text-decoration: underline; }
+.services { gap: 28px 32px; }
+/* Ramki informacyjne, wzór N3: granatowy pasek z białym tekstem */
+.note { background: linear-gradient(120deg, #0b1430, #14306e); border: 0; border-radius: 16px; color: #c3cce0; box-shadow: 0 18px 40px -26px rgba(11, 20, 48, .8); }
+.section--white .note { background: linear-gradient(120deg, #0b1430, #14306e); }
+.note::before { background-color: rgba(255, 255, 255, .1); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 24 24' fill='none' stroke='%239db8ff' stroke-width='1.8' stroke-linejoin='round'%3E%3Cpath d='M12 3l8 4v5c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V7z'/%3E%3Cpath d='M9 12l2 2 4-4'/%3E%3C/svg%3E"); }
+.note h2 { color: #fff; }
+.note p, .note li { color: #c3cce0; }
+.note a { color: #fff; }
+.note strong { color: #fff; }

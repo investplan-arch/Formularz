@@ -8,6 +8,7 @@ hero:
   eyebrow: Wiedza
   title: Na co można wydać dotację z urzędu pracy, a na co lepiej jej nie planować?
   lead: Dotację z PUP przeznaczasz na zakupy potrzebne do startu firmy, wymienione we wniosku i zaakceptowane przez urząd. Pokazujemy, które wydatki zwykle przechodzą, które budzą wątpliwości i jak ułożyć zestawienie, żeby rozliczenie nie przyniosło niespodzianek.
+  image: zakupy
 ---
 
 Dotację z urzędu pracy możesz wydać na to, co jest niezbędne do uruchomienia firmy i zostało wpisane do zaakceptowanej specyfikacji wydatków. Najczęściej to sprzęt, maszyny, wyposażenie, oprogramowanie, adaptacja lokalu, materiały reklamowe i początkowy towar. Ustawa pozwala też pokryć koszty pomocy prawnej, konsultacji i doradztwa związanych z podjęciem działalności. Zwykle nie sfinansujesz natomiast bieżących kosztów prowadzenia firmy, a zakup samochodu, rzeczy używanych czy zakupy od rodziny zależą od regulaminu konkretnego urzędu. Ostatnie słowo co do każdej pozycji ma urząd.

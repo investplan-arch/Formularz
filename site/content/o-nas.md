@@ -5,11 +5,12 @@ path: /o-nas/
 hero:
   eyebrow: O nas
   title: Doradztwo w pozyskiwaniu dotacji i pożyczek
-  lead: Od 4 lat przygotowujemy wnioski i biznesplany dla osób zakładających firmę, przedsiębiorców, rolników i organizacji pozarządowych. Pracujemy zdalnie z klientami z całej Polski.
+  lead: Sprawdzamy, który program pasuje do Twojej sytuacji, i przygotowujemy komplet dokumentów zgodny z regulaminem naboru. Dla osób zakładających firmę, przedsiębiorców, rolników i organizacji pozarządowych.
   cta: Bezpłatna ocena szans
   ctaHref: /ocena-szans/
   secondary: Napisz do nas
   secondaryHref: /kontakt/
+  image: spotkanie
 ---
 
 ::: proof b
