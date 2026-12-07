@@ -256,7 +256,7 @@ test('menu mobilne otwiera się i zamyka klawiszem Escape', async () => {
 
 test('brak naruszeń dostępności (axe, poziom WCAG AA)', async () => {
   const axe = readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
-  for (const path of ['/', '/oferta/', '/finansowanie-na-start/', '/zamow/', '/kontakt/', '/zamowienie/', '/faq/', '/regulamin/', '/polityka-prywatnosci/', '/404.html']) {
+  for (const path of ['/', '/nabory/', '/oferta/', '/finansowanie-na-start/', '/zamow/', '/kontakt/', '/zamowienie/', '/faq/', '/regulamin/', '/polityka-prywatnosci/', '/404.html']) {
     const p = await browser.newPage();
     try {
       await p.goto(base + path);
@@ -325,7 +325,7 @@ test('ankieta po płatności wymaga usługi i oznacza wiadomość jako zamówien
   assert.ok((await r.json()).errors.usluga);
 });
 
-const allPaths = ['/', '/oferta/', '/finansowanie-na-start/', '/rozwoj-firmy/', '/fundacje-i-stowarzyszenia/', '/wspolpraca/', '/faq/', '/zamow/', '/kontakt/', '/zamowienie/', '/regulamin/', '/polityka-prywatnosci/', '/dziekujemy/', '/404.html'];
+const allPaths = ['/', '/nabory/', '/oferta/', '/finansowanie-na-start/', '/rozwoj-firmy/', '/fundacje-i-stowarzyszenia/', '/wspolpraca/', '/faq/', '/zamow/', '/kontakt/', '/zamowienie/', '/regulamin/', '/polityka-prywatnosci/', '/dziekujemy/', '/404.html'];
 
 test('każda podstrona bez poziomego przewijania przy 320, 768, 1024 i 1440 px', async () => {
   for (const width of [320, 768, 1024, 1440]) {
@@ -477,4 +477,26 @@ test('usługi z ceną pokazują opłatę początkową, success fee i łączny ko
     }
     assert.ok(card.includes(u.stripe ? `href="${u.stripe}"` : `href="/kontakt/?usluga=${u.id}"`));
   }
+});
+
+test('mapa naborów: województwo z mapy filtruje listę, a każdy nabór ma podstronę z linkiem do ogłoszenia', async () => {
+  const { nabory } = JSON.parse(readFileSync(join(root, 'site/nabory.json'), 'utf8'));
+  assert.ok(nabory.length > 0, 'brak naborów w site/nabory.json');
+  for (const n of nabory) {
+    const f = join(dist, 'nabory', n.slug, 'index.html');
+    assert.ok(existsSync(f), `brak podstrony ${n.slug}`);
+    assert.ok(readFileSync(f, 'utf8').includes('Oficjalne ogłoszenie'), n.slug);
+  }
+  const p = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+  try {
+    await p.goto(base + '/nabory/');
+    const all = await p.locator('#nb-lista > li:not([hidden])').count();
+    await p.locator('.pl-map__woj[data-woj="lubelskie"]').dispatchEvent('click');
+    assert.equal(await p.locator('select[name=woj]').inputValue(), 'lubelskie');
+    assert.match(await p.textContent('#nb-licznik'), /lubelskie/);
+    const woj = await p.locator('#nb-lista > li:not([hidden])').evaluateAll(li => li.map(l => l.dataset.woj));
+    assert.ok(woj.every(w => /lubelskie|polska/.test(w)), 'na liście nabór spoza województwa');
+    assert.ok(woj.length <= all);
+    assert.match(p.url(), /#woj-lubelskie$/);
+  } finally { await p.close(); }
 });

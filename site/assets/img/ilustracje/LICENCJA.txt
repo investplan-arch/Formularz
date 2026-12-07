@@ -1,0 +1,2 @@
+Ilustracje: unDraw (undraw.co), pakiet npm undraw-svg 2.0.0, licencja MIT, Copyright (c) 2025 Evo Mark Ltd.
+Kolory zmienione na kolory Kapitałowni.
