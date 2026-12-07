@@ -702,7 +702,7 @@ for (const file of readdirSync(join(root, 'content')).filter(f => f.endsWith('.m
     html = faq.html;
     extraHead = `<script type="application/ld+json">${JSON.stringify(faq.ld)}</script>`;
   } else if (page.layout === 'contact') {
-    const options = uslugi.map(u => [u.id, u.nazwa]);
+    const options = uslugi.filter(u => !u.nieaktywna).map(u => [u.id, u.nazwa]);
     const ico = {
       mail: '<path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5zm2.2.5 6.8 5.2L18.8 7zM19 8.9l-6.4 4.9a1 1 0 0 1-1.2 0L5 8.9V17h14z"/>',
       fb: '<path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H8v3h2.4V21z"/>',

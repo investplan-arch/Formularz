@@ -275,7 +275,7 @@ test('lista usług w config.php zgadza się z site/uslugi.json', () => {
 
 test('cennik bez ceny i linku Stripe kieruje do wyceny, a nie do płatności', () => {
   const h = readFileSync(join(dist, 'zamow/index.html'), 'utf8');
-  const uslugi = JSON.parse(readFileSync(join(root, 'site/uslugi.json'), 'utf8')).uslugi;
+  const uslugi = JSON.parse(readFileSync(join(root, 'site/uslugi.json'), 'utf8')).uslugi.filter(u => !u.nieaktywna);
   for (const u of uslugi) {
     assert.match(h, new RegExp(`id="usluga-${u.id}"`));
     if (typeof u.cena !== 'number' || !u.stripe) assert.match(h, new RegExp(`href="/kontakt/\\?usluga=${u.id}"`));
@@ -475,7 +475,7 @@ test('stopka na telefonie ma odstęp od linii podziału', async () => {
 test('usługi z ceną pokazują opłatę początkową, success fee i łączny koszt', () => {
   const h = readFileSync(join(dist, 'zamow/index.html'), 'utf8');
   const uslugi = JSON.parse(readFileSync(join(root, 'site/uslugi.json'), 'utf8')).uslugi;
-  for (const u of uslugi.filter(x => typeof x.cena === 'number' && x.successFee)) {
+  for (const u of uslugi.filter(x => typeof x.cena === 'number' && x.successFee && !x.nieaktywna)) {
     const card = h.split(`id="usluga-${u.id}"`)[1].split('</article>')[0];
     assert.match(card, new RegExp(`${u.cena} zł`));
     if (typeof u.successFee === 'string') {
