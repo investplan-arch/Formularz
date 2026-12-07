@@ -181,20 +181,46 @@ const heroLimity = [
   { nazwa: 'Środki PFRON', x: 15, link: '/finansowanie-na-start/#program-pfron', opis: 'bezzwrotnie, dla osób z orzeczeniem o niepełnosprawności' },
   { nazwa: 'Pożyczka Wsparcie w starcie', x: 20, link: '/wsparcie-w-starcie/', opis: '0,25% rocznie, także dla pracujących z zarobkami do średniej krajowej' }
 ];
-function proofHtml() {
-  const stat = (v, l) => `<li><span class="proof__value">${v}</span><span class="proof__label">${l}</span></li>`;
-  const ocena = opinie.length ? stat('5/5', `<a href="#opinie">średnia ocen w opiniach klientów</a>`) : '';
-  return `<section class="proof" aria-label="Doświadczenie Kapitałowni">
-    <div class="wrap">
-      <ul class="proof__list">
-        ${stat('4 lata', 'przygotowujemy wnioski i biznesplany')}
-        ${stat('211', 'wniosków z przyznanym dofinansowaniem')}
-        ${stat('86%', 'skuteczności złożonych wniosków')}
-        ${ocena}
-      </ul>
+function proofHtml(wariant = 'a') {
+  const ikony = {
+    czas: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+    wniosek: '<path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 14l2 2 4-4"/>',
+    wykres: '<path d="M4 19h16M7 16V10M12 16V6M17 16v-4"/>',
+    gwiazda: '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>'
+  };
+  const dane = [
+    ['czas', '4 lata', 'przygotowujemy wnioski i biznesplany'],
+    ['wniosek', '211', 'wniosków z przyznanym dofinansowaniem'],
+    ['wykres', '86%', 'skuteczności złożonych wniosków'],
+    ...(opinie.length ? [['gwiazda', '5/5', '<a href="#opinie">średnia ocen w opiniach klientów</a>']] : [])
+  ];
+  const ikona = k => `<span class="proof__icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">${ikony[k]}</svg></span>`;
+  const lista = `<ul class="proof__list">${dane.map(([k, v, l]) => `<li>${wariant === 'b' ? ikona(k) : ''}<span class="proof__value">${v}</span><span class="proof__label">${l}</span></li>`).join('')}</ul>`;
+  if (wariant === 'b') return `<section class="proof proof--b" aria-labelledby="liczby-h"><div class="wrap">
+      <h2 id="liczby-h">Kapitałownia w liczbach</h2>
+      <p class="proof__sub">Od 4 lat pomagamy zdobyć pieniądze z programów publicznych osobom zakładającym firmę, przedsiębiorcom i organizacjom z całej Polski.</p>
+      ${lista}
+    </div></section>`;
+  return `<section class="proof proof--a" aria-label="Doświadczenie Kapitałowni"><div class="wrap">
+      ${lista}
       <p class="proof__note">Pracujemy zdalnie z klientami z całej Polski. Firma wpisana do CEIDG${firmaFooter ? `, ${esc(firmaFooter)}` : ''}.</p>
-    </div>
-  </section>`;
+    </div></section>`;
+}
+// Dane firmy i uczciwie o szansach w dwóch kolumnach (strona O nas)
+function firmaHtml(md) {
+  const [, prawa = ''] = md.split(/^## Uczciwie o szansach\s*$/m);
+  return `<section class="section section--firma"><div class="wrap"><div class="firma-grid">
+      <div class="firma-grid__dane">
+        <h2>Dane firmy</h2>
+        <p>Jednoosobowa działalność gospodarcza wpisana do CEIDG. Za każdą płatność wystawiamy fakturę, a pełne dane rejestrowe sprawdzisz w CEIDG po numerze NIP.</p>
+        <dl>
+          <dt>NIP</dt><dd>${esc(firma.nip)}</dd>
+          <dt>E-mail</dt><dd><a href="mailto:${esc(site.email)}">${esc(site.email)}</a></dd>
+          <dt>Kontakt</dt><dd>${site.messenger ? `<a href="${esc(site.messenger)}" rel="noopener">Messenger</a>` : ''}${site.facebook ? `, <a href="${esc(site.facebook)}" rel="noopener">Facebook</a>` : ''}</dd>
+        </dl>
+      </div>
+      <div class="firma-grid__szanse prose"><h2>Uczciwie o szansach</h2>${md2html(prawa.trim())}</div>
+    </div></div></section>`;
 }
 function homeHeroHtml(hero) {
   const stat = (v, l) => `<li><span class="proof__value">${v}</span><span class="proof__label">${l}</span></li>`;
@@ -208,7 +234,7 @@ function homeHeroHtml(hero) {
       <p class="hero__actions"><a class="btn btn--light btn--large" href="${hero.ctaHref || '/ocena-szans/'}">${esc(hero.cta || 'Bezpłatna ocena szans')}</a><a class="btn btn--outline-light btn--large" href="/nabory/">Zobacz aktualne nabory</a></p>
     </div>
   </section>
-  ${proofHtml()}`;
+  ${proofHtml('a')}`;
 }
 function kalkulatorHtml() {
   const rows = limity.map(l => `<tr data-limit="${(l.x * wyn.kwota).toFixed(2)}">
@@ -313,7 +339,8 @@ function renderBlock(type, extra, md) {
   if (cond === 'bez-platnosci' && payments) return '';
   const cls = extra ? ' ' + extra.split(/\s+/).filter(x => !x.includes('=')).map(x => `section--${x}`).join(' ') : '';
   if (type === 'nabory') return nb ? `<section class="section section--nabory-home${cls}"><div class="wrap">${sectionHead(md)}${nb.wkrotce(4)}<p class="nb-home__more"><a class="btn btn--ghost" href="/nabory/">Zobacz wszystkie nabory na mapie</a></p></div></section>` : '';
-  if (type === 'proof') return proofHtml();
+  if (type === 'proof') return proofHtml(extra.includes('b') ? 'b' : 'a');
+  if (type === 'firma') return firmaHtml(md);
   if (type === 'stats') return `<section class="section section--stats"><div class="wrap">${sectionHead(md)}${statsHtml()}</div></section>`;
   if (type === 'programs') {
     const ids = (extra.match(/ids=([\w,-]+)/) || [])[1];

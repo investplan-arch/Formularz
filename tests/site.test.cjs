@@ -292,7 +292,7 @@ test('pierwszy ekran: zdjęcie, nagłówek pod frazę, bez cen i kwot, pasek do�
   assert.match(hero, /href="\/ocena-szans\/"/);
   assert.match(hero, /href="\/nabory\/"/);
   assert.doesNotMatch(hero, /\d\s?zł/);
-  const proof = h.split('class="proof"')[1].split('</section>')[0];
+  const proof = h.split('class="proof proof--a"')[1].split('</section>')[0];
   for (const t of ['4 lata', '211', 'wniosków z przyznanym dofinansowaniem', '86%', 'NIP 7393982505']) assert.ok(proof.includes(t), t);
   assert.doesNotMatch(h.split('<main')[0] + h.split('class="site-nav"')[1].split('</nav>')[0], /href="\/zamow\/"/);
 });

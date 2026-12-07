@@ -12,7 +12,7 @@ hero:
   secondaryHref: /kontakt/
 ---
 
-::: proof
+::: proof b
 :::
 
 ::: section split
@@ -37,20 +37,15 @@ Pomagamy zdobyć pieniądze z programów publicznych. Sprawdzamy, który nabór 
 [Szczegóły współpracy](/wspolpraca/)
 :::
 
-::: section note
-## Dane firmy
 
-Kapitałownia to jednoosobowa działalność gospodarcza wpisana do CEIDG, NIP 7393982505. Za każdą płatność wystawiamy fakturę. Pełne dane rejestrowe sprawdzisz w CEIDG po numerze NIP. Kontakt: [kontakt@kapitalownia.pl](mailto:kontakt@kapitalownia.pl), [Messenger](https://m.me/1235937636280516) i [Facebook](https://www.facebook.com/kapitalownia).
+::: firma
+## Uczciwie o szansach
+
+Decyzję o przyznaniu środków podejmuje instytucja, która prowadzi nabór. Nikt nie może zagwarantować jej wyniku. Możemy zadbać o to, żeby wniosek był kompletny, przemyślany i zgodny z zasadami programu.
 :::
 
 ::: opinie
 ## Opinie klientów
 
 Wszystkie osoby, które wystawiły nam opinię, oceniły współpracę na pięć gwiazdek.
-:::
-
-::: section note
-## Uczciwie o szansach
-
-Decyzję o przyznaniu środków podejmuje instytucja, która prowadzi nabór. Nikt nie może zagwarantować jej wyniku. Możemy zadbać o to, żeby wniosek był kompletny, przemyślany i zgodny z zasadami programu.
 :::
