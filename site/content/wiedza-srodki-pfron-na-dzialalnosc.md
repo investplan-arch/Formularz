@@ -1,6 +1,6 @@
 ---
-title: Środki PFRON na działalność gospodarczą 2026 | Kapitałownia
-description: Środki PFRON na założenie firmy z art. 12a. Kto może je dostać, kiedy 6, a kiedy 15-krotność, jak złożyć wniosek, zabezpieczenie i różnice wobec dotacji z PUP.
+title: Środki PFRON na założenie firmy 2027, do 139 tys. zł bez zwrotu | Kapitałownia
+description: Środki PFRON na działalność to do 15-krotności przeciętnego wynagrodzenia, czyli do 139 755 zł bez zwrotu. Kto je dostanie, jakie są warunki z art. 12a i jak przygotować wniosek.
 path: /wiedza/srodki-pfron-na-dzialalnosc/
 layout: article
 date: 2026-10-14

@@ -1,6 +1,6 @@
 ---
-title: Jak założyć fundację krok po kroku w 2026 | Kapitałownia
-description: Jak założyć fundację w 2026 roku. Statut, akt notarialny, fundusz założycielski, wniosek do KRS przez internet, opłaty, CRBR i pierwsze obowiązki po rejestracji.
+title: Ile kosztuje założenie fundacji w 2027, krok po kroku | Kapitałownia
+description: Ile kosztuje założenie fundacji. Wpis do KRS 250 zł, z działalnością gospodarczą 500 zł i 100 zł ogłoszenia, do tego notariusz. Statut, akt notarialny i wniosek do KRS krok po kroku.
 path: /wiedza/jak-zalozyc-fundacje/
 layout: article
 date: 2026-10-22
