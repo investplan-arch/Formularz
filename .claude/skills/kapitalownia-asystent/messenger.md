@@ -51,6 +51,9 @@ Tuż przed każdym wysłaniem wiadomości, także linku do płatności albo spro
 
 Przed każdą wiadomością pobierasz całą rozmowę od pierwszej wiadomości (`list_messages` z limitem obejmującym cały wątek), a nie tylko ostatnie 3 do 5. Robisz listę faktów, które klient już podał (miejscowość, gmina, praca albo rejestracja w PUP, KRUS i hektary, zarobki, branża, kwota). Nigdy nie pytasz o coś, co klient już napisał. Przykład błędu: Ewa Lendzioszek napisała „około 5 ha”, a dostała potem pytanie o hektary i musiała odpisać „Pisałam że około 5ha”.
 
+## Wyłapuj, co klient już powiedział (właściciel 7.12.2026, bezwzględnie)
+Zanim zadasz pytanie albo postawisz warunek, sprawdź, czy klient nie odpowiedział na to wcześniej, także luźno albo z humorem. Przykład błędu: Stępień napisał „Ona tam jest od 30 lat i będzie dalej”, a my i tak pytaliśmy, czy właściciel podpisze dzierżawę do 2034 r. Dobrze: „Skoro jest tam od 30 lat i zostaje, nie widzę problemu, wystarczy spisać dzierżawę do końca 2034 r.” i od razu następny krok. To samo w mailach do zgłoszeń z formularza: nie pytaj o to, co jest w formularzu albo w KRS (wybrany program, reprezentacja, przychód, pomysł). Pytasz tylko o braki.
+
 ## Sprzedaż na Messengerze, zasady z review 26.10.2026 (właściciel: ZAWSZE)
 
 Przed każdą wiadomością:
