@@ -577,3 +577,8 @@ mark { background: var(--tag-yellow-bg); color: var(--tag-yellow); padding: 0 .2
   .note { padding: 28px 22px; }
 }
 @media (prefers-reduced-motion: reduce) { .reveal-on .reveal { opacity: 1; transform: none; } }
+
+/* Zapis wyniku oceny szans */
+.quiz__zapis { margin-top: 32px; padding: 24px 20px; background: var(--surface); border: 1px solid var(--line-strong); border-radius: var(--radius); }
+.quiz__zapis h3 { margin-top: 0; }
+@media (min-width: 640px) { .quiz__zapis { padding: 32px; } }
