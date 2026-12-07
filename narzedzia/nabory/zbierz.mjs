@@ -37,7 +37,8 @@ const reczne = JSON.parse(readFileSync(new URL('./reczne.json', import.meta.url)
 
 const zrodloId = n => n.zrodloId || (n.zrodlo === 'funduszeunijne.gov.pl' ? 'funduszeunijne' : /praca\.gov\.pl/.test(n.zrodlo) ? 'urzedy-pracy' : 'inne');
 const pierwszeWidziane = new Map(poprzednie.map(n => [n.url, n.dodano]));
-const uzyte = new Set();
+// Adresy zarezerwowane dla stron zbiorczych (województwa i rodzaje naborów)
+const uzyte = new Set([...JSON.parse(readFileSync(new URL('../../site/wojewodztwa.json', import.meta.url), 'utf8')).wojewodztwa.map(w => w.id), 'kfs', 'dotacje-na-start', 'dla-organizacji', 'dla-firm']);
 // Myślniki wtrąceniowe z ogłoszeń zamieniamy na przecinki (styl strony)
 const czysc = t => t ? String(t).replace(/\s+[–—]\s+/g, ', ').replace(/\s+-\s+/g, ', ').replace(/[ \t]+/g, ' ').trim() : t;
 const tytuly = new Map();

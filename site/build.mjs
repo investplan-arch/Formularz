@@ -767,7 +767,8 @@ if (nb) {
     zapisz({ path: `/nabory/${n.slug}/`, layout: 'nabor', title: `${t} | Nabory Kapitałownia`, description: nb.opis(n),
       hero: { title: n.tytul }, crumb: { name: 'Mapa naborów', item: '/nabory/' }, noindex: n.status === 'zakonczony' }, d.html);
   }
-  console.log(`Mapa naborów: ${nabory.length} naborów, ${nb.aktywne.length} aktywnych`);
+  for (const p of nb.podstrony) zapisz({ path: p.path, layout: 'nabory', title: p.title, description: p.description, hero: { title: p.title }, noHero: true, crumb: { name: 'Mapa naborów', item: '/nabory/' } }, p.html);
+  console.log(`Mapa naborów: ${nabory.length} naborów, ${nb.aktywne.length} aktywnych, ${nb.podstrony.length} stron zbiorczych`);
 }
 
 // Pliki publiczne: .htaccess, obsługa formularza, robots, sitemap

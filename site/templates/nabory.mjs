@@ -37,7 +37,7 @@ export function naboryModul({ nabory, wojewodztwa, viewBox, esc, dzis }) {
   const liczWoj = id => aktywne.filter(n => n.woj.includes(id) || n.woj.includes('polska')).length;
   const tylkoWoj = id => aktywne.filter(n => n.woj.includes(id)).length;
   const mapa = `<svg class="pl-map" viewBox="${viewBox}" role="group" aria-label="Mapa województw, wybierz województwo">
-      ${wojewodztwa.map(w => `<a class="pl-map__woj" href="#woj-${w.id}" data-woj="${w.id}" aria-label="${esc(w.nazwa)}, ${liczWoj(w.id)} naborów"><path d="${w.d}"/></a>`).join('')}
+      ${wojewodztwa.map(w => `<a class="pl-map__woj" href="/nabory/${w.id}/" data-woj="${w.id}" aria-label="${esc(w.nazwa)}, ${liczWoj(w.id)} naborów"><path d="${w.d}"/></a>`).join('')}
       ${wojewodztwa.map(w => `<g class="pl-map__lbl" transform="translate(${w.x},${w.y})" aria-hidden="true"><circle r="15"/><text dy="4">${tylkoWoj(w.id)}</text></g>`).join('')}
     </svg>`;
 
@@ -80,6 +80,7 @@ export function naboryModul({ nabory, wojewodztwa, viewBox, esc, dzis }) {
           <div><h2>Znalazłeś nabór i nie wiesz, czy się łapiesz?</h2><p>Sprawdzimy warunki z regulaminu i powiemy wprost, czy warto składać wniosek. Ocena jest bezpłatna.</p></div>
           <p><a class="btn btn--primary btn--large" href="/ocena-szans/">Bezpłatna ocena szans</a></p>
         </aside>
+        <p class="nb-links">Nabory według województw: ${wojewodztwa.map(w => `<a href="/nabory/${w.id}/">${esc(w.nazwa)}</a>`).join(', ')}. Według rodzaju: <a href="/nabory/dotacje-na-start/">dotacje na założenie firmy</a>, <a href="/nabory/kfs/">KFS</a>, <a href="/nabory/dla-firm/">dla firm</a>, <a href="/nabory/dla-organizacji/">dla organizacji</a>.</p>
         <p class="small nb-zrodla">Ilustracje: unDraw (MIT). Źródła: funduszeunijne.gov.pl, strony powiatowych urzędów pracy na praca.gov.pl, NIW, NFZ, BGK, sieć SPLOT. Zawsze sprawdź szczegóły w oficjalnym ogłoszeniu, bo instytucja może zmienić termin. Kształty województw: polska-geojson (MIT).</p>
       </div>
     </section>`;
@@ -112,6 +113,8 @@ export function naboryModul({ nabory, wojewodztwa, viewBox, esc, dzis }) {
             ${n.usluga ? `<p><a href="${n.usluga}">Zobacz, jak pomagamy w tym programie</a></p>` : ''}
           </div>
           <p><a href="/nabory/">Wszystkie nabory na mapie</a></p>
+          ${n.woj.filter(w => w !== 'polska').map(w => `<p><a href="/nabory/${w}/">Nabory: ${esc(nazwaWoj[w] || w)}</a></p>`).join('')}
+          ${n.rodzaj === 'kfs' ? '<p><a href="/wiedza/kfs-2027/">Poradnik: KFS 2027</a></p>' : ''}${n.rodzaj === 'start' ? '<p><a href="/wiedza/dotacja-z-urzedu-pracy-krok-po-kroku/">Poradnik: dotacja z urzędu pracy krok po kroku</a></p>' : ''}${n.adresaci.includes('ngo') ? '<p><a href="/duze-projekty/">Duże projekty grantowe</a></p>' : ''}
         </aside>
       </div></section>
       ${podobne.length ? `<section class="section section--white"><div class="wrap"><div class="section__head"><h2>Podobne nabory</h2></div><ol class="nb-list nb-list--grid">${podobne.map(karta).join('')}</ol></div></section>` : ''}`;
@@ -122,5 +125,59 @@ export function naboryModul({ nabory, wojewodztwa, viewBox, esc, dzis }) {
   // Strona główna: najbliższe terminy w naborach dla naszych klientów (start, NGO, firmy)
   const wkrotce = ile => `<ol class="nb-list nb-list--grid">${aktywne.filter(n => n.status === 'trwajacy' && n.do && dniDo(n.do) >= 2 && (n.zrodloId === 'reczne' || ['start', 'kfs'].includes(n.rodzaj)))
     .sort((a, b) => a.do.localeCompare(b.do)).slice(0, ile).map(karta).join('')}</ol>`;
-  return { strona, szczegoly, opis, aktywne, wkrotce };
+  // Strony zbiorcze pod wyszukiwania: województwa i rodzaje naborów
+  const rok = Number(dzis.slice(0, 4)) + (Number(dzis.slice(5, 7)) >= 11 ? 1 : 0);
+  const sekcjaListy = (tytul, lista) => lista.length ? `<h2 class="nb-group">${tytul} <span>${lista.length}</span></h2><ol class="nb-list">${lista.map(karta).join('')}</ol>` : '';
+  const zbiorcza = ({ path, title, description, eyebrow, h1, lead, regionalne, krajowe, tekst }) => ({
+    path, title, description,
+    html: `<section class="nb-hero nb-hero--sub"><div class="wrap">
+        <p class="eyebrow">${esc(eyebrow)}</p><h1>${esc(h1)}</h1><p class="lead">${esc(lead)}</p>
+        <dl class="nb-stats"><div><dt>Trwające i wkrótce</dt><dd>${regionalne.length + (krajowe || []).length}</dd></div><div><dt>Kończą się w 14 dni</dt><dd>${[...regionalne, ...(krajowe || [])].filter(n => n.status === 'trwajacy' && n.do && dniDo(n.do) <= 14).length}</dd></div></dl>
+        <p class="small">Aktualizacja ${dataPL(dzis)}. Dane z oficjalnych stron instytucji, sprawdzane codziennie.</p>
+      </div></section>
+      <section class="section section--nabory"><div class="wrap">
+        ${tekst ? `<div class="nb-intro prose">${tekst}</div>` : ''}
+        ${sekcjaListy(regionalne === null ? '' : 'Nabory w regionie', regionalne)}
+        ${krajowe ? sekcjaListy('Nabory ogólnopolskie, dostępne także w tym województwie', krajowe) : ''}
+        ${!regionalne.length && !(krajowe || []).length ? '<p class="nb-empty">W tej chwili nie ma tu trwających naborów. Zajrzyj za kilka dni albo <a href="/kontakt/">napisz do nas</a>.</p>' : ''}
+        <aside class="nb-help"><img class="nb-help__img" src="/assets/ilustracje/file-searching.svg" alt="" width="220" height="160" decoding="async"><div><h2>Znalazłeś nabór i nie wiesz, czy się łapiesz?</h2><p>Sprawdzimy warunki z regulaminu i powiemy wprost, czy warto składać wniosek. Ocena jest bezpłatna.</p></div><p><a class="btn btn--primary btn--large" href="/ocena-szans/">Bezpłatna ocena szans</a></p></aside>
+        <p class="nb-links">Inne województwa: ${wojewodztwa.map(w => `<a href="/nabory/${w.id}/">${esc(w.nazwa)}</a>`).join(', ')}. <a href="/nabory/">Mapa wszystkich naborów</a>.</p>
+      </div></section>`
+  });
+  const posortuj = l => l.slice().sort((a, b) => String(a.do || '9999').localeCompare(String(b.do || '9999')));
+  const podstrony = [
+    ...wojewodztwa.map(w => {
+      const reg = posortuj(aktywne.filter(n => n.woj.includes(w.id)));
+      const kraj = posortuj(aktywne.filter(n => n.woj.includes('polska')));
+      return zbiorcza({
+        path: `/nabory/${w.id}/`, eyebrow: `Województwo ${w.nazwa}`,
+        title: `Dotacje ${w.nazwa} ${rok}, aktualne nabory | Kapitałownia`,
+        description: `Aktualne nabory dotacji, grantów i pożyczek w województwie ${w.nazwa}: ${reg.length} naborów regionalnych, w tym urzędy pracy i fundusze europejskie, oraz programy ogólnopolskie. Aktualizacja codziennie.`,
+        h1: `Dotacje i nabory, województwo ${w.nazwa}`,
+        lead: `Trwające i nadchodzące nabory z urzędów pracy, programu regionalnego funduszy europejskich i programów ogólnopolskich dostępnych w województwie ${w.nazwa}.`,
+        regionalne: reg, krajowe: kraj
+      });
+    }),
+    zbiorcza({ path: '/nabory/kfs/', eyebrow: 'Krajowy Fundusz Szkoleniowy', title: `Nabory KFS ${rok}, lista urzędów pracy | Kapitałownia`,
+      description: 'Aktualne nabory wniosków o środki Krajowego Funduszu Szkoleniowego w powiatowych urzędach pracy w całej Polsce. Terminy i linki do ogłoszeń, aktualizacja codziennie.',
+      h1: `Nabory KFS ${rok} w urzędach pracy`, lead: 'Dofinansowanie szkoleń, kursów i studiów pracowników oraz pracodawcy. Każdy urząd ogłasza własny nabór, tu zbieramy je w jednym miejscu.',
+      tekst: '<p>Zasady, priorytety i limity dofinansowania opisujemy w poradniku <a href="/wiedza/kfs-2027/">KFS 2027</a>.</p>',
+      regionalne: posortuj(aktywne.filter(n => n.rodzaj === 'kfs')) }),
+    zbiorcza({ path: '/nabory/dotacje-na-start/', eyebrow: 'Dotacje na założenie firmy', title: `Dotacje na założenie firmy ${rok}, nabory w urzędach pracy | Kapitałownia`,
+      description: 'Aktualne nabory wniosków o jednorazowe środki na podjęcie działalności gospodarczej w powiatowych urzędach pracy oraz pożyczki na start. Terminy i linki do ogłoszeń.',
+      h1: `Dotacje na założenie firmy, nabory ${rok}`, lead: 'Jednorazowe środki z urzędów pracy, środki PFRON i pożyczki na start. Robot sprawdza ogłoszenia wszystkich urzędów pracy codziennie rano.',
+      tekst: '<p>Jak wygląda cała procedura, opisujemy w poradniku <a href="/wiedza/dotacja-z-urzedu-pracy-krok-po-kroku/">dotacja z urzędu pracy krok po kroku</a>. Przygotowujemy wnioski razem z biznesplanem, <a href="/dotacja-z-urzedu-pracy/">zobacz, jak pracujemy</a>.</p>',
+      regionalne: posortuj(aktywne.filter(n => n.rodzaj === 'start' || n.rodzaj === 'pfron' || n.adresaci.includes('start'))) }),
+    zbiorcza({ path: '/nabory/dla-organizacji/', eyebrow: 'Fundacje i stowarzyszenia', title: `Granty dla fundacji i stowarzyszeń ${rok}, aktualne nabory | Kapitałownia`,
+      description: 'Aktualne nabory grantów i dotacji dla organizacji pozarządowych: NIW, SPLOT, fundusze europejskie i konkursy. Terminy, kwoty i linki do ogłoszeń.',
+      h1: `Granty dla organizacji, nabory ${rok}`, lead: 'Nabory dla fundacji, stowarzyszeń, kół gospodyń wiejskich i OSP. Od małych grantów po duże projekty wieloletnie.',
+      tekst: '<p>Przygotowujemy wnioski dla organizacji, także <a href="/duze-projekty/">duże projekty grantowe</a>.</p>',
+      regionalne: posortuj(aktywne.filter(n => n.adresaci.includes('ngo'))) }),
+    zbiorcza({ path: '/nabory/dla-firm/', eyebrow: 'Dotacje i pożyczki dla firm', title: `Dotacje dla firm ${rok}, aktualne nabory | Kapitałownia`,
+      description: 'Aktualne nabory dotacji i pożyczek dla przedsiębiorców: fundusze europejskie, refundacje z urzędów pracy, doposażenie stanowisk i KFS. Terminy i linki do ogłoszeń.',
+      h1: `Dotacje dla firm, nabory ${rok}`, lead: 'Programy dla działających firm: inwestycje, wyposażenie, szkolenia i zatrudnienie.',
+      tekst: '<p>Sprawdzamy, który program pasuje do inwestycji, i przygotowujemy dokumentację, <a href="/rozwoj-firmy/">zobacz rozwój firmy</a>.</p>',
+      regionalne: posortuj(aktywne.filter(n => n.adresaci.includes('firma'))) })
+  ];
+  return { strona, szczegoly, opis, aktywne, wkrotce, podstrony };
 }

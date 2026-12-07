@@ -856,3 +856,10 @@ h1, h2, h3 { font-family: var(--sans); }
 .note p, .note li { color: #c3cce0; }
 .note a { color: #fff; }
 .note strong { color: #fff; }
+
+.nb-hero--sub { padding: 64px 0 56px; }
+.nb-hero--sub h1 { max-width: 22ch; }
+.nb-group { font-size: 1.4rem; margin: 40px 0 16px; display: flex; align-items: center; gap: 10px; }
+.nb-group span { font-size: .9rem; background: var(--tag-blue-bg); color: var(--blue-ink); border-radius: 999px; padding: 3px 10px; }
+.nb-intro { margin-bottom: 8px; max-width: 760px; }
+.nb-links { margin-top: 28px; font-size: .94rem; color: var(--muted); line-height: 1.9; }
