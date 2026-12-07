@@ -16,7 +16,7 @@ hero:
 ::: services ids=pozyczka-rozwojowa,digit,kfs,feng
 ## Programy dla działających firm
 
-Na start płacisz za przygotowanie dokumentów. Wynagrodzenie za sukces należy się dopiero po podpisaniu umowy pożyczki albo po wypłacie grantu.
+Na start płacisz za przygotowanie dokumentów. Wynagrodzenie za sukces należy się dopiero po podpisaniu umowy pożyczki albo po wypłacie grantu. Szkolisz pracowników? Zobacz, ile dopłaca [KFS w 2027 roku](/wiedza/kfs-2027/).
 :::
 
 ::: section

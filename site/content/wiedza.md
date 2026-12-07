@@ -1,6 +1,6 @@
 ---
-title: Wiedza o dotacjach na start firmy, PUP, PFRON, LGD | Kapitałownia
-description: Praktyczne poradniki o dotacji z urzędu pracy, środkach PFRON, premii LGD i pożyczce BGK Wsparcie w starcie. Biznesplan, zabezpieczenie, rozliczenie i typowe błędy.
+title: Poradniki o dotacjach na start firmy | Kapitałownia
+description: Poradniki o dotacji z urzędu pracy, środkach PFRON, premii LGD, pożyczce Wsparcie w starcie i KFS. Biznesplan, zabezpieczenie, rozliczenie i typowe błędy.
 path: /wiedza/
 layout: wiedza
 hero:

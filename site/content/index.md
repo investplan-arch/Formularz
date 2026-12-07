@@ -1,6 +1,6 @@
 ---
 title: Dotacje i pożyczki na start i rozwój firmy | Kapitałownia
-description: Piszemy wnioski z biznesplanem o dotację z urzędu pracy, środki PFRON, premię LGD i pożyczkę Wsparcie w starcie. 850 zł na start, reszta dopiero po przyznaniu środków.
+description: Piszemy wnioski z biznesplanem o dotację z urzędu pracy, PFRON, premię LGD i pożyczkę Wsparcie w starcie. 850 zł na start, reszta po przyznaniu środków.
 path: /
 layout: home
 hero:

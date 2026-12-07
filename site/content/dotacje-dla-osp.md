@@ -1,6 +1,6 @@
 ---
 title: Dotacje dla OSP i granty Fundacji ORLEN | Kapitałownia
-description: Pomagamy ochotniczym strażom pożarnym pozyskać środki na sprzęt, wyposażenie i szkolenia. Granty Fundacji ORLEN Razem dla bezpieczeństwa i inne źródła finansowania OSP.
+description: Pomagamy OSP zdobyć pieniądze na sprzęt, wyposażenie i szkolenia. Granty Fundacji ORLEN Razem dla bezpieczeństwa, NIW i inne źródła finansowania.
 service: Wnioski grantowe dla OSP
 path: /dotacje-dla-osp/
 hero:

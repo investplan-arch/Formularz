@@ -1,6 +1,6 @@
 ---
-title: Czy dostanę dotację na firmę? Bezpłatna ocena szans | Kapitałownia
-description: Odpowiedz na 6 pytań i sprawdź, czy możesz ubiegać się o dotację z urzędu pracy, środki PFRON, premię z LGD albo pożyczkę BGK Wsparcie w starcie.
+title: Czy dostanę dotację na firmę? Test 6 pytań | Kapitałownia
+description: Odpowiedz na 6 pytań i sprawdź, czy dostaniesz dotację z urzędu pracy, środki PFRON, premię z LGD albo pożyczkę BGK Wsparcie w starcie.
 path: /ocena-szans/
 hero:
   eyebrow: Bezpłatna ocena szans

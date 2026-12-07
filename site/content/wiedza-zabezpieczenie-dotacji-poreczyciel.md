@@ -1,6 +1,6 @@
 ---
-title: Kto może być poręczycielem dotacji z urzędu pracy w 2027 | Kapitałownia
-description: Ile musi zarabiać poręczyciel dotacji z PUP, ilu poręczycieli trzeba i co wybrać zamiast żyranta. Weksel, blokada środków, gwarancja bankowa i akt notarialny w praktyce urzędów.
+title: Poręczyciel do dotacji z urzędu pracy 2027 | Kapitałownia
+description: Ile musi zarabiać poręczyciel dotacji z PUP, ilu ich trzeba i co zamiast żyranta. Weksel, blokada środków, gwarancja bankowa i akt notarialny.
 path: /wiedza/zabezpieczenie-dotacji-poreczyciel/
 layout: article
 date: 2026-10-14
