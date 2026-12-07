@@ -125,7 +125,6 @@ if (($_POST['powiadomienia'] ?? '') === 'tak') $rows['Zgoda na e-maile o naborac
 
 $budzet = oneLine(clean('budzet', 40));
 if ($budzet !== '') $rows['Budżet'] = $budzet;
-if (($_POST['rozmowa'] ?? '') === 'tak') $rows['Rozmowa online'] = 'TAK, klient prosi o spotkanie online';
 if (($term = oneLine(clean('termin', 40))) !== '') $rows['Termin'] = $term;
 
 $opis = clean('opis', 3000);

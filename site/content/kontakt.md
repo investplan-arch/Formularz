@@ -16,4 +16,4 @@ hero:
 2. Odpisujemy e-mailem ze wstępną oceną.
 3. Jeśli widzimy szansę, przygotowujemy ofertę z zakresem, terminem i wynagrodzeniem.
 
-Na tym etapie nie potrzebujemy dokumentów. Przy większych projektach umawiamy rozmowę online.
+Na tym etapie nie potrzebujemy dokumentów.

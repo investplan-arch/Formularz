@@ -6,11 +6,11 @@ service: Wnioski i obsługa dużych projektów grantowych dla organizacji pozarz
 hero:
   eyebrow: Dla dużych organizacji
   title: Duże projekty grantowe dla fundacji i stowarzyszeń
-  lead: Przygotowujemy wnioski na projekty za kilkaset tysięcy złotych i więcej, od diagnozy i koncepcji przez budżet i wskaźniki po rozliczenie. Pracujemy na umowie, z ofertą na piśmie i pełną poufnością.
-  cta: Umów rozmowę online
-  ctaHref: /kontakt/?usluga=ngo&rozmowa=tak
-  secondary: Napisz do nas
-  secondaryHref: /kontakt/?usluga=ngo
+  lead: Przygotowujemy wnioski na projekty za kilkaset tysięcy złotych i więcej, od diagnozy i koncepcji przez budżet i wskaźniki po rozliczenie. Pracujemy na umowie, z ofertą na piśmie i poufnością informacji.
+  cta: Opisz projekt
+  ctaHref: /kontakt/?usluga=ngo
+  secondary: Bezpłatna ocena organizacji
+  secondaryHref: /ocena-szans/
   image: spotkanie
 ---
 
@@ -55,13 +55,13 @@ Konkursy fundacji firmowych i innych grantodawców prywatnych, którzy ogłaszaj
 ::: section split
 ## Jak współpracujemy z dużymi organizacjami
 
-Duży projekt wymaga jasnych zasad od pierwszej rozmowy. Dlatego każdą współpracę zaczynamy od spotkania online i oferty na piśmie.
+Duży projekt wymaga jasnych zasad od pierwszej wiadomości. Dlatego każdą współpracę zaczynamy od opisu projektu i oferty na piśmie.
 
-- **Rozmowa online.** Spotkanie przez Google Meet albo Teams z zarządem lub zespołem projektowym, zanim cokolwiek zamówisz.
+- **Najpierw ocena, potem oferta.** Na podstawie opisu projektu i dokumentów organizacji mówimy, czy widzimy szansę, zanim cokolwiek zamówisz.
 - **Oferta i umowa na piśmie.** Zakres prac, terminy i wynagrodzenie ustalamy w umowie, a za każdą płatność wystawiamy fakturę.
 - **Wynagrodzenie powiązane z wynikiem.** Część wynagrodzenia jest płatna dopiero po przyznaniu środków.
 - **Poufność i dane osobowe.** Umowa zawiera zapisy o poufności informacji i ochronie danych osobowych, a materiały organizacji wykorzystujemy wyłącznie do przygotowania wniosku.
-- **Jeden opiekun projektu.** Od pierwszej rozmowy do rozliczenia sprawę prowadzi ta sama osoba.
+- **Jeden opiekun projektu.** Od pierwszej wiadomości do rozliczenia sprawę prowadzi ta sama osoba.
 - **Zgodność z regulaminem.** Każdy wniosek sprawdzamy z kartą oceny i kryteriami formalnymi przed złożeniem.
 :::
 

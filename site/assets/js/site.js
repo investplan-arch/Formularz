@@ -262,7 +262,6 @@
 
   // Usługa wybrana na stronie programu lub cennika
   try {
-    if (new URLSearchParams(window.location.search).get('rozmowa') === 'tak' && form.elements.rozmowa) form.elements.rozmowa.checked = true;
     var wanted = new URLSearchParams(window.location.search).get('usluga');
     var sel = form.elements.usluga;
     if (wanted && sel && sel.querySelector('option[value="' + wanted.replace(/[^\w-]/g, '') + '"]')) sel.value = wanted;

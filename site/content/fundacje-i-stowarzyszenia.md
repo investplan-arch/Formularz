@@ -18,7 +18,7 @@ hero:
 ## Wybierz swoją ścieżkę
 
 ### Prowadzę dużą organizację
-Projekty za kilkaset tysięcy złotych i więcej, NIW PROO ścieżki 2 i 3, fundusze europejskie, konkursy wieloletnie. Rozmowa online, oferta i umowa na piśmie.
+Projekty za kilkaset tysięcy złotych i więcej, NIW PROO ścieżki 2 i 3, fundusze europejskie, konkursy wieloletnie. Oferta i umowa na piśmie.
 [Duże projekty grantowe](/duze-projekty/)
 
 ### Organizacja działa i szuka grantu
