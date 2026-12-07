@@ -130,7 +130,7 @@ Osoba z niepełnosprawnością prowadząca działalność gospodarczą lub gospo
 
 ## Jak możemy pomóc
 
-Kapitałownia przygotowuje wnioski o środki PFRON na rozpoczęcie działalności razem z biznesplanem i specyfikacją zakupów. Pomagamy też ocenić, czy w Twojej sytuacji lepiej sprawdzi się wariant 12 czy 24-miesięczny. Zacznij od [oceny szans](/ocena-szans/) albo przejdź do [zamówienia wniosku](/zamow/). Decyzję o przyznaniu środków zawsze podejmuje starosta.
+Kapitałownia przygotowuje wnioski o środki PFRON na rozpoczęcie działalności razem z biznesplanem i specyfikacją zakupów. Pomagamy też ocenić, czy w Twojej sytuacji lepiej sprawdzi się wariant 12 czy 24-miesięczny. Zacznij od [oceny szans](/ocena-szans/) albo [napisz do nas](/kontakt/?usluga=pfron). Decyzję o przyznaniu środków zawsze podejmuje starosta.
 
 ## Źródła
 

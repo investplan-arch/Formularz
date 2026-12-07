@@ -9,8 +9,9 @@ hero:
   lead: Preferencyjna pożyczka z Banku Gospodarstwa Krajowego dla osób, które chcą założyć własną firmę. Pomagamy sprawdzić, czy możesz z niej skorzystać, i przygotowujemy biznesplan oraz dokumenty dla pośrednika.
   cta: Sprawdź, czy się kwalifikujesz
   ctaHref: /kontakt/?usluga=wws
-  secondary: Cena i zamówienie
-  secondaryHref: /zamow/#usluga-wws
+  secondary: Napisz na Messengerze
+  secondaryHref: https://m.me/1235937636280516
+  image: spotkanie
 ---
 
 ::: section
@@ -88,9 +89,9 @@ Biznesplan opieramy na Twoich danych. Nie dopisujemy klientów, zamówień ani d
 :::
 
 ::: services ids=wws
-## Ile kosztuje przygotowanie dokumentów
+## Jak się rozliczamy
 
-Płacisz 850 zł przy zamówieniu. Jeśli pośrednik przyzna Ci pożyczkę, dopłacasz 1050 zł. Jeśli nie, na tym kończą się Twoje koszty.
+Wynagrodzenie dzielimy na dwie części. Drugą płacisz dopiero wtedy, gdy pośrednik przyzna Ci pożyczkę, a przy odmowie jej nie płacisz. Wycenę dostajesz po krótkim opisie sprawy.
 :::
 
 ::: section note

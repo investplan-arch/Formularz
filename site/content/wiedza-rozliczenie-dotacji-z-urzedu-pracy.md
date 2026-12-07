@@ -138,7 +138,7 @@ Częsty błąd to założenie, że urząd „nie zauważy” krótkiego etatu al
 
 ## Jak możemy pomóc
 
-Kapitałownia przygotowuje wnioski o dotację z urzędu pracy z biznesplanem i specyfikacją zakupów, którą da się później spokojnie rozliczyć. Jeśli masz już umowę i wątpliwości co do rozliczenia, zawieszenia czy dodatkowej pracy, umów [konsultację](/zamow/#usluga-konsultacja). Szczegóły usługi znajdziesz na stronie [dotacji z urzędu pracy](/dotacja-z-urzedu-pracy/), a ostateczną decyzję w każdej sprawie podejmuje urząd.
+Kapitałownia przygotowuje wnioski o dotację z urzędu pracy z biznesplanem i specyfikacją zakupów, którą da się później spokojnie rozliczyć. Jeśli masz już umowę i wątpliwości co do rozliczenia, zawieszenia czy dodatkowej pracy, umów [konsultację](/kontakt/?usluga=konsultacja). Szczegóły usługi znajdziesz na stronie [dotacji z urzędu pracy](/dotacja-z-urzedu-pracy/), a ostateczną decyzję w każdej sprawie podejmuje urząd.
 
 ## Źródła
 

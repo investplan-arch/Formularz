@@ -244,9 +244,9 @@ test('menu mobilne otwiera się i zamyka klawiszem Escape', async () => {
   const p = await browser.newPage({ viewport: { width: 390, height: 844 } });
   try {
     await p.goto(base + '/');
-    assert.equal(await p.isVisible('#menu a[href="/zamow/"]'), false);
+    assert.equal(await p.isVisible('#menu a[href="/o-nas/"]'), false);
     await p.click('.nav-toggle');
-    assert.ok(await p.isVisible('#menu a[href="/zamow/"]'));
+    assert.ok(await p.isVisible('#menu a[href="/o-nas/"]'));
     await p.keyboard.press('Escape');
     assert.equal(await p.getAttribute('.nav-toggle', 'aria-expanded'), 'false');
     const overflow = await p.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
@@ -284,15 +284,17 @@ test('cennik bez ceny i linku Stripe kieruje do wyceny, a nie do płatności', (
   for (const [, href] of h.matchAll(/href="(https:\/\/buy\.stripe\.com[^"]*)"/g)) assert.match(href, /^https:\/\/buy\.stripe\.com\//);
 });
 
-test('pierwszy ekran pokazuje kwoty, cenę z płatnością po sukcesie i dowody zaufania', () => {
+test('pierwszy ekran: zdjęcie, nagłówek pod frazę, bez cen i kwot, pasek doświadczenia', () => {
   const h = readFileSync(join(dist, 'index.html'), 'utf8');
-  const hero = h.split('class="hero hero--home"')[1].split('</section>')[0];
-  const wws = Math.floor(20 * JSON.parse(readFileSync(join(__dirname, '..', 'site', 'wynagrodzenie.json'), 'utf8')).kwota).toLocaleString('pl-PL').replace(/\s/g, '[\\s\\u00a0]');
-  assert.match(hero, new RegExp('do ' + wws + ' zł'));
-  assert.match(hero, /850 zł na start/);
-  assert.match(hero, /211 wniosków z przyznanym dofinansowaniem/);
-  assert.match(hero, /NIP 7393982505/);
+  const hero = h.split('class="hero hero--photo"')[1].split('</section>')[0];
+  assert.match(hero, /<h1[^>]*>Dotacje i pożyczki dla firm/);
+  assert.match(hero, /hero-warszawa-1280\.webp/);
   assert.match(hero, /href="\/ocena-szans\/"/);
+  assert.match(hero, /href="\/nabory\/"/);
+  assert.doesNotMatch(hero, /\d\s?zł/);
+  const proof = h.split('class="proof proof--a"')[1].split('</section>')[0];
+  for (const t of ['4 lata', '211', 'wniosków z przyznanym dofinansowaniem', '86%', 'NIP 7393982505']) assert.ok(proof.includes(t), t);
+  assert.doesNotMatch(h.split('<main')[0] + h.split('class="site-nav"')[1].split('</nav>')[0], /href="\/zamow\/"/);
 });
 
 test('link z programu wybiera usługę w formularzu', async () => {
@@ -390,7 +392,7 @@ test('bez JavaScriptu formularz pokazuje wszystkie sekcje i da się go wysłać'
     await p.goto(base + '/kontakt/');
     for (const t of ['start', 'firma', 'rolnik', 'ngo', 'inne']) assert.ok(await p.isVisible(`fieldset[data-type="${t}"]`), t);
     await p.setViewportSize({ width: 390, height: 844 });
-    assert.ok(await p.isVisible('#menu a[href="/zamow/"]'), 'menu bez JavaScriptu jest rozwinięte');
+    assert.ok(await p.isVisible('#menu a[href="/o-nas/"]'), 'menu bez JavaScriptu jest rozwinięte');
     await p.setViewportSize({ width: 1280, height: 900 });
     await p.check('input[value="inne"]', { force: true });
     await p.fill('#f-inne_kto', 'Spółdzielnia');
@@ -499,4 +501,16 @@ test('mapa naborów: województwo z mapy filtruje listę, a każdy nabór ma pod
     assert.ok(woj.length <= all);
     assert.match(p.url(), /#woj-lubelskie$/);
   } finally { await p.close(); }
+});
+
+test('cennik nie jest publiczny: poza stroną zamówienia i płatności nie ma naszych cen ani linków do cennika', () => {
+  const ceny = /(?:^|[^\d])(850|1050|1900|1490|249|149|690|1290|2490|3900|990|3100|650|2250)(?:\s|&nbsp;| )?zł/;
+  for (const f of htmlFiles()) {
+    if (/[\\/](zamow|platnosc|regulamin|nabory)[\\/]/.test(f)) continue;
+    const h = readFileSync(f, 'utf8');
+    const text = h.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ');
+    assert.doesNotMatch(text, ceny, `cena w ${f}`);
+    assert.doesNotMatch(h, /href="\/zamow\//, `link do cennika w ${f}`);
+  }
+  assert.match(readFileSync(join(dist, 'zamow', 'index.html'), 'utf8'), /noindex/);
 });

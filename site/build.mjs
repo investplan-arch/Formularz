@@ -117,7 +117,7 @@ function programCard(g) {
     </dl>
     <div class="program__actions">
       <a class="btn btn--primary" href="/kontakt/?usluga=${g.usluga}">Sprawdź kwalifikację</a>
-      ${uslugi.some(u => u.id === g.usluga && buyable(u)) ? `<a class="btn btn--ghost" href="/zamow/#usluga-${g.usluga}">Zamów wniosek</a>` : ''}
+      ${uslugi.some(u => u.id === g.usluga) ? `<a class="btn btn--ghost" href="/kontakt/?usluga=${g.usluga}">Zapytaj o wniosek</a>` : ''}
     </div>
     ${g.link ? `<p class="program__more"><a class="textlink" href="${g.link}">Wszystko o programie${arrow}</a></p>` : ''}
   </article>`;
@@ -142,7 +142,15 @@ function sourcesHtml() {
   </aside>`;
 }
 
+// Cennik nie jest publiczny: ceny pokazujemy tylko na niezindeksowanej stronie /zamow/ (właściciel 7.12.2026)
+let cenyWidoczne = false;
 function serviceCard(u) {
+  if (!cenyWidoczne) return `<article class="service" id="usluga-${u.id}">
+    <h3>${esc(u.nazwa)}</h3>
+    <p>${esc(u.opis)}</p>
+    <ul class="checklist">${u.zakres.map(z => `<li>${esc(z)}</li>`).join('')}</ul>
+    <div class="service__foot"><p class="service__price service__price--quote">Wycena po krótkim opisie sprawy</p><a class="btn btn--primary" href="/kontakt/?usluga=${u.id}">Zapytaj o wycenę</a></div>
+  </article>`;
   const priced = typeof u.cena === 'number';
   const buy = buyable(u);
   const fee = typeof u.successFee === 'number' ? u.successFee : 0;
@@ -181,34 +189,60 @@ const heroLimity = [
   { nazwa: 'Środki PFRON', x: 15, link: '/finansowanie-na-start/#program-pfron', opis: 'bezzwrotnie, dla osób z orzeczeniem o niepełnosprawności' },
   { nazwa: 'Pożyczka Wsparcie w starcie', x: 20, link: '/wsparcie-w-starcie/', opis: '0,25% rocznie, także dla pracujących z zarobkami do średniej krajowej' }
 ];
-function homeHeroHtml(hero) {
-  const start = uslugi.find(u => u.id === 'pup');
-  const price = start && typeof start.cena === 'number' && start.successFee
-    ? `<p class="hero__price"><strong>Wniosek z biznesplanem za ${pln(start.cena + start.successFee)}.</strong> Płacisz ${pln(start.cena)} na start, a ${pln(start.successFee)} dopiero po przyznaniu środków. Jeśli wniosek nie przejdzie, drugiej części nie płacisz.</p>`
-    : '';
-  const proof = [
-    opinie.length ? `<li><a href="#opinie"><span class="hero__stars" aria-hidden="true">${star.repeat(5)}</span>5 na 5 w opiniach klientów</a></li>` : '',
-    ...site.stats.filter(st => st.value != null).map(st => `<li>${esc(st.value)} ${esc(st.label)}</li>`),
-    firmaFooter ? `<li>firma w CEIDG, ${esc(firmaFooter)}</li>` : ''
-  ].filter(Boolean).join('');
-  const rows = heroLimity.map(l => `<li><a href="${l.link}"><span class="hero-panel__name">${esc(l.nazwa)}</span><span class="hero-panel__amount">do ${pln(Math.floor(l.x * wyn.kwota))}</span><span class="hero-panel__note">${esc(l.opis)}</span></a></li>`).join('');
-  const messenger = site.messenger ? `<a class="btn btn--ghost btn--large" href="${esc(site.messenger)}" rel="noopener">Napisz na Messengerze</a>` : '';
-  return `<section class="hero hero--home">
-    <div class="wrap"><h1 class="hero__title">${esc(hero.title)}</h1></div>
-    <div class="wrap hero__grid">
-      <div class="hero__text">
-        ${hero.lead ? `<p class="lead">${esc(hero.lead)}</p>` : ''}
-        <p class="hero__actions"><a class="btn btn--primary btn--large" href="${hero.ctaHref || '/ocena-szans/'}">${esc(hero.cta || 'Bezpłatna ocena szans')}</a>${messenger}</p>
-        ${price}
-        ${proof ? `<ul class="hero__proof">${proof}</ul>` : ''}
+function proofHtml(wariant = 'a') {
+  const ikony = {
+    czas: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+    wniosek: '<path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 14l2 2 4-4"/>',
+    wykres: '<path d="M4 19h16M7 16V10M12 16V6M17 16v-4"/>',
+    gwiazda: '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>'
+  };
+  const dane = [
+    ['czas', '4 lata', 'przygotowujemy wnioski i biznesplany'],
+    ['wniosek', '211', 'wniosków z przyznanym dofinansowaniem'],
+    ['wykres', '86%', 'skuteczności złożonych wniosków'],
+    ...(opinie.length ? [['gwiazda', '5/5', '<a href="#opinie">średnia ocen w opiniach klientów</a>']] : [])
+  ];
+  const ikona = k => `<span class="proof__icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">${ikony[k]}</svg></span>`;
+  const lista = `<ul class="proof__list">${dane.map(([k, v, l]) => `<li>${wariant === 'b' ? ikona(k) : ''}<span class="proof__value">${v}</span><span class="proof__label">${l}</span></li>`).join('')}</ul>`;
+  if (wariant === 'b') return `<section class="proof proof--b" aria-labelledby="liczby-h"><div class="wrap">
+      <h2 id="liczby-h">Kapitałownia w liczbach</h2>
+      <p class="proof__sub">Od 4 lat pomagamy zdobyć pieniądze z programów publicznych osobom zakładającym firmę, przedsiębiorcom i organizacjom z całej Polski.</p>
+      ${lista}
+    </div></section>`;
+  return `<section class="proof proof--a" aria-label="Doświadczenie Kapitałowni"><div class="wrap">
+      ${lista}
+      <p class="proof__note">Pracujemy zdalnie z klientami z całej Polski. Firma wpisana do CEIDG${firmaFooter ? `, ${esc(firmaFooter)}` : ''}.</p>
+    </div></section>`;
+}
+// Dane firmy i uczciwie o szansach w dwóch kolumnach (strona O nas)
+function firmaHtml(md) {
+  const [, prawa = ''] = md.split(/^## Uczciwie o szansach\s*$/m);
+  return `<section class="section section--firma"><div class="wrap"><div class="firma-grid">
+      <div class="firma-grid__dane">
+        <h2>Dane firmy</h2>
+        <p>Jednoosobowa działalność gospodarcza wpisana do CEIDG. Za każdą płatność wystawiamy fakturę, a pełne dane rejestrowe sprawdzisz w CEIDG po numerze NIP.</p>
+        <dl>
+          <dt>NIP</dt><dd>${esc(firma.nip)}</dd>
+          <dt>E-mail</dt><dd><a href="mailto:${esc(site.email)}">${esc(site.email)}</a></dd>
+          <dt>Kontakt</dt><dd>${site.messenger ? `<a href="${esc(site.messenger)}" rel="noopener">Messenger</a>` : ''}${site.facebook ? `, <a href="${esc(site.facebook)}" rel="noopener">Facebook</a>` : ''}</dd>
+        </dl>
       </div>
-      <aside class="hero-panel" aria-labelledby="hero-panel-h">
-        <h2 class="hero-panel__title" id="hero-panel-h">Ile można dostać na start</h2>
-        <ul class="hero-panel__list">${rows}<li><a href="/finansowanie-na-start/#program-lgd"><span class="hero-panel__name">Premia z Lokalnej Grupy Działania</span><span class="hero-panel__amount hero-panel__amount--text">kwota z ogłoszenia LGD</span><span class="hero-panel__note">dla firm na obszarze działania LGD</span></a></li></ul>
-        <p class="hero-panel__foot">Górne limity z ustawy, liczone od przeciętnego wynagrodzenia z GUS za ${esc(wyn.okres)}. <a href="/kalkulator-dotacji/">Policz w kalkulatorze</a></p>
-      </aside>
+      <div class="firma-grid__szanse prose"><h2>Uczciwie o szansach</h2>${md2html(prawa.trim())}</div>
+    </div></div></section>`;
+}
+function homeHeroHtml(hero) {
+  const stat = (v, l) => `<li><span class="proof__value">${v}</span><span class="proof__label">${l}</span></li>`;
+  const ocena = opinie.length ? stat('5/5', `<a href="#opinie">średnia ocen w opiniach klientów</a>`) : '';
+  return `<section class="hero hero--photo">
+    <img class="hero__bg" src="/assets/foto/hero-warszawa-1280.webp" srcset="/assets/foto/hero-warszawa-800.webp 800w, /assets/foto/hero-warszawa-1280.webp 1280w, /assets/foto/hero-warszawa-1920.webp 1920w" sizes="100vw" alt="" width="1920" height="1282" fetchpriority="high" decoding="async">
+    <div class="wrap hero__inner">
+      <p class="eyebrow">Doradztwo w pozyskiwaniu dotacji i pożyczek</p>
+      <h1 class="hero__title">${esc(hero.title)}</h1>
+      ${hero.lead ? `<p class="lead">${esc(hero.lead)}</p>` : ''}
+      <p class="hero__actions"><a class="btn btn--light btn--large" href="${hero.ctaHref || '/ocena-szans/'}">${esc(hero.cta || 'Bezpłatna ocena szans')}</a><a class="btn btn--outline-light btn--large" href="/nabory/">Zobacz aktualne nabory</a></p>
     </div>
-  </section>`;
+  </section>
+  ${proofHtml('a')}`;
 }
 function kalkulatorHtml() {
   const rows = limity.map(l => `<tr data-limit="${(l.x * wyn.kwota).toFixed(2)}">
@@ -264,7 +298,7 @@ function ocenaHtml() {
     <p class="quiz__summary" id="ocena-suma"></p>
     <ul class="quiz__list" id="ocena-lista"></ul>
     <p class="quiz__disclaimer">To wstępna ocena na podstawie ogólnych warunków programów. Ostateczne zasady określa regulamin konkretnego urzędu, LGD albo pośrednika, dlatego przed zamówieniem sprawdzamy je w Twoim przypadku.</p>
-    ${(() => { const s = uslugi.find(u => u.id === 'pup'); return s && s.successFee ? `<p class="quiz__price" id="ocena-cena" hidden>Biznesplan i wniosek przygotujemy za ${pln(s.cena + s.successFee)}. ${pln(s.cena)} płacisz na start, a ${pln(s.successFee)} dopiero po przyznaniu środków. Jeśli wniosek nie przejdzie, drugiej części nie płacisz. Dokumenty dostajesz w ciągu 7 dni od wypełnienia formularza.</p>` : ''; })()}
+    <p class="quiz__price" id="ocena-cena" hidden>Wniosek z biznesplanem przygotujemy w ciągu 7 dni od wypełnienia formularza. Część wynagrodzenia płacisz dopiero po przyznaniu środków, a jeśli wniosek nie przejdzie, drugiej części nie płacisz.</p>
     <p class="hero__actions"><a class="btn btn--primary btn--large" id="ocena-cta" href="/kontakt/">Poproś o bezpłatną ocenę</a>${site.messenger ? `<a class="btn btn--ghost btn--large" href="${esc(site.messenger)}" rel="noopener">Napisz na Messengerze</a>` : ''}</p>
     <form class="quiz__zapis" id="ocena-zapis" novalidate>
       <h3>Wyślij mi wynik i sprawdź nabór w moim powiecie</h3>
@@ -313,6 +347,8 @@ function renderBlock(type, extra, md) {
   if (cond === 'bez-platnosci' && payments) return '';
   const cls = extra ? ' ' + extra.split(/\s+/).filter(x => !x.includes('=')).map(x => `section--${x}`).join(' ') : '';
   if (type === 'nabory') return nb ? `<section class="section section--nabory-home${cls}"><div class="wrap">${sectionHead(md)}${nb.wkrotce(4)}<p class="nb-home__more"><a class="btn btn--ghost" href="/nabory/">Zobacz wszystkie nabory na mapie</a></p></div></section>` : '';
+  if (type === 'proof') return proofHtml(extra.includes('b') ? 'b' : 'a');
+  if (type === 'firma') return firmaHtml(md);
   if (type === 'stats') return `<section class="section section--stats"><div class="wrap">${sectionHead(md)}${statsHtml()}</div></section>`;
   if (type === 'programs') {
     const ids = (extra.match(/ids=([\w,-]+)/) || [])[1];
@@ -334,7 +370,9 @@ function renderBlock(type, extra, md) {
       let link = '';
       const lm = (rest[rest.length - 1] || '').trim().match(/^\[([^\]]+)\]\(([^)]+)\)$/);
       if (lm) { rest.pop(); link = `<a class="card__link" href="${lm[2]}">${lm[1]}${arrow}</a>`; }
-      return `<article class="card"><h3>${title.trim()}</h3>${md2html(rest.join('\n'))}${link}</article>`;
+      const im = rest.length && rest[0].trim().match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
+      const img = im ? (rest.shift(), `<img class="card__img" src="${im[2]}" alt="${esc(im[1])}" width="900" height="600" loading="lazy" decoding="async">`) : '';
+      return `<article class="card${img ? ' card--foto' : ''}">${img}<h3>${title.trim()}</h3>${md2html(rest.join('\n'))}${link}</article>`;
     }).join('');
     const cols = items.length % 3 === 0 ? 3 : items.length === 4 ? 4 : 2;
     return `<section class="section${cls}"><div class="wrap">${sectionHead(intro)}<div class="cards cards--${cols}">${cards}</div></div></section>`;
@@ -381,7 +419,15 @@ function layout(page, bodyHtml, extraHead = '') {
   const nav = site.nav.map(n => `<li><a href="${n.href}"${path.startsWith(n.href) ? ' aria-current="page"' : ''}>${n.label}</a></li>`).join('');
   const hero = page.hero || {};
   const isHome = page.layout === 'home';
-  const heroHtml = isHome ? homeHeroHtml(hero) : page.noHero ? '' : `<section class="hero">
+  const heroHtml = isHome ? homeHeroHtml(hero) : page.noHero ? '' : hero.image ? `<section class="hero hero--photo hero--sub">
+    <img class="hero__bg" src="/assets/foto/${hero.image}-1600.webp" alt="" width="1600" height="1067" fetchpriority="high" decoding="async">
+    <div class="wrap hero__inner">
+      ${hero.eyebrow ? `<p class="eyebrow">${esc(hero.eyebrow)}</p>` : ''}
+      <h1 class="hero__title">${esc(hero.title || page.title)}</h1>
+      ${hero.lead ? `<p class="lead">${esc(hero.lead)}</p>` : ''}
+      ${hero.cta ? `<p class="hero__actions"><a class="btn btn--light btn--large" href="${hero.ctaHref || '/ocena-szans/'}">${esc(hero.cta)}</a>${hero.secondary ? `<a class="btn btn--outline-light btn--large" href="${hero.secondaryHref}">${esc(hero.secondary)}</a>` : ''}</p>` : ''}
+    </div>
+  </section>` : `<section class="hero">
     <div class="wrap">
       <div class="hero__text">
         <h1>${esc(hero.title || page.title)}</h1>
@@ -423,7 +469,6 @@ function layout(page, bodyHtml, extraHead = '') {
     knowsAbout: ['dotacja z urzędu pracy', 'środki PFRON na działalność', 'pożyczka BGK Pierwszy biznes - Wsparcie w starcie', 'premia z Lokalnej Grupy Działania', 'biznesplan', 'wnioski grantowe dla NGO', 'dotacje dla OSP'],
     hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Usługi Kapitałowni', itemListElement: uslugi.map(u => ({
       '@type': 'Offer', itemOffered: { '@type': 'Service', name: u.nazwa, description: u.opis },
-      ...(typeof u.cena === 'number' ? { price: u.cena, priceCurrency: 'PLN' } : {})
     })) },
     ...(site.facebook ? { sameAs: [site.facebook] } : {})
   })}</script>` : '';
@@ -470,7 +515,10 @@ ${previewBar}
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu"><span class="nav-toggle__bar" aria-hidden="true"></span><span class="nav-toggle__label">Menu</span></button>
     <nav class="site-nav" id="menu" aria-label="Główne menu">
       <ul>${nav}</ul>
-      <a class="btn btn--primary btn--small" href="/ocena-szans/"${path === '/ocena-szans/' ? ' aria-current="page"' : ''}>Bezpłatna ocena szans</a>
+      <span class="site-nav__social">
+        ${site.facebook ? `<a class="icon-link" href="${esc(site.facebook)}" rel="noopener" aria-label="Kapitałownia na Facebooku">${fbIcon}</a>` : ''}
+        ${site.messenger ? `<a class="icon-link" href="${esc(site.messenger)}" rel="noopener" aria-label="Napisz na Messengerze"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.4 2 2 6.1 2 11.6c0 2.9 1.2 5.4 3.1 7.1v3.3l3-1.7c1.2.3 2.5.5 3.9.5 5.6 0 10-4.1 10-9.6S17.6 2 12 2zm1 12.9-2.5-2.7-5 2.7 5.5-5.8 2.6 2.7 4.9-2.7z"/></svg></a>` : ''}
+      </span>
     </nav>
   </div>
 </header>
@@ -511,7 +559,6 @@ ${ctaBand}
       <div>
         <p class="site-footer__head">Współpraca</p>
         <ul class="site-footer__links">
-          <li><a href="/zamow/">Cennik i zamówienie</a></li>
           <li><a href="/wspolpraca/">Jak pracujemy</a></li>
           <li><a href="/faq/">Częste pytania</a></li>
           <li><a href="/wiedza/">Poradniki</a></li>
@@ -602,6 +649,7 @@ const pages = [];
 for (const file of readdirSync(join(root, 'content')).filter(f => f.endsWith('.md'))) {
   const { data, content } = matter(readFileSync(join(root, 'content', file), 'utf8'));
   const page = { ...data, source: file };
+  cenyWidoczne = page.path === '/zamow/';
   todos += (content.match(/<!--\s*TODO/g) || []).length;
   page.lastmod = lastmodOf([join('content', file), ...deps(content)]);
   const body = content

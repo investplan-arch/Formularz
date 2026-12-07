@@ -6,11 +6,12 @@ path: /finansowanie-na-start/
 hero:
   eyebrow: Start firmy
   title: Dotacja i pożyczka na otwarcie firmy
-  lead: Własna firma zaczyna się od pierwszych wydatków na sprzęt, oprogramowanie, lokal czy wyposażenie. Pomagamy znaleźć na nie środki i przygotować dokumenty, które przekonają instytucję. Wniosek z biznesplanem kosztuje 1900 zł, z czego 1050 zł płacisz dopiero po przyznaniu środków.
-  cta: Zamawiam wniosek, 850 zł na start
-  ctaHref: /platnosc/
-  secondary: Sprawdź za darmo, czy się kwalifikujesz
-  secondaryHref: /ocena-szans/
+  lead: Własna firma zaczyna się od pierwszych wydatków na sprzęt, oprogramowanie, lokal czy wyposażenie. Pomagamy znaleźć na nie środki i przygotować dokumenty, które przekonają instytucję.
+  cta: Bezpłatna ocena szans
+  ctaHref: /ocena-szans/
+  secondary: Napisz do nas
+  secondaryHref: /kontakt/
+  image: start-firmy
 ---
 
 ::: programs

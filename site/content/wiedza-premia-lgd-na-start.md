@@ -121,7 +121,7 @@ Jeśli nie wiesz, czy LGD to dla Ciebie najlepsza droga, porównaj ją z dotacj�
 
 ## Jak możemy pomóc
 
-Kapitałownia przygotowuje wnioski i biznesplany do LGD w całej Polsce, zdalnie. Analizujemy LSR i kryteria Twojej grupy, liczymy możliwe punkty i budujemy spójny budżet. O przyznaniu wsparcia decyduje Rada LGD i samorząd województwa, ale dobrze przygotowany wniosek daje Ci uczciwą szansę w konkursie. Zacznij od [bezpłatnej oceny szans](/ocena-szans/) albo zobacz [zakres i cenę usługi](/zamow/).
+Kapitałownia przygotowuje wnioski i biznesplany do LGD w całej Polsce, zdalnie. Analizujemy LSR i kryteria Twojej grupy, liczymy możliwe punkty i budujemy spójny budżet. O przyznaniu wsparcia decyduje Rada LGD i samorząd województwa, ale dobrze przygotowany wniosek daje Ci uczciwą szansę w konkursie. Zacznij od [bezpłatnej oceny szans](/ocena-szans/) albo [napisz do nas](/kontakt/).
 
 ## Źródła
 

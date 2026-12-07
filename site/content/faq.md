@@ -10,7 +10,7 @@ hero:
 ---
 
 ### Ile kosztuje przygotowanie wniosku?
-Przy wnioskach do urzędu pracy, PFRON, LGD i o pożyczkę Wsparcie w starcie płacisz 850 zł przy zamówieniu. Jeśli instytucja przyzna Ci środki, dopłacasz 1050 zł. Jeśli nie, na tym kończą się Twoje koszty. Sprawdzenie gotowego wniosku kosztuje 249 zł, konsultacja 149 zł, a założenie fundacji 1490 zł w dwóch częściach. Biznesplan i wnioski grantowe wyceniamy indywidualnie. Wszystko znajdziesz w [cenniku](/zamow/).
+Cenę ustalamy indywidualnie, po krótkim opisie Twojej sytuacji i programu. Przy wnioskach o środki na start część wynagrodzenia płacisz dopiero po przyznaniu środków, a jeśli instytucja odmówi, drugiej części nie płacisz. [Opisz swoją sprawę](/kontakt/), a odpiszemy z wyceną.
 
 ### Ile czeka się na dokumenty?
 Biznesplan i wniosek do urzędu pracy, PFRON, LGD albo do pożyczki Wsparcie w starcie dostajesz w ciągu 7 dni od wypełnienia formularza z informacjami o firmie. Gdy nabór kończy się wcześniej, napisz, a dopasujemy termin. Przy dużych projektach dla firm termin ustalamy indywidualnie.

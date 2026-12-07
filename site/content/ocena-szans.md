@@ -14,5 +14,5 @@ hero:
 ::: section note
 ## Co dalej po wyniku
 
-Wynik to pierwszy krok. Jeśli program pasuje, wyślij [formularz kwalifikacyjny](/kontakt/). Sprawdzimy aktualny nabór i regulamin w Twoim urzędzie albo LGD i odpiszemy z oceną. Jeśli masz już gotowy wniosek, możesz zamówić jego [sprawdzenie za 249 zł](/zamow/#usluga-sprawdzenie).
+Wynik to pierwszy krok. Jeśli program pasuje, wyślij [formularz kwalifikacyjny](/kontakt/). Sprawdzimy aktualny nabór i regulamin w Twoim urzędzie albo LGD i odpiszemy z oceną. Jeśli masz już gotowy wniosek, możemy go [sprawdzić](/kontakt/?usluga=sprawdzenie) przed złożeniem.
 :::

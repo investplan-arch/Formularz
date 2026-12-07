@@ -119,7 +119,7 @@ Więcej takich pułapek opisujemy w artykule o [błędach we wniosku o dotację]
 
 ## Jak możemy pomóc
 
-Kapitałownia przygotowuje wnioski do PUP razem z biznesplanem na wzorze Twojego urzędu. Koszt to 850 zł przy zamówieniu i 1050 zł po przyznaniu środków, a przy odmowie płacisz 850 zł. Jeśli masz już gotowy wniosek, możemy go [sprawdzić za 249 zł](/zamow/#usluga-sprawdzenie) i przekazać uwagi w ciągu 3 dni roboczych. Ocenę i decyzję zawsze podejmuje urząd.
+Kapitałownia przygotowuje wnioski do PUP razem z biznesplanem na wzorze Twojego urzędu. Wycenę przygotowujemy po krótkim opisie Twojej sprawy, a część wynagrodzenia płacisz dopiero po przyznaniu środków. Jeśli masz już gotowy wniosek, możemy go [sprawdzić](/kontakt/?usluga=sprawdzenie) i przekazać uwagi w ciągu 3 dni roboczych. Ocenę i decyzję zawsze podejmuje urząd.
 
 ## Źródła
 

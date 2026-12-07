@@ -76,7 +76,7 @@ Jeśli dopiero zaczynasz, kolejność kroków opisujemy w przewodniku [dotacja z
 
 ## Jak możemy pomóc
 
-Jeśli masz już gotowy wniosek, Kapitałownia może go sprawdzić przed złożeniem. Usługa [sprawdzenia wniosku](/zamow/#usluga-sprawdzenie) kosztuje 249 zł, a uwagi dostajesz w ciągu 3 dni roboczych. Wskazujemy braki formalne, niespójne liczby i słabe miejsca biznesplanu. Decyzję o przyznaniu środków zawsze podejmuje urząd, PFRON lub LGD, ale poprawiony wniosek nie przepadnie przez błędy, których dało się uniknąć.
+Jeśli masz już gotowy wniosek, Kapitałownia może go sprawdzić przed złożeniem. Przy [sprawdzeniu wniosku](/kontakt/?usluga=sprawdzenie) uwagi dostajesz w ciągu 3 dni roboczych. Wskazujemy braki formalne, niespójne liczby i słabe miejsca biznesplanu. Decyzję o przyznaniu środków zawsze podejmuje urząd, PFRON lub LGD, ale poprawiony wniosek nie przepadnie przez błędy, których dało się uniknąć.
 
 ## Źródła
 

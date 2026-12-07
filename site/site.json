@@ -23,16 +23,16 @@
       "label": "Fundacje i NGO"
     },
     {
-      "href": "/zamow/",
-      "label": "Cennik"
-    },
-    {
-      "href": "/wspolpraca/",
-      "label": "Jak pracujemy"
-    },
-    {
       "href": "/wiedza/",
       "label": "Poradniki"
+    },
+    {
+      "href": "/o-nas/",
+      "label": "O nas"
+    },
+    {
+      "href": "/kontakt/",
+      "label": "Kontakt"
     }
   ],
   "firma": {
@@ -50,6 +50,10 @@
     {
       "value": 211,
       "label": "wniosków z przyznanym dofinansowaniem"
+    },
+    {
+      "text": "86%",
+      "label": "skuteczności złożonych wniosków"
     },
     {
       "text": "cała Polska",
