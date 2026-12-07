@@ -206,7 +206,7 @@ function proofHtml(wariant = 'a') {
   const lista = `<ul class="proof__list">${dane.map(([k, v, l]) => `<li>${wariant === 'b' ? ikona(k) : ''}<span class="proof__value">${v}</span><span class="proof__label">${l}</span></li>`).join('')}</ul>`;
   if (wariant === 'b') return `<section class="proof proof--b" aria-labelledby="liczby-h"><div class="wrap">
       <h2 id="liczby-h">Kapitałownia w liczbach</h2>
-      <p class="proof__sub">Od 4 lat pomagamy zdobyć pieniądze z programów publicznych osobom zakładającym firmę, przedsiębiorcom i organizacjom z całej Polski.</p>
+      <p class="proof__sub">Pracujemy zdalnie z klientami z całej Polski. Firma wpisana do CEIDG${firmaFooter ? `, ${esc(firmaFooter)}` : ''}.</p>
       ${lista}
     </div></section>`;
   return `<section class="proof proof--a" aria-label="Doświadczenie Kapitałowni"><div class="wrap">
