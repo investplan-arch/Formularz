@@ -26,7 +26,7 @@ Najważniejsze warunki wyglądają tak.
 - Gotowość do prowadzenia firmy co najmniej 12 miesięcy. Jeśli działalność zakończy się wcześniej, trzeba zwrócić środki z odsetkami ustawowymi.
 - Możliwość przyjęcia pomocy de minimis.
 
-Maksymalna kwota to 6-krotność przeciętnego wynagrodzenia z dnia zawarcia umowy. Według komunikatu Prezesa GUS za II kwartał 2026 r. daje to 55 398,78 zł, ale kwota zmienia się co kwartał. W praktyce urzędy ustalają własny, niższy limit. W naborach 2026 najczęściej było to 30-40 tys. zł, na przykład PUP w Sulęcinie w naborze z marca 2026 r. podał kwotę 30 000 zł.
+Maksymalna kwota to 6-krotność przeciętnego wynagrodzenia z dnia zawarcia umowy. Według komunikatu Prezesa GUS za III kwartał 2026 r. daje to 55 902,06 zł, ale kwota zmienia się co kwartał. W praktyce urzędy ustalają własny, niższy limit. W naborach 2026 najczęściej było to 30-40 tys. zł, na przykład PUP w Sulęcinie w naborze z marca 2026 r. podał kwotę 30 000 zł.
 
 Warto pamiętać, że dotacja jest świadczeniem uznaniowym. Urząd przyznaje ją w ramach rocznego limitu środków i to on podejmuje decyzję. Spełnienie warunków formalnych otwiera drogę do oceny, ale nie przesądza o wyniku.
 

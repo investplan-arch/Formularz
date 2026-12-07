@@ -168,6 +168,37 @@ for (const [type, fill] of Object.entries(scenarios)) {
   });
 }
 
+test('ocena szans zapisuje wynik z powiatem i zgodą na powiadomienia', async () => {
+  const p = await browser.newPage({ viewport: { width: 390, height: 844 } });
+  try {
+    await p.goto(base + '/ocena-szans/');
+    for (const [n, v] of [['status', 'bezrobotny'], ['firma', 'nie'], ['orzeczenie', 'nie'], ['opiekun', 'nie'], ['srodki', 'nie'], ['miejsce', 'wies']]) {
+      await p.click(`input[name="${n}"][value="${v}"]`, { force: true });
+    }
+    await p.click('#ocena button[type="submit"]');
+    await p.waitForSelector('#ocena-wynik:not([hidden])');
+    // Bez zgody i e-maila formularz nie wysyła
+    const before = mailCount();
+    await p.click('#ocena-zapis button[type="submit"]');
+    assert.equal(await p.getAttribute('#z-email', 'aria-invalid'), 'true');
+    await p.fill('#z-imie', 'TEST');
+    await p.fill('#z-email', 'test@example.com');
+    await p.selectOption('#z-woj', 'lubelskie');
+    await p.fill('#z-miejsce', 'powiat bialski');
+    await p.check('#z-zgoda', { force: true });
+    await p.check('#z-powiadomienia', { force: true });
+    await p.waitForTimeout(3100);
+    await p.click('#ocena-zapis button[type="submit"]');
+    await p.waitForSelector('#ocena-zapis-status.form-status--ok', { timeout: 5000 });
+    assert.equal(mailCount(), before + 1);
+    const m = lastMail();
+    assert.match(m.subject, /^\[TEST\] Ocena szans ze strony: Planuje założyć firmę, lubelskie/);
+    assert.match(m.body, /powiat bialski/);
+    assert.match(m.body, /Zgoda na e-maile o naborach w powiecie: TAK/);
+    assert.match(m.body, /Pasuje wstępnie: Dotacja z urzędu pracy/);
+  } finally { await p.close(); }
+});
+
 test('walidacja w przeglądarce blokuje błędny e-mail i brak wyboru', async () => {
   const p = await browser.newPage();
   try {
@@ -256,7 +287,8 @@ test('cennik bez ceny i linku Stripe kieruje do wyceny, a nie do płatności', (
 test('pierwszy ekran pokazuje kwoty, cenę z płatnością po sukcesie i dowody zaufania', () => {
   const h = readFileSync(join(dist, 'index.html'), 'utf8');
   const hero = h.split('class="hero hero--home"')[1].split('</section>')[0];
-  assert.match(hero, /do 184\u00a0662 zł|do 184 662 zł/);
+  const wws = Math.floor(20 * JSON.parse(readFileSync(join(__dirname, '..', 'site', 'wynagrodzenie.json'), 'utf8')).kwota).toLocaleString('pl-PL').replace(/\s/g, '[\\s\\u00a0]');
+  assert.match(hero, new RegExp('do ' + wws + ' zł'));
   assert.match(hero, /850 zł na start/);
   assert.match(hero, /211 wniosków ocenionych pozytywnie/);
   assert.match(hero, /NIP 7393982505/);
