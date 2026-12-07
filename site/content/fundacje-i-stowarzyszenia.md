@@ -21,7 +21,7 @@ hero:
 3. **Wniosek do KRS** Przygotowujemy wniosek o wpis i załączniki. Składasz go przez Portal Rejestrów Sądowych, a my prowadzimy Cię przez każdy ekran. Wystarczy profil zaufany.
 4. **Po rejestracji** Dostajesz listę obowiązków z terminami, w tym zgłoszenie danych do urzędu skarbowego, konto bankowe i zasady księgowości fundacji.
 
-Koszty, opłaty w KRS i wszystkie formalności opisujemy w poradniku [jak założyć fundację krok po kroku](/wiedza/jak-zalozyc-fundacje/).
+Koszty, opłaty w KRS i wszystkie formalności opisujemy w poradniku [jak założyć fundację krok po kroku](/wiedza/jak-zalozyc-fundacje/). Co zmienia się od 1 stycznia 2027, czyli KSeF, małe granty i wkład własny, zebraliśmy w artykule [fundacja i stowarzyszenie od 1 stycznia 2027](/wiedza/zmiany-ngo-2027/).
 :::
 
 ::: section note
