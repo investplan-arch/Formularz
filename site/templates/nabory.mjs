@@ -120,7 +120,7 @@ export function naboryModul({ nabory, wojewodztwa, viewBox, esc, dzis }) {
 
   const opis = n => `${n.tytul}. ${termin(n)}. ${gdzie(n)}.${n.kwota ? ' Kwota ' + n.kwota + '.' : ''} Warunki, kto może składać i link do ogłoszenia.`.slice(0, 300);
   // Strona główna: najbliższe terminy w naborach dla naszych klientów (start, NGO, firmy)
-  const wkrotce = ile => `<ol class="nb-list nb-list--grid">${aktywne.filter(n => n.status === 'trwajacy' && n.do && n.adresaci.some(a => ['start', 'ngo', 'firma'].includes(a)))
+  const wkrotce = ile => `<ol class="nb-list nb-list--grid">${aktywne.filter(n => n.status === 'trwajacy' && n.do && dniDo(n.do) >= 2 && (n.zrodloId === 'reczne' || ['start', 'kfs'].includes(n.rodzaj)))
     .sort((a, b) => a.do.localeCompare(b.do)).slice(0, ile).map(karta).join('')}</ol>`;
   return { strona, szczegoly, opis, aktywne, wkrotce };
 }

@@ -244,9 +244,9 @@ test('menu mobilne otwiera się i zamyka klawiszem Escape', async () => {
   const p = await browser.newPage({ viewport: { width: 390, height: 844 } });
   try {
     await p.goto(base + '/');
-    assert.equal(await p.isVisible('#menu a[href="/zamow/"]'), false);
+    assert.equal(await p.isVisible('#menu a[href="/wspolpraca/"]'), false);
     await p.click('.nav-toggle');
-    assert.ok(await p.isVisible('#menu a[href="/zamow/"]'));
+    assert.ok(await p.isVisible('#menu a[href="/wspolpraca/"]'));
     await p.keyboard.press('Escape');
     assert.equal(await p.getAttribute('.nav-toggle', 'aria-expanded'), 'false');
     const overflow = await p.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
@@ -284,15 +284,17 @@ test('cennik bez ceny i linku Stripe kieruje do wyceny, a nie do płatności', (
   for (const [, href] of h.matchAll(/href="(https:\/\/buy\.stripe\.com[^"]*)"/g)) assert.match(href, /^https:\/\/buy\.stripe\.com\//);
 });
 
-test('pierwszy ekran pokazuje kwoty, cenę z płatnością po sukcesie i dowody zaufania', () => {
+test('pierwszy ekran: zdjęcie, nagłówek pod frazę, bez cen i kwot, pasek doświadczenia', () => {
   const h = readFileSync(join(dist, 'index.html'), 'utf8');
-  const hero = h.split('class="hero hero--home"')[1].split('</section>')[0];
-  const wws = Math.floor(20 * JSON.parse(readFileSync(join(__dirname, '..', 'site', 'wynagrodzenie.json'), 'utf8')).kwota).toLocaleString('pl-PL').replace(/\s/g, '[\\s\\u00a0]');
-  assert.match(hero, new RegExp('do ' + wws + ' zł'));
-  assert.match(hero, /850 zł na start/);
-  assert.match(hero, /211 wniosków z przyznanym dofinansowaniem/);
-  assert.match(hero, /NIP 7393982505/);
+  const hero = h.split('class="hero hero--photo"')[1].split('</section>')[0];
+  assert.match(hero, /<h1[^>]*>Dotacje i pożyczki dla firm/);
+  assert.match(hero, /hero-warszawa-1280\.webp/);
   assert.match(hero, /href="\/ocena-szans\/"/);
+  assert.match(hero, /href="\/nabory\/"/);
+  assert.doesNotMatch(hero, /\d\s?zł/);
+  const proof = h.split('class="proof"')[1].split('</section>')[0];
+  for (const t of ['4 lata', '211', 'wniosków z przyznanym dofinansowaniem', '86%', 'NIP 7393982505']) assert.ok(proof.includes(t), t);
+  assert.doesNotMatch(h.split('<main')[0] + h.split('class="site-nav"')[1].split('</nav>')[0], /href="\/zamow\/"/);
 });
 
 test('link z programu wybiera usługę w formularzu', async () => {
@@ -390,7 +392,7 @@ test('bez JavaScriptu formularz pokazuje wszystkie sekcje i da się go wysłać'
     await p.goto(base + '/kontakt/');
     for (const t of ['start', 'firma', 'rolnik', 'ngo', 'inne']) assert.ok(await p.isVisible(`fieldset[data-type="${t}"]`), t);
     await p.setViewportSize({ width: 390, height: 844 });
-    assert.ok(await p.isVisible('#menu a[href="/zamow/"]'), 'menu bez JavaScriptu jest rozwinięte');
+    assert.ok(await p.isVisible('#menu a[href="/wspolpraca/"]'), 'menu bez JavaScriptu jest rozwinięte');
     await p.setViewportSize({ width: 1280, height: 900 });
     await p.check('input[value="inne"]', { force: true });
     await p.fill('#f-inne_kto', 'Spółdzielnia');

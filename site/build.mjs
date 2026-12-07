@@ -182,31 +182,26 @@ const heroLimity = [
   { nazwa: 'Pożyczka Wsparcie w starcie', x: 20, link: '/wsparcie-w-starcie/', opis: '0,25% rocznie, także dla pracujących z zarobkami do średniej krajowej' }
 ];
 function homeHeroHtml(hero) {
-  const start = uslugi.find(u => u.id === 'pup');
-  const price = start && typeof start.cena === 'number' && start.successFee
-    ? `<p class="hero__price"><strong>Wniosek z biznesplanem za ${pln(start.cena + start.successFee)}.</strong> Płacisz ${pln(start.cena)} na start, a ${pln(start.successFee)} dopiero po przyznaniu środków. Jeśli wniosek nie przejdzie, drugiej części nie płacisz.</p>`
-    : '';
-  const proof = [
-    opinie.length ? `<li><a href="#opinie"><span class="hero__stars" aria-hidden="true">${star.repeat(5)}</span>5 na 5 w opiniach klientów</a></li>` : '',
-    ...site.stats.filter(st => st.value != null).map(st => `<li>${esc(st.value)} ${esc(st.label)}</li>`),
-    firmaFooter ? `<li>firma w CEIDG, ${esc(firmaFooter)}</li>` : ''
-  ].filter(Boolean).join('');
-  const rows = heroLimity.map(l => `<li><a href="${l.link}"><span class="hero-panel__name">${esc(l.nazwa)}</span><span class="hero-panel__amount">do ${pln(Math.floor(l.x * wyn.kwota))}</span><span class="hero-panel__note">${esc(l.opis)}</span></a></li>`).join('');
-  const messenger = site.messenger ? `<a class="btn btn--ghost btn--large" href="${esc(site.messenger)}" rel="noopener">Napisz na Messengerze</a>` : '';
-  return `<section class="hero hero--home">
-    <div class="wrap"><h1 class="hero__title">${esc(hero.title)}</h1></div>
-    <div class="wrap hero__grid">
-      <div class="hero__text">
-        ${hero.lead ? `<p class="lead">${esc(hero.lead)}</p>` : ''}
-        <p class="hero__actions"><a class="btn btn--primary btn--large" href="${hero.ctaHref || '/ocena-szans/'}">${esc(hero.cta || 'Bezpłatna ocena szans')}</a>${messenger}</p>
-        ${price}
-        ${proof ? `<ul class="hero__proof">${proof}</ul>` : ''}
-      </div>
-      <aside class="hero-panel" aria-labelledby="hero-panel-h">
-        <h2 class="hero-panel__title" id="hero-panel-h">Ile można dostać na start</h2>
-        <ul class="hero-panel__list">${rows}<li><a href="/finansowanie-na-start/#program-lgd"><span class="hero-panel__name">Premia z Lokalnej Grupy Działania</span><span class="hero-panel__amount hero-panel__amount--text">kwota z ogłoszenia LGD</span><span class="hero-panel__note">dla firm na obszarze działania LGD</span></a></li></ul>
-        <p class="hero-panel__foot">Górne limity z ustawy, liczone od przeciętnego wynagrodzenia z GUS za ${esc(wyn.okres)}. <a href="/kalkulator-dotacji/">Policz w kalkulatorze</a></p>
-      </aside>
+  const stat = (v, l) => `<li><span class="proof__value">${v}</span><span class="proof__label">${l}</span></li>`;
+  const ocena = opinie.length ? stat('5/5', `<a href="#opinie">średnia ocen w opiniach klientów</a>`) : '';
+  return `<section class="hero hero--photo">
+    <img class="hero__bg" src="/assets/foto/hero-warszawa-1280.webp" srcset="/assets/foto/hero-warszawa-800.webp 800w, /assets/foto/hero-warszawa-1280.webp 1280w, /assets/foto/hero-warszawa-1920.webp 1920w" sizes="100vw" alt="" width="1920" height="1282" fetchpriority="high" decoding="async">
+    <div class="wrap hero__inner">
+      <p class="eyebrow">Doradztwo w pozyskiwaniu dotacji i pożyczek</p>
+      <h1 class="hero__title">${esc(hero.title)}</h1>
+      ${hero.lead ? `<p class="lead">${esc(hero.lead)}</p>` : ''}
+      <p class="hero__actions"><a class="btn btn--light btn--large" href="${hero.ctaHref || '/ocena-szans/'}">${esc(hero.cta || 'Bezpłatna ocena szans')}</a><a class="btn btn--outline-light btn--large" href="/nabory/">Zobacz aktualne nabory</a></p>
+    </div>
+  </section>
+  <section class="proof" aria-label="Doświadczenie Kapitałowni">
+    <div class="wrap">
+      <ul class="proof__list">
+        ${stat('4 lata', 'przygotowujemy wnioski i biznesplany')}
+        ${stat('211', 'wniosków z przyznanym dofinansowaniem')}
+        ${stat('86%', 'skuteczności złożonych wniosków')}
+        ${ocena}
+      </ul>
+      <p class="proof__note">Pracujemy zdalnie z klientami z całej Polski. Firma wpisana do CEIDG${firmaFooter ? `, ${esc(firmaFooter)}` : ''}.</p>
     </div>
   </section>`;
 }
@@ -334,7 +329,9 @@ function renderBlock(type, extra, md) {
       let link = '';
       const lm = (rest[rest.length - 1] || '').trim().match(/^\[([^\]]+)\]\(([^)]+)\)$/);
       if (lm) { rest.pop(); link = `<a class="card__link" href="${lm[2]}">${lm[1]}${arrow}</a>`; }
-      return `<article class="card"><h3>${title.trim()}</h3>${md2html(rest.join('\n'))}${link}</article>`;
+      const im = rest.length && rest[0].trim().match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
+      const img = im ? (rest.shift(), `<img class="card__img" src="${im[2]}" alt="${esc(im[1])}" width="900" height="600" loading="lazy" decoding="async">`) : '';
+      return `<article class="card${img ? ' card--foto' : ''}">${img}<h3>${title.trim()}</h3>${md2html(rest.join('\n'))}${link}</article>`;
     }).join('');
     const cols = items.length % 3 === 0 ? 3 : items.length === 4 ? 4 : 2;
     return `<section class="section${cls}"><div class="wrap">${sectionHead(intro)}<div class="cards cards--${cols}">${cards}</div></div></section>`;
