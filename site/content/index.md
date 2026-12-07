@@ -19,6 +19,10 @@ Zaczynamy od tego, kim jesteś i co chcesz sfinansować. Od tego zależy program
 Środki z urzędu pracy, Lokalnych Grup Działania (LGD) i PFRON oraz pożyczka BGK Wsparcie w starcie. Przygotowujemy wniosek razem z biznesplanem.
 [Finansowanie na start](/finansowanie-na-start/)
 
+### Działasz w NGO
+Zakładamy fundacje od statutu po wpis do KRS i piszemy wnioski grantowe dla fundacji, stowarzyszeń, kół gospodyń wiejskich i OSP.
+[Wsparcie organizacji](/fundacje-i-stowarzyszenia/)
+
 ### Rozwijasz firmę
 Dotacje i pożyczki na maszyny, wyposażenie, nowe usługi i inwestycje. Dla jednoosobowych firm i spółek.
 [Rozwój firmy](/rozwoj-firmy/)
@@ -27,9 +31,13 @@ Dotacje i pożyczki na maszyny, wyposażenie, nowe usługi i inwestycje. Dla jed
 Rozwój gospodarstwa albo działalność pozarolnicza. Sprawdzamy nabory dostępne w Twoim regionie.
 [Oferta dla rolników](/oferta/#rolnicy)
 
-### Działasz w NGO
-Zakładamy fundacje od statutu po wpis do KRS i piszemy wnioski grantowe dla fundacji, stowarzyszeń, kół gospodyń wiejskich i OSP.
-[Wsparcie organizacji](/fundacje-i-stowarzyszenia/)
+:::
+
+
+::: section note
+## Fundacje, stowarzyszenia, OSP i koła gospodyń
+
+Piszemy wnioski do Narodowego Instytutu Wolności (PROO, NOWEFIO), SPLOT 2.0 i konkursów ofert gmin i powiatów, a także zakładamy fundacje. Najpierw bezpłatnie sprawdzamy organizację w KRS i mówimy, do których programów się kwalifikuje. [Zobacz ofertę dla organizacji](/fundacje-i-stowarzyszenia/)
 :::
 
 
@@ -62,7 +70,7 @@ Krótkie porównanie najczęściej wybieranych źródeł, od dotacji z urzędu p
 ::: section split
 ## Dlaczego Kapitałownia
 
-Od 4 lat przygotowujemy wnioski i biznesplany. 211 z nich zostało ocenionych pozytywnie.
+Od 4 lat przygotowujemy wnioski i biznesplany. 211 z nich dostało dofinansowanie.
 
 - **Sprawdzamy warunki, zanim zamówisz.** Jeśli program nie jest dla Ciebie, mówimy to od razu.
 - **Aktualne informacje.** Kwoty i warunki podajemy według stron instytucji publicznych, z datą sprawdzenia.
