@@ -30,3 +30,11 @@ Polecenie właściciela z 4.12.2026: każdy wniosek przed wysłaniem przechodzi 
 - Zgodność liczb między wnioskiem a mailem (kwoty, wkład, terminy).
 - Bez myślników w tekście dla klienta, w mailu bez linków, na końcu „Pozdrawiamy / Kapitałownia”.
 - Po każdej poprawce budujesz docx od nowa i robisz nową wersję roboczą z nowym załącznikiem. Starą wersję roboczą, którą sam zrobiłeś, usuwasz, żeby nie poszła zła wersja, a zaplanowane wysyłki przepinasz na nowy draft.
+
+## 5. Ocena oczami eksperta (polecenie właściciela z 7.12.2026)
+Po krokach 1 do 4, a przed wersją roboczą maila, osobny pomocnik (subagent) czyta wniosek jak ekspert oceniający instytucji.
+- Dostaje tylko gotowy wniosek i tabelę kryteriów oceny merytorycznej i strategicznych z właściwego regulaminu w `regulaminy/` (z liczbą punktów). Nie dostaje rozmowy z klientem ani naszych notatek, żeby oceniał tak jak ekspert, z samego tekstu.
+- Zwraca punktację przy każdym kryterium z krótkim uzasadnieniem i 5 miejsc, w których wniosek traci najwięcej punktów: cytat, kryterium, dlaczego traci, konkretna poprawka.
+- Poprawki wprowadzasz sam, tylko na faktach od klienta i z regulaminu. Czego nie da się poprawić bez nowych danych, idzie jako [DO POTWIERDZENIA] do pytań w mailu. Nie dopisujesz liczb ani działań, których klient nie podał.
+- Po poprawkach jeszcze raz kroki 1 i 4 (sumy i styl), potem nowy docx.
+- Właściciel dostaje krótkie zestawienie przed i po (punkty i 5 zmian).
