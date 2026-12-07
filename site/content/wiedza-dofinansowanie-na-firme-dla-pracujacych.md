@@ -8,6 +8,7 @@ hero:
   eyebrow: Wiedza
   title: Dofinansowanie na firmę, gdy pracujesz na etacie. Co jest dla Ciebie otwarte?
   lead: Etat albo zlecenie zamyka dotację z urzędu pracy, ale nie zamyka wszystkich drzwi. Pokazujemy, z czego możesz skorzystać bez rezygnacji z pracy i kiedy odejście z pracy się opłaca.
+  image: praca
 ---
 
 Osoba pracująca na etacie albo na umowie zlecenia nie dostanie dotacji z urzędu pracy, bo ta wymaga statusu bezrobotnego. Bez odchodzenia z pracy możesz natomiast starać się o pożyczkę Pierwszy biznes - Wsparcie w starcie z BGK, jeśli Twój średni miesięczny przychód z ostatnich 3 miesięcy nie przekracza przeciętnego wynagrodzenia, oraz o premię z Lokalnej Grupy Działania, jeśli mieszkasz na jej obszarze. Środki PFRON także wymagają, żeby nie pozostawać w zatrudnieniu.

@@ -100,9 +100,12 @@ function opinieHtml() {
   </figure>`).join('')}</div>`;
 }
 
+const programFoto = { pup: 'start-firmy', pfron: 'spotkanie', wws: 'pozyczka', lgd: 'rolnicy' };
 function programCard(g) {
   const row = (label, value) => `<div class="program__row"><dt>${label}</dt><dd>${value}</dd></div>`;
+  const foto = programFoto[g.id] || 'zespol';
   return `<article class="program" id="program-${g.id}">
+    <img class="program__img" src="/assets/foto/${foto}-800.webp" alt="" width="800" height="533" loading="lazy" decoding="async">
     <header class="program__head">
       <p class="program__type"><span class="tag${g.typ.startsWith('Pożyczka') ? ' tag--yellow' : g.typ === 'Premia' ? ' tag--green' : ''}">${esc(g.typ)}</span></p>
       <h3>${esc(g.nazwa)}</h3>
@@ -619,8 +622,9 @@ const articles = readdirSync(join(root, 'content')).filter(f => f.endsWith('.md'
   const words = stripComments(content).replace(/[#*|>\[\]()-]/g, ' ').split(/\s+/).filter(Boolean).length;
   return { ...data, words, minutes: Math.max(1, Math.round(words / 200)) };
 }).filter(Boolean).sort((a, b) => String(b.date).localeCompare(String(a.date)) || a.hero.title.localeCompare(b.hero.title, 'pl'));
-const articleCard = a => `<a class="acard" href="${a.path}">
-    <span class="acard__meta">${a.minutes} min czytania</span>
+const articleCard = a => `<a class="acard${a.hero.image ? ' acard--foto' : ''}" href="${a.path}">
+    ${a.hero.image ? `<img class="acard__img" src="/assets/foto/${a.hero.image}-800.webp" alt="" width="800" height="533" loading="lazy" decoding="async">` : ''}
+    <span class="acard__meta">${a.hero.eyebrow && a.hero.eyebrow !== 'Wiedza' ? esc(a.hero.eyebrow) + ' · ' : ''}${a.minutes} min czytania</span>
     <span class="acard__title">${esc(a.hero.title)}</span>
     <span class="acard__desc">${esc(a.description)}</span>
     <span class="acard__more">Czytaj${arrow}</span>
@@ -637,7 +641,7 @@ function articleHtml(page, body) {
   const related = articles.filter(a => a.path !== page.path).slice(0, 3);
   const tocHtml = toc.length > 2 ? `<nav class="toc" aria-label="Spis treści"><p class="toc__title">W tym artykule</p><ol>${toc.filter(([id]) => !/^(zrodla|jak-mozemy-pomoc)$/.test(id)).map(([id, t]) => `<li><a href="#${id}">${t}</a></li>`).join('')}</ol></nav>` : '';
   return `<section class="section"><div class="wrap article">
-      <aside class="article__aside">${tocHtml}</aside>
+      <aside class="article__aside">${tocHtml}<div class="aside-cta"><p class="aside-cta__title">Potrzebujesz pomocy z wnioskiem?</p><p>Sprawdzimy, czy program pasuje do Twojej sytuacji. Ocena jest bezpłatna.</p><a class="btn btn--primary btn--small" href="/ocena-szans/">Bezpłatna ocena szans</a></div></aside>
       <div class="article__main">
         <p class="article__meta">Aktualizacja ${plDate(page.updated || page.date)} · ${me.minutes} min czytania · Kapitałownia</p>
         <div class="prose article__body">${html}</div>

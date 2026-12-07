@@ -8,6 +8,7 @@ hero:
   eyebrow: Wiedza
   title: Zabezpieczenie dotacji z urzędu pracy. Kto może być poręczycielem i co, jeśli go nie masz?
   lead: Bez zabezpieczenia zwrotu urząd nie podpisze umowy o dotację. Wyjaśniamy, jakie formy przewidują przepisy, jak różnią się wymagania wobec poręczycieli w poszczególnych PUP i jakie ryzyko bierze na siebie osoba, która poręcza.
+  image: zabezpieczenie
 ---
 
 Zanim urząd pracy przeleje dotację na założenie firmy, musisz ustanowić zabezpieczenie jej zwrotu. Katalog dopuszczalnych form wynika z rozporządzenia wydanego do ustawy o rynku pracy i służbach zatrudnienia z 2025 r. Najczęściej wybierane jest poręczenie, ale nie jest jedyną drogą. Szczegółowe wymagania, na przykład ilu poręczycieli potrzeba i jaki muszą mieć dochód, ustala już każdy powiatowy urząd pracy w swoim regulaminie. Dlatego to, co wystarcza w jednym powiecie, w sąsiednim może okazać się za mało.

@@ -8,6 +8,7 @@ hero:
   eyebrow: Wiedza
   title: Fundacja i stowarzyszenie od 1 stycznia 2027. Co się zmienia?
   lead: Od nowego roku każda organizacja, która wystawia faktury, robi to już tylko w KSeF. Do tego dochodzą nowe zasady małych grantów i wkładu własnego, które działają od września. Zebraliśmy to, co warto sprawdzić przed styczniem.
+  image: zespol
 ---
 
 Na przełomie roku organizacje pozarządowe zamykają budżety i planują wnioski na kolejny sezon. W tym roku warto przy okazji sprawdzić dwie rzeczy. Pierwsza to Krajowy System e-Faktur, którego ostatni etap rusza 1 stycznia 2027 roku. Druga to nowelizacja ustawy o działalności pożytku publicznego i o wolontariacie, która zmieniła zasady konkursów i małych grantów.

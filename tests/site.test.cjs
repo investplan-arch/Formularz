@@ -351,7 +351,16 @@ test('brak błędów w konsoli i niezaładowanych zasobów', async () => {
   try {
     for (const path of allPaths.filter(x => x !== '/404.html')) {
       await p.goto(base + path, { waitUntil: 'networkidle' });
-      const broken = await p.evaluate(() => [...document.images].filter(i => !i.complete || i.naturalWidth === 0).map(i => i.src));
+      // Obrazy z loading=lazy poniżej ekranu jeszcze się nie wczytały, więc sprawdzamy je zapytaniem do serwera
+      const broken = await p.evaluate(async () => {
+        const bad = [];
+        for (const i of document.images) {
+          if (i.complete && i.naturalWidth > 0) continue;
+          if (i.loading === 'lazy' && !i.complete) { const r = await fetch(i.currentSrc || i.src, { method: 'HEAD' }); if (r.ok) continue; }
+          bad.push(i.src);
+        }
+        return bad;
+      });
       assert.deepEqual(broken, [], path);
       const fonts = await p.evaluate(async () => { await document.fonts.ready; return [...document.fonts].filter(f => f.status === 'error').map(f => f.family); });
       assert.deepEqual(fonts, [], path);

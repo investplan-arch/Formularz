@@ -7,6 +7,7 @@ hero:
   eyebrow: FAQ
   title: Częste pytania
   lead: Jeśli nie znajdziesz tu odpowiedzi, napisz do nas. Odpowiemy na konkretne pytanie o Twoją sytuację.
+  image: porownanie
 ---
 
 ### Ile kosztuje przygotowanie wniosku?

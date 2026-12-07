@@ -6,6 +6,7 @@ hero:
   eyebrow: Współpraca
   title: Jak pracujemy
   lead: Każdy etap jest jasno ustalony. Wiesz, co przygotowujemy, kiedy i ile to kosztuje, zanim zaczniemy pracę.
+  image: spotkanie
 ---
 
 ::: section steps
