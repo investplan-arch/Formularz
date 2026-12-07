@@ -677,6 +677,7 @@ if (nb) {
     const d = nb.szczegoly(n);
     let t = n.tytul.length > 80 ? n.tytul.slice(0, 80).replace(/[\s,]+\S*$/, '') : n.tytul;
     if (tytuly.has(t)) t += `, ${n.numer || n.powiat || n.slug}`;
+    if (tytuly.has(t)) t += ` (${n.slug})`;
     tytuly.add(t);
     zapisz({ path: `/nabory/${n.slug}/`, layout: 'nabor', title: `${t} | Nabory Kapitałownia`, description: nb.opis(n),
       hero: { title: n.tytul }, crumb: { name: 'Mapa naborów', item: '/nabory/' }, noindex: n.status === 'zakonczony' }, d.html);

@@ -15,7 +15,7 @@ export async function pobierz(url, opts = {}, proby = 3) {
   }
 }
 
-const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', oacute: 'ó', Oacute: 'Ó', ndash: '–', mdash: '—', bdquo: '„', rdquo: '”', ldquo: '“', hellip: '…' };
+const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', oacute: 'ó', Oacute: 'Ó', ndash: '–', mdash: '—', bdquo: '„', rdquo: '”', ldquo: '“', hellip: '…', bull: '•', middot: '·', sect: '§', deg: '°', euro: '€', laquo: '«', raquo: '»', lsquo: '‘', rsquo: '’', sbquo: '‚', shy: '', zwj: '', ensp: ' ', emsp: ' ', thinsp: ' ' };
 export const dekoduj = s => String(s)
   .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n))
   .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
