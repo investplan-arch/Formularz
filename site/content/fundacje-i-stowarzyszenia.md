@@ -14,18 +14,21 @@ hero:
   image: organizacje
 ---
 
-::: cards white
+::: cards white foto
 ## Wybierz swoją ścieżkę
 
 ### Prowadzę dużą organizację
+![Spotkanie zespołu przy stole](/assets/foto/spotkanie-800.webp)
 Projekty za kilkaset tysięcy złotych i więcej, NIW PROO ścieżki 2 i 3, fundusze europejskie, konkursy wieloletnie. Oferta i umowa na piśmie.
 [Duże projekty grantowe](/duze-projekty/)
 
 ### Organizacja działa i szuka grantu
+![Warsztaty organizacji](/assets/foto/organizacje-800.webp)
 Dobieramy konkurs do historii i planów organizacji, piszemy wniosek z budżetem i harmonogramem, a po przyznaniu środków pomagamy w rozliczeniu.
 [Zapytaj o wniosek](/kontakt/?usluga=ngo)
 
 ### Zakładam fundację
+![Podpisywanie dokumentów](/assets/foto/dokumenty-800.webp)
 Statut, dokumenty do KRS i pierwszy wniosek grantowy, żeby nowa fundacja miała z czego działać od początku.
 [Jak założyć fundację](/wiedza/jak-zalozyc-fundacje/)
 :::

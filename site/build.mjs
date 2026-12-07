@@ -345,6 +345,22 @@ function renderPlain(md) {
 function sectionHead(md) {
   return md.trim() ? `<div class="section__head prose">${md2html(md)}</div>` : '';
 }
+// Ikona karty dobierana po słowach w tytule
+const IKONY = [
+  [/niw|instytut|organizac|fundacj|stowarzysz|społeczn/i, '<path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/>'],
+  [/europ|fundusz|program/i, '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18"/>'],
+  [/konkurs|samorząd|minister|grant/i, '<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/>'],
+  [/infrastruk|wyposaż|inwestyc|remont/i, '<path d="M3 21h18M6 21V8l6-4 6 4v13"/><path d="M10 12h4M10 16h4"/>'],
+  [/prywat|korporac|firm/i, '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>'],
+  [/rozw|strateg/i, '<path d="M4 19h16M7 16l4-5 3 3 5-7"/>'],
+  [/region|lokal|mapa|nabor/i, '<path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>'],
+  [/ocen|szans|sprawdz/i, '<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/>'],
+  [/kalkul|kwot|policz/i, '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h2M8 15h2M12 15h2M16 11v4"/>'],
+  [/zakład|start|pierwsz/i, '<path d="M12 3c3 2 5 6 5 10l-2 3H9l-2-3c0-4 2-8 5-10z"/><path d="M9 19h6M10 22h4"/>']
+];
+function ikonaKarty(t) {
+  return (IKONY.find(([re]) => re.test(t)) || [, '<path d="M5 12l4 4L19 6"/>'])[1];
+}
 function renderBlock(type, extra, md) {
   const cond = (extra.match(/if=([\w-]+)/) || [])[1];
   if (cond === 'platnosci' && !payments) return '';
@@ -367,6 +383,8 @@ function renderBlock(type, extra, md) {
     const list = ids ? ids.split(',').map(id => uslugi.find(u => u.id === id)).filter(Boolean) : uslugi;
     return `<section class="section section--services"><div class="wrap">${sectionHead(md)}<div class="services${list.length === 1 ? ' services--single' : ''}">${list.map(serviceCard).join('')}</div></div></section>`;
   }
+  // Sekcja z podtytułami ### to w praktyce lista kart: pokazujemy ją jako karty z ikonami
+  if (type === 'section' && !extra.trim() && /^### /m.test(md)) return renderBlock('cards', '', md);
   if (type === 'cards') {
     const [intro, ...items] = md.split(/^### /m);
     const cards = items.map(item => {
@@ -376,7 +394,8 @@ function renderBlock(type, extra, md) {
       if (lm) { rest.pop(); link = `<a class="card__link" href="${lm[2]}">${lm[1]}${arrow}</a>`; }
       const im = rest.length && rest[0].trim().match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
       const img = im ? (rest.shift(), `<img class="card__img" src="${im[2]}" alt="${esc(im[1])}" width="900" height="600" loading="lazy" decoding="async">`) : '';
-      return `<article class="card${img ? ' card--foto' : ''}">${img}<h3>${title.trim()}</h3>${md2html(rest.join('\n'))}${link}</article>`;
+      const ico = img ? '' : `<span class="card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ikonaKarty(title)}</svg></span>`;
+      return `<article class="card${img ? ' card--foto' : ' card--ikona'}">${img}${ico}<h3>${title.trim()}</h3>${md2html(rest.join('\n'))}${link}</article>`;
     }).join('');
     const cols = items.length % 3 === 0 ? 3 : items.length === 4 ? 4 : 2;
     return `<section class="section${cls}"><div class="wrap">${sectionHead(intro)}<div class="cards cards--${cols}">${cards}</div></div></section>`;

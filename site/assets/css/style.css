@@ -821,3 +821,19 @@ h1, h2, h3 { font-family: var(--sans); }
 .programs-strip__label { font-size: .78rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0 0 14px; }
 .programs-strip ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
 .programs-strip li { margin: 0; padding: 9px 16px; border-radius: 999px; background: #fff; color: var(--navy); font-weight: 600; font-size: .92rem; box-shadow: 0 6px 18px -14px rgba(16, 25, 43, .55); }
+
+/* Karty bez szarych prostokątów: ikona, linia akcentu, biała karta z cieniem po najechaniu */
+.card--ikona { background: transparent; border: 0; border-top: 2px solid var(--line); border-radius: 0; padding: 28px 4px 8px; box-shadow: none; transition: border-color .2s; }
+.card--ikona:hover { border-top-color: var(--blue); }
+.section--white .card--ikona { background: transparent; }
+.card__icon { width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; margin-bottom: 18px; color: #fff; background: linear-gradient(135deg, var(--blue), #1a3a9e); box-shadow: 0 10px 20px -12px rgba(34, 86, 238, .8); }
+.card--ikona h3 { font-size: 1.15rem; margin-bottom: 8px; }
+.card--ikona p { color: var(--muted); }
+.card--ikona .card__link { color: var(--blue-ink); }
+.cards { gap: 28px 32px; }
+.card--foto { background: #fff; border: 0; box-shadow: 0 14px 32px -22px rgba(16, 25, 43, .5); transition: transform .2s, box-shadow .2s; }
+.card--foto:hover { transform: translateY(-3px); box-shadow: 0 20px 38px -20px rgba(16, 25, 43, .55); }
+.section--white .card--foto { background: #fff; }
+
+.section--steps ol + p, .section--steps ol ~ p { margin-top: 36px; max-width: 760px; color: #c3cce0; }
+.section--steps ol ~ p a { color: #fff; }
