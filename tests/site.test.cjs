@@ -290,7 +290,7 @@ test('pierwszy ekran pokazuje kwoty, cenę z płatnością po sukcesie i dowody 
   const wws = Math.floor(20 * JSON.parse(readFileSync(join(__dirname, '..', 'site', 'wynagrodzenie.json'), 'utf8')).kwota).toLocaleString('pl-PL').replace(/\s/g, '[\\s\\u00a0]');
   assert.match(hero, new RegExp('do ' + wws + ' zł'));
   assert.match(hero, /850 zł na start/);
-  assert.match(hero, /211 wniosków ocenionych pozytywnie/);
+  assert.match(hero, /211 wniosków z przyznanym dofinansowaniem/);
   assert.match(hero, /NIP 7393982505/);
   assert.match(hero, /href="\/ocena-szans\/"/);
 });

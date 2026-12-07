@@ -24,7 +24,7 @@ Jednoosobowa działalność gospodarcza, NIP 7393982505. Pełne dane firmy spraw
 Płatność obsługuje Stripe, operator płatności internetowych. Płacisz BLIK-iem albo kartą, a dane karty nie trafiają do Kapitałowni. Potwierdzenie przychodzi e-mailem.
 
 ### Doświadczenie
-Od 4 lat przygotowujemy wnioski o środki na firmę. 211 naszych wniosków zostało ocenionych pozytywnie. Decyzję zawsze podejmuje instytucja, więc nie obiecujemy przyznania środków.
+Od 4 lat przygotowujemy wnioski o środki na firmę. 211 naszych wniosków dostało dofinansowanie. Decyzję zawsze podejmuje instytucja, więc nie obiecujemy przyznania środków.
 :::
 
 ::: section steps
