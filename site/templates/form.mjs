@@ -110,6 +110,9 @@ export function formHtml({ mode, uslugi = [], order = false }) {
       ${field({ name: 'imie', label: 'Jak mamy się do Ciebie zwracać?', attrs: ' maxlength="80" autocomplete="given-name"' })}
       ${field({ name: 'email', label: 'Adres e-mail', type: 'email', required: true, hint: 'Na ten adres wyślemy odpowiedź.', attrs: ' maxlength="160" autocomplete="email" inputmode="email" spellcheck="false" autocapitalize="off"' })}
     </div>
+    <div class="field">
+      <label class="check"><input type="checkbox" name="rozmowa" value="tak" id="f-rozmowa"> Proszę o rozmowę online (Google Meet albo Teams), przy większych projektach.</label>
+    </div>
     <div class="field field--consent">
       <label class="check"><input type="checkbox" name="zgoda" value="tak" id="f-zgoda" required> Zapoznałem(-am) się z <a href="/polityka-prywatnosci/">polityką prywatności</a> i chcę otrzymać odpowiedź na zgłoszenie.</label>
       <p class="field__error" id="f-zgoda-error" hidden></p>

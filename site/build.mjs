@@ -215,6 +215,7 @@ function proofHtml(wariant = 'a') {
   return `<section class="proof proof--a" aria-label="Doświadczenie Kapitałowni"><div class="wrap">
       ${lista}
       <p class="proof__note">Pracujemy zdalnie z klientami z całej Polski. Firma wpisana do CEIDG${firmaFooter ? `, ${esc(firmaFooter)}` : ''}.</p>
+      <div class="programs-strip"><p class="programs-strip__label">Przygotowujemy wnioski do programów</p><ul>${['Narodowy Instytut Wolności', 'Fundusze Europejskie', 'PFRON', 'Bank Gospodarstwa Krajowego', 'Urzędy pracy', 'Lokalne Grupy Działania', 'Krajowy Fundusz Szkoleniowy', 'Konkursy samorządów'].map(n => `<li>${n}</li>`).join('')}</ul></div>
     </div></section>`;
 }
 // Dane firmy i uczciwie o szansach w dwóch kolumnach (strona O nas)
@@ -555,7 +556,7 @@ ${ctaBand}
         <ul class="site-footer__links">
           <li><a href="/rozwoj-firmy/">Rozwój firmy</a></li>
           <li><a href="/oferta/#rolnicy">Rolnicy</a></li>
-          <li><a href="/fundacje-i-stowarzyszenia/">Fundacje i stowarzyszenia</a></li>
+          <li><a href="/fundacje-i-stowarzyszenia/">Fundacje i stowarzyszenia</a></li><li><a href="/duze-projekty/">Duże projekty grantowe</a></li>
           <li><a href="/dotacje-dla-osp/">Dotacje dla OSP</a></li>
         </ul>
       </div>

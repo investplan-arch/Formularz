@@ -815,3 +815,9 @@ h1, h2, h3 { font-family: var(--sans); }
   .aside-cta { display: none; }
 }
 @media (max-width: 640px) { .page-wiedza .acards { grid-template-columns: minmax(0, 1fr); } .page-wiedza .acard--foto:first-child .acard__title { font-size: 1.35rem; } }
+
+/* Pasek programów pod liczbami */
+.programs-strip { margin: 8px 0 0; padding: 22px 0 6px; text-align: center; }
+.programs-strip__label { font-size: .78rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0 0 14px; }
+.programs-strip ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.programs-strip li { margin: 0; padding: 9px 16px; border-radius: 999px; background: #fff; color: var(--navy); font-weight: 600; font-size: .92rem; box-shadow: 0 6px 18px -14px rgba(16, 25, 43, .55); }
