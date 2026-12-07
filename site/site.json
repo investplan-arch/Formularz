@@ -59,6 +59,6 @@
   },
   "statystyki": {
     "_opis": "Licznik odwiedzin GoatCounter (bez ciasteczek, bez banera zgody). Wpisz sam kod konta, np. kapitalownia dla kapitalownia.goatcounter.com. Pusty kod wyłącza licznik.",
-    "goatcounter": ""
+    "goatcounter": "dawid02"
   }
 }
