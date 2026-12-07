@@ -1,6 +1,6 @@
 ---
-title: Dofinansowanie na firmę dla osób pracujących 2026 | Kapitałownia
-description: Pracujesz na etacie albo na zleceniu i chcesz założyć firmę? Sprawdź, które źródła są dla Ciebie otwarte, a które wymagają odejścia z pracy. PUP, PFRON, LGD i pożyczka BGK.
+title: Dotacja na firmę dla pracujących na etacie 2027, co dostaniesz | Kapitałownia
+description: Pracujesz na etacie albo zleceniu? Pożyczka Wsparcie w starcie do 186 tys. zł bez rezygnacji z pracy i premia z LGD są dla Ciebie otwarte. Sprawdź, co wymaga odejścia z pracy.
 path: /wiedza/dofinansowanie-na-firme-dla-pracujacych/
 layout: article
 date: 2026-10-22

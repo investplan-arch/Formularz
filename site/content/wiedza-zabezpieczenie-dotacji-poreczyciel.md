@@ -1,6 +1,6 @@
 ---
-title: Zabezpieczenie dotacji z PUP i poręczyciel | Kapitałownia
-description: Zabezpieczenie dotacji z urzędu pracy w 2026 r. Jakie formy dopuszczają przepisy, czego PUP wymaga od poręczyciela i co zrobić, gdy go nie masz.
+title: Kto może być poręczycielem dotacji z urzędu pracy w 2027 | Kapitałownia
+description: Ile musi zarabiać poręczyciel dotacji z PUP, ilu poręczycieli trzeba i co wybrać zamiast żyranta. Weksel, blokada środków, gwarancja bankowa i akt notarialny w praktyce urzędów.
 path: /wiedza/zabezpieczenie-dotacji-poreczyciel/
 layout: article
 date: 2026-10-14
