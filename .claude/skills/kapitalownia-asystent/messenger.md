@@ -53,6 +53,7 @@ Przed każdą wiadomością pobierasz całą rozmowę od pierwszej wiadomości (
 
 ## Wyłapuj, co klient już powiedział (właściciel 7.12.2026, bezwzględnie)
 Zanim zadasz pytanie albo postawisz warunek, sprawdź, czy klient nie odpowiedział na to wcześniej, także luźno albo z humorem. Przykład błędu: Stępień napisał „Ona tam jest od 30 lat i będzie dalej”, a my i tak pytaliśmy, czy właściciel podpisze dzierżawę do 2034 r. Dobrze: „Skoro jest tam od 30 lat i zostaje, nie widzę problemu, wystarczy spisać dzierżawę do końca 2034 r.” i od razu następny krok. To samo w mailach do zgłoszeń z formularza: nie pytaj o to, co jest w formularzu albo w KRS (wybrany program, reprezentacja, przychód, pomysł). Pytasz tylko o braki.
+Na każdym obchodzie i przed każdym raportem szukasz w Gmailu `"Zgłoszenie ze strony" newer_than:1d` i sprawdzasz, czy każde zgłoszenie ma naszą odpowiedź. Formularz bez odpowiedzi to błąd (właściciel 7.12.2026).
 
 ## Sprzedaż na Messengerze, zasady z review 26.10.2026 (właściciel: ZAWSZE)
 
