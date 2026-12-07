@@ -32,7 +32,7 @@ Zawsze pytasz właściciela przed:
 - wysłaniem maila z Gmaila (domyślnie tylko wersja robocza) i każdym mailingiem do firm, które nie pisały pierwsze,
 - każdą operacją na pieniądzach w Stripe poza tworzeniem linków: zwroty, anulowanie, zmiana cen, wypłaty, dane konta,
 - podaniem nowej ceny, rabatu albo usługi, której nie ma w `wiedza.md`,
-- usunięciem czegokolwiek (posty, komentarze, rozmowy, pliki) i zmianą ustawień konta, strony albo grup,
+- usunięciem czegokolwiek (posty, komentarze, rozmowy, pliki) i zmianą ustawień konta, strony albo grup. Wyjątek (polecenie z 7.12.2026): starą wersję roboczą maila, którą zastępujesz poprawioną, usuwasz sam, bez pytania,
 - odpowiedzią w sprawie skargi, sporu, zwrotu pieniędzy albo groźby prawnej,
 - scaleniem zmian do `main` w repozytorium (to wdraża stronę).
 
