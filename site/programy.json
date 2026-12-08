@@ -28,7 +28,7 @@
       "typ": "Dotacja",
       "nazwa": "Środki z urzędu pracy na start",
       "kwota": "do 6-krotności przeciętnego wynagrodzenia",
-      "kwotaUwaga": "Każdy urząd ustala własny limit. W naborach z 2026 roku były to najczęściej kwoty od 30 do 40 tys. zł.",
+      "kwotaUwaga": "To 6-krotność przeciętnego wynagrodzenia, ale każdy urząd ustala własny limit. W naborach z 2026 roku były to najczęściej kwoty od 30 do 40 tys. zł.",
       "dlaKogo": "Przede wszystkim osoby bezrobotne zarejestrowane w powiatowym urzędzie pracy.",
       "forma": "Bezzwrotna, w ramach pomocy de minimis, czyli pomocy publicznej o ograniczonej wysokości.",
       "nabor": "Ogłasza każdy urząd osobno. Część naborów trwa tylko kilka dni.",
@@ -43,14 +43,15 @@
         "lokalne ograniczenia wydatków"
       ],
       "usluga": "pup",
-      "link": "/dotacja-z-urzedu-pracy/"
+      "link": "/dotacja-z-urzedu-pracy/",
+      "krotnosc": 6
     },
     {
       "id": "pfron",
       "typ": "Dotacja",
       "nazwa": "Środki PFRON na działalność",
       "kwota": "do 6-krotności przeciętnego wynagrodzenia",
-      "kwotaUwaga": "Do 15-krotności, jeśli zobowiążesz się prowadzić działalność co najmniej 24 miesiące zamiast 12.",
+      "kwotaUwaga": "Do {max}, czyli 15-krotności, jeśli zobowiążesz się prowadzić działalność co najmniej 24 miesiące zamiast 12.",
       "dlaKogo": "Osoby z orzeczeniem o niepełnosprawności, zarejestrowane w urzędzie pracy jako bezrobotne albo poszukujące pracy i niepozostające w zatrudnieniu.",
       "forma": "Bezzwrotna, na podstawie umowy ze starostą.",
       "nabor": "Prowadzi powiatowy urząd pracy według własnych zasad i terminów.",
@@ -64,14 +65,16 @@
         "zasady różnią się między powiatami"
       ],
       "usluga": "pfron",
-      "link": "/wiedza/srodki-pfron-na-dzialalnosc/"
+      "link": "/wiedza/srodki-pfron-na-dzialalnosc/",
+      "krotnosc": 6,
+      "krotnoscMax": 15
     },
     {
       "id": "wws",
       "typ": "Pożyczka preferencyjna",
       "nazwa": "Pierwszy biznes - Wsparcie w starcie",
       "kwota": "do 20-krotności przeciętnego wynagrodzenia",
-      "kwotaUwaga": "Kwota zmienia się co kwartał razem z przeciętnym wynagrodzeniem ogłaszanym przez GUS.",
+      "kwotaUwaga": "To 20-krotność przeciętnego wynagrodzenia. Kwota zmienia się co kwartał razem z danymi GUS.",
       "dlaKogo": "Między innymi osoby bezrobotne i niepracujące, osoby pracujące z przychodem do przeciętnego wynagrodzenia, studenci ostatniego roku oraz opiekunowie osób z niepełnosprawnościami.",
       "forma": "Pożyczka BGK, spłata do 7 lat. Przez pierwsze 12 miesięcy możesz nie spłacać kapitału (karencja).",
       "nabor": "Wniosek składa się u instytucji współpracującej z BGK w Twoim regionie (pośrednika finansowego).",
@@ -85,7 +88,8 @@
         "pośrednik ocenia biznesplan i zdolność do spłaty"
       ],
       "usluga": "wws",
-      "link": "/wsparcie-w-starcie/"
+      "link": "/wsparcie-w-starcie/",
+      "krotnosc": 20
     },
     {
       "id": "lgd",

@@ -864,3 +864,33 @@ h1, h2, h3 { font-family: var(--sans); }
 .nb-group span { font-size: .9rem; background: var(--tag-blue-bg); color: var(--blue-ink); border-radius: 999px; padding: 3px 10px; }
 .nb-intro { margin-bottom: 8px; max-width: 760px; }
 .nb-links { margin-top: 28px; font-size: .94rem; color: var(--muted); line-height: 1.9; }
+
+/* Przycisk w nagłówku: na komputerze za menu, na telefonie obok przycisku Menu */
+.header-cta { white-space: nowrap; }
+.header-cta__krotko { display: none; }
+@media (max-width: 1320px) and (min-width: 1061px) {
+  .site-nav__social { display: none; }
+  .site-nav ul { gap: 16px; }
+  .site-nav ul a { font-size: .93rem; }
+  .site-header__inner { gap: 16px; }
+}
+@media (max-width: 1100px) and (min-width: 1061px) { .site-nav ul { gap: 12px; } .site-nav ul a { font-size: .88rem; } }
+@media (max-width: 1060px) {
+  .header-cta { order: 2; margin-left: auto; }
+  .nav-toggle { order: 3; }
+  .site-nav { order: 4; }
+}
+@media (max-width: 480px) {
+  .header-cta { padding-inline: 14px; }
+  .header-cta__dlugo { display: none; }
+  .header-cta__krotko { display: inline; }
+  .nav-toggle__label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .site-header__inner { gap: 10px; }
+}
+
+/* Filtry poradników na /wiedza/ */
+.afiltry { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 24px; }
+.afiltr { min-height: 40px; padding: 8px 16px; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--surface); color: var(--ink); font: 500 .94rem var(--sans); cursor: pointer; }
+.afiltr[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.afiltr:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.acard[hidden], .afiltry[hidden] { display: none; }
