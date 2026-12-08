@@ -654,10 +654,14 @@ const slugify = t => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g
 const GRUPY_ARTYKULOW = {
   '/wiedza/feniks-poz/': 'poz',
   '/wiedza/kfs-2027/': 'firma',
+  '/wiedza/dofinansowanie-dla-pracodawcow/': 'firma',
   '/wiedza/zmiany-ngo-2027/': 'ngo',
   '/wiedza/jak-zalozyc-fundacje/': 'ngo',
 };
 const grupaArtykulu = path => GRUPY_ARTYKULOW[path] || 'start';
+const ASIDE_CTA_STRONY = {
+  '/wiedza/dofinansowanie-dla-pracodawcow/': { tytul: 'Zatrudniasz pracownika?', tekst: 'Sprawdzimy, czy Twój urząd pracy ma nabór, i przygotujemy wniosek o refundację stanowiska pracy.', href: '/kontakt/', przycisk: 'Zapytaj o wniosek' },
+};
 const ASIDE_CTA = {
   start: { tytul: 'Potrzebujesz pomocy z wnioskiem?', tekst: 'Sprawdzimy, czy program pasuje do Twojej sytuacji. Ocena jest bezpłatna.', href: '/ocena-szans/', przycisk: 'Bezpłatna ocena szans' },
   poz: { tytul: 'Wniosek FEnIKS dla przychodni', tekst: 'Napisz, w jakiej gminie jest przychodnia i co chcecie kupić. Sprawdzimy warunki i odpiszemy.', href: '/kontakt/', przycisk: 'Zapytaj o wniosek' },
@@ -690,7 +694,7 @@ function articleHtml(page, body) {
   const grupaMe = grupaArtykulu(page.path);
   const inne = articles.filter(a => a.path !== page.path);
   const related = [...inne.filter(a => grupaArtykulu(a.path) === grupaMe), ...inne.filter(a => grupaArtykulu(a.path) !== grupaMe)].slice(0, 3);
-  const cta = ASIDE_CTA[grupaMe];
+  const cta = ASIDE_CTA_STRONY[page.path] || ASIDE_CTA[grupaMe];
   const tocHtml = toc.length > 2 ? `<nav class="toc" aria-label="Spis treści"><p class="toc__title">W tym artykule</p><ol>${toc.filter(([id]) => !/^(zrodla|jak-mozemy-pomoc)$/.test(id)).map(([id, t]) => `<li><a href="#${id}">${t}</a></li>`).join('')}</ol></nav>` : '';
   return `<section class="section"><div class="wrap article">
       <aside class="article__aside">${tocHtml}<div class="aside-cta"><p class="aside-cta__title">${cta.tytul}</p><p>${cta.tekst}</p><a class="btn btn--primary btn--small" href="${cta.href}">${cta.przycisk}</a></div></aside>
