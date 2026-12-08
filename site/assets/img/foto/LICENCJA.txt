@@ -28,3 +28,4 @@ kfs-gemini: grafika własna Kapitałowni wygenerowana w Gemini (Nano Banana), 8.
 wydatki-gemini: grafika własna Kapitałowni wygenerowana w Gemini (Nano Banana), 8.12.2026
 lgd-gemini: grafika własna Kapitałowni wygenerowana w Gemini (Nano Banana), 8.12.2026
 rozliczenie-gemini: grafika własna Kapitałowni wygenerowana w Gemini (Nano Banana), 8.12.2026
+zabezpieczenie-gemini: grafika własna Kapitałowni wygenerowana w Gemini (Nano Banana), 8.12.2026

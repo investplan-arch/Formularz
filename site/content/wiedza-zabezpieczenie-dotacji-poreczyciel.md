@@ -8,7 +8,7 @@ hero:
   eyebrow: Wiedza
   title: Zabezpieczenie dotacji z urzędu pracy. Kto może być poręczycielem i co, jeśli go nie masz?
   lead: Bez zabezpieczenia zwrotu urząd nie podpisze umowy o dotację. Wyjaśniamy, jakie formy przewidują przepisy, jak różnią się wymagania wobec poręczycieli w poszczególnych PUP i jakie ryzyko bierze na siebie osoba, która poręcza.
-  image: zabezpieczenie
+  image: zabezpieczenie-gemini
 og: og-zabezpieczenie-dotacji-poreczyciel.png
 ---
 
