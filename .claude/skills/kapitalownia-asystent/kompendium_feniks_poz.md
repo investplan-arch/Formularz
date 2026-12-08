@@ -1,4 +1,6 @@
-# FEnIKS dla POZ. Kompendium (III nabór, stan 7.12.2026)
+# FEnIKS dla POZ. Kompendium (III nabór, stan 8.12.2026)
+
+**Zasada.** Każda reguła w tym pliku ma źródło w dokumencie NFZ (procedura, ogłoszenie, Zalecenia, załączniki) z numerem paragrafu albo rozdziału. Artykuły firm doradczych i posty z grup są tylko wskazówką, co sprawdzić. Zanim napiszesz regułę o zakupach, rozliczeniu albo kwalifikowalności, czytasz tekst źródłowy, a nie to streszczenie.
 
 Granty NFZ dla przychodni podstawowej opieki zdrowotnej z programu Fundusze Europejskie na Infrastrukturę, Klimat, Środowisko 2021–2027. Projekt „Wsparcie podstawowej opieki zdrowotnej (POZ)”, nr FENX.06.01-IP.03-0001/23, priorytet FENX.06 Zdrowie. Operatorem (grantodawcą) jest NFZ Centrala, a wnioski oceniają oddziały wojewódzkie.
 
@@ -41,7 +43,66 @@ Katalog jest zamknięty (`regulaminy/feniks_poz_zakres_rzeczowy.csv`). Można wy
 2. **IT.** Serwery z backupem i macierzą, komputery, laptopy, UPS, switche, drukarki, tablety i smartfony do kontaktu z pacjentem, centrala z IVR, chatboty do rejestracji (licencja bez abonamentu) i oprogramowanie, w tym do opieki koordynowanej.
 3. **Roboty budowlane.** Dostosowanie pomieszczeń do nowych świadczeń, bez zmiany kubatury i bez dodatkowych pozwoleń. Wyjątek dotyczy powodzian.
 
-Przy każdej pozycji harmonogramu (HRP) trzeba mieć szacowanie wartości zamówienia, a oceniający może o nie poprosić. HRP staje się załącznikiem do umowy. Zakupy muszą spełniać zasady z Zaleceń, czyli rozeznanie rynku i zapytanie ofertowe powyżej 80 tys. zł.
+Przy każdej pozycji harmonogramu (HRP) trzeba mieć szacowanie wartości zamówienia przed złożeniem wniosku, a oceniający może poprosić o dokumentację z szacowania (ogłoszenie III naboru). HRP staje się załącznikiem do umowy. Zasady zakupów są w sekcji „Szacowanie i zakupy” niżej, wyłącznie według tekstu Zaleceń.
+
+## Szacowanie i zakupy (Zalecenia Grantodawcy z 3.03.2026, rozdział 4, i wzór procedury zakupów, załącznik 5)
+
+Tekst źródłowy: `regulaminy/feniks_poz_zalecenia_2026-03-03.txt` i `regulaminy/feniks_poz_zal5_procedura_zakupow.txt`. Zalecenia NFZ może aktualizować, więc przed każdą odpowiedzią o zakupach sprawdzasz, czy na feniks.nfz.gov.pl nie ma nowszej wersji.
+
+**Błąd z 8.12.2026, którego nie powtarzasz.** Napisaliśmy w grupie, że powyżej 80 tys. zł „potrzebne jest zapytanie ofertowe”. To nieprawda. Powyżej 80 tys. zł netto obowiązuje rozeznanie rynku, a jedną z trzech dopuszczalnych form są cenniki z co najmniej trzech stron internetowych. Poprawił nas publicznie Dariusz Kozakiewicz, który rozlicza projekty FEnIKS.
+
+**Szacowanie (obowiązkowe przy każdej pozycji, przed zamówieniem i przed wnioskiem).** Trzy sposoby, można łączyć:
+1. publikacja zapytania cenowego na stronie przychodni,
+2. szacunek z cenników udostępnionych na stronach internetowych,
+3. mailowe zapytanie cenowe do co najmniej 3 potencjalnych wykonawców.
+
+Szacowanie jest skuteczne, gdy daje co najmniej 2 oferty cenowe spełniające wymagania. Dokumentacja to notatka z szacowania podpisana przez osobę, która szacowała (podpis własnoręczny, zaufany albo kwalifikowany), oraz oferty, korespondencja albo wydruki lub zrzuty ekranu z datą. Sam link do strony nie wystarcza. Zaniżenie wartości albo podział zamówienia, żeby zejść pod próg, oznacza nieprawidłowość i wydatki niekwalifikowalne.
+
+**Próg 80 tys. zł netto liczy się osobno w każdej z trzech kategorii HRP** (sprzęt medyczny, IT, roboty budowlane), sumując wydatki tożsame przedmiotowo, podmiotowo i czasowo w ramach przedsięwzięcia.
+
+**Do 80 tys. zł netto w kategorii** nie trzeba dokumentować sposobu wyboru dostawcy. Dokumentacja z szacowania jest jednak wymagana, a wydatek ma być przejrzysty, racjonalny i efektywny.
+
+**Powyżej 80 tys. zł netto w kategorii** obowiązuje rozeznanie rynku:
+- forma do wyboru: zapytanie ofertowe na stronie przychodni, mail do co najmniej 3 wykonawców z właściwej branży albo analiza cenników z co najmniej 3 stron internetowych (udokumentowana wydrukami lub zrzutami z datą),
+- można wykorzystać szacowanie zrobione przy wniosku, jeśli oferty są nadal ważne. Gdy straciły aktualność, rozeznanie się powtarza,
+- trzeba uzyskać co najmniej 2 ważne oferty. Oferta niezgodna z zapytaniem albo nieważna się nie liczy,
+- notatka z rozmów telefonicznych nie zastępuje oferty,
+- protokół z rozeznania: forma, wykaz ofert lub cenników (dołączone), wybrana oferta z uzasadnieniem według kryteriów, data i podpis,
+- do zapytania dołącza się załącznik nr 8 do umowy (oświadczenie o braku powiązań z Rosją), który podpisuje wybrany wykonawca,
+- do protokołu dołącza się oświadczenia o braku powiązań kapitałowych i osobowych, podpisane przez przychodnię i osoby oceniające oferty,
+- zamówień nie wolno udzielać podmiotom powiązanym osobowo lub kapitałowo (wyjątki w pkt 12 rozdziału 4),
+- jedno zapytanie może obejmować kilka pozycji HRP,
+- zasada rozeznania obowiązuje też przy wydatkach poniesionych przed umową o grant, w całym okresie kwalifikowalności od 1.01.2024.
+
+**Nie trzeba** stosować zasady konkurencyjności z Wytycznych 2021–2027 ani publikować w Bazie Konkurencyjności. Podmioty objęte Pzp stosują Pzp i własny regulamin zamówień.
+
+**Opis przedmiotu zamówienia** bez nazw marek, chyba że inaczej się nie da, i wtedy z dopiskiem „lub równoważne”. NFZ zaleca kryteria poza ceną (serwis, koszty eksploatacji, termin).
+
+**Konflikt interesów (ważne w sprzedaży).** Firma, która pomagała przy wniosku, nie może być wykonawcą (wzór procedury, rozdział IV). Zalecenia nazywają współpracę z firmą, która pisze wniosek i dostarcza sprzęt, nieprawidłową i grożącą niekwalifikowalnością. Kapitałownia nie sprzedaje sprzętu, więc to nasz atut wobec firm IT oferujących „wniosek gratis”.
+
+## Czego grant nie pokryje (Zalecenia, rozdział 3)
+
+- Sprzęt używany, powystawowy, poleasingowy, na raty z kredytu albo pożyczki, koszty kredytu na prefinansowanie.
+- Dostawa i montaż sprzętu jako osobna usługa, monitoring wizyjny, wynagrodzenia, amortyzacja, koszty rachunku, prowizje walutowe.
+- Przy robotach: dokumentacja techniczna, audyt energetyczny, klimatyzacja, fotowoltaika, winda, źródła ciepła i OZE, okna i drzwi zewnętrzne, prace na zewnątrz budynku, dach, ingerencja w ściany nośne, części wspólne z innymi osobami prawnymi, pomieszczenia tylko dla personelu (gospodarcze, biurowe, socjalne). Korytarze i klatki proporcjonalnie do powierzchni.
+- Roboty w cudzym budynku wymagają pisemnej zgody właściciela. Budynki zabytkowe są wyłączone z zasady „bez pozwoleń”.
+- Meble medyczne muszą spełniać rozporządzenie MZ z 26.03.2019, inaczej są niekwalifikowalne. USG wszechstronne zgodnie z rozporządzeniem o świadczeniach POZ.
+- Oprogramowanie tylko dla MUŚ z umowy (inaczej proporcjonalnie), licencja płatna jednorazowo albo okresowo do końca przedsięwzięcia, chmura dopuszczalna. Chatbot ma działać na stronie przychodni.
+- Sprzęt ma stać w MUŚ. Wyjątki to USG przenośne na wizyty domowe, tablet i smartfon do wizyt i teleporad, serwer backupowy poza MUŚ.
+- Na sprzęcie z grantu nie wolno zarabiać. Gospodarcze wykorzystanie infrastruktury najwyżej 20% rocznie, z ewidencją.
+- Trzeba zrealizować 100% zakresu z umowy. Wydatki ponad grant przychodnia pokrywa sama, wkład własny nie jest wymagany.
+
+## Wypłata i rozliczenie (Zalecenia, rozdziały 5 i 6, procedura § 9 i § 11)
+
+- Transza w 14 dni od złożenia zapotrzebowania (załącznik 1 do Zaleceń). HRP i HP nie są wnioskiem o wypłatę.
+- Pierwsza zaliczka do 80% grantu, więcej na uzasadniony wniosek. Kolejna po rozliczeniu co najmniej 70% poprzedniej. Refundacja do 100%.
+- Każdą transzę rozlicza się w 3 miesiące, sprawozdaniem okresowym w 5 dni po okresie sprawozdawczym. Pierwszy okres zawsze od 1.01.2024, kolejne po 1–3 pełne miesiące, ciągle.
+- Do sprawozdania skany: faktura (pro forma się nie liczy), dowód zapłaty, wyciąg z ewidencji z kodem projektu (bez pełnej księgowości comiesięczne zestawienie w arkuszu), opis dowodu według załącznika 2, wyciągi z rachunku projektu, dokumentacja szacowania i wyboru oferty, umowa z wykonawcą, protokół odbioru, przy robotach protokół odbioru, BHP i PPOŻ, zgoda właściciela i oświadczenie wykonawcy o BHP i PPOŻ, przy sprzęcie OT albo oświadczenie o braku obowiązku OT. NFZ zaleca zdjęcia przed i po robotach.
+- Na fakturze dopisek o finansowaniu z umowy o powierzenie grantu i numer księgowy. Fakturę z adnotacjami drukuje się tylko raz.
+- Raport końcowy w 5 dni po zatwierdzeniu ostatniego sprawozdania, a przy niezrealizowanych wskaźnikach w 14 dni od końca umowy. Obejmuje promocję, plan profilaktyki (kryt. 23), plan antydyskryminacyjny (kryt. 28), DNSH, wykorzystanie komercyjne.
+- Okres realizacji przedsięwzięć najpóźniej do 30.06.2028. W III naborze rozliczenie można wydłużyć do okresu pozwalającego rozliczyć grant przed końcem projektu (§ 11 ust. 6).
+- Zmiany zakresu rzeczowego, wartości kategorii, kwoty i daty końcowej tylko aneksem. Inne zmiany HRP i HP na zgłoszenie. Zmiana nie może wpływać na ocenę kryteriów.
+- Dokumentację przechowuje się przez realizację i 5 lat trwałości, łącznie z procesem wyceny z etapu wniosku.
 
 ## Jak liczą się punkty (załącznik 3)
 
