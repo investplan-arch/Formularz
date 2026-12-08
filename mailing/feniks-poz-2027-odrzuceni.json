@@ -872,9 +872,11 @@
    "powod": "ocena negatywna",
    "typ": "publiczny",
    "krs": "0000062603",
-   "email": null,
+   "email": "infor@spzoz.wroc.pl",
    "www": null,
-   "vat": "Czynny"
+   "vat": "Czynny",
+   "email_zrodlo": "BZP",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "5591696957",
@@ -5112,9 +5114,11 @@
    "powod": "ocena negatywna",
    "typ": "publiczny",
    "krs": null,
-   "email": null,
+   "email": "spzozkos@gmail.com",
    "www": null,
-   "vat": null
+   "vat": null,
+   "email_zrodlo": "BZP",
+   "wyslano": "2026-12-08 wariant A"
   }
  ]
 }
