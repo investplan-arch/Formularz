@@ -57,7 +57,7 @@ def wariant_a(nazwa, nabor, powod):
              f'bo według {"list" if nabor == "I i II" else "listy"} NFZ {wniosek} {nab} {czas}.</p>'
              '<p>Trwa III nabór i procedura pozwala złożyć kolejny wniosek na to samo miejsce udzielania świadczeń, z tym samym albo innym zakresem.</p>')
     ramka = _ramka('CO POKAZAŁY DWA POPRZEDNIE NABORY', [
-        'Grant dostał każdy wniosek oceniony pozytywnie, razem 3040 grantów na ponad 1,1 mld zł.',
+        'Grant dostał każdy wniosek oceniony pozytywnie, razem ponad 3 tys. grantów na ponad 1,1 mld zł.',
         'Odpadały wnioski z błędem w kryteriach obowiązkowych albo w formie. W II naborze było ich 274 na 1527.',
         'W III naborze pula wynosi 267 mln zł, mniej niż przyznano w samym II naborze. Tym razem o grancie mogą zdecydować punkty.',
     ], 'Drugie podejście ma sens, jeśli wiadomo, co zawiodło za pierwszym razem.')
@@ -71,7 +71,7 @@ def wariant_b():
     wstep = ('<p>jesteśmy Kapitałownią, przygotowujemy wnioski o dotacje i granty. Trwa III nabór grantów FEnIKS dla podstawowej opieki zdrowotnej. NFZ finansuje w nim w 100% sprzęt medyczny, sprzęt IT, '
              'oprogramowanie i remont pomieszczeń w podmiotach, które mają umowę z NFZ na POZ. Jeśli Państwa placówka prowadzi POZ, ten nabór jest dla niej. Prosimy o przekazanie tej wiadomości dyrekcji.</p>')
     ramka = _ramka('CO POKAZAŁY DWA POPRZEDNIE NABORY', [
-        'Grant dostał każdy wniosek oceniony pozytywnie, razem 3040 grantów na ponad 1,1 mld zł.',
+        'Grant dostał każdy wniosek oceniony pozytywnie, razem ponad 3 tys. grantów na ponad 1,1 mld zł.',
         'Co piąty wniosek z II naboru odpadł przez błąd w kryteriach obowiązkowych albo w formie.',
         'W III naborze pula wynosi 267 mln zł, mniej niż przyznano w samym II naborze. Tym razem o grancie mogą zdecydować punkty.',
     ], 'Liczy się wniosek bez błędów i z kompletem punktów, które można zdobyć dokumentami.')

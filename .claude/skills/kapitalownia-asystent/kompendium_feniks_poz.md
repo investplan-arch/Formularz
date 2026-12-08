@@ -69,8 +69,8 @@ Przy remisie decydują najpierw lokalizacja, a potem opieka koordynowana. Punkty
 | | I nabór (ogłoszony 6.08.2024, lista 20.03.2025) | II nabór (ogłoszony 20.02.2026, lista 28.05.2026, aktualizacja 29.07.2026) |
 |---|---|---|
 | Wnioski | 2368 | 1527 |
-| Granty | 1787, razem 670,6 mln zł, średnio 376 tys. zł | 1253, razem 432,9 mln zł, średnio 345 tys. zł |
-| Odrzucone (ocena negatywna albo bez rozpatrzenia) | 582 (25%) | 274 (18%) |
+| Granty | 1786, razem 670,6 mln zł, średnio 376 tys. zł | 1253, razem 432,9 mln zł, średnio 345 tys. zł |
+| Odrzucone (ocena negatywna albo bez rozpatrzenia) | 582 (25%): 531 negatywnych, 51 bez rozpoznania | 274 (18%): 177 negatywnych, 97 bez rozpoznania |
 | Najniższa liczba punktów z grantem | 4 | 2 |
 
 **Wniosek dla sprzedaży.** W I i II naborze grant dostał każdy wniosek oceniony pozytywnie. O porażce decydowały więc błędy w kryteriach obowiązkowych albo braki formalne, a nie punkty. W III naborze pula wynosi 267 mln zł, czyli mniej niż przyznano w II naborze (433 mln zł). Jeśli wniosków będzie podobnie dużo, o grancie zaczną decydować punkty. Nie piszesz tego jako pewnika, tylko jako ryzyko.
@@ -79,7 +79,11 @@ Lista 388 podmiotów, które składały wniosek i nie dostały żadnego grantu, 
 
 ## Na co uważać w rozmowie
 
-- Liczba pacjentów to lista aktywna lekarza POZ w konkretnym MUŚ, według NFZ. Pacjentów filii nie dopisuje się do placówki głównej.
+- Liczba pacjentów to lista aktywna w konkretnym MUŚ. Ogłoszenie: stan na 1. dzień miesiąca poprzedzającego złożenie, procedura § 3 ust. 2: stan na dzień złożenia. Przy progu 5000 albo 10 000 sprawdzić obie daty.
+- Filia nie dostaje grantu, wniosek na filię zostaje bez rozpoznania (§ 2 ust. 2).
+- NFZ wzywa do uzupełnień i wyjaśnień z terminem 3 dni roboczych, przez e-Doręczenia albo ePUAP (§ 7 ust. 11). Klient musi pilnować skrzynki, także w święta.
+- Odwołanie do Prezesa NFZ w 14 dni kalendarzowych od publikacji listy (§ 8 ust. 1).
+- Łącznie w I i II naborze 3039 grantów (w mailach z 8.12.2026 omyłkowo 3040).
 - Remont w budynku wynajmowanym wymaga oświadczenia o prawie do dysponowania nieruchomością na cele budowlane (załącznik 2a).
 - Pomoc publiczna to obowiązkowe uzasadnienie w oświadczeniu 2c. Przy działalności komercyjnej ponad 20% trzeba je dokładnie opisać.
 - Weksel, osobny rachunek, wymogi przy zakupach, oznaczenia promocyjne i sprawozdania to obowiązki po przyznaniu. Możemy pomóc przy rozliczeniu, ale ceny tej usługi nie ma w `wiedza.md`.
