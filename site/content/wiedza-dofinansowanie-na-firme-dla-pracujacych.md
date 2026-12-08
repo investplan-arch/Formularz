@@ -14,6 +14,8 @@ og: og-dofinansowanie-na-firme-dla-pracujacych.png
 
 Osoba pracująca na etacie albo na umowie zlecenia nie dostanie dotacji z urzędu pracy, bo ta wymaga statusu bezrobotnego. Bez odchodzenia z pracy możesz natomiast starać się o pożyczkę Pierwszy biznes - Wsparcie w starcie z BGK, jeśli Twój średni miesięczny przychód z ostatnich 3 miesięcy nie przekracza przeciętnego wynagrodzenia, oraz o premię z Lokalnej Grupy Działania, jeśli mieszkasz na jej obszarze. Środki PFRON także wymagają, żeby nie pozostawać w zatrudnieniu.
 
+Ten poradnik jest dla osób, które pracują i chcą założyć firmę. Jeśli prowadzisz firmę i szukasz dofinansowania do zatrudnienia pracownika, przeczytaj poradnik [Dofinansowanie dla pracodawców](/wiedza/dofinansowanie-dla-pracodawcow/).
+
 ## Dlaczego etat zamyka dotację z urzędu pracy
 
 Dotację na podjęcie działalności z powiatowego urzędu pracy dostaje osoba zarejestrowana jako bezrobotna. Ustawa o rynku pracy i służbach zatrudnienia z 2025 roku nie pozwala mieć tego statusu osobie, która pracuje na podstawie umowy o pracę w jakimkolwiek wymiarze, także na część etatu. Umowa zlecenia i umowa o dzieło to inna praca zarobkowa, więc też wykluczają status bezrobotnego, bez względu na kwotę.

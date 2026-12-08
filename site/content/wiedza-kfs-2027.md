@@ -74,6 +74,10 @@ Firma utrzymuje zatrudnienie przeszkolonej osoby co najmniej przez 3 miesiące o
 
 Najczęstszy powód odrzucenia to ogólne uzasadnienie, na przykład „rozwój kompetencji pracownika”, bez powiązania z priorytetem i potrzebami firmy.
 
+## Inne wsparcie dla pracodawców
+
+Urząd pracy może też zwrócić koszt wyposażenia nowego stanowiska pracy albo dopłacić do wynagrodzenia zatrudnionej osoby. Zebraliśmy to w poradniku [Dofinansowanie dla pracodawców](/wiedza/dofinansowanie-dla-pracodawcow/).
+
 ## Jak możemy pomóc
 
 Przygotowujemy wniosek pracodawcy o środki KFS razem z uzasadnieniem pod priorytety 2027 roku. [Wyślij krótkie zgłoszenie](/kontakt/?usluga=kfs), a sprawdzimy, czy szkolenie pasuje do priorytetów i kiedy rusza nabór w Twoim urzędzie.
