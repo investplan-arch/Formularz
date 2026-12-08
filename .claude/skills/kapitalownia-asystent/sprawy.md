@@ -536,3 +536,4 @@ UWAGA dla obchodów: zgłoszenia z formularza kapitalownia.pl przychodzą od kon
 - 7.12 23.25 UTC właściciel sam wysłał Kuligowskiej wiadomość (FEnIKS POZ, pytanie o pacjentów i zakupy). Czekamy na odpowiedź; cena FEnIKS POZ do ustalenia.
 - 7.12 ok. 23.35 UTC Kuligowska, druga wiadomość (polecenie właściciela): cena zależy od wielkości grantu (pacjenci) i zakresu (sprzęt vs remont), kwotę podamy po odpowiedzi. Przy jej odpowiedzi potrzebna decyzja właściciela o cenie FEnIKS POZ.
 - 8.12 Kuligowska: grant 300 tys. Właściciel zatwierdził cenę FEnIKS POZ (2900 + 3%, rozliczenie 2%/3%), wpisana do wiedza.md. Wysłana cena na Messengerze i pytanie remont czy sprzęt.
+- 8.12 8.23 Kuligowska: GIF z miną (prawdopodobnie zaskoczenie ceną), „sprzęt, wymiana drzwi, ile całość”. Wysłane: całość 20 900 zł (2900 start + 9000 wniosek + 9000 rozliczenie przy remoncie), teraz tylko 2900, reszta po przyznaniu. Możliwa obiekcja cenowa.
