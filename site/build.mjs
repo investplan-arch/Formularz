@@ -100,7 +100,7 @@ function opinieHtml() {
   </figure>`).join('')}</div>`;
 }
 
-const programFoto = { pup: 'pup-start', pfron: 'pfron-start', wws: 'wsparcie-start', lgd: 'rolnicy' };
+const programFoto = { pup: 'pup-start', pfron: 'pfron-start', wws: 'wsparcie-start', lgd: 'lgd-gemini' };
 function programCard(g) {
   const row = (label, value) => `<div class="program__row"><dt>${label}</dt><dd>${value}</dd></div>`;
   const foto = programFoto[g.id] || 'zespol';
