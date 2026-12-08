@@ -8,7 +8,7 @@ hero:
   eyebrow: Wiedza
   title: Jak założyć fundację krok po kroku?
   lead: Fundację zakłada się w kilku krokach, od celu i statutu, przez notariusza, po wpis do KRS. Wyjaśniamy kolejność, koszty i to, co trzeba zrobić zaraz po rejestracji, żeby fundacja mogła startować w konkursach grantowych.
-  image: organizacje
+  image: fundacja-canva
 og: og-jak-zalozyc-fundacje.png
 ---
 
