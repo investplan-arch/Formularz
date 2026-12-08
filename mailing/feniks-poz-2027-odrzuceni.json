@@ -531,9 +531,11 @@
    "powod": "ocena negatywna",
    "typ": "publiczny",
    "krs": "0000012398",
-   "email": null,
+   "email": "administracja@gpz.rzgow.pl",
    "www": null,
-   "vat": "Czynny"
+   "vat": "Czynny",
+   "email_zrodlo": "BZP",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "8291500621",
@@ -3491,9 +3493,11 @@
    "powod": "ocena negatywna",
    "typ": "praktyka/s.c.",
    "krs": "0000187145",
-   "email": null,
+   "email": "dzp@gplek.pl",
    "www": null,
-   "vat": "Zwolniony"
+   "vat": "Zwolniony",
+   "email_zrodlo": "BZP",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "7962956314",
@@ -3743,11 +3747,11 @@
    "powod": "ocena negatywna",
    "typ": "praktyka/s.c.",
    "krs": null,
-   "email": "kjarosz@spzozmswia.opole.pl",
+   "email": "sekretariat@spzozmswia.opole.pl",
    "www": null,
    "vat": null,
-   "email_zrodlo": "TED (przetargi)",
-   "uwaga": "adres imienny pracownika, nie wysłano"
+   "email_zrodlo": "BZP",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "7532447900",
