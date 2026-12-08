@@ -1091,6 +1091,28 @@
    ],
    "sprawdzono": "2026-12-07T23:22",
    "waznosc_dni": 31
+  },
+  {
+   "tekst": "Cena FEnIKS POZ (właściciel 8.12.2026): wniosek 2900 zł na start i 3% po przyznaniu, rozliczenie 2% grantu, przy remoncie 3%",
+   "wartosci": [
+    "2900 zł",
+    "3%",
+    "2%",
+    "9000 zł",
+    "6000 zł",
+    "300 tys. zł"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md",
+   "tagi": [
+    "cena"
+   ],
+   "slowa": [
+    "FEnIKS",
+    "Feniks",
+    "POZ"
+   ],
+   "sprawdzono": "2026-12-08T07:22",
+   "waznosc_dni": 365
   }
  ]
 }

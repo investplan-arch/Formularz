@@ -535,3 +535,4 @@ UWAGA dla obchodów: zgłoszenia z formularza kapitalownia.pl przychodzą od kon
 - 7.12 Agnieszka Kuligowska (Messenger t_1893735322040556, 23.19 UTC): pyta o koszt wniosku FEnIKS (POZ, NFZ, 3. nabór 7.12–7.01) i rozliczenia. Cena FEnIKS POZ nie ustalona, propozycja dla właściciela 1500 + 3% (wniosek), rozliczenie osobno. Draft Messenger w czacie, czeka na „wyślij”.
 - 7.12 23.25 UTC właściciel sam wysłał Kuligowskiej wiadomość (FEnIKS POZ, pytanie o pacjentów i zakupy). Czekamy na odpowiedź; cena FEnIKS POZ do ustalenia.
 - 7.12 ok. 23.35 UTC Kuligowska, druga wiadomość (polecenie właściciela): cena zależy od wielkości grantu (pacjenci) i zakresu (sprzęt vs remont), kwotę podamy po odpowiedzi. Przy jej odpowiedzi potrzebna decyzja właściciela o cenie FEnIKS POZ.
+- 8.12 Kuligowska: grant 300 tys. Właściciel zatwierdził cenę FEnIKS POZ (2900 + 3%, rozliczenie 2%/3%), wpisana do wiedza.md. Wysłana cena na Messengerze i pytanie remont czy sprzęt.
