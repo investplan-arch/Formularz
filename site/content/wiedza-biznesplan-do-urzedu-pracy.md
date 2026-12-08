@@ -8,7 +8,7 @@ hero:
   eyebrow: Wiedza
   title: Jak napisać biznesplan, który przejdzie ocenę w urzędzie pracy?
   lead: Biznesplan do PUP nie musi być długi, ale musi być realny i spójny. Pokazujemy, na co patrzy oceniający i jak policzyć prognozę bez zawyżania liczb.
-  image: biznesplan
+  image: biznesplan-canva
 og: og-biznesplan-do-urzedu-pracy.png
 ---
 

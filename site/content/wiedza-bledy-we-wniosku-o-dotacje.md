@@ -8,7 +8,7 @@ hero:
   eyebrow: Wiedza
   title: Najczęstsze błędy we wniosku o dotację i jak ich uniknąć
   lead: Większość odrzuconych wniosków nie przegrywa przez zły pomysł, tylko przez braki formalne, niespójne liczby albo krok zrobiony w złej kolejności. Pokazujemy, co sprawdzić, zanim złożysz dokumenty.
-  image: dokumenty
+  image: bledy-canva
 og: og-bledy-we-wniosku-o-dotacje.png
 ---
 

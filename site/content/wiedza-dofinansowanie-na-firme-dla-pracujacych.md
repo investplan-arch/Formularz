@@ -8,7 +8,7 @@ hero:
   eyebrow: Wiedza
   title: Dofinansowanie na firmę, gdy pracujesz na etacie. Co jest dla Ciebie otwarte?
   lead: Etat albo zlecenie zamyka dotację z urzędu pracy, ale nie zamyka wszystkich drzwi. Pokazujemy, z czego możesz skorzystać bez rezygnacji z pracy i kiedy odejście z pracy się opłaca.
-  image: praca
+  image: praca-canva
 og: og-dofinansowanie-na-firme-dla-pracujacych.png
 ---
 
