@@ -69,7 +69,7 @@ def wariant_a(nazwa, nabor, powod):
 def wariant_b():
     temat = 'Grant NFZ dla przychodni POZ do 600 tys. zł na sprzęt i IT, wnioski do 7 stycznia'
     wstep = ('<p>jesteśmy Kapitałownią, przygotowujemy wnioski o dotacje i granty. Trwa III nabór grantów FEnIKS dla podstawowej opieki zdrowotnej. NFZ finansuje w nim w 100% sprzęt medyczny, sprzęt IT, '
-             'oprogramowanie i remont pomieszczeń przychodni, która ma umowę z NFZ na POZ.</p>')
+             'oprogramowanie i remont pomieszczeń w podmiotach, które mają umowę z NFZ na POZ. Jeśli Państwa placówka prowadzi POZ, ten nabór jest dla niej. Prosimy o przekazanie tej wiadomości dyrekcji.</p>')
     ramka = _ramka('CO POKAZAŁY DWA POPRZEDNIE NABORY', [
         'Grant dostał każdy wniosek oceniony pozytywnie, razem 3040 grantów na ponad 1,1 mld zł.',
         'Co piąty wniosek z II naboru odpadł przez błąd w kryteriach obowiązkowych albo w formie.',

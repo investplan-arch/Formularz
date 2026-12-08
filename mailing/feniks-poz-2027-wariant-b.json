@@ -1,0 +1,318 @@
+{
+ "opis": "Wariant B FEnIKS POZ, wysłane 8.12.2026 w UDW (5 paczek), adresy z ogłoszeń BZP",
+ "wyslano": "2026-12-08 wariant B",
+ "adresy": [
+  {
+   "nip": "5521274352",
+   "nazwa": "Zespół Opieki Zdrowotnej w Suchej Beskidzkiej",
+   "email": "zamowienia@zozsuchabeskidzka.pl",
+   "miasto": "Sucha Beskidzka"
+  },
+  {
+   "nip": "5941248545",
+   "nazwa": "Samodzielny Publiczny Zakład Opieki Zdrowotnej w Choszcznie",
+   "email": "przetarg@spzozchoszczno.pl",
+   "miasto": "Choszczno"
+  },
+  {
+   "nip": "7342631078",
+   "nazwa": "Samodzielny Publiczny Zakład Opieki Zdrowotnej - Szpital im. dr. J.Dietla w Krynicy-Zdroju",
+   "email": "zampub@szpital-krynica.pl",
+   "miasto": "Krynica-Zdrój"
+  },
+  {
+   "nip": "8132892063",
+   "nazwa": "Samodzielny Publiczny Zakład Opieki Zdrowotnej Ministerstwa Spraw Wewętrznych i Administracji w Rzeszowie",
+   "email": "zaopatrzenie@szpitalmswia.rzeszow.pl",
+   "miasto": "Rzeszów"
+  },
+  {
+   "nip": "9661319909",
+   "nazwa": "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W ŁAPACH",
+   "email": "przetargi@szpitallapy.pl",
+   "miasto": "Łapy"
+  },
+  {
+   "nip": "6271923530",
+   "nazwa": "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ  ZESPÓŁ SZPITALI MIEJSKICH",
+   "email": "zp@zsm.com.pl",
+   "miasto": "Chorzów"
+  },
+  {
+   "nip": "6222256387",
+   "nazwa": "Zespół Zakładów Opieki Zdrowotnej W Ostrowie Wielkopolskim",
+   "email": "zamowienia@szpital.oswp.pl",
+   "miasto": "Ostrów Wielkopolski"
+  },
+  {
+   "nip": "7941527016",
+   "nazwa": "Samodzielny Publiczny Zakład Opieki Zdrowotnej w Przeworsku",
+   "email": "zampubliczne@spzoz-przeworsk.pl",
+   "miasto": "Przeworsk"
+  },
+  {
+   "nip": "8131501971",
+   "nazwa": "Samodzielny Publiczny Zespół Opieki Zdrowotnej Nr 1 w Rzeszowie",
+   "email": "zp@spzoz1.rzeszow.pl",
+   "miasto": "Rzeszów"
+  },
+  {
+   "nip": "8231422165",
+   "nazwa": "Samodzielny Publiczny Zakład Opieki Zdrowotnej",
+   "email": "zp@spzozsokolow.pl",
+   "miasto": "Sokołów Podlaski"
+  },
+  {
+   "nip": "7122483842",
+   "nazwa": "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W ŚWIDNIKU",
+   "email": "zp@spzozswidnik.pl",
+   "miasto": "Świdnik"
+  },
+  {
+   "nip": "6821436049",
+   "nazwa": "Szpital im. Ojca Rafała z Proszowic Samodzielny Publiczny Zespół Opieki Zdrowotnej w Proszowicach",
+   "email": "dzp@spzoz.proszowice.pl",
+   "miasto": "Proszowice"
+  },
+  {
+   "nip": "8891269126",
+   "nazwa": "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ",
+   "email": "poczta@szpitalradziejow.pl",
+   "miasto": "Radziejów"
+  },
+  {
+   "nip": "7971576723",
+   "nazwa": "Samodzielny Publiczny Zakład Opieki Zdrowotnej w Nowym Mieście nad Pilicą",
+   "email": "przetargi@zoz-nowemiasto.net",
+   "miasto": "Nowe Miasto nad Pilicą"
+  },
+  {
+   "nip": "5431754901",
+   "nazwa": "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W BIELSKU PODLASKIM",
+   "email": "zamowienia@spzoz-bielsk.pl",
+   "miasto": "Bielsk Podlaski"
+  },
+  {
+   "nip": "00031766500028",
+   "nazwa": "Samodzielny Publiczny Zakład Opieki Zdrowotnej Zespół Opieki Zdrowotnej",
+   "email": "zp@zoz.glucholazy.pl",
+   "miasto": "Głuchołazy"
+  },
+  {
+   "nip": "7811617330",
+   "nazwa": "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI W POZNANIU IM. PROF. LUDWIKA BIERKOWSKIEGO",
+   "email": "zamowienia@szpitalmswia.poznan.pl",
+   "miasto": "Poznań"
+  },
+  {
+   "nip": "7931400573",
+   "nazwa": "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W LUBACZOWIE",
+   "email": "zam.pub@szpital.lubaczowski.com",
+   "miasto": "Lubaczów"
+  },
+  {
+   "nip": "6561830417",
+   "nazwa": "GMINNY OŚRODEK ZDROWIA W WODZISŁAWIU",
+   "email": "administracja@gozwodzislaw.pl",
+   "miasto": "Wodzisław"
+  },
+  {
+   "nip": "8551601917",
+   "nazwa": "Centrum Medyczne FREGATA sp. z o.o.",
+   "email": "zamowienia@cmfregata.pl",
+   "miasto": "Świnoujście"
+  },
+  {
+   "nip": "9261676422",
+   "nazwa": "Zachodnie Centrum Medyczne sp. zo.o.",
+   "email": "sekretariat@szpitalzcm.pl",
+   "miasto": "Krosno Odrzańskie"
+  },
+  {
+   "nip": "9372188022",
+   "nazwa": "SPZOZ SZPITAL KOLEJOWY W WILKOWICACH-BYSTREJ",
+   "email": "zam.publiczne@szpital-kolejowy.com",
+   "miasto": "Wilkowice"
+  },
+  {
+   "nip": "7881750689",
+   "nazwa": "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ IMIENIA DOKTORA KAZIMIERZA HOŁOGI",
+   "email": "dzp@szpital-nowytomysl.pl",
+   "miasto": "Nowy Tomyśl"
+  },
+  {
+   "nip": "8141468382",
+   "nazwa": "Samodzielny Publiczny Zespół Opieki Zdrowotnej",
+   "email": "przetargi@szpital.kolbuszowa.pl",
+   "miasto": "Kolbuszowa"
+  },
+  {
+   "nip": "5711458598",
+   "nazwa": "Samodzielny Publiczny Zakład Opieki Zdrowotnej w Działdowie",
+   "email": "przetargi@spzoz-dzialdowo.pl",
+   "miasto": "Działdowo"
+  },
+  {
+   "nip": "7991725818",
+   "nazwa": "Samodzielny Publiczny Zespół Zakładów Opieki Zdrowotnej w Szydłowcu",
+   "email": "przetargi@zoz.szydlowiec.pl",
+   "miasto": "Szydłowiec"
+  },
+  {
+   "nip": "5341949570",
+   "nazwa": "Samodzielny Publiczny Zespół Zakładów Opieki Zdrowotnej",
+   "email": "sekretariat@szpitalnawrzesinie.pl",
+   "miasto": "Pruszków"
+  },
+  {
+   "nip": "6681580495",
+   "nazwa": "SAMODZIELNY PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W TURKU",
+   "email": "sekretariat@szpital.turek.pl",
+   "miasto": "Turek"
+  },
+  {
+   "nip": "5521425035",
+   "nazwa": "SAMODZIELNY GMINNY ZAKŁAD OPIEKI ZDROWOTNEJ W ZEMBRZYCACH",
+   "email": "gzoz541@wp.pl",
+   "miasto": "Zembrzyce"
+  },
+  {
+   "nip": "6871640438",
+   "nazwa": "SAMODZIELNY PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W SANOKU",
+   "email": "zam.pub@zozsanok.pl",
+   "miasto": "Sanok"
+  },
+  {
+   "nip": "8661455641",
+   "nazwa": "SAMODZIELNY PUBLICZNY ZESPÓŁ ZAKŁADÓW OPIEKI ZDROWOTNEJ W STASZOWIE",
+   "email": "przetargi@szpitalstaszow.pl",
+   "miasto": "Staszów"
+  },
+  {
+   "nip": "7431641641",
+   "nazwa": "Zespół Opieki Zdrowotnej w Lidzbarku Warmińskim",
+   "email": "zamowienia.publiczne@zozlw.pl",
+   "miasto": "Lidzbark Warmiński"
+  },
+  {
+   "nip": "6342303764",
+   "nazwa": "Samodzielny Publiczny Zakład Lecznictwa Ambulatoryjnego w Katowicach „Moja Przychodnia”",
+   "email": "dzp@spzla-katowice.pl",
+   "miasto": "Katowice"
+  },
+  {
+   "nip": "7321786485",
+   "nazwa": "MIEJSKA PRZYCHODNIA ZDROWIA W OZORKOWIE",
+   "email": "mpz@bitserwis.pl",
+   "miasto": "Ozorków"
+  },
+  {
+   "nip": "9910498289",
+   "nazwa": "Stobrawskie Centrum Medyczne Sp. z o. o.",
+   "email": "przetargi@szpital-kup.eu",
+   "miasto": "Kup"
+  },
+  {
+   "nip": "9491763544",
+   "nazwa": "SP ZOZ Miejski Szpital Zespolony w Częstochowie",
+   "email": "zp@zsm.czest.pl",
+   "miasto": "Częstochowa"
+  },
+  {
+   "nip": "6621518570",
+   "nazwa": "Zespół Opieki Zdrowotnej w Pińczowie",
+   "email": "zamowieniapubliczne@szpitalpinczow.pl",
+   "miasto": "Pińczów"
+  },
+  {
+   "nip": "7132393684",
+   "nazwa": "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W ŁĘCZNEJ",
+   "email": "sekretariat@szpital.leczna.pl",
+   "miasto": "Łęczna"
+  },
+  {
+   "nip": "8321789610",
+   "nazwa": "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W WIELUNIU",
+   "email": "sekretariat@szpital-wielun.pl",
+   "miasto": "Wieluń"
+  },
+  {
+   "nip": "7661015232",
+   "nazwa": "ZESPÓŁ OPIEKI ZDROWOTNEJ W WĄGROWCU",
+   "email": "zampub@szpitalwagrowiec.pl",
+   "miasto": "Wągrowiec"
+  },
+  {
+   "nip": "8191014861",
+   "nazwa": "Zespół Opieki Zdrowotnej w Strzyżowie",
+   "email": "przetargi.uc@zozstrzyzow.pl",
+   "miasto": "Strzyżów"
+  },
+  {
+   "nip": "8571688560",
+   "nazwa": "SAMODZIELNY PUBLICZNY ZESPÓŁ ZAKŁADÓW OPIEKI ZDROWOTNEJ W GRYFICACH",
+   "email": "zamowienia@medicam.pl",
+   "miasto": "Gryfice"
+  },
+  {
+   "nip": "7551641023",
+   "nazwa": "Zespół Opieki Zdrowotnej w Białej",
+   "email": "szpitalbiala@pro.onet.pl",
+   "miasto": "Biała"
+  },
+  {
+   "nip": "5391333279",
+   "nazwa": "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ W PARCZEWIE",
+   "email": "zamowienia@spzozparczew.pl",
+   "miasto": "Parczew"
+  },
+  {
+   "nip": "5491591851",
+   "nazwa": "ZESPÓŁ OPIEKI ZDROWOTNEJ W OŚWIĘCIMIU",
+   "email": "zamowienia@szpitaloswiecim.pl",
+   "miasto": "Oświęcim"
+  },
+  {
+   "nip": "5751653596",
+   "nazwa": "Samodzielny Publiczny Zespół Opieki Zdrowotnej w Lublińcu",
+   "email": "przetargi@spzozlubliniec.pl",
+   "miasto": "Lubliniec"
+  },
+  {
+   "nip": "8161452585",
+   "nazwa": "SAMODZIELNY PUBLICZNY ZESPÓŁ OPIEKI ZDROWOTNEJ W LEŻAJSKU",
+   "email": "zamowienia@spzoz-lezajsk.pl",
+   "miasto": "Leżajsk"
+  },
+  {
+   "nip": "6271669770",
+   "nazwa": "ZESPÓŁ OPIEKI ZDROWOTNEJ W ŚWIĘTOCHŁOWICACH SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ W RESTRUKTURYZACJI",
+   "email": "zamowieniapubliczne@zoz.net.pl",
+   "miasto": "Świętochłowice"
+  },
+  {
+   "nip": "6811690668",
+   "nazwa": "Samodzielny Publiczny Zakład Opieki Zdrowotnej w Myślenicach",
+   "email": "dzp@szpitalmyslenice.pl",
+   "miasto": "Myślenice"
+  },
+  {
+   "nip": "8842201447",
+   "nazwa": "Samodzielny Publiczny Zespół Opieki Zdrowotnej w Świdnicy",
+   "email": "zamowienia@szpital.swidnica.pl",
+   "miasto": "Świdnica"
+  },
+  {
+   "nip": "5832580921",
+   "nazwa": "SAMODZIELNY PUBLICZNY ZAKŁAD OPIEKI ZDROWOTNEJ MINISTERSTWA SPRAW WEWNĘTRZNYCH I ADMINISTRACJI W GDAŃSKU",
+   "email": "dzp@zozmswia.gda.pl",
+   "miasto": "Gdańsk"
+  },
+  {
+   "nip": "3020002009",
+   "nazwa": "Regionalne Centrum Medyczne w Białogardzie Sp. z o.o.",
+   "email": "przetargi@szpitalbialogard.pl",
+   "miasto": "Białogard"
+  }
+ ]
+}
