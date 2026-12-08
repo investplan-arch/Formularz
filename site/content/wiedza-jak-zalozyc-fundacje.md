@@ -9,6 +9,7 @@ hero:
   title: Jak założyć fundację krok po kroku?
   lead: Fundację zakłada się w kilku krokach, od celu i statutu, przez notariusza, po wpis do KRS. Wyjaśniamy kolejność, koszty i to, co trzeba zrobić zaraz po rejestracji, żeby fundacja mogła startować w konkursach grantowych.
   image: organizacje
+og: og-jak-zalozyc-fundacje.png
 ---
 
 Fundację zakłada fundator, czyli osoba fizyczna albo prawna, która składa oświadczenie o jej ustanowieniu w formie aktu notarialnego i przeznacza na nią majątek. Potem fundator albo zarząd przyjmuje statut i składa przez internet wniosek o wpis do Krajowego Rejestru Sądowego. Fundacja uzyskuje osobowość prawną z chwilą wpisu do KRS. Podstawą jest ustawa z 6 kwietnia 1984 roku o fundacjach.

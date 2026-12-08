@@ -10,6 +10,7 @@ hero:
   title: Jak dostać pożyczkę Wsparcie w starcie na założenie firmy?
   lead: Pożyczkę z programu BGK dostaje się u regionalnego pośrednika, który ocenia biznesplan i Twoją zdolność do spłaty. Wyjaśniamy, kto może się o nią starać, co przygotować i kiedy ma przewagę nad dotacją.
   image: wsparcie-start
+og: og-wsparcie-w-starcie-jak-dostac-pozyczke.png
 ---
 
 Pożyczkę „Pierwszy biznes - Wsparcie w starcie” dostaniesz wtedy, gdy należysz do jednej z grup uprawnionych w programie, złożysz wniosek u pośrednika finansowego obsługującego Twój region i przekonasz go biznesplanem, że firma będzie w stanie spłacać raty. Pośrednik nie sprawdza tylko formalności. Ocenia pomysł, liczby i zabezpieczenie, a decyzję podejmuje samodzielnie. Poniżej opisujemy, jak ten proces wygląda od strony praktycznej i na co zwrócić uwagę, zanim złożysz dokumenty.

@@ -11,7 +11,7 @@ hero:
   ctaHref: /kontakt/?usluga=wws
   secondary: Napisz na Messengerze
   secondaryHref: https://m.me/1235937636280516
-  image: spotkanie
+  image: wsparcie-start
 ---
 
 ::: section

@@ -9,6 +9,7 @@ hero:
   title: Środki PFRON na rozpoczęcie działalności. Komu przysługują i ile można dostać?
   lead: Osoba z orzeczeniem o niepełnosprawności może dostać jednorazowe środki PFRON na założenie firmy. Wyjaśniamy warunki, wysokość, procedurę i to, czym ta forma różni się od dotacji z urzędu pracy.
   image: pfron-start
+og: og-srodki-pfron-na-dzialalnosc.png
 ---
 
 Środki PFRON na rozpoczęcie działalności to bezzwrotne wsparcie z art. 12a ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych. Może je dostać osoba z orzeczeniem o niepełnosprawności, która jest zarejestrowana w powiatowym urzędzie pracy jako bezrobotna albo jako poszukująca pracy i nie pozostaje w zatrudnieniu. Kwota wynosi do 6-krotności przeciętnego wynagrodzenia, a przy zobowiązaniu do prowadzenia firmy przez co najmniej 24 miesiące do 15-krotności. Umowę zawiera się ze starostą, a w praktyce sprawę prowadzi powiatowy urząd pracy.

@@ -9,6 +9,7 @@ hero:
   title: KFS 2027. Jak pracodawca dostaje pieniądze na szkolenia?
   lead: Krajowy Fundusz Szkoleniowy płaci za kursy, egzaminy i studia podyplomowe pracowników oraz właściciela firmy. Wyjaśniamy zasady z nowej ustawy o rynku pracy, priorytety na 2027 rok i to, jak napisać wniosek, który urząd pracy przyjmie.
   image: szkolenia
+og: og-kfs-2027.png
 ---
 
 Krajowy Fundusz Szkoleniowy (KFS) to pieniądze z Funduszu Pracy na kształcenie osób, które już pracują. Wniosek składa pracodawca albo osoba prowadząca jednoosobową firmę, w powiatowym urzędzie pracy właściwym dla siedziby lub miejsca prowadzenia działalności. Od 2025 roku zasady określa ustawa z 20 marca 2025 r. o rynku pracy i służbach zatrudnienia, więc część informacji, które krążą w internecie, jest już nieaktualna.

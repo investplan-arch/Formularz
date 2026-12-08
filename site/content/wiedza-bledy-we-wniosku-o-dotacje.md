@@ -9,6 +9,7 @@ hero:
   title: Najczęstsze błędy we wniosku o dotację i jak ich uniknąć
   lead: Większość odrzuconych wniosków nie przegrywa przez zły pomysł, tylko przez braki formalne, niespójne liczby albo krok zrobiony w złej kolejności. Pokazujemy, co sprawdzić, zanim złożysz dokumenty.
   image: dokumenty
+og: og-bledy-we-wniosku-o-dotacje.png
 ---
 
 Wnioski o dotację z urzędu pracy, środki PFRON czy wsparcie z Lokalnej Grupy Działania najczęściej wracają albo przepadają z trzech powodów. Pierwszy to braki formalne, takie jak brak podpisu, załącznika czy złożenie dokumentów po terminie. Drugi to słabości merytoryczne, czyli biznesplan, który nie przekonuje, i wydatki bez uzasadnienia. Trzeci to błędy proceduralne, gdy ktoś rejestruje firmę albo robi zakupy przed podpisaniem umowy. Każdy z nich da się wyeliminować, jeśli przed złożeniem wniosku przejdziesz go punkt po punkcie.

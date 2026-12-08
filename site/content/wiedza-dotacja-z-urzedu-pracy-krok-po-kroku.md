@@ -9,6 +9,7 @@ hero:
   title: Jak dostać dotację z urzędu pracy krok po kroku?
   lead: Przechodzimy przez cały proces po kolei, od rejestracji w urzędzie pracy do rozliczenia zakupów. Przy każdym etapie piszemy, na co uważać i co sprawdzić w regulaminie swojego urzędu.
   image: pup-start
+og: og-dotacja-z-urzedu-pracy-krok-po-kroku.png
 ---
 
 Dotację z urzędu pracy (formalnie jednorazowe środki na podjęcie działalności gospodarczej) może dostać przede wszystkim osoba zarejestrowana w powiatowym urzędzie pracy jako bezrobotna, która w ostatnich 12 miesiącach nie prowadziła firmy. Droga do pieniędzy ma stałą kolejność. Najpierw rejestracja w PUP, potem nabór, wniosek z biznesplanem, ocena, umowa i zabezpieczenie. Dopiero po podpisaniu umowy zakładasz firmę, robisz zakupy i je rozliczasz. Najwięcej problemów bierze się z pomylenia tej kolejności albo z pominięcia zapisów regulaminu konkretnego urzędu.
