@@ -17,3 +17,6 @@ rozliczenie: https://unsplash.com/photos/1554224155-8d04cb21cd6c
 pozyczka: https://unsplash.com/photos/1559526324-4b87b5e36e44
 zabezpieczenie: https://unsplash.com/photos/1554224154-26032ffc0d07
 feniks-poz: grafika własna Kapitałowni wygenerowana w Canvie (projekt DAHdIENrewM, 8.12.2026)
+pup-start: grafika własna Kapitałowni z Canvy (DAHdIdbDxOE, 8.12.2026)
+pfron-start: grafika własna Kapitałowni z Canvy (DAHdIXY0oUU, 8.12.2026)
+wsparcie-start: grafika własna Kapitałowni z Canvy (DAHdIQX1rkE, 8.12.2026)
