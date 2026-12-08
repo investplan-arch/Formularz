@@ -8,7 +8,7 @@ hero:
   eyebrow: Wiedza
   title: Jak rozliczyć dotację z urzędu pracy i nie musieć jej oddawać?
   lead: Rozliczenie składa się z dwóch etapów. Najpierw dokumentujesz wydatki, potem przez co najmniej 12 miesięcy prowadzisz firmę zgodnie z umową. Wyjaśniamy, co sprawdza urząd i kiedy pojawia się obowiązek zwrotu.
-  image: rozliczenie
+  image: rozliczenie-gemini
 og: og-rozliczenie-dotacji-z-urzedu-pracy.png
 ---
 

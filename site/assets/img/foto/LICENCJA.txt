@@ -27,3 +27,4 @@ fundacja-canva: grafika własna Kapitałowni z Canvy (DAHdIvkAfdM, 8.12.2026)
 kfs-gemini: grafika własna Kapitałowni wygenerowana w Gemini (Nano Banana), 8.12.2026
 wydatki-gemini: grafika własna Kapitałowni wygenerowana w Gemini (Nano Banana), 8.12.2026
 lgd-gemini: grafika własna Kapitałowni wygenerowana w Gemini (Nano Banana), 8.12.2026
+rozliczenie-gemini: grafika własna Kapitałowni wygenerowana w Gemini (Nano Banana), 8.12.2026
