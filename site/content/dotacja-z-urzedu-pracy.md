@@ -11,7 +11,7 @@ hero:
   ctaHref: /kontakt/?usluga=pup
   secondary: Napisz na Messengerze
   secondaryHref: https://m.me/1235937636280516
-  image: start-firmy
+  image: pup-start
 ---
 
 ::: section

@@ -8,7 +8,8 @@ hero:
   eyebrow: Wiedza
   title: Jak napisać biznesplan, który przejdzie ocenę w urzędzie pracy?
   lead: Biznesplan do PUP nie musi być długi, ale musi być realny i spójny. Pokazujemy, na co patrzy oceniający i jak policzyć prognozę bez zawyżania liczb.
-  image: biznesplan
+  image: biznesplan-canva
+og: og-biznesplan-do-urzedu-pracy.png
 ---
 
 Biznesplan do urzędu pracy przechodzi ocenę wtedy, gdy przekonuje urzędnika, że firma ma szansę utrzymać się co najmniej przez wymagane 12 miesięcy, a każda złotówka z dotacji jest potrzebna do jej uruchomienia. Liczy się realność pomysłu, Twoje kwalifikacje, znajomość rynku, uzasadnienie każdego wydatku i prognoza finansowa, która uwzględnia wszystkie koszty, w tym składki ZUS i podatek. Ważna jest też forma. Każdy powiatowy urząd pracy ma własny wzór formularza, więc biznesplan pisze się zawsze pod konkretny urząd i konkretny nabór.
