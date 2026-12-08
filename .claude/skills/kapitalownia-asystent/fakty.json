@@ -1113,6 +1113,21 @@
    ],
    "sprawdzono": "2026-12-08T07:22",
    "waznosc_dni": 365
+  },
+  {
+   "tekst": "FEnIKS POZ, zalecenia grantodawcy 11/2026: dopuszcza się zakup licencji na oprogramowanie w chmurze; oprogramowanie ma obejmować miejsce udzielania świadczeń z umowy, przy użyciu w innych miejscach kwalifikowalna część proporcjonalna; chat boty w chmurze niekwalifikowalne",
+   "wartosci": [],
+   "zrodlo": "https://feniks.nfz.gov.pl/wp-content/uploads/2026/11/Zalecenia-grantodawcy.pdf",
+   "tagi": [
+    "warunek"
+   ],
+   "slowa": [
+    "chmur",
+    "FEnIKS",
+    "licencj"
+   ],
+   "sprawdzono": "2026-12-08T07:28",
+   "waznosc_dni": 365
   }
  ]
 }
