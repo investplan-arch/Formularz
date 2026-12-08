@@ -37,7 +37,7 @@ Granty NFZ dla przychodni podstawowej opieki zdrowotnej z programu Fundusze Euro
 
 ## Na co
 
-Katalog jest zamknięty (`regulaminy/feniks_poz_zakres_rzeczowy.csv`). Można wybrać jedną kategorię, na przykład sam sprzęt IT.
+Katalog jest zamknięty (`regulaminy/feniks_poz_zakres_rzeczowy.csv`). Nie trzeba realizować wszystkich kategorii, ale sprzęt IT i oprogramowanie nie mogą stanowić 100% wydatków (FAQ NFZ). Do 8.12.2026 pisaliśmy tu błędnie, że wolno wziąć sam sprzęt IT.
 
 1. **Sprzęt medyczny.** Ponad 50 pozycji, między innymi USG (przenośne i wszechstronne), EKG, holtery EKG i ciśnieniowe, spirometr, system do prób wysiłkowych, KTG, dermatoskop, szybkie testy w tym CRP, koncentrator tlenu, wózki, fotel ginekologiczny, meble medyczne, lampy UV i oczyszczacze powietrza. Sprzęt do fizjoterapii (oznaczony gwiazdką) jest dostępny dopiero po nowelizacji rozporządzenia.
 2. **IT.** Serwery z backupem i macierzą, komputery, laptopy, UPS, switche, drukarki, tablety i smartfony do kontaktu z pacjentem, centrala z IVR, chatboty do rejestracji (licencja bez abonamentu) i oprogramowanie, w tym do opieki koordynowanej.
@@ -103,6 +103,54 @@ Szacowanie jest skuteczne, gdy daje co najmniej 2 oferty cenowe spełniające wy
 - Okres realizacji przedsięwzięć najpóźniej do 30.06.2028. W III naborze rozliczenie można wydłużyć do okresu pozwalającego rozliczyć grant przed końcem projektu (§ 11 ust. 6).
 - Zmiany zakresu rzeczowego, wartości kategorii, kwoty i daty końcowej tylko aneksem. Inne zmiany HRP i HP na zgłoszenie. Zmiana nie może wpływać na ocenę kryteriów.
 - Dokumentację przechowuje się przez realizację i 5 lat trwałości, łącznie z procesem wyceny z etapu wniosku.
+
+## Odpowiedzi NFZ z FAQ projektu (feniks.nfz.gov.pl/index.php/faq/, odczyt 8.12.2026)
+
+FAQ to oficjalne stanowisko grantodawcy, ale nie zmienia procedury. Gdy FAQ i procedura się różnią, mówisz o tym klientowi i opierasz się na procedurze.
+
+Wniosek i pacjenci
+- Wniosek składa się tylko na główne MUŚ, ale do liczby pacjentów można doliczyć pacjentów z filii w tej samej gminie. Grantobiorca z I naboru może złożyć wniosek na kolejne MUŚ w tej samej gminie tylko wtedy, gdy jego pacjenci nie byli doliczeni wcześniej.
+- Liczą się tylko pacjenci z listy aktywnej lekarza POZ, bez deklaracji do pielęgniarki i położnej. Minimum nie ma.
+- Stan listy według FAQ i kryterium obowiązkowego nr 2: pierwszy dzień miesiąca poprzedzającego złożenie, w pkt 3.8 wniosku dane z ostatniego zestawienia zatwierdzonego przez NFZ. Procedura § 3 ust. 2 mówi o dniu złożenia, więc przy progu sprawdzasz obie daty.
+- Limit 200 tys. euro dotyczy sumy wszystkich naborów i wszystkich MUŚ. Kurs III naboru 4,3938 zł, czyli 878 760 zł.
+- Opieka koordynowana nie jest obowiązkowa, daje tylko punkty.
+- Do wniosku nie dołącza się umowy z NFZ, zaświadczeń z ZUS ani US, ofert z szacowania. Rachunek bankowy potrzebny dopiero przy umowie (można użyć rachunku z poprzedniego grantu, jeśli nie służy niczemu innemu).
+- Załączniki 3 (komplementarność) i 4 (plan antydyskryminacyjny) nie mają wzoru NFZ.
+- Oświadczenie o pomocy publicznej musi wskazać, czy podmiot prowadzi działalność gospodarczą czy niegospodarczą, z danymi do oceny przesłanek z art. 107 ust. 1 TFUE. To kryterium obowiązkowe.
+- Pełnomocnictwo w formie pisemnej (odręcznie albo e-podpisem, skan odręcznego wystarcza), z umocowaniem do złożenia wniosku. Warto dopisać składanie wyjaśnień.
+- W HRP wpisuje się kwotę planowaną do rozliczenia, nie wyższą niż grant (np. dwa urządzenia po 180 tys. zł przy limicie 300 tys. zł wpisuje się po 150 tys. zł). Przy każdej pozycji cena jednostkowa. Kilka sztuk tego samego sprzętu wolno, jeśli to uzasadnione. Meble medyczne najlepiej jedną pozycją z uśrednioną ceną.
+- Zakup w Polsce albo w innym kraju UE.
+
+Wydatki
+- Instalacja, konfiguracja i montaż sprzętu przez firmę są niekwalifikowalne. Zapytanie może je obejmować, ale do HRP wpisuje się tylko koszt kwalifikowalny.
+- Doprowadzenie zasilania do stanowiska i ławki medyczne w poczekalni są kwalifikowalne (roboty i meble), montaż szaf serwerowych nie. Rolety i żaluzje montowane na stałe w silnie doświetlonych pomieszczeniach są dopuszczalne. Posadzka R10 wystarczy, R11 jest pożądana.
+- Aktualizacja oprogramowania (np. rozszerzenie licencji istniejącego systemu) jest niekwalifikowalna, kwalifikowalny jest zakup.
+- Sprzęt kupiony wcześniej (np. USG z października 2025) można rozliczyć, jeśli spełnia warunki, bo wydatki liczą się od 1.01.2024.
+- Na sprzęcie z grantu nie wolno robić badań prywatnych ani zarabiać, także gdy część zapłacono z własnych środków. Sprzęt służy tylko świadczeniom POZ, nie AOS.
+- VAT jest kwalifikowalny, jeśli nie można go odliczyć.
+- Zestaw komputerowy to jednostka z systemem OEM, monitor, mysz i klawiatura, All in One bez monitora, notebook ze stacją dokującą i napędem.
+
+Zakupy (uzupełnienie Zaleceń)
+- Zapytania nie muszą być na wzorze NFZ. Dokumenty rozeznania po podpisaniu umowy powinny mieć logo UE.
+- Szacowanie trzeba zrobić nawet przy jednym potencjalnym wykonawcy. Wydruk ceny z internetu ma zawierać nazwę sprzedawcy, nazwę towaru, parametry, cenę i datę.
+- Do progu 80 tys. zł sumuje się wszystkie pozycje kategorii, nawet wysłane do różnych oferentów.
+
+Umowa, weksel, rozliczenie
+- Wzór umowy nie podlega negocjacjom. Załączniki do umowy przygotowuje grantobiorca.
+- Weksel in blanco z deklaracją obowiązkowo w 7 dni po umowie (w uzasadnionych przypadkach 14 dni więcej), liczy się data wpływu do oddziału NFZ. Podpisy przy NFZ albo notariuszu. Małżonek osoby fizycznej wystawiającej weksel musi podpisać albo wyrazić zgodę, chyba że jest rozdzielność majątkowa.
+- Przedłużenie umowy tylko przy opóźnieniu niezawinionym przez przychodnię.
+- Trwałość według FAQ 5 lat od rozliczenia projektu przez NFZ, czyli mniej więcej do połowy 2033. Obowiązek trwałości ciąży na podmiocie (NIP), zmiana MUŚ w trwałości wymaga indywidualnej zgody, a przy robotach może być niemożliwa.
+- Niewykorzystaną zaliczkę zwraca się w 7 dni od końca okresu sprawozdawczego. Z rachunku projektu płaci się tylko faktury projektu, bez lokat i przelewów na własne konto. Fakturę opłaconą po okresie sprawozdawczym rozlicza się w kolejnym. Sprawozdanie najwcześniej w ostatnim dniu okresu. Błędy na fakturze tylko korektą. (Ta część FAQ była odczytana w streszczeniu, przed cytowaniem klientowi sprawdź na stronie.)
+- Kolejny, IV nabór będzie tylko, jeśli zostaną środki. Media nazywają III nabór ostatnim.
+
+## Co piszą firmy doradcze (tylko do sprawdzenia, nie jako fakt)
+
+Przegląd 8.12.2026: collect.pl, mdotacje.pl, dotacje-online.pl, rozliczeniamedyczne.pl, biznesmedical.pl (webinar 3.12), ekg24.pl (sklep ze sprzętem). Żadna nie podaje cen, wszystkie oferują bezpłatną konsultację. Rozbieżności, które mogą wracać w rozmowach:
+- praktyki lekarskie jako wnioskodawcy (jedni piszą, że mogą, inni, że trzeba pytać NFZ),
+- chatboty w chmurze (procedura i Zalecenia dopuszczają licencję bez abonamentu na stronie przychodni),
+- część firm pisze, że 2 oferty potrzebne są zawsze, a Zalecenia mówią o 2 ofertach jako warunku skutecznego szacowania i rozeznania,
+- collect.pl radzi powtarzać szacowanie po 3 miesiącach, Zalecenia mówią tylko o ważności ofert,
+- NFZ na spotkaniu 25.02.2026 miał zalecać wycenę po cenie najwyższej albo średniej z ofert (dotacje-online.pl, II nabór, niesprawdzone).
 
 ## Jak liczą się punkty (załącznik 3)
 
