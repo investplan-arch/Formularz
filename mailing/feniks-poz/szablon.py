@@ -20,20 +20,20 @@ WARUNKI = [
     ('Wysokość grantu', 'do 300, 450 albo 600 tys. zł, zależnie od liczby pacjentów na liście aktywnej'),
     ('Dofinansowanie', '100% kosztów kwalifikowalnych'),
     ('Na co', 'sprzęt medyczny, sprzęt IT i oprogramowanie, remont pomieszczeń bez zmiany kubatury'),
-    ('Wydatki', 'kwalifikowalne od 1 stycznia 2024'),
+    ('Wydatki', 'od 1 stycznia 2024, także w przedsięwzięciach rozpoczętych przed podpisaniem umowy, jeśli spełniają warunki programu'),
     ('Wypłata', 'zaliczka albo refundacja'),
 ]
 
 CO_ROBIMY = [
-    'Układamy zakres zakupów pod zamknięty katalog NFZ i harmonogram (HRP) z szacowaniem wartości każdej pozycji.',
-    'Piszemy uzasadnienia do 18 kryteriów obowiązkowych, w tym pomocy publicznej, dostępności i zasady DNSH, bo tu odpadała większość wniosków.',
-    'Przygotowujemy załączniki, które dają punkty. To plan działań profilaktycznych, plan działań antydyskryminacyjnych, opis komplementarności, telemedycyna i rozwiązania klimatyczne.',
-    'Oddajemy komplet gotowy do podpisu i wysyłki na skrzynkę NFZ.',
+    '<b>Zakres i harmonogram.</b> Dobieramy zakupy z zamkniętego katalogu NFZ i przygotowujemy harmonogram z szacowaniem wartości każdej pozycji.',
+    '<b>Kryteria obowiązkowe.</b> Piszemy uzasadnienia do wszystkich 18, w tym pomocy publicznej, dostępności i zasady „nie czyń poważnej szkody”. Tu odpadała większość odrzuconych wniosków.',
+    '<b>Punkty.</b> Przygotowujemy załączniki, za które są punkty, czyli plan profilaktyki, plan działań antydyskryminacyjnych, opis komplementarności oraz elementy telemedycyny i klimatu.',
+    '<b>Wysyłka.</b> Oddajemy komplet gotowy do podpisu i wysłania na skrzynkę NFZ.',
 ]
 
-STOPKA = ('<p style="margin-top:22px">Pozdrawiam<br><b>Kapitałownia</b></p>'
+STOPKA = ('<p style="margin-top:22px">Pozdrawiam<br><b>Kapitałownia</b><br><span style="color:#5d625f">doradztwo w pozyskiwaniu dotacji i grantów, NIP 7393982505</span></p>'
           '<p style="margin-top:22px;font-size:12px;color:#8a8f8c">Piszemy do Państwa, bo placówka figuruje na publicznej liście wniosków NFZ albo w publicznym rejestrze. '
-          'Administratorem danych jest Kapitałownia. Jeśli nie chcą Państwo dostawać od nas wiadomości, wystarczy odpisać „nie”, a adres usuniemy.</p>')
+          'Administratorem danych jest Kapitałownia. Jeśli nie chcą Państwo dostawać od nas wiadomości, wystarczy odpisać „nie”, a adres usuniemy z listy.</p>')
 
 def _html(wstep, ramka, krok):
     return ('<div style="font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.55;color:#1d2622;max-width:620px">'
@@ -50,9 +50,12 @@ def wariant_a(nazwa, nabor, powod):
     nab = 'w I i II naborze' if nabor == 'I i II' else f'w {nabor} naborze'
     wniosek = 'Państwa wnioski' if nabor == 'I i II' else 'Państwa wniosek'
     czas = POWOD[powod] if nabor != 'I i II' else 'nie dostały grantu'
-    temat = f'FEnIKS POZ, III nabór do 7 stycznia. {nazwa_krotka(nazwa)} może złożyć wniosek ponownie'
-    wstep = (f'<p>piszemy w sprawie grantu FEnIKS dla POZ. Według list NFZ {wniosek} {nab} {czas}. '
-             'Trwa III nabór, a procedura grantowa pozwala złożyć kolejny wniosek na to samo miejsce udzielania świadczeń, z tym samym albo innym zakresem.</p>')
+    temat = 'Grant NFZ dla POZ. Drugie podejście w III naborze, wnioski do 7 stycznia'
+    lista = {'I': 'z 20 marca 2025 r.', 'II': 'z 29 lipca 2026 r.', 'I i II': 'z obu naborów'}[nabor]
+    if nabor == 'I i II': lista = 'z obu naborów'
+    wstep = ('<p>jesteśmy Kapitałownią, przygotowujemy wnioski o dotacje i granty. Piszemy w sprawie grantu FEnIKS dla POZ, '
+             f'bo według {"list" if nabor == "I i II" else "listy"} NFZ {wniosek} {nab} {czas}.</p>'
+             '<p>Trwa III nabór i procedura pozwala złożyć kolejny wniosek na to samo miejsce udzielania świadczeń, z tym samym albo innym zakresem.</p>')
     ramka = _ramka('CO POKAZAŁY DWA POPRZEDNIE NABORY', [
         'Grant dostał każdy wniosek oceniony pozytywnie, razem 3040 grantów na ponad 1,1 mld zł.',
         'Odpadały wnioski z błędem w kryteriach obowiązkowych albo w formie. W II naborze było ich 274 na 1527.',
@@ -65,7 +68,7 @@ def wariant_a(nazwa, nabor, powod):
 
 def wariant_b():
     temat = 'Grant NFZ dla przychodni POZ do 600 tys. zł na sprzęt i IT, wnioski do 7 stycznia'
-    wstep = ('<p>trwa III nabór grantów FEnIKS dla podstawowej opieki zdrowotnej. NFZ finansuje w nim w 100% sprzęt medyczny, sprzęt IT, '
+    wstep = ('<p>jesteśmy Kapitałownią, przygotowujemy wnioski o dotacje i granty. Trwa III nabór grantów FEnIKS dla podstawowej opieki zdrowotnej. NFZ finansuje w nim w 100% sprzęt medyczny, sprzęt IT, '
              'oprogramowanie i remont pomieszczeń przychodni, która ma umowę z NFZ na POZ.</p>')
     ramka = _ramka('CO POKAZAŁY DWA POPRZEDNIE NABORY', [
         'Grant dostał każdy wniosek oceniony pozytywnie, razem 3040 grantów na ponad 1,1 mld zł.',

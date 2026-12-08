@@ -75,9 +75,10 @@
    "powod": "ocena negatywna",
    "typ": "publiczny",
    "krs": "0000002863",
-   "email": "SEKRETARIAT@MGP-SWIECIE.PL",
+   "email": "sekretariat@mgp-swiecie.pl",
    "www": "WWW.MGP-SWIECIE.PL",
-   "vat": "Czynny"
+   "vat": "Czynny",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "8762008352",
@@ -127,9 +128,11 @@
    "powod": "negatywna i bez rozpatrzenia",
    "typ": "publiczny",
    "krs": null,
-   "email": null,
+   "email": "biuro@zoz-szczebrzeszyn.pl",
    "www": null,
-   "vat": null
+   "vat": null,
+   "email_zrodlo": "TED (przetargi)",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "5361051381",
@@ -166,9 +169,11 @@
    "powod": "negatywna i bez rozpatrzenia",
    "typ": "publiczny",
    "krs": "0000061507",
-   "email": null,
+   "email": "zamowienia@spzoz-wegrow.home.pl",
    "www": null,
-   "vat": "Zwolniony"
+   "vat": "Zwolniony",
+   "email_zrodlo": "TED (przetargi)",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "5212953687",
@@ -270,9 +275,11 @@
    "powod": "ocena negatywna",
    "typ": "publiczny",
    "krs": null,
-   "email": null,
+   "email": "zp@szpitalkolno.pl",
    "www": null,
-   "vat": null
+   "vat": null,
+   "email_zrodlo": "TED (przetargi)",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "5881951872",
@@ -296,9 +303,10 @@
    "powod": "ocena negatywna",
    "typ": "spółka",
    "krs": "0001091559",
-   "email": "PALMEDNOVA@OP.PL",
+   "email": "palmednova@op.pl",
    "www": null,
-   "vat": "Zwolniony"
+   "vat": "Zwolniony",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "5891639679",
@@ -426,9 +434,11 @@
    "powod": "negatywna i bez rozpatrzenia",
    "typ": "publiczny",
    "krs": null,
-   "email": null,
+   "email": "sekretariat@spzozkolo.pl",
    "www": null,
-   "vat": null
+   "vat": null,
+   "email_zrodlo": "TED (przetargi)",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "7861720722",
@@ -504,9 +514,11 @@
    "powod": "ocena negatywna",
    "typ": "publiczny",
    "krs": null,
-   "email": null,
+   "email": "agnieszka.stogowska@szpitalkamien.pl",
    "www": null,
-   "vat": null
+   "vat": null,
+   "email_zrodlo": "TED (przetargi)",
+   "uwaga": "adres imienny pracownika, nie wysłano"
   },
   {
    "nip": "7282352913",
@@ -842,9 +854,10 @@
    "powod": "ocena negatywna",
    "typ": "publiczny",
    "krs": "0000011353",
-   "email": "SEKRETARIAT@SZPITALMSW.NET",
+   "email": "sekretariat@szpitalmsw.net",
    "www": "WWW.SZPITALMSW.NET",
-   "vat": "Czynny"
+   "vat": "Czynny",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "8942460800",
@@ -972,9 +985,11 @@
    "powod": "ocena negatywna",
    "typ": "publiczny",
    "krs": "0000023700",
-   "email": null,
+   "email": "sekretariat@szpitalgolub.pl",
    "www": null,
-   "vat": "Czynny"
+   "vat": "Czynny",
+   "email_zrodlo": "TED (przetargi)",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "7123275749",
@@ -1362,9 +1377,11 @@
    "powod": "ocena negatywna",
    "typ": "publiczny",
    "krs": null,
-   "email": null,
+   "email": "przetargi@spzozlosice.pl",
    "www": null,
-   "vat": null
+   "vat": null,
+   "email_zrodlo": "TED (przetargi)",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "5321643299",
@@ -1401,9 +1418,10 @@
    "powod": "bez rozpatrzenia",
    "typ": "praktyka/s.c.",
    "krs": "0000054086",
-   "email": "TONO@LASKI.EDU.PL",
+   "email": "tono@laski.edu.pl",
    "www": "WWW.LASKI.EDU.PL",
-   "vat": "Czynny"
+   "vat": "Czynny",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "7581077981",
@@ -1674,9 +1692,11 @@
    "powod": "ocena negatywna",
    "typ": "praktyka/s.c.",
    "krs": null,
-   "email": null,
+   "email": "dz@szpitalolesno.pl",
    "www": null,
-   "vat": null
+   "vat": null,
+   "email_zrodlo": "TED (przetargi)",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "7921970406",
@@ -1856,9 +1876,10 @@
    "powod": "ocena negatywna",
    "typ": "publiczny",
    "krs": "0000021376",
-   "email": "SEKRETARIAT@SZPITAL-GRAJEWO.PL",
+   "email": "sekretariat@szpital-grajewo.pl",
    "www": "WWW.SZPITAL-GRAJEWO.PL",
-   "vat": "Czynny"
+   "vat": "Czynny",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "5842334017",
@@ -1869,9 +1890,11 @@
    "powod": "ocena negatywna",
    "typ": "publiczny",
    "krs": null,
-   "email": null,
+   "email": "przetargi@7szmw.pl",
    "www": null,
-   "vat": null
+   "vat": null,
+   "email_zrodlo": "TED (przetargi)",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "5922124256",
@@ -1921,9 +1944,11 @@
    "powod": "ocena negatywna",
    "typ": "publiczny",
    "krs": "0000098958",
-   "email": null,
+   "email": "biuro@bozp.com.pl",
    "www": null,
-   "vat": "Zwolniony"
+   "vat": "Zwolniony",
+   "email_zrodlo": "TED (przetargi)",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "8421770610",
@@ -1934,9 +1959,11 @@
    "powod": "ocena negatywna",
    "typ": "publiczny",
    "krs": "0000492641",
-   "email": null,
+   "email": "zamowienia@szpitalmiastko.pl",
    "www": null,
-   "vat": "Czynny"
+   "vat": "Czynny",
+   "email_zrodlo": "TED (przetargi)",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "7441590282",
@@ -2012,9 +2039,11 @@
    "powod": "ocena negatywna",
    "typ": "publiczny",
    "krs": "0001273299",
-   "email": null,
+   "email": "zamowienia@szpital-ostroda.pl",
    "www": null,
-   "vat": "Czynny"
+   "vat": "Czynny",
+   "email_zrodlo": "TED (przetargi)",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "7822461162",
@@ -2168,9 +2197,11 @@
    "powod": "ocena negatywna",
    "typ": "publiczny",
    "krs": "0000005301",
-   "email": null,
+   "email": "zampub@spzoz-miedzychod.com.pl",
    "www": null,
-   "vat": "Czynny"
+   "vat": "Czynny",
+   "email_zrodlo": "TED (przetargi)",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "6211825249",
@@ -2207,9 +2238,10 @@
    "powod": "ocena negatywna",
    "typ": "publiczny",
    "krs": "0000251663",
-   "email": "DZIAL.ORGANIZACYJNY@SZPITAL.KALISZ.PL",
+   "email": "dzial.organizacyjny@szpital.kalisz.pl",
    "www": "WWW.SZPITAL.KALISZ.PL",
-   "vat": "Czynny"
+   "vat": "Czynny",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "5542982924",
@@ -2480,9 +2512,11 @@
    "powod": "ocena negatywna",
    "typ": "publiczny",
    "krs": "0000026735",
-   "email": null,
+   "email": "sekretariat@szpitalopoczno.pl",
    "www": null,
-   "vat": "Czynny"
+   "vat": "Czynny",
+   "email_zrodlo": "TED (przetargi)",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "7252356177",
@@ -2558,9 +2592,10 @@
    "powod": "bez rozpatrzenia",
    "typ": "spółka",
    "krs": "0000189329",
-   "email": "MULTIMED@POCZTA.ONET.PL",
+   "email": "multimed@poczta.onet.pl",
    "www": null,
-   "vat": "Czynny"
+   "vat": "Czynny",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "6521760610",
@@ -2649,9 +2684,10 @@
    "powod": "ocena negatywna",
    "typ": "publiczny",
    "krs": "0000042195",
-   "email": "SPZOZSIEKIELA@TIMTECH.PL",
+   "email": "spzozsiekiela@timtech.pl",
    "www": "WWW.BIP.SPZOZSIEKIELA.TIMTECH.PL",
-   "vat": "Zwolniony"
+   "vat": "Zwolniony",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "5751891108",
@@ -2727,9 +2763,10 @@
    "powod": "ocena negatywna",
    "typ": "publiczny",
    "krs": "0000008143",
-   "email": "MGOZSEDZISZOW@OP.PL",
+   "email": "mgozsedziszow@op.pl",
    "www": null,
-   "vat": "Czynny"
+   "vat": "Czynny",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "6631616647",
@@ -2792,9 +2829,10 @@
    "powod": "ocena negatywna",
    "typ": "praktyka/s.c.",
    "krs": "0000003146",
-   "email": "SZOZ.MICHALOW@WP.PL",
+   "email": "szoz.michalow@wp.pl",
    "www": null,
-   "vat": "Zwolniony"
+   "vat": "Zwolniony",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "8631697084",
@@ -2805,9 +2843,12 @@
    "powod": "ocena negatywna",
    "typ": "publiczny",
    "krs": "0000395064",
-   "email": "SEKRETARIAT@SZPITAL OPATOW.PL",
+   "email": "przetargi@szpitalopatow.pl",
    "www": null,
-   "vat": "Czynny"
+   "vat": "Czynny",
+   "email_krs": "SEKRETARIAT@SZPITAL OPATOW.PL",
+   "email_zrodlo": "TED (przetargi)",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "8871648719",
@@ -3208,9 +3249,11 @@
    "powod": "ocena negatywna",
    "typ": "publiczny",
    "krs": null,
-   "email": null,
+   "email": "przetargi@spzoz.wlodawa.pl",
    "www": null,
-   "vat": null
+   "vat": null,
+   "email_zrodlo": "TED (przetargi)",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "7122812895",
@@ -3429,9 +3472,11 @@
    "powod": "ocena negatywna",
    "typ": "praktyka/s.c.",
    "krs": null,
-   "email": null,
+   "email": "konrad_budynek@sggw.edu.pl",
    "www": null,
-   "vat": "Czynny"
+   "vat": "Czynny",
+   "email_zrodlo": "TED (przetargi)",
+   "uwaga": "adres imienny pracownika, nie wysłano"
   },
   {
    "nip": "5311422527",
@@ -3494,9 +3539,11 @@
    "powod": "ocena negatywna",
    "typ": "spółka",
    "krs": "0000456064",
-   "email": null,
+   "email": "przetargi@scol.warszawa.pl",
    "www": null,
-   "vat": "Czynny"
+   "vat": "Czynny",
+   "email_zrodlo": "TED (przetargi)",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "5661019200",
@@ -3507,9 +3554,11 @@
    "powod": "ocena negatywna",
    "typ": "publiczny",
    "krs": "0000008892",
-   "email": null,
+   "email": "zp1@szpitalciechanow.com.pl",
    "www": null,
-   "vat": "Czynny"
+   "vat": "Czynny",
+   "email_zrodlo": "TED (przetargi)",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "5242748756",
@@ -3520,9 +3569,10 @@
    "powod": "ocena negatywna",
    "typ": "praktyka/s.c.",
    "krs": "0000407897",
-   "email": "SEKRETARIAT@ZOZBT.WAW.PL",
+   "email": "sekretariat@zozbt.waw.pl",
    "www": "WWW.ZOZBT.WAW.PL",
-   "vat": "Czynny"
+   "vat": "Czynny",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "5340027058",
@@ -3689,9 +3739,11 @@
    "powod": "ocena negatywna",
    "typ": "praktyka/s.c.",
    "krs": null,
-   "email": null,
+   "email": "kjarosz@spzozmswia.opole.pl",
    "www": null,
-   "vat": null
+   "vat": null,
+   "email_zrodlo": "TED (przetargi)",
+   "uwaga": "adres imienny pracownika, nie wysłano"
   },
   {
    "nip": "7532447900",
@@ -3806,9 +3858,10 @@
    "powod": "ocena negatywna",
    "typ": "spółka",
    "krs": "0000067530",
-   "email": "GABMED1@WP.PL",
+   "email": "gabmed1@wp.pl",
    "www": null,
-   "vat": "Czynny"
+   "vat": "Czynny",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "8133273296",
@@ -3884,9 +3937,11 @@
    "powod": "ocena negatywna",
    "typ": "publiczny",
    "krs": null,
-   "email": null,
+   "email": "zamowienia.publiczne@szpital.sejny.pl",
    "www": null,
-   "vat": null
+   "vat": null,
+   "email_zrodlo": "TED (przetargi)",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "7221267455",
@@ -4144,9 +4199,10 @@
    "powod": "ocena negatywna",
    "typ": "publiczny",
    "krs": "0000519933",
-   "email": "MAZUR-MED@WP.PL",
+   "email": "mazur-med@wp.pl",
    "www": "WWW.MAZURMED.MRAGOWO.PL",
-   "vat": "Czynny"
+   "vat": "Czynny",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "7842489347",
@@ -4430,9 +4486,11 @@
    "powod": "ocena negatywna",
    "typ": "praktyka/s.c.",
    "krs": "0000290122",
-   "email": null,
+   "email": "kjedraszak@szpitalwrzesnia.home.pl",
    "www": null,
-   "vat": "Czynny"
+   "vat": "Czynny",
+   "email_zrodlo": "TED (przetargi)",
+   "uwaga": "adres imienny pracownika, nie wysłano"
   },
   {
    "nip": "7661990463",
@@ -4573,9 +4631,11 @@
    "powod": "ocena negatywna",
    "typ": "publiczny",
    "krs": null,
-   "email": null,
+   "email": "kontakt@przychodnia.stargard.pl",
    "www": null,
-   "vat": null
+   "vat": null,
+   "email_zrodlo": "TED (przetargi)",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "7250003003",
@@ -4599,9 +4659,10 @@
    "powod": "ocena negatywna",
    "typ": "spółka",
    "krs": "0000600619",
-   "email": "DUDKAUBER@GMAIL.COM",
+   "email": "dudkauber@gmail.com",
    "www": null,
-   "vat": "Niezarejestrowany"
+   "vat": "Niezarejestrowany",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "7271783897",
@@ -4703,9 +4764,11 @@
    "powod": "ocena negatywna",
    "typ": "praktyka/s.c.",
    "krs": "0000330633",
-   "email": null,
+   "email": "zamowienia@pcm-szpital.pl",
    "www": null,
-   "vat": "Czynny"
+   "vat": "Czynny",
+   "email_zrodlo": "TED (przetargi)",
+   "wyslano": "2026-12-08 wariant A"
   },
   {
    "nip": "7292386368",
