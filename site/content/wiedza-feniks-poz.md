@@ -1,13 +1,13 @@
 ---
-title: FEnIKS dla POZ, III nabór grantów NFZ do 600 tys. zł. Poradnik 2026/2027 | Kapitałownia
-description: Grant NFZ dla przychodni POZ z programu FEnIKS. III nabór od 7 grudnia 2026 do 7 stycznia 2027, do 600 tys. zł na sprzęt medyczny, IT i remont, 100% kosztów. Kto może złożyć wniosek, jak liczą się punkty, dlaczego wnioski odpadały i jak przygotować dobry wniosek.
+title: FEnIKS dla POZ, III nabór grantów NFZ do 600 tys. zł | Kapitałownia
+description: III nabór FEnIKS dla POZ do 7 stycznia 2027. Do 600 tys. zł na sprzęt medyczny, IT i remont, 100% kosztów. Punktacja, błędy z I i II naboru, lista kontrolna.
 path: /wiedza/feniks-poz/
 layout: article
 date: 2026-12-08
 hero:
   eyebrow: Poradnik dla przychodni POZ
   title: FEnIKS dla POZ. Jak przychodnia dostaje do 600 tys. zł od NFZ?
-  lead: Trwa III nabór grantów na sprzęt medyczny, IT i remont gabinetów. Pula jest mniejsza niż w poprzednich naborach, więc tym razem liczą się punkty. Zebraliśmy w jednym miejscu zasady z procedury NFZ, kryteria oceny, wyniki dwóch poprzednich naborów i najczęstsze powody odrzucenia.
+  lead: Trwa III nabór grantów na sprzęt medyczny, IT i remont gabinetów. Pula jest mniejsza niż w poprzednich naborach, więc tym razem o grancie mogą zdecydować punkty. Zebraliśmy w jednym miejscu zasady z procedury NFZ, kryteria oceny, wyniki dwóch poprzednich naborów i najczęstsze powody odrzucenia.
   image: feniks-poz
 og: og-feniks-poz.png
 ---
@@ -34,7 +34,9 @@ FEnIKS dla POZ to grant Narodowego Funduszu Zdrowia dla przychodni podstawowej o
 | Wypłata | zaliczka (pierwsza do 80% grantu) albo refundacja |
 | Trwałość | 5 lat od ostatniej płatności |
 
-Liczbę pacjentów liczy się dla konkretnego miejsca udzielania świadczeń (MUŚ), według listy aktywnej lekarza POZ w NFZ, na pierwszy dzień miesiąca przed złożeniem wniosku. Pacjentów filii nie dopisuje się do placówki głównej.
+Liczbę pacjentów liczy się dla konkretnego miejsca udzielania świadczeń (MUŚ), według listy aktywnej w NFZ. Ogłoszenie naboru mówi o stanie na pierwszy dzień miesiąca poprzedzającego złożenie wniosku, czyli 1 listopada przy wniosku złożonym w grudniu i 1 grudnia przy wniosku złożonym w styczniu. Procedura mówi o stanie na dzień złożenia. Jeśli przychodnia jest blisko progu 5000 albo 10 000 pacjentów, sprawdź grupę dla obu dat, zanim wpiszesz kwotę, bo wniosek nie może zawierać kwoty wyższej niż wynikająca z grupy.
+
+> **Filia nie dostanie grantu.** Wniosek złożony na filię podmiotu POZ zostaje bez rozpoznania (§ 2 ust. 2 procedury). Filia to miejsce, w którym lekarz POZ przyjmuje tylko w wybrane dni i godziny, krócej niż od 8.00 do 18.00, bo pacjenci mają w tym czasie zapewnioną opiekę w innym miejscu tego samego świadczeniodawcy. Zanim wybierzesz miejsce do wniosku, sprawdź, czy w umowie z NFZ nie jest ono filią.
 
 ## Kto może złożyć wniosek
 
@@ -65,7 +67,7 @@ Grant nie pokryje utrzymania systemów informatycznych, abonamentów, najmu, lea
 
 Ocena ma dwa etapy. Najpierw oceniający sprawdza 18 kryteriów obowiązkowych w formule TAK albo NIE. Jedno NIE oznacza ocenę negatywną, bez względu na to, jak dobra jest reszta wniosku. Wśród tych kryteriów są pomoc publiczna, trwałość, zasada „nie czyń poważnej szkody” (DNSH), standard dostępności POZ, równość szans, odporność na zmiany klimatu i poprawne przypisanie wydatków do kategorii.
 
-Wnioski ocenione pozytywnie dostają punkty w kryteriach rankingujących, łącznie około 40.
+Wnioski ocenione pozytywnie dostają punkty w kryteriach rankingujących, łącznie do 40. Niespełnienie kryterium rankingującego nie powoduje odrzucenia, tylko zero punktów w tym kryterium.
 
 | Kryterium | Punkty |
 |---|---|
@@ -82,9 +84,9 @@ Wnioski ocenione pozytywnie dostają punkty w kryteriach rankingujących, łącz
 | Komplementarność z innymi projektami | 1 |
 | Gospodarka obiegu zamkniętego, adaptacja do klimatu, efektywność energetyczna lub OZE | po 1, razem do 3 |
 
-Przy równej liczbie punktów decyduje najpierw lokalizacja, a potem opieka koordynowana.
+Gdy kilka wniosków ma tyle samo punktów na granicy listy, decydują najpierw punkty za lokalizację, a potem za opiekę koordynowaną. Jeśli i to nie rozstrzyga, NFZ może nie podpisać umowy z żadnym z nich.
 
-> **Punkty, które zdobywa się dokumentami.** Diagnostyka, telemedycyna, plan profilaktyki, cyfryzacja, dostępność, plan antydyskryminacyjny, komplementarność i klimat to razem około 11 punktów. Nie wymagają zmiany umowy z NFZ ani lokalizacji, tylko dobrze opisanego zakresu i załączników. Deklaracja opieki koordynowanej we wszystkich grupach daje kolejne 10 punktów, ale wiąże przychodnię w dniu podpisania umowy.
+> **Punkty w zasięgu każdej przychodni.** Diagnostyka, telemedycyna, plan profilaktyki, cyfryzacja, dostępność ponad standard, plan antydyskryminacyjny, komplementarność i klimat to razem 11 punktów. Nie wymagają zmiany umowy z NFZ ani lokalizacji. Zależą od tego, co obejmuje projekt i jak jest opisany we wniosku i załącznikach. To nie są puste deklaracje, bo przychodnia musi je potem zrealizować, a NFZ może to sprawdzić. Deklaracja opieki koordynowanej we wszystkich grupach daje kolejne 10 punktów, ale przychodnia musi realizować te świadczenia najpóźniej w dniu podpisania umowy o grant.
 
 ## Przykład. Ile punktów może mieć przychodnia
 
@@ -103,14 +105,16 @@ Przychodnia z miasta nie wpłynie na lokalizację, ale może dołożyć opiekę 
 
 ## Co pokazały dwa poprzednie nabory
 
-Policzyliśmy wyniki z list opublikowanych przez NFZ.
+Policzyliśmy wyniki z list opublikowanych przez NFZ (stan list z 7 grudnia 2026).
 
 | | I nabór | II nabór |
 |---|---|---|
 | Złożone wnioski | 2368 | 1527 |
-| Przyznane granty | 1787 na 670,6 mln zł | 1253 na 432,9 mln zł |
-| Średni grant | 376 tys. zł | 345 tys. zł |
-| Wnioski bez grantu (ocena negatywna albo bez rozpatrzenia) | 582, czyli 25% | 274, czyli 18% |
+| Przyznane granty | 1786 na 670,6 mln zł | 1253 na 432,9 mln zł |
+| Średni grant | około 376 tys. zł | około 346 tys. zł |
+| Ocena negatywna | 531 | 177 |
+| Bez rozpoznania | 51 | 97 |
+| Razem bez grantu | 582, czyli 25% | 274, czyli 18% |
 | Najniższa liczba punktów z grantem | 4 | 2 |
 
 W obu naborach grant dostał każdy wniosek oceniony pozytywnie, nawet z kilkoma punktami. O porażce decydowały więc błędy w kryteriach obowiązkowych albo braki formalne, a nie ranking.
@@ -122,9 +126,10 @@ W obu naborach grant dostał każdy wniosek oceniony pozytywnie, nawet z kilkoma
 1. **Jedno NIE w kryteriach obowiązkowych.** Najczęściej przy pomocy publicznej, zasadzie DNSH, dostępności i trwałości, gdzie oświadczenie trzeba uzasadnić, a nie tylko zaznaczyć.
 2. **Zakup spoza katalogu albo w złej kategorii.** Katalog jest zamknięty, a pozycja przypisana do niewłaściwej kategorii to błąd w kryterium obowiązkowym.
 3. **Zła grupa grantu.** Liczba pacjentów liczona dla całego podmiotu zamiast dla konkretnego miejsca udzielania świadczeń albo z innej daty.
-4. **Braki formalne.** Brak podpisu kwalifikowanego, zaufanego albo osobistego, brak załącznika, wysyłka na złą skrzynkę albo po terminie. Takie wnioski zostają bez rozpatrzenia.
-5. **Remont w wynajmowanym lokalu bez oświadczenia** o prawie do dysponowania nieruchomością na cele budowlane.
-6. **Pomoc publiczna przy działalności komercyjnej.** Gdy przychodnia część usług świadczy prywatnie, trzeba dokładnie opisać udział tej działalności i pilnować limitu 20% wydajności infrastruktury.
+4. **Brak odpowiedzi na wezwanie NFZ.** Przy brakach i błędach NFZ wzywa do uzupełnienia, poprawy albo wyjaśnień i daje na to tylko 3 dni robocze. Wezwanie przychodzi na skrzynkę e-Doręczeń, a gdy jej nie ma, na ePUAP. Kto nie odpowie w terminie, zostaje bez rozpoznania albo z oceną negatywną. Wniosku złożonego po terminie nie da się już uratować.
+5. **Wniosek na filię.** Filia nie może dostać grantu, a wniosek na nią zostaje bez rozpoznania.
+6. **Remont w wynajmowanym lokalu bez oświadczenia** o prawie do dysponowania nieruchomością na cele budowlane.
+7. **Pomoc publiczna przy działalności komercyjnej.** Gdy przychodnia część usług świadczy prywatnie, trzeba dokładnie opisać udział tej działalności i pilnować limitu 20% wydajności infrastruktury.
 
 ## Jak złożyć wniosek krok po kroku
 
@@ -145,6 +150,7 @@ Nabór trwa miesiąc, a w środku są święta i Nowy Rok. Tak rozkładamy prac�
 | 22 grudnia – 2 stycznia | uzasadnienia kryteriów obowiązkowych, plan profilaktyki, plan antydyskryminacyjny, opis komplementarności |
 | 4–5 stycznia | sprawdzenie całości, podpisy i wysyłka |
 | 6–7 stycznia | zapas. 6 stycznia to święto, a wniosek musi dotrzeć do 7 stycznia, godz. 23.59 |
+| po złożeniu | codzienne sprawdzanie skrzynki e-Doręczeń albo ePUAP, bo na wezwanie NFZ są tylko 3 dni robocze |
 
 ## Co po przyznaniu grantu
 
@@ -157,25 +163,26 @@ Nabór trwa miesiąc, a w środku są święta i Nowy Rok. Tak rozkładamy prac�
 
 ## Lista kontrolna przed wysłaniem
 
-- Miejsce udzielania świadczeń i gmina zgadzają się z umową z NFZ.
+- Miejsce udzielania świadczeń i gmina zgadzają się z umową z NFZ, a miejsce nie jest filią.
 - Liczba pacjentów pochodzi z listy aktywnej na właściwy dzień i pasuje do wybranej kwoty.
 - Każda pozycja jest z katalogu, w dobrej kategorii i ma szacowanie wartości.
 - Wszystkie 18 kryteriów obowiązkowych ma konkretne uzasadnienie.
 - Załączniki punktowane są dołączone: plan profilaktyki, plan antydyskryminacyjny, opis komplementarności.
 - Przy remoncie w wynajmowanym lokalu jest oświadczenie o prawie do dysponowania nieruchomością.
 - Wniosek jest podpisany właściwym podpisem i wysłany na skrzynkę NFZ przed terminem.
+- Ktoś w przychodni odbiera e-Doręczenia albo ePUAP także w okresie świątecznym i zna termin 3 dni roboczych na odpowiedź.
 
 ## Częste pytania
 
 **Czy przychodnia musi mieć wkład własny?** Nie. Grant pokrywa 100% kosztów kwalifikowalnych. VAT jest kosztem kwalifikowalnym tylko wtedy, gdy przychodnia nie może go odliczyć.
 
-**Czy można kupić sprzęt przed podpisaniem umowy?** Wydatki są kwalifikowalne od 1 stycznia 2024 roku, a procedura dopuszcza przedsięwzięcia rozpoczęte przed umową, jeśli spełniają warunki programu i zakup przeprowadzono zgodnie z Zaleceniami Grantodawcy (§ 6 ust. 14).
+**Czy można kupić sprzęt przed podpisaniem umowy?** Tak, ale na własne ryzyko. Wydatki są kwalifikowalne od 1 stycznia 2024 roku, a procedura dopuszcza przedsięwzięcia rozpoczęte przed umową, jeśli spełniają warunki programu i zakup przeprowadzono zgodnie z Zaleceniami Grantodawcy (§ 6 ust. 14). Jeśli grant nie zostanie przyznany albo zakup nie spełniał zasad, koszt zostaje po stronie przychodni.
 
 **Czy liczy się kolejność złożenia wniosku?** Nie. NFZ ocenia wszystkie wnioski i układa listę według punktów.
 
 **Czy przychodnia prywatna może dostać grant?** Tak, jeśli ma umowę z NFZ na świadczenia POZ. Forma prawna nie ma znaczenia.
 
-**Co, jeśli wniosek zostanie odrzucony?** Od wyniku można się odwołać do NFZ (§ 8 procedury). Procedura pozwala też złożyć kolejny wniosek w następnym naborze, jeśli NFZ go ogłosi.
+**Co, jeśli wniosek zostanie odrzucony?** Przychodnia może złożyć odwołanie do Prezesa NFZ w ciągu 14 dni kalendarzowych od publikacji listy, z podpisem elektronicznym i zarzutami wobec oceny (§ 8 procedury). Może też złożyć wniosek w kolejnym naborze. Według ogłoszenia czwarty nabór będzie ogłoszony, jeśli zostaną środki.
 
 ## Jak możemy pomóc
 
