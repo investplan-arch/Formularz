@@ -16,3 +16,4 @@ porownanie: https://unsplash.com/photos/1586281380349-632531db7ed4
 rozliczenie: https://unsplash.com/photos/1554224155-8d04cb21cd6c
 pozyczka: https://unsplash.com/photos/1559526324-4b87b5e36e44
 zabezpieczenie: https://unsplash.com/photos/1554224154-26032ffc0d07
+feniks-poz: grafika własna Kapitałowni wygenerowana w Canvie (projekt DAHdIENrewM, 8.12.2026)

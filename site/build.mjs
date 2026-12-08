@@ -531,7 +531,7 @@ ${page.noindex ? '' : `<link rel="canonical" href="${canonical}">`}
 <meta property="og:title" content="${esc(page.title)}">
 <meta property="og:description" content="${esc(page.description)}">
 <meta property="og:url" content="${canonical}">
-<meta property="og:image" content="${site.url}/assets/og.png">
+<meta property="og:image" content="${site.url}/assets/${page.og || 'og.png'}">
 <meta name="theme-color" content="#f7f6f3">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -728,7 +728,7 @@ for (const file of readdirSync(join(root, 'content')).filter(f => f.endsWith('.m
     extraHead = `<script type="application/ld+json">${JSON.stringify({
       '@context': 'https://schema.org', '@type': 'Article', headline: page.hero.title, description: page.description,
       datePublished: String(page.date), dateModified: String(page.updated || page.date), inLanguage: 'pl',
-      mainEntityOfPage: site.url + page.path, image: site.url + '/assets/og.png',
+      mainEntityOfPage: site.url + page.path, image: site.url + '/assets/' + (page.og || 'og.png'),
       author: { '@type': 'Organization', '@id': site.url + '/#organizacja', name: site.name, url: site.url + '/' },
       publisher: { '@type': 'Organization', name: site.name, logo: { '@type': 'ImageObject', url: site.url + '/assets/apple-touch-icon.png' } }
     })}</script>`;
