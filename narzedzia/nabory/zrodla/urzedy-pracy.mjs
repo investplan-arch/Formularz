@@ -1,7 +1,7 @@
 // Źródło: ogłoszenia powiatowych urzędów pracy na praca.gov.pl (wspólny system stron PSZ).
 // Zbiera z aktualności nabory: KFS, środki na podjęcie działalności, refundacje, doposażenie, bony.
 import { readFileSync } from 'node:fs';
-import { pobierz, tekst, dekoduj, sleep } from '../wspolne.mjs';
+import { pobierz, tekst, dekoduj, sleep, NIE_NABOR } from '../wspolne.mjs';
 
 const { urzedy } = JSON.parse(readFileSync(new URL('../urzedy-pracy.json', import.meta.url), 'utf8'));
 
@@ -62,7 +62,7 @@ async function urzad(u, log) {
   const nabory = [];
   for (const [url, tytul] of linki) {
     const forma = FORMA.find(([, re]) => re.test(tytul));
-    if (!forma || !NABOR.test(tytul + ' ' + url)) continue;
+    if (!forma || !NABOR.test(tytul + ' ' + url) || NIE_NABOR.test(tytul)) continue;
     try {
       const html = await (await pobierz(url, {}, 2)).text();
       const tresc = tekst(html.match(/<div[^>]+class="[^"]*journal-content-article[^"]*"[\s\S]*?<\/div>\s*<\/div>/i)?.[0] || html.match(/<main[\s\S]*?<\/main>/i)?.[0] || html);

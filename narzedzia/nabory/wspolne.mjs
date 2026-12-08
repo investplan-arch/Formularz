@@ -89,3 +89,19 @@ export function status(od, doo, dzis = new Date().toISOString().slice(0, 10)) {
   if (doo && doo < dzis) return 'zakonczony';
   return 'trwajacy';
 }
+
+// Komunikaty o wynikach, zamknięciu albo wstrzymaniu naboru to nie ogłoszenia naboru
+export const NIE_NABOR = /rozpatrzeni|wynik|list[aąy] rankingow|rozstrzygni|zako[nń]czeni|zamkni[eę]ci|wstrzyma/i;
+
+// Usuwa takie komunikaty, a ten sam nabór z urzędu pracy ogłoszony dwa razy
+// (np. ogłoszenie i przedłużenie z tym samym terminem) zostawia raz, w nowszej wersji
+export function oczyscNabory(lista) {
+  const wynik = new Map();
+  for (const n of lista) {
+    if (NIE_NABOR.test(n.tytul)) continue;
+    const k = n.powiat && n.rodzaj && n.do ? `${n.powiat}|${n.rodzaj}|${n.do}` : 'slug:' + n.slug + '|' + n.url;
+    const byl = wynik.get(k);
+    if (!byl || (n.dodano || '') > (byl.dodano || '')) wynik.set(k, n);
+  }
+  return [...wynik.values()];
+}

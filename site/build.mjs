@@ -13,6 +13,7 @@ import matter from 'gray-matter';
 import { marked } from 'marked';
 import { formHtml } from './templates/form.mjs';
 import { naboryModul } from './templates/nabory.mjs';
+import { oczyscNabory } from '../narzedzia/nabory/wspolne.mjs';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const args = Object.fromEntries(process.argv.slice(2).map(a => {
@@ -55,7 +56,7 @@ const firmaFooter = firmaFilled ? `NIP ${firma.nip}` : '';
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 // Mapa naborów (dane robota narzedzia/nabory): potrzebne na stronie głównej i w /nabory/
-const naboryDane = existsSync(join(root, 'nabory.json')) ? readJson('nabory.json').nabory : [];
+const naboryDane = oczyscNabory(existsSync(join(root, 'nabory.json')) ? readJson('nabory.json').nabory : []);
 const nb = naboryDane.length ? naboryModul({ nabory: naboryDane, ...readJson('wojewodztwa.json'), esc, dzis: updated }) : null;
 const pln = n => n.toLocaleString('pl-PL').replace(/ /g, ' ') + ' zł';
 const zl = n => n.toLocaleString('pl-PL', { minimumFractionDigits: 2, maximumFractionDigits: 2 }).replace(/\s/g, '\u00a0') + '\u00a0zł';
@@ -119,8 +120,7 @@ function programCard(g) {
       ${row('Plusy i minusy', `<ul class="pm">${g.plusy.map(p => `<li class="pm--plus">${esc(p)}</li>`).join('')}${g.minusy.map(m => `<li class="pm--minus">${esc(m)}</li>`).join('')}</ul>`)}
     </dl>
     <div class="program__actions">
-      <a class="btn btn--primary" href="/kontakt/?usluga=${g.usluga}">Sprawdź kwalifikację</a>
-      ${uslugi.some(u => u.id === g.usluga) ? `<a class="btn btn--ghost" href="/kontakt/?usluga=${g.usluga}">Zapytaj o wniosek</a>` : ''}
+      <a class="btn btn--primary" href="/kontakt/?usluga=${g.usluga}">Zapytaj o wniosek</a>
     </div>
     ${g.link ? `<p class="program__more"><a class="textlink" href="${g.link}">Wszystko o programie${arrow}</a></p>` : ''}
   </article>`;
@@ -649,6 +649,20 @@ let todos = 0;
 // Artykuły z sekcji Wiedza: lista potrzebna do strony /wiedza/ i do powiązanych tekstów
 const plDate = d => new Intl.DateTimeFormat('pl-PL', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(d));
 const slugify = t => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
+// Grupa poradnika: decyduje o ramce w bocznej kolumnie i o tym, co pokazać w „Przeczytaj też”
+const GRUPY_ARTYKULOW = {
+  '/wiedza/feniks-poz/': 'poz',
+  '/wiedza/kfs-2027/': 'firma',
+  '/wiedza/zmiany-ngo-2027/': 'ngo',
+  '/wiedza/jak-zalozyc-fundacje/': 'ngo',
+};
+const grupaArtykulu = path => GRUPY_ARTYKULOW[path] || 'start';
+const ASIDE_CTA = {
+  start: { tytul: 'Potrzebujesz pomocy z wnioskiem?', tekst: 'Sprawdzimy, czy program pasuje do Twojej sytuacji. Ocena jest bezpłatna.', href: '/ocena-szans/', przycisk: 'Bezpłatna ocena szans' },
+  poz: { tytul: 'Wniosek FEnIKS dla przychodni', tekst: 'Napisz, w jakiej gminie jest przychodnia i co chcecie kupić. Sprawdzimy warunki i odpiszemy.', href: '/kontakt/', przycisk: 'Zapytaj o wniosek' },
+  firma: { tytul: 'Wniosek o środki KFS', tekst: 'Sprawdzimy priorytety Twojego urzędu pracy i przygotujemy wniosek.', href: '/kontakt/?usluga=kfs', przycisk: 'Zapytaj o wniosek' },
+  ngo: { tytul: 'Fundacja albo stowarzyszenie?', tekst: 'Dobierzemy konkurs do organizacji i napiszemy wniosek grantowy.', href: '/kontakt/?usluga=ngo', przycisk: 'Zapytaj o wniosek' },
+};
 const articles = readdirSync(join(root, 'content')).filter(f => f.endsWith('.md')).map(f => {
   const { data, content } = matter(readFileSync(join(root, 'content', f), 'utf8'));
   if (data.layout !== 'article') return null;
@@ -671,10 +685,13 @@ function articleHtml(page, body) {
     return `<h2 id="${id}">${t}</h2>`;
   }).replace(/<table>/g, '<div class="table-wrap" tabindex="0" role="region" aria-label="Tabela, przewiń w bok"><table class="prose-table">').replace(/<\/table>/g, '</table></div>');
   const me = articles.find(a => a.path === page.path) || { minutes: 1 };
-  const related = articles.filter(a => a.path !== page.path).slice(0, 3);
+  const grupaMe = grupaArtykulu(page.path);
+  const inne = articles.filter(a => a.path !== page.path);
+  const related = [...inne.filter(a => grupaArtykulu(a.path) === grupaMe), ...inne.filter(a => grupaArtykulu(a.path) !== grupaMe)].slice(0, 3);
+  const cta = ASIDE_CTA[grupaMe];
   const tocHtml = toc.length > 2 ? `<nav class="toc" aria-label="Spis treści"><p class="toc__title">W tym artykule</p><ol>${toc.filter(([id]) => !/^(zrodla|jak-mozemy-pomoc)$/.test(id)).map(([id, t]) => `<li><a href="#${id}">${t}</a></li>`).join('')}</ol></nav>` : '';
   return `<section class="section"><div class="wrap article">
-      <aside class="article__aside">${tocHtml}<div class="aside-cta"><p class="aside-cta__title">Potrzebujesz pomocy z wnioskiem?</p><p>Sprawdzimy, czy program pasuje do Twojej sytuacji. Ocena jest bezpłatna.</p><a class="btn btn--primary btn--small" href="/ocena-szans/">Bezpłatna ocena szans</a></div></aside>
+      <aside class="article__aside">${tocHtml}<div class="aside-cta"><p class="aside-cta__title">${cta.tytul}</p><p>${cta.tekst}</p><a class="btn btn--primary btn--small" href="${cta.href}">${cta.przycisk}</a></div></aside>
       <div class="article__main">
         <p class="article__meta">Aktualizacja ${plDate(page.updated || page.date)} · ${me.minutes} min czytania · Kapitałownia</p>
         <div class="prose article__body">${html}</div>
