@@ -104,6 +104,17 @@ Szacowanie jest skuteczne, gdy daje co najmniej 2 oferty cenowe spełniające wy
 - Zmiany zakresu rzeczowego, wartości kategorii, kwoty i daty końcowej tylko aneksem. Inne zmiany HRP i HP na zgłoszenie. Zmiana nie może wpływać na ocenę kryteriów.
 - Dokumentację przechowuje się przez realizację i 5 lat trwałości, łącznie z procesem wyceny z etapu wniosku.
 
+## Placówki objęte Pzp (sprawdzone w ustawie 8.12.2026)
+
+Źródło: tekst jednolity Pzp, Dz.U. 2026 poz. 793, wyciąg w `regulaminy/pzp_2026_wyciag_art2_28-31_91.txt`. Nie podawać tych przepisów z pamięci.
+- Próg stosowania ustawy dla zamawiających publicznych to 170 000 zł netto od 1.01.2026 (art. 2 ust. 1 pkt 1). Wcześniej było 130 000 zł, ta kwota jest nieaktualna.
+- Zakaz zaniżania wartości i dzielenia zamówienia w celu uniknięcia ustawy to art. 29 (nie art. 28, który mówi tylko, że podstawą jest wynagrodzenie netto ustalone z należytą starannością).
+- Podobne dostawy sumuje się, nawet przy odrębnych postępowaniach albo ofertach częściowych (art. 30 ust. 2).
+- Wyjątek dla małych części: część poniżej równowartości 80 000 euro (dostawy, usługi) można udzielić według przepisów właściwych dla jej wartości, jeśli takie części łącznie to najwyżej 20% wartości zamówienia (art. 30 ust. 4).
+- Dwie drogi: odrębne postępowania na części albo jedno z ofertami częściowymi (art. 91 ust. 1). Brak podziału trzeba uzasadnić w dokumentach (art. 91 ust. 2).
+- Zalecenia NFZ: placówka objęta Pzp szacuje wartość według ustawy z uwzględnieniem całej swojej podstawowej działalności, nie tylko przedsięwzięcia. Sumowanie w projekcie według tożsamości przedmiotowej, podmiotowej i czasowej (Zalecenia, przypis 3). Meble medyczne są w tej samej kategorii co sprzęt medyczny (załącznik 1 do Procedury).
+- Definicji tożsamości czasowej nie ma w ustawie. Stanowiska UZP nie sprawdziłem, więc nie cytować go jako pewnika.
+
 ## Odpowiedzi NFZ z FAQ projektu (feniks.nfz.gov.pl/index.php/faq/, odczyt 8.12.2026)
 
 FAQ to oficjalne stanowisko grantodawcy, ale nie zmienia procedury. Gdy FAQ i procedura się różnią, mówisz o tym klientowi i opierasz się na procedurze.
