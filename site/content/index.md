@@ -1,5 +1,5 @@
 ---
-title: Dotacje i pożyczki dla firm i organizacji, wnioski i biznesplany | Kapitałownia
+title: Dotacje i pożyczki, wnioski i biznesplany | Kapitałownia
 description: Kapitałownia przygotowuje wnioski o dotacje i pożyczki dla osób zakładających firmę, przedsiębiorców, fundacji i stowarzyszeń. Urząd pracy, PFRON, LGD, BGK, NIW, fundusze UE. Bezpłatna ocena szans.
 path: /
 layout: home

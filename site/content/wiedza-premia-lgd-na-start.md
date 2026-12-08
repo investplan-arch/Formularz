@@ -8,7 +8,7 @@ hero:
   eyebrow: Wiedza
   title: Premia z LGD na start firmy. Jak to działa w latach 2023-2027?
   lead: Wsparcie z Lokalnej Grupy Działania to konkurs punktowy, w którym liczy się miejsce zamieszkania, pomysł dopasowany do lokalnej strategii i dobrze policzony biznesplan. Wyjaśniamy, jak przygotować się do naboru.
-  image: rolnicy
+  image: lgd-gemini
 og: og-premia-lgd-na-start.png
 ---
 

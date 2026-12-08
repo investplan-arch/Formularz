@@ -63,7 +63,8 @@
         "nie można wcześniej otrzymać bezzwrotnych środków publicznych na ten cel",
         "zasady różnią się między powiatami"
       ],
-      "usluga": "pfron"
+      "usluga": "pfron",
+      "link": "/wiedza/srodki-pfron-na-dzialalnosc/"
     },
     {
       "id": "wws",
@@ -104,7 +105,8 @@
         "konkurs punktowy",
         "rzadkie nabory"
       ],
-      "usluga": "lgd"
+      "usluga": "lgd",
+      "link": "/wiedza/premia-lgd-na-start/"
     }
   ]
 }

@@ -8,7 +8,7 @@ hero:
   eyebrow: Wiedza
   title: Fundacja i stowarzyszenie od 1 stycznia 2027. Co się zmienia?
   lead: Od nowego roku każda organizacja, która wystawia faktury, robi to już tylko w KSeF. Do tego dochodzą nowe zasady małych grantów i wkładu własnego, które działają od września. Zebraliśmy to, co warto sprawdzić przed styczniem.
-  image: zespol
+  image: ngo-gemini
 og: og-zmiany-ngo-2027.png
 ---
 

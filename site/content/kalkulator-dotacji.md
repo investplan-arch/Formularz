@@ -10,7 +10,7 @@ hero:
   ctaHref: /ocena-szans/
   secondary: Porównaj programy
   secondaryHref: /finansowanie-na-start/#programy
-  image: rozliczenie
+  image: rozliczenie-gemini
 ---
 
 ::: kalkulator

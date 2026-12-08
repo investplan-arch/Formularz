@@ -662,7 +662,7 @@ mark { background: var(--tag-yellow-bg); color: var(--tag-yellow); padding: 0 .2
 /* Strona główna: pierwszy ekran ze zdjęciem, pasek doświadczenia, karty ze zdjęciami */
 .hero--photo { position: relative; isolation: isolate; overflow: hidden; background: var(--navy); color: #e6ebf5; padding: 0; min-height: min(78vh, 720px); display: flex; align-items: center; }
 .hero__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
-.hero--photo::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(10, 18, 36, .94) 0%, rgba(14, 30, 68, .82) 45%, rgba(20, 50, 120, .35) 100%); }
+.hero--photo::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(10, 18, 36, .94) 0%, rgba(12, 24, 52, .84) 42%, rgba(14, 30, 68, .45) 66%, rgba(16, 25, 43, .1) 100%); }
 .hero__inner { padding-top: 96px; padding-bottom: 96px; }
 .hero--photo .eyebrow { color: #9db8ff; }
 .hero--photo .hero__title { font-family: var(--sans); font-weight: 700; color: #fff; font-size: clamp(2.2rem, 1.3rem + 3vw, 3.9rem); line-height: 1.08; letter-spacing: -.025em; max-width: 17ch; margin: 0 0 24px; }
