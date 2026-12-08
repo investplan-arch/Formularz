@@ -50,7 +50,7 @@ Liczbę pacjentów liczy się dla konkretnego miejsca udzielania świadczeń (MU
 
 ## Na co można wydać grant
 
-Katalog wydatków jest zamknięty. Kupić można tylko pozycje z załącznika 1 do procedury, ale wolno wybrać jedną kategorię, na przykład sam sprzęt IT.
+Katalog wydatków jest zamknięty. Kupić można tylko pozycje z załącznika 1 do procedury. Nie trzeba korzystać ze wszystkich kategorii, ale według odpowiedzi NFZ w FAQ projektu sprzęt IT i oprogramowanie nie mogą stanowić 100% wydatków. Wniosek na sam sprzęt komputerowy nie przejdzie, trzeba dodać sprzęt medyczny albo roboty. Montaż, instalacja i konfiguracja sprzętu nie są kosztem kwalifikowalnym, a do liczby pacjentów liczy się tylko lista aktywna lekarza POZ.
 
 ### Sprzęt medyczny
 Ponad 50 pozycji, między innymi aparat USG, EKG, holter EKG i ciśnieniowy, spirometr, system do prób wysiłkowych, KTG, dermatoskop, analizator do szybkich testów w tym CRP, koncentrator tlenu, fotel ginekologiczny, meble medyczne, lampy bakteriobójcze i oczyszczacze powietrza.
@@ -61,7 +61,21 @@ Serwery z kopią zapasową i macierzą, komputery, laptopy, UPS, przełączniki 
 ### Roboty budowlane
 Dostosowanie pomieszczeń do nowych świadczeń, bez zmiany kubatury budynku i bez dodatkowych pozwoleń. Wyjątkiem są przychodnie poszkodowane w powodzi, które mogą prowadzić szersze roboty.
 
-Grant nie pokryje utrzymania systemów informatycznych, abonamentów, najmu, leasingu, amortyzacji, zakupu nieruchomości, wynagrodzeń personelu ani sprzętu używanego. Przy każdej pozycji harmonogramu trzeba mieć szacowanie wartości zamówienia, a zakupy prowadzi się według Zaleceń Grantodawcy, z rozeznaniem rynku i zapytaniem ofertowym przy większych kwotach.
+Grant nie pokryje utrzymania systemów informatycznych, abonamentów, najmu, leasingu, amortyzacji, zakupu nieruchomości, wynagrodzeń personelu ani sprzętu używanego. Przy robotach odpadają między innymi klimatyzacja, fotowoltaika, winda, okna i drzwi zewnętrzne, prace na zewnątrz budynku i pomieszczenia tylko dla personelu.
+
+## Szacowanie wartości i zakupy
+
+Szacowanie wartości trzeba zrobić dla każdej pozycji harmonogramu przed złożeniem wniosku, a NFZ może poprosić o jego dokumentację. Zalecenia Grantodawcy (rozdział 4) dopuszczają trzy sposoby, które można łączyć.
+
+1. Zapytanie cenowe opublikowane na stronie przychodni.
+2. Cenniki ze stron internetowych.
+3. Mailowe zapytanie do co najmniej 3 potencjalnych wykonawców.
+
+Szacowanie jest skuteczne, gdy daje co najmniej 2 oferty cenowe spełniające wymagania. Dokumentuje się je notatką podpisaną przez osobę, która szacowała, oraz ofertami, korespondencją albo wydrukami i zrzutami ekranu z datą. Sam link do strony nie wystarcza.
+
+**Próg 80 tys. zł netto liczy się osobno w każdej kategorii,** czyli osobno dla sprzętu medycznego, IT i robót budowlanych. Przychodnie, które nie stosują Prawa zamówień publicznych, do 80 tys. zł w kategorii nie muszą dokumentować wyboru dostawcy, wystarczy dokumentacja z szacowania. Podmioty objęte tą ustawą stosują jej przepisy. Powyżej 80 tys. zł obowiązuje rozeznanie rynku w jednej z trzech form. Zapytanie ofertowe na stronie przychodni, mail do co najmniej 3 wykonawców z branży albo analiza cenników z co najmniej 3 stron internetowych. Trzeba mieć co najmniej 2 ważne oferty, protokół z wyborem i uzasadnieniem, oświadczenia o braku powiązań kapitałowych i osobowych oraz oświadczenie wykonawcy z załącznika nr 8 do umowy. Szacowanie z etapu wniosku można wykorzystać jako rozeznanie, jeśli oferty są nadal ważne. Nie trzeba publikować w Bazie Konkurencyjności.
+
+> Firma, która pomagała przy wniosku, nie może zostać dostawcą sprzętu. Zalecenia uznają taką współpracę za nieprawidłową, a wydatki mogą zostać uznane za niekwalifikowalne. Warto o tym pamiętać przy ofertach typu „wniosek gratis przy zakupie sprzętu”.
 
 ## Jak NFZ ocenia wniosek
 
@@ -157,7 +171,8 @@ Nabór trwa miesiąc, a w środku są święta i Nowy Rok. Tak rozkładamy prac�
 - NFZ podpisuje umowy w ciągu 30 dni roboczych od publikacji listy.
 - W ciągu 7 dni od umowy przychodnia składa weksel in blanco z deklaracją wekslową jako zabezpieczenie.
 - Środki trafiają na osobny rachunek bankowy. Pierwsza zaliczka wynosi do 80% grantu.
-- Zakupy prowadzi się według Zaleceń Grantodawcy, a sprzęt musi być nowy.
+- Zakupy prowadzi się według Zaleceń Grantodawcy (szacowanie, a powyżej 80 tys. zł netto w kategorii rozeznanie rynku), a sprzęt musi być nowy.
+- Każdą transzę zaliczki rozlicza się w ciągu 3 miesięcy sprawozdaniem okresowym. Kolejna transza przychodzi po rozliczeniu co najmniej 70% poprzedniej.
 - Przez 5 lat od ostatniej płatności przychodnia utrzymuje sprzęt i świadczenia POZ w tym miejscu. Gospodarczo może wykorzystywać najwyżej 20% wydajności infrastruktury w roku.
 - Do tego dochodzą sprawozdania, oznaczenia promocyjne i ewentualne kontrole.
 
@@ -165,7 +180,7 @@ Nabór trwa miesiąc, a w środku są święta i Nowy Rok. Tak rozkładamy prac�
 
 - Miejsce udzielania świadczeń i gmina zgadzają się z umową z NFZ, a miejsce nie jest filią.
 - Liczba pacjentów pochodzi z listy aktywnej na właściwy dzień i pasuje do wybranej kwoty.
-- Każda pozycja jest z katalogu, w dobrej kategorii i ma szacowanie wartości.
+- Każda pozycja jest z katalogu, w dobrej kategorii i ma szacowanie wartości z podpisaną notatką i zapisanymi ofertami albo zrzutami cen z datą.
 - Wszystkie 18 kryteriów obowiązkowych ma konkretne uzasadnienie.
 - Załączniki punktowane są dołączone: plan profilaktyki, plan antydyskryminacyjny, opis komplementarności.
 - Przy remoncie w wynajmowanym lokalu jest oświadczenie o prawie do dysponowania nieruchomością.
@@ -177,6 +192,8 @@ Nabór trwa miesiąc, a w środku są święta i Nowy Rok. Tak rozkładamy prac�
 **Czy przychodnia musi mieć wkład własny?** Nie. Grant pokrywa 100% kosztów kwalifikowalnych. VAT jest kosztem kwalifikowalnym tylko wtedy, gdy przychodnia nie może go odliczyć.
 
 **Czy można kupić sprzęt przed podpisaniem umowy?** Tak, ale na własne ryzyko. Wydatki są kwalifikowalne od 1 stycznia 2024 roku, a procedura dopuszcza przedsięwzięcia rozpoczęte przed umową, jeśli spełniają warunki programu i zakup przeprowadzono zgodnie z Zaleceniami Grantodawcy (§ 6 ust. 14). Jeśli grant nie zostanie przyznany albo zakup nie spełniał zasad, koszt zostaje po stronie przychodni.
+
+**Czy powyżej 80 tys. zł trzeba robić zapytanie ofertowe?** Nie zawsze. Powyżej 80 tys. zł netto w danej kategorii obowiązuje rozeznanie rynku, a Zalecenia dopuszczają zapytanie na stronie przychodni, mail do co najmniej 3 wykonawców albo cenniki z co najmniej 3 stron internetowych, udokumentowane wydrukami z datą. W każdym przypadku potrzebne są co najmniej 2 ważne oferty i protokół z wyboru.
 
 **Czy liczy się kolejność złożenia wniosku?** Nie. NFZ ocenia wszystkie wnioski i układa listę według punktów.
 
@@ -193,6 +210,7 @@ Przygotowujemy kompletny wniosek FEnIKS dla POZ. Dobieramy zakres z katalogu NFZ
 ## Źródła
 
 - [Ogłoszenie o III naborze wniosków, NFZ, 26.11.2026](https://feniks.nfz.gov.pl/index.php/2026/11/26/ogloszenie-o-trzecim-naborze-wnioskow/)
-- [Strona projektu FEnIKS dla POZ, NFZ](https://feniks.nfz.gov.pl/)
+- [Strona projektu FEnIKS dla POZ, NFZ](https://feniks.nfz.gov.pl/) i [najczęściej zadawane pytania, NFZ](https://feniks.nfz.gov.pl/index.php/faq/)
+- [Zalecenia Grantodawcy z 3.03.2026, NFZ](https://feniks.nfz.gov.pl/wp-content/uploads/2026/03/Zalecenia-Grantodawcy-z-dn.-03.03.2026-r-3.pdf) i [wzór procedury zakupów](https://feniks.nfz.gov.pl/wp-content/uploads/2026/03/Zalacznik-nr-5_Wzor-Procedury-dokonywania-zakupow-w-ramach-Przedsiewziecia.pdf)
 - Procedura realizacji projektu grantowego obowiązująca od 26.11.2026, z załącznikiem 1 (zakres rzeczowy) i załącznikiem 3 (kryteria wyboru), NFZ
 - Listy rankingowe I i II naboru opublikowane przez NFZ, zestawienie Kapitałowni z 7.12.2026
