@@ -1,5 +1,16 @@
 (function () {
   'use strict';
+  // Filtry poradników na /wiedza/ (bez JS widać wszystkie karty)
+  var afiltry = document.querySelector('.afiltry');
+  if (afiltry) {
+    afiltry.hidden = false;
+    afiltry.addEventListener('click', function (e) {
+      var b = e.target.closest('.afiltr'); if (!b) return;
+      var g = b.getAttribute('data-filtr');
+      afiltry.querySelectorAll('.afiltr').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      document.querySelectorAll('#acards > .acard').forEach(function (c) { c.hidden = !!g && c.getAttribute('data-grupa') !== g; });
+    });
+  }
 
   // Menu na telefonie
   var toggle = document.querySelector('.nav-toggle');
@@ -498,4 +509,5 @@
       });
     }
   }
+
 })();

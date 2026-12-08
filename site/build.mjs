@@ -111,7 +111,7 @@ function programCard(g) {
       <p class="program__type"><span class="tag${g.typ.startsWith('Pożyczka') ? ' tag--yellow' : g.typ === 'Premia' ? ' tag--green' : ''}">${esc(g.typ)}</span></p>
       <h3>${esc(g.nazwa)}</h3>
     </header>
-    <div class="program__amount"><span class="program__amount-label">Kwota</span><strong>${esc(g.kwota)}</strong><p>${esc(g.kwotaUwaga)}</p></div>
+    <div class="program__amount"><span class="program__amount-label">Kwota</span><strong>${g.krotnosc ? 'do ' + pln(Math.floor(g.krotnosc * wyn.kwota)) : esc(g.kwota)}</strong><p>${esc(g.kwotaUwaga.replace('{max}', g.krotnoscMax ? pln(Math.floor(g.krotnoscMax * wyn.kwota)) : ''))}${g.krotnosc ? ` <span class="program__source">Liczone od przeciętnego wynagrodzenia z GUS za ${esc(wyn.okres)} (${zl(wyn.kwota)}).</span>` : ''}</p></div>
     <dl class="program__rows">
       ${row('Dla kogo', esc(g.dlaKogo))}
       ${row('Forma', esc(g.forma))}
@@ -129,7 +129,7 @@ function programCompact(g) {
   return `<a class="pcompact" href="${g.link || `/finansowanie-na-start/#program-${g.id}`}">
     <span class="tag${g.typ.startsWith('Pożyczka') ? ' tag--yellow' : g.typ === 'Premia' ? ' tag--green' : ''}">${esc(g.typ)}</span>
     <span class="pcompact__name">${esc(g.nazwa)}</span>
-    <span class="pcompact__amount">${esc(g.kwota)}</span>
+    <span class="pcompact__amount">${g.krotnosc ? 'do ' + pln(Math.floor(g.krotnosc * wyn.kwota)) : esc(g.kwota)}</span>
     <span class="pcompact__who">${esc(g.dlaKogo)}</span>
     <span class="pcompact__more">Warunki i źródła${arrow}</span>
   </a>`;
@@ -556,6 +556,7 @@ ${previewBar}
         ${site.messenger ? `<a class="icon-link" href="${esc(site.messenger)}" rel="noopener" aria-label="Napisz na Messengerze"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.4 2 2 6.1 2 11.6c0 2.9 1.2 5.4 3.1 7.1v3.3l3-1.7c1.2.3 2.5.5 3.9.5 5.6 0 10-4.1 10-9.6S17.6 2 12 2zm1 12.9-2.5-2.7-5 2.7 5.5-5.8 2.6 2.7 4.9-2.7z"/></svg></a>` : ''}
       </span>
     </nav>
+    <a class="btn btn--primary btn--small header-cta" href="/kontakt/"><span class="header-cta__dlugo">Zapytaj o wniosek</span><span class="header-cta__krotko">Zapytaj</span></a>
   </div>
 </header>
 <main id="tresc">
@@ -669,9 +670,10 @@ const articles = readdirSync(join(root, 'content')).filter(f => f.endsWith('.md'
   const words = stripComments(content).replace(/[#*|>\[\]()-]/g, ' ').split(/\s+/).filter(Boolean).length;
   return { ...data, words, minutes: Math.max(1, Math.round(words / 200)) };
 }).filter(Boolean).sort((a, b) => String(b.date).localeCompare(String(a.date)) || a.hero.title.localeCompare(b.hero.title, 'pl'));
-const articleCard = a => `<a class="acard${a.hero.image ? ' acard--foto' : ''}" href="${a.path}">
+const NAZWY_GRUP = { start: 'Start firmy', firma: 'Firmy i KFS', ngo: 'Fundacje i NGO', poz: 'Przychodnie POZ' };
+const articleCard = a => `<a class="acard${a.hero.image ? ' acard--foto' : ''}" href="${a.path}" data-grupa="${grupaArtykulu(a.path)}">
     ${a.hero.image ? `<img class="acard__img" src="/assets/foto/${a.hero.image}-800.webp" alt="" width="800" height="533" loading="lazy" decoding="async">` : ''}
-    <span class="acard__meta">${a.hero.eyebrow && a.hero.eyebrow !== 'Wiedza' ? esc(a.hero.eyebrow) + ' · ' : ''}${a.minutes} min czytania</span>
+    <span class="acard__meta">${NAZWY_GRUP[grupaArtykulu(a.path)]} · ${a.minutes} min czytania</span>
     <span class="acard__title">${esc(a.hero.title)}</span>
     <span class="acard__desc">${esc(a.description)}</span>
     <span class="acard__more">Czytaj${arrow}</span>
@@ -750,7 +752,9 @@ for (const file of readdirSync(join(root, 'content')).filter(f => f.endsWith('.m
       publisher: { '@type': 'Organization', name: site.name, logo: { '@type': 'ImageObject', url: site.url + '/assets/apple-touch-icon.png' } }
     })}</script>`;
   } else if (page.layout === 'wiedza') {
-    html = `<section class="section"><div class="wrap">${sectionHead(body)}<div class="acards">${articles.map(articleCard).join('')}</div></div></section>`;
+    const grupyObecne = Object.keys(NAZWY_GRUP).filter(g => articles.some(a => grupaArtykulu(a.path) === g));
+    const filtry = `<div class="afiltry" role="group" aria-label="Pokaż poradniki" hidden><button type="button" class="afiltr" data-filtr="" aria-pressed="true">Wszystkie</button>${grupyObecne.map(g => `<button type="button" class="afiltr" data-filtr="${g}" aria-pressed="false">${NAZWY_GRUP[g]}</button>`).join('')}</div>`;
+    html = `<section class="section"><div class="wrap">${sectionHead(body)}${filtry}<div class="acards" id="acards">${articles.map(articleCard).join('')}</div></div></section>`;
   } else if (page.layout === 'legal') {
     html = `<section class="section"><div class="wrap narrow prose prose--legal">${md2html(body)}</div></section>`;
   } else {
