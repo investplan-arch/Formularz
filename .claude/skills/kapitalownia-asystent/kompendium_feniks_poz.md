@@ -88,4 +88,4 @@ Lista 388 podmiotów, które składały wniosek i nie dostały żadnego grantu, 
 
 ## Cena
 
-W `wiedza.md` nie ma ceny za FEnIKS POZ. Propozycja z sesji z 7.12.2026 (1900 zł netto + 4%) czeka na decyzję właściciela. Do tego czasu w mailach i rozmowach ceny nie podajesz.
+Ustalona przez właściciela 8.12.2026, pełny opis w `wiedza.md` (sekcja FEnIKS dla POZ): 2200 zł netto (2706 zł brutto) na start, 3% netto grantu po podpisaniu umowy o powierzenie grantu, gwarancja ponownego wniosku w kolejnym naborze bez nowej opłaty na start, rozliczenie za 2% netto, płatność przelewem po fakturze. Dla porównania (strona doradcy365.pl, 8.12.2026): 5500 zł + 4%, 2750 zł + 6% albo 0 zł + 9%, rozliczenie dodatkowo 2–4%.
