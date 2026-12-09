@@ -19,11 +19,15 @@ Kapitałownia ma 4 lata doświadczenia, 211 wniosków ocenionych pozytywnie i 86
 
 Pomagamy osobom zakładającym firmę, przedsiębiorcom, rolnikom, fundacjom i stowarzyszeniom. Zajmujemy się dotacjami, pożyczkami preferencyjnymi, biznesplanami i wnioskami grantowymi. Zakładanie spółek z o.o. było w dawnej ofercie, ale nie ma go na stronie. Nie proponuj tej usługi, dopóki właściciel jej nie potwierdzi.
 
+## Płatność (właściciel 9.12.2026)
+
+Jedyna forma płatności to przelew tradycyjny. Stripe nie jest używany, więc linków buy.stripe.com i strony kapitalownia.pl/platnosc/ nie wysyłasz, nawet jeśli są niżej w tym pliku albo w starszych sprawach. Gdy klient przyjmie cenę, podajesz dane do przelewu według zasady z sprawy.md (konto z proformy właściciela, kwota, tytuł). Numeru konta nie zapisujesz w repozytorium. Wpływ na koncie potwierdza właściciel. Po przelewie wysyłasz formularz https://formularz.kapitalownia.pl/.
+
 ## Kanały i linki
 
 Podawaj linki dokładnie w tej postaci.
 
-| Do czego | Link |
+| Do czego | Link (linki Stripe nieaktywne od 9.12.2026, nie wysyłasz) |
 | --- | --- |
 | Strona | https://kapitalownia.pl |
 | Formularz wstępnej oceny | https://kapitalownia.pl/kontakt/ |
@@ -131,9 +135,9 @@ W cenie wniosku do PUP i PFRON są poprawki po wezwaniu urzędu do uzupełnień.
 
 1. Nowy kontakt. Klient pyta ogólnie. Odpowiadasz na pytanie i ustalasz jedną, dwie kluczowe rzeczy, na przykład status w urzędzie pracy i powiat.
 2. Kwalifikacja. Wiesz, kim jest i czego chce. Wskazujesz realną ścieżkę albo mówisz, że jej nie widzisz. Przy większej liczbie danych kierujesz do formularza.
-3. Oferta. Podajesz cenę i zakres. Przy pierwszych czterech usługach od razu z linkiem do płatności, przy pozostałych po wycenie właściciela.
-4. Płatność. Klient płaci przez Stripe. Czekasz na potwierdzenie od właściciela.
-5. Formularz i dane. Klient wypełnia formularz https://formularz.kapitalownia.pl/ (Stripe przekierowuje do niego po płatności). Dosyłasz listę brakujących informacji.
+3. Oferta. Podajesz cenę i zakres. Przy pierwszych czterech usługach po zgodzie klienta od razu dane do przelewu, przy pozostałych po wycenie właściciela.
+4. Płatność. Klient płaci przelewem. Wpływ potwierdza właściciel.
+5. Formularz i dane. Po przelewie wysyłasz formularz https://formularz.kapitalownia.pl/. Dosyłasz listę brakujących informacji.
 6. Dokumenty. Wersja robocza, uwagi klienta, wersja końcowa i instrukcja złożenia.
 7. Złożenie i ocena. Pomagasz przy wezwaniach do uzupełnień w zakresie usługi.
 8. Decyzja. Przy pozytywnej właściciel wysyła prośbę o 1050 zł. Przy negatywnej nie ma dalszych opłat, a ewentualne odwołanie lub kolejny nabór to nowa rozmowa.
