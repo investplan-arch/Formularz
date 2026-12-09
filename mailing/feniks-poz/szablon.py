@@ -120,3 +120,24 @@ def wariant_b_v2():
              'Czy przesłać krótką ocenę, na jaki grant i ile punktów może liczyć Państwa placówka? Wystarczy odpisać z przybliżoną liczbą pacjentów na liście aktywnej.\n\n'
              + STOPKA_TXT)
     return temat, tresc
+
+# Stopka graficzna (decyzja właściciela 9.12.2026): obrazek stopka.png wstawiony inline jako cid:att0,
+# adres strony jest narysowany na obrazku, więc w tekście nie ma linku. Zwykły tekst (body) zostaje bez zmian.
+import hashlib as _h, html as _html, os as _os
+STOPKA_PNG = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'stopka.png')
+
+def html_v2(tresc):
+    glowna, _, reszta = tresc.partition(STOPKA_TXT)
+    rodo = STOPKA_TXT.split('\n\n', 1)[1]
+    h = ''.join('<p>' + _html.escape(p).replace('\n', '<br>') + '</p>' for p in glowna.strip().split('\n\n'))
+    h += ('<p style="margin:18px 0 0">Pozdrawiam</p><img src="cid:att0" width="348" height="95" alt="Kapitałownia" style="display:block;margin:8px 0 0">'
+          f'<p style="font-size:12px;color:#8a8f8c;margin-top:18px">{_html.escape(rodo)}</p>')
+    return h
+
+def tekst_v2(tresc):
+    glowna, _, _ = tresc.partition(STOPKA_TXT)
+    return glowna.rstrip() + '\n\nPozdrawiam\n' + STOPKA_TXT
+
+def zalacznik_stopki():
+    sha = _h.sha256(open(STOPKA_PNG, 'rb').read()).hexdigest()
+    return {'content': f'sha256:{sha}:{STOPKA_PNG}', 'filename': 'kapitalownia.png', 'mimeType': 'image/png', 'inline': True}
