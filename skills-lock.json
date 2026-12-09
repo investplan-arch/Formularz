@@ -30,6 +30,66 @@
       "sourceType": "github",
       "skillPath": "skills/web-design-guidelines/SKILL.md",
       "computedHash": "a6a44d5498f7e8f68289902f3dedfc6f38ae0cee1e96527c80724cf27f727c2a"
+    },
+    "cold-email": {
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "skillPath": "skills/cold-email/SKILL.md",
+      "computedHash": "9d19b19f1efbc5ff104ee32f133bbcda6f77064606ff5c60fc094582feb850a3"
+    },
+    "lead-magnets": {
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "skillPath": "skills/lead-magnets/SKILL.md",
+      "computedHash": "858b6c0735e7c79b191416344eb3bb57cfdc2743ddc9d50b4bcbef820a9e98e1"
+    },
+    "programmatic-seo": {
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "skillPath": "skills/programmatic-seo/SKILL.md",
+      "computedHash": "f59dcb0892fc615d6df8f6debedd6b08de910ad220d5ec4a18e62f076a934c00"
+    },
+    "ai-seo": {
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "skillPath": "skills/ai-seo/SKILL.md",
+      "computedHash": "f8a315f6177e5c9ae3ffde7e28d033fc485bbfc463160319018dc2dc091ddc68"
+    },
+    "offers": {
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "skillPath": "skills/offers/SKILL.md",
+      "computedHash": "d5de835c90e65c9fc117508760ca6df5d8d0ab546ffe6933beab089c944ba71c"
+    },
+    "referrals": {
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "skillPath": "skills/referrals/SKILL.md",
+      "computedHash": "788d7a6f70142e069afe00bfc345cce6965e3e91d7aca0192b080552891aa523"
+    },
+    "ads": {
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "skillPath": "skills/ads/SKILL.md",
+      "computedHash": "298389831aff502dc587f9abc54f9b527c4858269742535a9e3a09044d35c135"
+    },
+    "marko-pl-content": {
+      "source": "matematicsolutions/awesome-matematic-skills-pl",
+      "sourceType": "github",
+      "skillPath": "jakosc-tresci/skills/marko-pl-content/SKILL.md",
+      "computedHash": "d8c4a4e584e1d4e777b4dced9fb964c40f0de37fcf8735f0f58bc3bd39638de8"
+    },
+    "citation-grounding-pl": {
+      "source": "matematicsolutions/awesome-matematic-skills-pl",
+      "sourceType": "github",
+      "skillPath": "fundament-weryfikacyjny/skills/citation-grounding-pl/SKILL.md",
+      "computedHash": "a6c441e236d7233cd5c7277c655ceae0cdaa9517681632e8075b3cf463d1d10a"
+    },
+    "rodo-dsar-pl": {
+      "source": "matematicsolutions/awesome-matematic-skills-pl",
+      "sourceType": "github",
+      "skillPath": "ochrona-danych/skills/rodo-dsar-pl/SKILL.md",
+      "computedHash": "8ca432f7cd6246a32e3bbea09e40a620c20576612f3fc64679ef2c25b4369e98"
     }
   }
 }
