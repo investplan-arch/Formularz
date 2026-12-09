@@ -558,3 +558,7 @@ UWAGA dla obchodów: zgłoszenia z formularza kapitalownia.pl przychodzą od kon
 - 9.12 16.15 Human Home (Messenger t_1860786178563218, „Witam zainteresowana”): pytanie, czy chodzi o założenie firmy, rozwój firmy czy organizację.
 - 9.12 19.15 Human Home: chce założyć firmę, ma orzeczenie, pyta o kwotę, podała numer telefonu (w wątku Messengera). Odpisane: PFRON do 15-krotności przy 24 mies., pytanie o rejestrację w PUP. Telefon do rozważenia przez właściciela.
 - 9.12 19.15 Andrzej Więczkowski (Messenger t_2204769290116938, nowy): dotacja z PUP Płock na JDG, zostawił telefon i mail w wiadomości. Pytanie o rejestrację w PUP.
+
+## Runda 9.12 20.19
+- Human Home: nie jest w PUP, może się zarejestrować. Odpisane: rejestracja w urzędzie, wniosek PFRON w tym samym urzędzie, pytanie o rodzaj firmy. Następnie cena 1900 (850+1050).
+- SGA Białystok (Anna Sokołowska, na urlopie): 9.12 przysłała uzupełniony wniosek i Politykę ochrony dzieci z 1.12.2026. Dane: ul. Kopernika 9/14 Białystok, EW.28/BDG, prezes Bohdan Sokołowski, wiceprezes Krystyna Kalinowska, projekty 2026 (ABC Ruchu 30 tys., Szkolenie zawodniczek UM 20 tys., Klub 17 tys.), 200 dzieci, 5 trenerów, 10 członków, trenują tylko dziewczęta, sala dostępna. Wersja 2 SPLOT (15 000 euro): wdrożenie istniejącej polityki, kodeks grupy na zajęciach otwartych, art. 25 Karty dla seniorów, wskaźniki miękkie, stawki ujednolicone (ekspert 60 €/h, psycholog 75 €/h, forum 800 €). Ekspert przed poprawkami 33/60 (próg 36). Draft r-5856515443324766614 z 10 pytaniami (odp. do 18.12), czeka na „wyślij”.
