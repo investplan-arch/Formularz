@@ -1,5 +1,52 @@
 (function () {
   'use strict';
+  // Alert naborów na stronach /nabory/: zapis e-mail + powiat, wysyłka jak formularz kontaktowy
+  var alertF = document.getElementById('alert-naborow');
+  if (alertF) {
+    var aStart = String(Date.now());
+    var aStatus = document.getElementById('alert-naborow-status');
+    var aBlad = function (id, msg) {
+      var el = document.getElementById(id), err = document.getElementById(id + '-error');
+      if (!el || !err) return;
+      err.textContent = msg; err.hidden = !msg;
+      if (msg) { el.setAttribute('aria-invalid', 'true'); el.setAttribute('aria-describedby', id + '-error'); }
+      else { el.removeAttribute('aria-invalid'); el.removeAttribute('aria-describedby'); }
+    };
+    alertF.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var el = alertF.elements, bledy = [];
+      var email = el.email.value.trim(), miejsce = el.miejscowosc.value.trim();
+      aBlad('a-email', /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) ? '' : (bledy.push('a-email'), 'Sprawdź adres, np. nazwa@domena.pl.'));
+      aBlad('a-woj', el.wojewodztwo.value ? '' : (bledy.push('a-woj'), 'Wybierz województwo.'));
+      aBlad('a-miejsce', miejsce ? '' : (bledy.push('a-miejsce'), 'Wpisz powiat albo miejscowość.'));
+      aBlad('a-zgoda', el.zgoda.checked ? '' : (bledy.push('a-zgoda'), 'Zaznacz zgodę, żebyśmy mogli wysłać powiadomienie.'));
+      if (bledy.length) { document.getElementById(bledy[0]).focus(); return; }
+      var fd = new FormData(alertF);
+      fd.set('rodzaj', el.alert_rodzaj.value === 'ngo' ? 'ngo' : el.alert_rodzaj.value === 'start' ? 'start' : 'firma');
+      fd.set('zrodlo', 'alert-naborow');
+      fd.set('powiadomienia', 'tak');
+      fd.set('t', aStart);
+      fd.set('opis', 'Prośba o powiadomienie o naborze. Strona: ' + location.pathname + '. Powiat albo miejscowość: ' + miejsce + '.');
+      var btn = alertF.querySelector('[type="submit"]');
+      btn.disabled = true; aStatus.hidden = true;
+      fetch('/api/formularz.php', { method: 'POST', headers: { Accept: 'application/json' }, body: fd })
+        .then(function (r) { return r.json().catch(function () { return { ok: false }; }); })
+        .then(function (d) {
+          if (!d.ok) throw new Error(d.message || 'blad');
+          aStatus.className = 'form-status form-status--ok';
+          aStatus.textContent = 'Zapisane. Napiszemy na ' + email + ', gdy w Twoim powiecie ruszy nabór.';
+          aStatus.hidden = false;
+          alertF.querySelectorAll('input, select, button').forEach(function (x) { x.disabled = true; });
+          if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'alert-naborow', title: 'Zapis na alert naborów', event: true });
+        })
+        .catch(function () {
+          btn.disabled = false;
+          aStatus.className = 'form-status form-status--error';
+          aStatus.innerHTML = 'Nie udało się zapisać. Spróbuj ponownie albo napisz na <a href="mailto:kontakt@kapitalownia.pl">kontakt@kapitalownia.pl</a>.';
+          aStatus.hidden = false;
+        });
+    });
+  }
   // Filtry poradników na /wiedza/ (bez JS widać wszystkie karty)
   var afiltry = document.querySelector('.afiltry');
   if (afiltry) {
