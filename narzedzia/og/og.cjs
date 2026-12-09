@@ -21,7 +21,7 @@ const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
     const slug = f.replace(/^wiedza-|\.md$/g, '');
     const cover = path.join(root, 'assets', 'img', 'foto', img + '-1600.webp');
     const html = `<!doctype html><html><head><style>
-@font-face{font-family:G;src:url(file://${font})}
+@font-face{font-family:G;src:url(file://${font});unicode-range:U+0000-00FF}@font-face{font-family:G;src:url(file://${font.replace('latin-wght','latin-ext-wght')});unicode-range:U+0100-024F}
 body{margin:0;width:1200px;height:630px;font-family:G;background:#0f1930 url(file://${cover}) right center/cover no-repeat;position:relative;overflow:hidden}
 .s{position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,22,42,1) 0%,rgba(13,22,42,.93) 45%,rgba(13,22,42,.15) 80%)}
 .t{position:absolute;left:64px;top:80px;width:620px;color:#fff}
