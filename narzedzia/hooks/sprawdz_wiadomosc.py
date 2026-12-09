@@ -25,6 +25,8 @@ WATEK = None
 KLIENT_TEKSTY = []
 OSTATNIA_KLIENTA = None
 ILE = 0
+NASZE_PO = []
+KOMENTARZ = ("reply_to_comment", "create_comment", "update_comment", "private_reply")
 
 LIMIT = 220
 LIMIT_Z_CENA = 320
@@ -81,6 +83,8 @@ def rozmowa(psid):
     idx = next((i for i, m in enumerate(wiad) if m["from"]["id"] != page), 0)
     ILE = len(wiad) - idx
     OSTATNIA_KLIENTA = klienta[0] if klienta else None
+    global NASZE_PO
+    NASZE_PO = [(m.get("created_time"), m.get("message", "")) for m in wiad[:idx] if m["from"]["id"] == page]
     return imie, nasze
 
 
@@ -158,6 +162,21 @@ def bledy(tekst, psid):
                    for o in odczyty):
             b.append(f"nie przeczytałeś CAŁEJ rozmowy ({ILE} wiadomości) po ostatniej wiadomości klienta; "
                      "list_messages z limitem obejmującym cały wątek, potem odpowiedź na wszystkie jego pytania")
+    # Kilka sesji obsługuje tę samą skrzynkę. Gdy po ostatniej wiadomości klienta w ciągu 2 godzin
+    # odpisał już ktoś inny (inna sesja albo właściciel), nie dokładamy drugiej odpowiedzi.
+    if NASZE_PO:
+        from datetime import datetime
+        try:
+            moje = {json.loads(l).get("p") for l in DZIENNIK.read_text().splitlines()}
+        except Exception:
+            moje = set()
+        for czas, tresc in NASZE_PO:
+            p = re.sub(r"^dzień dobry[.,!]?\s*", "", (tresc or "").lower())[:60]
+            swieza = datetime.now().timestamp() - datetime.strptime(czas, "%Y-%m-%dT%H:%M:%S%z").timestamp() < 7200
+            if swieza and p not in moje:
+                b.append("po ostatniej wiadomości klienta ktoś już odpisał (inna sesja albo właściciel); "
+                         "nie wysyłaj drugiej odpowiedzi, zgłoś to w raporcie")
+                break
     # Właściciel 4.11.2026: „nie sprawdzasz informacji”. Liczba, data, stan naboru i warunek
     # programu przechodzą tylko ze źródłem (fakty.json, fakt.py dodaj) albo z ust klienta.
     if fakty_lib is not None:
@@ -202,9 +221,30 @@ def bledy(tekst, psid):
     return b
 
 
+def komentarz(tekst, narzedzie):
+    """Komentarze publiczne i odpowiedzi na priv po komentarzu: fakty ze źródłem, bez cen publicznie."""
+    if not tekst:
+        return 0
+    b = []
+    if narzedzie != "private_reply" and (CENA.search(tekst) or STRIPE.search(tekst) or re.search(r"\bkoszt\w*|\bcen[aęy]\b|opłat", tekst, re.I)):
+        b.append("w komentarzu publicznym nie piszemy o cenie ani opłatach (posty.md); przenieś to na priv")
+    if fakty_lib is not None:
+        braki = fakty_lib.sprawdz(tekst, None, ())
+        if braki:
+            b.append("FAKTY BEZ ŹRÓDŁA: " + "; ".join(braki) + ". Sprawdź w regulaminie albo ogłoszeniu i zapisz "
+                     "python3 narzedzia/fakt.py dodaj --tekst \"…\" --zrodlo <URL>, albo usuń ten fakt")
+    if b:
+        print("Komentarz zatrzymany przez hook: " + "; ".join(b) + ".", file=sys.stderr)
+        return 2
+    return 0
+
+
 def main():
     wejscie = json.load(sys.stdin)
-    if wejscie.get("tool_name", "").split("__")[-1] != "send_message":
+    narzedzie = wejscie.get("tool_name", "").split("__")[-1]
+    if narzedzie in KOMENTARZ:
+        return komentarz(wejscie.get("tool_input", {}).get("message") or "", narzedzie)
+    if narzedzie != "send_message":
         return 0
     dane = wejscie.get("tool_input", {})
     tekst = dane.get("text") or ""
