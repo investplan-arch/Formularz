@@ -93,6 +93,9 @@ def bledy(tekst, psid):
     t = tekst.lower()
     bez_linkow = re.sub(r"https?://\S+", "", tekst)
     ma_cene = bool(CENA.search(tekst))
+    # Właściciel 9.12.2026: Stripe nieużywany, płatność tylko przelewem.
+    if STRIPE.search(tekst):
+        b.append("link Stripe albo kapitalownia.pl/platnosc; płatność tylko przelewem (właściciel 9.12.2026)")
     ma_link = bool(STRIPE.search(tekst))
 
     if not (ma_link and len(bez_linkow.strip()) < 120):
