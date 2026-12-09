@@ -57,7 +57,8 @@ const firmaFooter = firmaFilled ? `NIP ${firma.nip}` : '';
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 // Mapa naborów (dane robota narzedzia/nabory): potrzebne na stronie głównej i w /nabory/
 const naboryDane = oczyscNabory(existsSync(join(root, 'nabory.json')) ? readJson('nabory.json').nabory : []);
-const nb = naboryDane.length ? naboryModul({ nabory: naboryDane, ...readJson('wojewodztwa.json'), esc, dzis: updated }) : null;
+const nb = naboryDane.length ? naboryModul({ nabory: naboryDane, ...readJson('wojewodztwa.json'), esc, dzis: updated,
+  urzedy: JSON.parse(readFileSync(join(root, '..', 'narzedzia', 'nabory', 'urzedy-pracy.json'), 'utf8')).urzedy, pilot: readJson('powiaty.json').pilot }) : null;
 const pln = n => n.toLocaleString('pl-PL').replace(/ /g, ' ') + ' zł';
 const zl = n => n.toLocaleString('pl-PL', { minimumFractionDigits: 2, maximumFractionDigits: 2 }).replace(/\s/g, '\u00a0') + '\u00a0zł';
 
@@ -792,8 +793,12 @@ if (nb) {
     zapisz({ path: `/nabory/${n.slug}/`, layout: 'nabor', title: `${t} | Nabory Kapitałownia`, description: nb.opis(n),
       hero: { title: n.tytul }, crumb: { name: 'Mapa naborów', item: '/nabory/' }, noindex: n.status === 'zakonczony' }, d.html);
   }
+  for (const p of nb.powiatowe) {
+    if (nabory.some(n => `/nabory/${n.slug}/` === p.path)) throw new Error(`Kolizja adresu strony powiatowej z naborem: ${p.path}`);
+    zapisz({ path: p.path, layout: 'nabory', title: p.title, description: p.description, hero: { title: p.title }, noHero: true, noindex: p.noindex, crumb: { name: 'Mapa naborów', item: '/nabory/' } }, p.html);
+  }
   for (const p of nb.podstrony) zapisz({ path: p.path, layout: 'nabory', title: p.title, description: p.description, hero: { title: p.title }, noHero: true, crumb: { name: 'Mapa naborów', item: '/nabory/' } }, p.html);
-  console.log(`Mapa naborów: ${nabory.length} naborów, ${nb.aktywne.length} aktywnych, ${nb.podstrony.length} stron zbiorczych`);
+  console.log(`Mapa naborów: ${nabory.length} naborów, ${nb.aktywne.length} aktywnych, ${nb.podstrony.length} stron zbiorczych, ${nb.powiatowe.length} stron urzędów pracy`);
 }
 
 // Pliki publiczne: .htaccess, obsługa formularza, robots, sitemap

@@ -5,11 +5,11 @@ const ADRESACI = { start: 'Zakładam firmę', firma: 'Firmy', ngo: 'NGO, fundacj
 const FORMY = { dotacja: 'Dotacja', pozyczka: 'Pożyczka', gwarancja: 'Gwarancja' };
 const STATUSY = { trwajacy: 'Trwa', nadchodzacy: 'Wkrótce', ciagly: 'Nabór ciągły', zakonczony: 'Zakończony' };
 
-export function naboryModul({ nabory, wojewodztwa, viewBox, esc, dzis }) {
+export function naboryModul({ nabory, wojewodztwa, viewBox, esc, dzis, urzedy = [], pilot = [] }) {
   const nazwaWoj = Object.fromEntries(wojewodztwa.map(w => [w.id, w.nazwa]));
   // Alert naborów: zapis na e-mail o naborze w powiecie (wysyłka przez /api/formularz.php, zrodlo alert-naborow)
   const RODZAJE_ALERTU = { start: 'Dotacja na start firmy', kfs: 'KFS, szkolenia', firma: 'Dla działającej firmy', ngo: 'Dla fundacji i NGO' };
-  const alertForm = (wojId = '', rodzaj = 'start') => `<section class="nb-alert" aria-labelledby="a-h">
+  const alertForm = (wojId = '', rodzaj = 'start', miejsce = '') => `<section class="nb-alert" aria-labelledby="a-h">
       <div class="nb-alert__txt"><h2 id="a-h">Powiadomimy Cię, gdy ruszy nabór w Twoim powiecie</h2>
       <p>Urzędy pracy często przyjmują wnioski tylko kilka dni. Zostaw e-mail i powiat, a napiszemy, gdy Twój urząd ogłosi nabór. Bezpłatnie, możesz zrezygnować w każdej chwili.</p></div>
       <form class="nb-alert__form" id="alert-naborow" novalidate>
@@ -19,7 +19,7 @@ export function naboryModul({ nabory, wojewodztwa, viewBox, esc, dzis }) {
         </div>
         <div class="field-row">
           <div class="field"><label for="a-woj">Województwo</label><select id="a-woj" name="wojewodztwo" required><option value="">Wybierz</option>${wojewodztwa.map(w => `<option value="${esc(w.nazwa)}"${w.id === wojId ? ' selected' : ''}>${esc(w.nazwa)}</option>`).join('')}</select><p class="field__error" id="a-woj-error" hidden></p></div>
-          <div class="field"><label for="a-miejsce">Powiat albo miejscowość</label><input id="a-miejsce" name="miejscowosc" type="text" required maxlength="100" autocomplete="address-level2"><p class="field__error" id="a-miejsce-error" hidden></p></div>
+          <div class="field"><label for="a-miejsce">Powiat albo miejscowość</label><input id="a-miejsce" name="miejscowosc" type="text" required maxlength="100" autocomplete="address-level2"${miejsce ? ` value="${esc(miejsce)}"` : ''}><p class="field__error" id="a-miejsce-error" hidden></p></div>
         </div>
         <div class="field field--consent"><label class="check"><input type="checkbox" name="zgoda" value="tak" id="a-zgoda" required> Chcę dostawać od Kapitałowni e-mailem informacje o naborach w moim powiecie. Znam <a href="/polityka-prywatnosci/">politykę prywatności</a> i wiem, że zgodę mogę wycofać w każdej chwili.</label><p class="field__error" id="a-zgoda-error" hidden></p></div>
         <div class="hp" aria-hidden="true"><label for="a-www">Nie wypełniaj tego pola</label><input id="a-www" name="www" type="text" tabindex="-1" autocomplete="off"></div>
@@ -134,6 +134,7 @@ export function naboryModul({ nabory, wojewodztwa, viewBox, esc, dzis }) {
             ${n.usluga ? `<p><a href="${n.usluga}">Zobacz, jak pomagamy w tym programie</a></p>` : ''}
           </div>
           <p><a href="/nabory/">Wszystkie nabory na mapie</a></p>
+          ${(u => u ? `<p><a href="${u.path}">Wszystkie nabory: urząd pracy ${esc(u.nazwa)}</a></p>` : '')(urzedyPilot.find(u => u.host === n.zrodlo))}
           ${n.woj.filter(w => w !== 'polska').map(w => `<p><a href="/nabory/${w}/">Nabory: ${esc(nazwaWoj[w] || w)}</a></p>`).join('')}
           ${n.rodzaj === 'kfs' ? '<p><a href="/wiedza/kfs-2027/">Poradnik: KFS 2027</a></p>' : ''}${n.rodzaj === 'start' ? '<p><a href="/wiedza/dotacja-z-urzedu-pracy-krok-po-kroku/">Poradnik: dotacja z urzędu pracy krok po kroku</a></p>' : ''}${n.adresaci.includes('ngo') ? '<p><a href="/duze-projekty/">Duże projekty grantowe</a></p>' : ''}
         </aside>
@@ -202,5 +203,54 @@ export function naboryModul({ nabory, wojewodztwa, viewBox, esc, dzis }) {
       tekst: '<p>Sprawdzamy, który program pasuje do inwestycji, i przygotowujemy dokumentację, <a href="/rozwoj-firmy/">zobacz rozwój firmy</a>.</p>', alertRodzaj: 'firma',
       regionalne: posortuj(aktywne.filter(n => n.adresaci.includes('firma'))) })
   ];
-  return { strona, szczegoly, opis, aktywne, wkrotce, podstrony };
+  // Pilotaż stron powiatowych: urząd pracy, jego nabory (trwające i ostatnie zakończone) i nabory z województwa
+  const RODZAJE = { start: ['dotacja na założenie firmy', 'dotacje na założenie firmy', 'dotacji na założenie firmy'], refundacja: ['nabór dla pracodawców', 'nabory dla pracodawców', 'naborów dla pracodawców'],
+    doposazenie: ['doposażenie stanowiska pracy', 'nabory na doposażenie stanowisk', 'naborów na doposażenie stanowisk'], kfs: ['nabór KFS', 'nabory KFS', 'naborów KFS'], pfron: ['nabór ze środków PFRON', 'nabory ze środków PFRON', 'naborów ze środków PFRON'] };
+  const odm = (k, l) => { const f = RODZAJE[k] || ['inny nabór', 'inne nabory', 'innych naborów']; return `${l} ${l === 1 ? f[0] : l % 10 >= 2 && l % 10 <= 4 && (l % 100 < 12 || l % 100 > 14) ? f[1] : f[2]}`; };
+  const naborWord = l => l === 1 ? 'nabór' : l % 10 >= 2 && l % 10 <= 4 && (l % 100 < 12 || l % 100 > 14) ? 'nabory' : 'naborów';
+  const urzedyPilot = pilot.map(sub => urzedy.find(u => u.sub === sub)).filter(Boolean).map(u => {
+    const host = `${u.sub}.praca.gov.pl`;
+    const wszystkie = nabory.filter(n => n.zrodlo === host || (n.powiat === u.nazwa && !String(n.zrodlo).endsWith('praca.gov.pl')));
+    return { ...u, host, path: `/nabory/pup-${u.sub}/`, akt: posortuj(wszystkie.filter(n => n.status !== 'zakonczony')), zak: wszystkie.filter(n => n.status === 'zakonczony').sort((a, b) => String(b.do || '').localeCompare(String(a.do || ''))).slice(0, 5) };
+  });
+  const linkiPowiatow = (wojId, bez = '') => urzedyPilot.filter(u => u.woj === wojId && u.sub !== bez).map(u => `<a href="${u.path}">urząd pracy ${esc(u.nazwa)}</a>`).join(', ');
+  const powiatowe = urzedyPilot.map(u => {
+    const woj = nazwaWoj[u.woj] || u.woj;
+    const ileR = Object.entries(u.akt.reduce((a, n) => (a[n.rodzaj || 'inne'] = (a[n.rodzaj || 'inne'] || 0) + 1, a), {})).sort((a, b) => b[1] - a[1]);
+    const najblizszy = u.akt.find(n => n.status === 'trwajacy' && n.do);
+    const reg = posortuj(aktywne.filter(n => n.woj.includes(u.woj) && !n.powiat)).slice(0, 6);
+    const sasiedzi = linkiPowiatow(u.woj, u.sub);
+    const tekst = `<p>Powiatowy urząd pracy, ${esc(u.nazwa)} (województwo ${esc(woj)}), ogłasza nabory wniosków na swojej stronie ${esc(u.host)}. ${u.akt.length
+      ? `Według ogłoszeń z ${dataPL(dzis)} przyjmuje teraz ${u.akt.length} ${naborWord(u.akt.length)}: ${ileR.map(([k, l]) => odm(k, l)).join(', ')}.${najblizszy ? ` Najbliższy termin mija ${dataPL(najblizszy.do)}.` : ''}`
+      : `Według ogłoszeń z ${dataPL(dzis)} urząd nie przyjmuje teraz wniosków.`} Każdy nabór ma podstronę z terminem i linkiem do oficjalnego ogłoszenia.</p>
+      <p>Urzędy pracy często przyjmują wnioski tylko kilka dni. Jak przygotować wniosek o dotację na start, opisujemy w poradniku <a href="/wiedza/dotacja-z-urzedu-pracy-krok-po-kroku/">dotacja z urzędu pracy krok po kroku</a>, a dofinansowanie szkoleń w poradniku <a href="/wiedza/kfs-2027/">KFS ${rok}</a>.</p>`;
+    return {
+      path: u.path, noindex: !u.akt.length, sub: u.sub,
+      title: `Urząd pracy ${u.nazwa}, nabory ${rok} i dotacje | Kapitałownia`,
+      description: `Aktualne nabory w powiatowym urzędzie pracy, ${u.nazwa}${u.akt.length ? `: ${ileR.map(([k, l]) => odm(k, l)).join(', ')}` : ''}. Terminy i linki do oficjalnych ogłoszeń, aktualizacja codziennie, powiadomienie e-mailem o nowym naborze.`,
+      html: `<section class="nb-hero nb-hero--sub"><div class="wrap">
+        <p class="eyebrow">Powiat ${esc(u.nazwa)}, województwo ${esc(woj)}</p><h1>Urząd pracy ${esc(u.nazwa)}, aktualne nabory</h1>
+        <p class="lead">Dotacje na założenie firmy, nabory dla pracodawców i KFS z powiatowego urzędu pracy, ${esc(u.nazwa)}, oraz nabory regionalne. Dane z oficjalnej strony urzędu.</p>
+        <dl class="nb-stats"><div><dt>Trwające w urzędzie</dt><dd>${u.akt.length}</dd></div><div><dt>Kończą się w 14 dni</dt><dd>${u.akt.filter(n => n.status === 'trwajacy' && n.do && dniDo(n.do) <= 14).length}</dd></div></dl>
+        <p class="small">Aktualizacja ${dataPL(dzis)}. Robot sprawdza stronę ${esc(u.host)} codziennie rano.</p>
+      </div></section>
+      <section class="section section--nabory"><div class="wrap">
+        <div class="nb-intro prose">${tekst}</div>
+        ${sekcjaListy(`Nabory w urzędzie pracy, ${esc(u.nazwa)}`, u.akt)}
+        ${!u.akt.length ? `<p class="nb-empty">W tej chwili urząd nie ma trwających naborów. Zostaw e-mail niżej, napiszemy, gdy ogłosi nowy.</p>` : ''}
+        ${alertForm(u.woj, 'start', u.nazwa)}
+        ${u.zak.length ? sekcjaListy('Ostatnio zakończone nabory w tym urzędzie', u.zak) : ''}
+        ${sekcjaListy(`Nabory regionalne, województwo ${esc(woj)}`, reg)}
+        <aside class="nb-help"><img class="nb-help__img" src="/assets/ilustracje/file-searching.svg" alt="" width="220" height="160" decoding="async"><div><h2>Nie wiesz, czy się łapiesz?</h2><p>Sprawdzimy warunki z regulaminu urzędu i powiemy wprost, czy warto składać wniosek. Ocena jest bezpłatna.</p></div><p><a class="btn btn--primary btn--large" href="/ocena-szans/">Bezpłatna ocena szans</a></p></aside>
+        <p class="nb-links">Strona urzędu: <a href="https://${esc(u.host)}/" rel="noopener nofollow">${esc(u.host)}</a>. <a href="/nabory/${u.woj}/">Wszystkie nabory, województwo ${esc(woj)}</a>${sasiedzi ? `. Inne urzędy w województwie: ${sasiedzi}` : ''}. <a href="/nabory/dotacje-na-start/">Dotacje na założenie firmy w całej Polsce</a>.</p>
+      </div></section>`
+    };
+  });
+  for (const p of podstrony) {
+    const w = wojewodztwa.find(x => p.path === `/nabory/${x.id}/`);
+    const l = w && linkiPowiatow(w.id);
+    if (l) p.html = p.html.replace('<p class="nb-links">Inne województwa:', `<p class="nb-links">Urzędy pracy w województwie: ${l}.</p>\n        <p class="nb-links">Inne województwa:`);
+  }
+  const powiatNaboru = n => urzedyPilot.find(u => u.host === n.zrodlo);
+  return { strona, szczegoly, opis, aktywne, wkrotce, podstrony, powiatowe, powiatNaboru };
 }

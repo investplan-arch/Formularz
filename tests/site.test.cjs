@@ -512,6 +512,21 @@ test('mapa naborów: województwo z mapy filtruje listę, a każdy nabór ma pod
   } finally { await p.close(); }
 });
 
+test('strony urzędów pracy (pilotaż): każdy urząd z powiaty.json ma stronę z jego naborami, linkiem do urzędu i zapisem na alert', () => {
+  const { pilot } = JSON.parse(readFileSync(join(root, 'site/powiaty.json'), 'utf8'));
+  const { nabory } = JSON.parse(readFileSync(join(root, 'site/nabory.json'), 'utf8'));
+  assert.ok(pilot.length >= 5 && pilot.length <= 20);
+  for (const sub of pilot) {
+    const f = join(dist, 'nabory', `pup-${sub}`, 'index.html');
+    assert.ok(existsSync(f), `brak strony pup-${sub}`);
+    const h = readFileSync(f, 'utf8');
+    assert.ok(h.includes(`https://${sub}.praca.gov.pl/`), `brak linku do urzędu ${sub}`);
+    assert.ok(h.includes('id="alert-naborow"'), `brak alertu na pup-${sub}`);
+    for (const n of nabory.filter(n => n.zrodlo === `${sub}.praca.gov.pl` && n.status !== 'zakonczony')) assert.ok(h.includes(`/nabory/${n.slug}/`), `pup-${sub} nie linkuje do ${n.slug}`);
+    assert.doesNotMatch(h.replace(/<[^>]+>/g, ' '), /\d\s?zł\b[^.]*(koszt|opłat|płatne)/i);
+  }
+});
+
 test('cennik nie jest publiczny: poza stroną zamówienia i płatności nie ma naszych cen ani linków do cennika', () => {
   const ceny = /(?:^|[^\d])(850|1050|1900|1490|249|149|690|1290|2490|3900|990|3100|650|2250)(?:\s|&nbsp;| )?zł/;
   for (const f of htmlFiles()) {
