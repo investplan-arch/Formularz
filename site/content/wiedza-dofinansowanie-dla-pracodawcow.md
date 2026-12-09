@@ -9,6 +9,7 @@ hero:
   title: Dofinansowanie dla pracodawców. Co daje urząd pracy, gdy zatrudniasz?
   lead: Urząd pracy może zwrócić koszt wyposażenia nowego stanowiska, dopłacić do wynagrodzenia albo dać grant na stanowisko pracy zdalnej. Zebraliśmy wszystkie formy wsparcia z ustawy o rynku pracy, z kwotami i obowiązkami, które przyjmujesz w zamian.
   image: zespol
+og: og-dofinansowanie-dla-pracodawcow.png
 ---
 
 Pracodawca, który zatrudnia osobę skierowaną przez powiatowy urząd pracy, może dostać od starosty kilka rodzajów wsparcia. Zasady określa ustawa z 20 marca 2025 r. o rynku pracy i służbach zatrudnienia. Wspólny mianownik jest jeden. Pieniądze idą za zatrudnieniem osoby bezrobotnej albo poszukującej pracy, którą kieruje urząd, a w zamian pracodawca zobowiązuje się utrzymać jej zatrudnienie przez określony czas. Każdy urząd sam ogłasza nabory i ustala, ile pieniędzy przeznacza na dany instrument, dlatego terminy i lokalne kryteria sprawdzasz na stronie swojego PUP.
