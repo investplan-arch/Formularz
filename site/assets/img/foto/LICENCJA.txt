@@ -30,3 +30,4 @@ lgd-gemini: grafika własna Kapitałowni wygenerowana w Gemini (Nano Banana), 8.
 rozliczenie-gemini: grafika własna Kapitałowni wygenerowana w Gemini (Nano Banana), 8.12.2026
 zabezpieczenie-gemini: grafika własna Kapitałowni wygenerowana w Gemini (Nano Banana), 8.12.2026
 ngo-gemini: grafika własna Kapitałowni wygenerowana w Gemini (Nano Banana), 8.12.2026
+porownanie-grafika: grafika własna Kapitałowni (SVG narysowany w kodzie, wzorowany na szkicu z Canvy), 9.12.2026

@@ -8,7 +8,7 @@ hero:
   eyebrow: Wiedza
   title: Dotacja z PUP, PFRON, LGD czy pożyczka BGK, co wybrać na start?
   lead: Cztery najczęstsze źródła pieniędzy na założenie firmy różnią się kwotą, warunkami i tym, czy trzeba je oddać. Porównujemy je i podpowiadamy, w jakiej kolejności działać, jeśli chcesz skorzystać z dwóch.
-  image: porownanie
+  image: porownanie-grafika
 og: og-pup-pfron-lgd-czy-pozyczka.png
 ---
 
