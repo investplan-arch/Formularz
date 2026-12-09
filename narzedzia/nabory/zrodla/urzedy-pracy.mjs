@@ -30,7 +30,9 @@ function daty(t, rokDomyslny) {
 
 // Szuka zakresu „od … do …” albo „do dnia …” blisko słów o naborze
 function termin(t, rok) {
-  const zakres = t.match(/(?:w dniach|w terminie|od dnia|od)\s+([^\n]{4,30}?)\s*(?:r\.)?\s*(?:do|–|-)\s*(?:dnia\s*)?([^\n]{4,30}?)(?:\s|r\.|,|$)/i);
+  // „w dniach 28-29 października 2026” → „od 28 października 2026 do 29 października 2026”
+  t = t.replace(/(\d{1,2})\s*[-–]\s*(\d{1,2})(\s+[a-ząćęłńóśźż]{4,}\s*(?:\d{4})?)/gi, (c, a, b, reszta) => daty('1' + reszta, rok).length ? `od ${a}${reszta} do ${b}${reszta}` : c);
+  const zakres = t.match(/(?:w dniach|w terminie|w okresie|od dnia|od)\s+([^\n]{4,30}?)\s*(?:r\.)?\s*(?:do|–|-)\s*(?:dnia\s*)?([^\n]{4,30}?)(?:\s|r\.|,|$)/i);
   if (zakres) {
     const a = daty(zakres[1], rok)[0], b = daty(zakres[2], rok)[0];
     if (a && b && a <= b) {
