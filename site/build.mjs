@@ -807,6 +807,16 @@ if (mode === 'production') {
   writeFileSync(join(out, 'robots.txt'), `User-agent: *\nDisallow: /api/\n\nSitemap: ${site.url}/sitemap.xml\n`);
   const urls = pages.filter(p => !p.noindex).map(p => `  <url><loc>${site.url}${p.path}</loc><lastmod>${p.lastmod}</lastmod></url>`).join('\n');
   writeFileSync(join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);
+  // llms.txt dla wyszukiwarek AI (ChatGPT, Claude, Perplexity): krótki opis i najważniejsze strony, bez cen
+  const wpis = p => `- [${p.title.split(' | ')[0]}](${site.url}${p.path})${p.description ? ': ' + p.description : ''}`;
+  const widoczne = pages.filter(p => !p.noindex && p.title);
+  const poradniki = widoczne.filter(p => p.path.startsWith('/wiedza/') && p.path !== '/wiedza/');
+  const nab = widoczne.filter(p => p.path === '/nabory/' || (p.path.startsWith('/nabory/') && p.layout === 'nabory'));
+  const uslugi = widoczne.filter(p => !p.path.startsWith('/wiedza/') && !p.path.startsWith('/nabory/') && !/polityka|regulamin|404/.test(p.path));
+  writeFileSync(join(out, 'llms.txt'), [`# Kapitałownia`, '',
+    `> Kapitałownia (kapitalownia.pl, NIP 7393982505) przygotowuje wnioski i biznesplany: dotacja z urzędu pracy na założenie firmy, środki PFRON, premia LGD, pożyczka Wsparcie w starcie, pożyczki dla firm, KFS, granty dla fundacji i stowarzyszeń oraz zakładanie fundacji. Działa zdalnie w całej Polsce, od 4 lat. Strona prowadzi też codziennie aktualizowaną mapę naborów z urzędów pracy i programów unijnych.`, '',
+    'Kwoty i terminy w poradnikach pochodzą z ustaw, regulaminów i ogłoszeń instytucji. Wiążący jest zawsze regulamin konkretnego naboru.', '',
+    '## Usługi i strony główne', ...uslugi.map(wpis), '', '## Poradniki', ...poradniki.map(wpis), '', '## Nabory', ...nab.map(wpis), ''].join('\n'));
 } else {
   writeFileSync(join(out, 'robots.txt'), 'User-agent: *\nDisallow: /\n');
   if (!flat) {
