@@ -456,7 +456,7 @@ function layout(page, bodyHtml, extraHead = '') {
   const hero = page.hero || {};
   const isHome = page.layout === 'home';
   const heroHtml = isHome ? homeHeroHtml(hero) : page.noHero ? '' : hero.image ? `<section class="hero hero--photo hero--sub">
-    <img class="hero__bg" src="/assets/foto/${hero.image}-1600.webp" alt="" width="1600" height="1067" fetchpriority="high" decoding="async">
+    <img class="hero__bg" src="/assets/foto/${hero.image}-1600.webp" srcset="/assets/foto/${hero.image}-800.webp 800w, /assets/foto/${hero.image}-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="1067" fetchpriority="high" decoding="async">
     <div class="wrap hero__inner">
       ${hero.eyebrow ? `<p class="eyebrow">${esc(hero.eyebrow)}</p>` : ''}
       <h1 class="hero__title">${esc(hero.title || page.title)}</h1>
