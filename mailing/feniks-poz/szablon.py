@@ -31,7 +31,7 @@ CO_ROBIMY = [
     '<b>Wysyłka.</b> Oddajemy komplet gotowy do podpisu i wysłania na skrzynkę NFZ.',
 ]
 
-STOPKA = ('<p style="margin-top:22px">Pozdrawiam<br><b>Kapitałownia</b><br><span style="color:#5d625f">doradztwo w pozyskiwaniu dotacji i grantów, NIP 7393982505</span></p>'
+STOPKA = ('<p style="margin-top:22px">Pozdrawiam<br><b>Kapitałownia</b><br><span style="color:#5d625f">Doradztwo w pozyskiwaniu dotacji i grantów, NIP 7393982505</span></p>'
           '<p style="margin-top:22px;font-size:12px;color:#8a8f8c">Piszemy do Państwa, bo placówka figuruje na publicznej liście wniosków NFZ albo w publicznym rejestrze. '
           'Administratorem danych jest Kapitałownia. Jeśli nie chcą Państwo dostawać od nas wiadomości, wystarczy odpisać „nie”, a adres usuniemy z listy.</p>')
 
@@ -94,7 +94,7 @@ def tekst(html):
 
 # Wersja 2 (9.12.2026, po review skillem cold-email): krótki zwykły tekst, start od sytuacji placówki,
 # jedno pytanie, bez tabel i HTML. Wysyłka po akceptacji właściciela, każdy mail osobno (bez UDW).
-STOPKA_TXT = ('Kapitałownia\ndoradztwo w pozyskiwaniu dotacji i grantów, NIP 7393982505\n\n'
+STOPKA_TXT = ('Kapitałownia\nDoradztwo w pozyskiwaniu dotacji i grantów, NIP 7393982505\n\n'
               'Piszemy, bo placówka jest na publicznej liście wniosków NFZ albo w publicznym rejestrze. '
               'Administratorem danych jest Kapitałownia. Jeśli nie chcą Państwo dostawać od nas wiadomości, wystarczy odpisać „nie”, a adres usuniemy.')
 
@@ -103,7 +103,7 @@ def wariant_a_v2(nabor, powod):
     czas = 'nie dostały grantu' if nabor == 'I i II' else POWOD[powod]
     wniosek = 'wnioski placówki' if nabor == 'I i II' else 'wniosek placówki'
     temat = 'drugie podejście do grantu NFZ dla POZ'
-    tresc = (f'Dzień dobry,\n\nwedług listy NFZ {wniosek} {nab} {czas}. W III naborze FEnIKS dla POZ można złożyć nowy wniosek '
+    tresc = (f'Dzień dobry,\n\nWedług listy NFZ {wniosek} {nab} {czas}. W III naborze FEnIKS dla POZ można złożyć nowy wniosek '
              'na to samo miejsce udzielania świadczeń, a termin mija 7 stycznia 2027.\n\n'
              'W poprzednich naborach grant dostał każdy wniosek oceniony pozytywnie, więc o porażce decydował zwykle błąd '
              'w kryteriach obowiązkowych albo w formie. Te kryteria i załączniki punktowane przygotowujemy w całości.\n\n'
@@ -113,7 +113,7 @@ def wariant_a_v2(nabor, powod):
 
 def wariant_b_v2():
     temat = 'grant NFZ dla POZ do 600 tys. zł'
-    tresc = ('Dzień dobry,\n\nprzychodnia z umową z NFZ na POZ może w III naborze FEnIKS dostać do 300, 450 albo 600 tys. zł, '
+    tresc = ('Dzień dobry,\n\nPrzychodnia z umową z NFZ na POZ może w III naborze FEnIKS dostać do 300, 450 albo 600 tys. zł, '
              'zależnie od liczby pacjentów, na sprzęt medyczny, IT i remont, ze 100% dofinansowaniem. Wnioski przyjmowane są do 7 stycznia 2027.\n\n'
              'Pula jest mniejsza niż w II naborze, więc tym razem o grancie mogą zdecydować punkty. Przygotowujemy cały wniosek '
              'z kryteriami i załącznikami punktowanymi, po stronie placówki zostaje wybór sprzętu i podpis.\n\n'
