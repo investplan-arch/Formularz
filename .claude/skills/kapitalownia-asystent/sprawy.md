@@ -577,3 +577,4 @@ UWAGA dla obchodów: zgłoszenia z formularza kapitalownia.pl przychodzą od kon
 - Źródła adresów: KRS, TED (API po NIP, tylko placówki z przetargami), e-Zamówienia (BZP, po nazwie zamawiającego). Biała lista MF ma dzienny limit, pozostałe NIP-y sprawdzać kolejnego dnia. CEIDG token: właściciel odmówił 8.12. API NFZ i RPWDL zablokowane (Incapsula, captcha), nie obchodzimy.
 - 4 adresy imienne pracowników z TED pominięte.
 - 10.12 9.30 Bartłomiej He-cki (Messenger t_4259582774333420, nowy, FEnIKS): pytał o kryteria obowiązkowe. Odpisane: 18 kryteriów TAK/NIE, jedno NIE odrzuca, przykłady, pytanie o przychodnię. Ceny FEnIKS nie podawać do decyzji właściciela (rozbieżność 2900 vs 2200 netto).
+- 10.12 ok. 9.40: strona /feniks-poz/ z formularzem (rodzaj poz) scalona do main na polecenie właściciela (PR 101). Formularze sprawdzone testem na żywo 10.12, działają; ostatnie prawdziwe zgłoszenia 7.12.
