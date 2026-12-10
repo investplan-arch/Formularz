@@ -1,0 +1,127 @@
+Załącznik nr 3 do Procedury – wykaz kryteriów wyboru Grantobiorców
+
+NR || NAZWA KRYTERIUM || OPIS KRYTERIUM || ZASADY OCENY KRYTERIUM || TAK/NIE / WAGA || MAX PUNKTACJA || MAX PUNKTACJA
+
+Kryteria obligatoryjne
+
+1 || Podmiot POZ uprawniony do złożenia wniosku || Wnioskodawca należy do katalogu podmiotów POZ uprawnionych do złożenia wniosku o przyznanie grantu. / Sposób weryfikacji kryterium: / Na podstawie oświadczenia podmiotu wskazanego we wniosku o powierzenie grantu (dotyczy tylko nowych podmiotów POZ lub nowych MUŚ), albo / na podstawie zawartej umowy o realizację świadczeń opieki zdrowotnej zawartej z NFZ zgodnie z SI NFZ (dotyczy podmiotu deklarującego posiadanie umowy o udzielanie świadczeń opieki zdrowotnej finansowanych ze środków publicznych w zakresie POZ zawartą z NFZ) albo / Na podstawie zaświadczenia organu administracji rządowej lub samorządowej (dotyczy tylko podmiotów poszkodowanych w powodzi z września 2024 r.) / oraz w oparciu o rejestry prowadzone publicznie tj. Rejestr Podmiotów Prowadzących Działalność Leczniczą, Krajowy Rejestr Sądowy, Centralną Ewidencją o Działalności Gospodarczej.  || TAK/NIE || n/d || n/d || n/d
+
+2 || Wartość wniosku o powierzenie grantu || Podmiot POZ złożył wniosek o przyznanie grantu o wartości nie przekraczającej wysokości grantu w danej kategorii Grantobiorców. / Sposób weryfikacji kryterium: na podstawie liczby pacjentów na liście aktywnej lekarza POZ we wskazanym we wniosku miejscu udzielania świadczeń zgodnie z danymi z Narodowego Funduszu Zdrowia (dalej: NFZ) wg stanu na pierwszy dzień miesiąca poprzedzającego złożenie wniosku, a w przypadku nowo tworzonego POZ oświadczenie o zawarciu umowy z NFZ w zakresie POZ najpóźniej w dniu zawarciu umowy o powierzenie grantu. || TAK / NIE || n/d || n/d || n/d
+
+3 || Zakres rzeczowy ujęty we wniosku o udzielenie grantu || Podmiot POZ złożył wniosek obejmujący  pozycje wymienione w zestawieniu zawierającym możliwy zakres wsparcia w ramach projektu. / Sposób weryfikacji kryterium: na podstawie informacji zawartych we wniosku o udzielenie grantu. || TAK / NIE || n/d || n/d || n/d
+
+4 || Wsparcie podmiotów zapewniających równą dostępność do świadczeń zdrowotnych || W wyniku realizacji projektu zostanie wsparty podmiot POZ, który w wyniku realizacji projektu zapewni równą dostępność do świadczeń zdrowotnych w ilości i czasie adekwatnych do uzasadnionych potrzeb zdrowotnych społeczeństwa. / Sposób weryfikacji kryterium: na podstawie informacji zawartych w dokumencie „Zdrowa Przyszłość. Ramy Strategiczne Rozwoju Systemu Ochrony Zdrowia na lata 2021-2027 z perspektywą do 2030 r.” || TAK / NIE || n/d || n/d || n/d
+
+5 || Wsparcie podmiotów spójne z Planami Transformacji || W wyniku realizacji projektu zostanie wsparty podmiot POZ, który będzie realizował projekt spójny z Planami Transformacji (krajowym lub regionalnymi). / Sposób weryfikacji kryterium: na podstawie informacji zawartych w Planach Transformacji. || TAK / NIE || n/d || n/d || n/d
+
+6 || Wsparcie podmiotów udzielających świadczeń opieki zdrowotnej finansowanych ze środków publicznych || W wyniku realizacji projektu zostanie wsparty podmiot POZ, który będzie realizował projekt w którym wytworzona infrastruktura będzie wykorzystywana na rzecz udzielania świadczeń opieki zdrowotnej finansowanych ze środków publicznych oraz – jeśli to zasadne – do działalności pozaleczniczej w ramach działalności statutowej danego podmiotu leczniczego, przy czym gospodarcze wykorzystanie infrastruktury nie może przekroczyć 20% zasobów/wydajności infrastruktury w ujęciu rocznym. / Sposób weryfikacji kryterium: na podstawie informacji zawartych we wniosku o udzielenie grantu. || TAK / NIE || n/d || n/d || n/d
+
+7 || Wsparcie podmiotów POZ realizujących działania wynikające z MPZ || W wyniku realizacji projektu zostanie wsparty podmiot POZ, który realizuje projekt zgodny z rekomendowanymi regionalnymi i lokalnymi kierunkami działań wynikającymi z aktualnych danych statystycznych, w tym danych demograficznych, epidemiologicznych. / Sposób weryfikacji kryterium: na podstawie / informacji pochodzących z Map Potrzeb Zdrowotnych. || TAK / NIE || n/d || n/d || n/d
+
+8 || Zgodność projektu z programem „Dostępność Plus” oraz zasadami równości szans || W wyniku realizacji projektu zostanie wsparty podmiot POZ, który realizuje projekt zgodnie ze standardem dostępności dla Podstawowej Opieki Zdrowotnej (POZ) opracowanym  w ramach rządowego programu „Dostępność Plus”, a także jego założenia są zgodne z zasadami równości szans, włączenia społecznego i niedyskryminacji. / Sposób weryfikacji kryterium: na podstawie informacji zawartych we wniosku o udzielenie grantu. || TAK / NIE || n/d || n/d || n/d
+
+9 || Zgodność projektu z przepisami o pomocy publicznej || W wyniku realizacji projektu zostanie wsparty podmiot POZ, który realizuje projekt zgodnie z przepisami pomocy publicznej. / Sposób weryfikacji kryterium: na podstawie informacji zawartych we wniosku o udzielenie grantu oraz oświadczenia Grantobiorcy (którego wzór stanowi załącznik do procedury grantowej), przeprowadza się ocenę  wpływu czy  pomoc publiczna nie występuje; z informacji przedstawionych przez Grantobiorców musi wynikać czy podmiot prowadzi działalność gospodarczą lub niegospodarczą; konieczne jest przedstawienie wyczerpujących informacji pozwalających na ocenę zgodności z zasadami pomocy państwa. || TAK / NIE || n/d || n/d || n/d
+
+10 || Trwałość projektu || W wyniku realizacji projektu zostanie wsparty podmiot POZ, który posiada zdolność organizacyjną i finansową do utrzymania projektu przez 5 lat od daty dokonania płatności końcowej. / Sposób weryfikacji kryterium: na podstawie informacji zawartych we wniosku o udzielenie grantu. || TAK / NIE / . || n/d || n/d || n/d
+
+11 || Zgodność projektu z wymaganiami prawa dotyczącego ochrony środowiska || W wyniku realizacji projektu zostanie wsparty podmiot POZ, który realizuje projekt zgodnie z wymaganiami prawa dotyczącego ochrony środowiska. / Sposób weryfikacji kryterium: na podstawie informacji zawartych we wniosku o udzielenie grantu. || TAK / NIE || n/d || n/d || n/d
+
+12 || Zasada zrównoważonego rozwoju, w tym zasada „nie czyń poważnej szkody” || W wyniku realizacji projektu zostanie wsparty podmiot POZ, który spełnia zasadę zrównoważonego rozwoju, o której mowa w art. 9 ust. 4 CPR, w tym zasadę „nie czyń poważnej szkody”.  / Sposób weryfikacji kryterium: na podstawie informacji zawartych we wniosku o udzielenie grantu. || TAK / NIE || n/d || n/d || n/d
+
+13 || Poprawność identyfikacji i przypisania wydatków projektu z punktu widzenia ich kwalifikowalności || Podmiot POZ złożył wniosek o udzielenie grantu zawierający poprawnie zidentyfikowane i przypisane wydatki projektu z punktu widzenia ich kwalifikowalności. / Sposób weryfikacji kryterium: na podstawie informacji zawartych we wniosku o udzielenie grantu. || TAK / NIE || n/d || n/d || n/d
+
+14 || Zgodność projektu z zasadami równości szans, włączenia społecznego i niedyskryminacji || W wyniku realizacji projektu zostanie wsparty podmiot POZ, który realizuje projekt zgodne z zasadami równości szans, włączenia społecznego i niedyskryminacji. / Sposób weryfikacji kryterium: na podstawie informacji zawartych we wniosku o udzielenie grantu. || TAK / NIE || n/d || n/d || n/d
+
+15 || Zgodność projektu z Kartą Praw Podstawowych Unii Europejskiej || W wyniku realizacji projektu zostanie wsparty podmiot POZ, który realizuje projekt zgodny z Kartą Praw Podstawowych Unii Europejskiej z dnia 26 października 2012 r. w zakresie odnoszącym się do sposobu realizacji i zakresu projektu. / Sposób weryfikacji kryterium: na podstawie informacji zawartych we wniosku o udzielenie grantu. || TAK / NIE || n/d || n/d || n/d
+
+16 || Zgodność projektu z Konwencją o Prawach Osób Niepełnosprawnych || W wyniku realizacji projektu zostanie wsparty podmiot POZ, który realizuje projekt zgodny z Konwencją o prawach osób niepełnosprawnych z / dnia 13 grudnia 2006 r. w zakresie odnoszącym się do sposobu realizacji i zakresu projektu. / Sposób weryfikacji kryterium: na podstawie informacji zawartych we wniosku o udzielenie grantu. || TAK / NIE || n/d || n/d || n/d
+
+17  || Odporność infrastruktury na zmiany klimatu || W wyniku realizacji projektu zostanie wsparty podmiot POZ, którego projekt infrastrukturalny będzie zgodny z art. 73 ust. 2 lit. j) CPR, tj. odporny na zmiany klimatu. / Sposób weryfikacji kryterium: na podstawie informacji zawartych we wniosku o udzielenie grantu. || TAK / NIE / NIE DOTYCZY || n/d || n/d || n/d
+
+18 || Zgodność projektu z klauzulą niedyskryminacyjną  || W wyniku realizacji projektu zostanie wsparty podmiot POZ, którego projekt  / jest zgodny z wymogami klauzuli niedyskryminacyjnej, która stanowi, że wsparcie ze środków polityki spójności będzie udzielane wyłącznie projektom i beneficjentom, którzy przestrzegają przepisów antydyskryminacyjnych, o których mowa w art. 9 ust. 3 Rozporządzenia PE i Rady nr 2021/1060.  / Sposób weryfikacji kryterium: na podstawie oświadczenia zawartego we wniosku o udzielenie grantu. || TAK / NIE || n/d || n/d || n/d
+
+Kryteria rankingujące
+
+19. || Wsparcie podmiotów POZ w celu realizacji świadczeń w budżecie powierzonym opieki koordynowanej || W wyniku realizacji projektu zostanie wsparty podmiot POZ, który realizuje, wprowadza albo rozszerzy realizację świadczeń w budżecie powierzonym opieki koordynowanej zgodnie z obowiązującym na dzień złożenia wniosku o dofinansowanie zarządzeniem Prezesa NFZ w sprawie warunków zawarcia i realizacji umów o udzielanie świadczeń opieki zdrowotnej w rodzaju podstawowa opieka zdrowotna. / Sposób weryfikacji kryterium: na podstawie:  / - oświadczenia/deklaracji jakie działania podejmie Grantobiorca lub informację, że nie planuje rozszerzenia realizacji świadczeń w BPOK dołączonego do wniosku o udzielenie grantu;  / - na podstawie danych zawartych w SI NFZ w zakresie złożonych wniosków i zawartych umów o realizację świadczeń w budżecie powierzonym opieki koordynowanej. || Podmiot POZ, który złożył wniosek ma zawartą umowę na realizację świadczeń w budżecie powierzonym opieki koordynowanej we wszystkich grupach dziedzinowych. || 1 || 10 || 10
+
+ ||  ||  || Podmiot POZ, który złożył wniosek ma zawartą umowę na realizację świadczeń w budżecie powierzonym opieki koordynowanej w niepełnym zakresie określonych grup dziedzinowych i deklaruje, że na dzień podpisania umowy o powierzenie grantu będzie realizował świadczenia w budżecie powierzonym opieki koordynowanej we wszystkich grupach dziedzinowych. ||  ||  || 
+
+ ||  ||  || Podmiot POZ, który złożył wniosek nie ma zawartej umowy na realizację świadczeń w budżecie powierzonym opieki koordynowanej ale deklaruje, że na dzień podpisania umowy o powierzenie grantu będzie realizował świadczenia w budżecie powierzonym opieki koordynowanej we wszystkich grupach dziedzinowych. ||  ||  || 
+
+ ||  ||  || Podmiot POZ, który złożył wniosek ma zawartą umowę na realizację świadczeń w budżecie powierzonym opieki koordynowanej w niepełnym zakresie określonych grup dziedzinowych i deklaruje, że na dzień podpisania umowy o powierzenie grantu będzie realizował świadczenia w budżecie powierzonym opieki koordynowanej w 4 grupach dziedzinowych. ||  || 8 || 
+
+ ||  ||  || Podmiot POZ, który nie ma zawartej umowy na realizację świadczeń w budżecie powierzonym opieki koordynowanej ale zadeklaruje, że na dzień podpisania umowy o powierzenie grantu będzie realizował świadczenia w budżecie powierzonym opieki koordynowanej w 4 grupach dziedzinowych. ||  ||  || 
+
+ ||  ||  || Podmiot POZ ma zawartą umowę na realizację świadczeń w budżecie powierzonym opieki koordynowanej w niepełnym zakresie określonych grup dziedzinowych i deklaruje, że na dzień podpisania umowy o powierzenie grantu będzie realizował świadczenia w budżecie powierzonym opieki koordynowanej w 3 grupach dziedzinowych. ||  || 7 || 
+
+ ||  ||  || Podmiot POZ, który nie ma zawartej umowy na realizację świadczeń w budżecie powierzonym opieki koordynowanej ale zadeklaruje, że na dzień podpisania umowy o powierzenie grantu będzie realizował świadczenia w budżecie powierzonym opieki koordynowanej w 3 grupach dziedzinowych. ||  ||  || 
+
+ ||  ||  || Podmiot POZ ma zawartą umowę na realizację świadczeń w budżecie powierzonym opieki koordynowanej w niepełnym zakresie określonych grup dziedzinowych i deklaruje, że na dzień podpisania umowy o przyznanie grantu będzie realizował świadczenia w budżecie powierzonym opieki koordynowanej w 2 grupach dziedzinowych. ||  || 6 || 
+
+ ||  ||  || Podmiot POZ, który nie ma zawartej umowy na realizację świadczeń w budżecie powierzonym opieki koordynowanej ale zadeklaruje, że na dzień podpisania umowy o powierzenie grantu będzie realizował świadczenia w budżecie powierzonym opieki koordynowanej w 2 grupach dziedzinowych. ||  ||  || 
+
+ ||  ||  || Podmiot POZ ma zawartą umowę na realizację świadczeń w budżecie powierzonym opieki koordynowanej w niepełnym zakresie określonych grup dziedzinowych i deklaruje, że na dzień podpisania umowy o powierzenie grantu będzie realizował świadczenia w budżecie powierzonym opieki koordynowanej w 1 grupie dziedzinowej. ||  || 5 || 
+
+ ||  ||  || Podmiot POZ, który nie ma zawartej umowy na realizację świadczeń w budżecie powierzonym opieki koordynowanej ale zadeklaruje, że na dzień podpisania umowy o powierzenie grantu będzie realizował świadczenia w budżecie powierzonym opieki koordynowanej w 1 grupie dziedzinowej. ||  ||  || 
+
+ ||  ||  || Podmiot POZ, który złożył wniosek, nie ma zawartej umowy na realizację świadczeń w budżecie powierzonym opieki koordynowanej i oświadcza, że na dzień podpisania umowy o przyznanie grantu nie będzie realizował świadczenia w budżecie powierzonym. ||  || 0 || 
+
+20 || Wsparcie działań z zakresu rozszerzenia diagnostyki || W wyniku realizacji projektu zapewnione zostanie dostosowanie podmiotu POZ do świadczenia nowych funkcji zdrowotnych, rozszerzających działalność o dodatkową funkcjonalność skutkujących rozszerzeniem zakresu diagnostyki. / Sposób weryfikacji kryterium: na podstawie informacji zawartych we wniosku o udzielenie grantu. || Projekt zapewnia dostosowanie podmiotu POZ do rozszerzenia świadczeń z zakresu diagnostyki. || 1 || 1 || 1
+
+ ||  ||  || Projekt nie zapewnia dostosowania podmiotu POZ do rozszerzenia świadczeń z zakresu diagnostyki. ||  || 0 || 
+
+21 || Wsparcie podmiotów POZ na obszarach z ograniczeniem dostępu do POZ  || W wyniku realizacji projektu zostanie wsparty podmiot POZ posiadający miejsce udzielania świadczeń na obszarach z ograniczeniem dostępu do POZ lub na terenach gmin będących „białymi plamami”. / Sposób weryfikacji kryterium: na podstawie danych pochodzących z MPZ. || Podmiot POZ działający na terenie gminy miejskiej || 2 || 1 || 16
+
+ ||  ||  || Podmiot POZ działający na terenie gminy miejsko - wiejskiej  ||  || 2 || 
+
+ ||  ||  || Podmiot POZ działający na terenie gminy wiejskiej ||  || 6 || 
+
+ ||  ||  || Podmiot POZ deklarujący otwarcie placówki na terenie gminy znajdującej się na obszarze ”białych plam” ||  || 8 || 
+
+22. || Wsparcie działań z zakresu telemedycyny || W wyniku realizacji projektu zostanie wsparty podmiot  POZ, który jako element projektu zakłada działania z zakresu telemedycyny lub telemedycyny w opiece domowej, w tym w zakresie współpracy POZ z AOS lub szpitalem. / Sposób weryfikacji kryterium: na podstawie informacji zawartych we wniosku o udzielenie grantu. || Projekt zakłada działania z zakresu telemedycyny w tym w zakresie współpracy POZ z AOS lub szpitalem || 1 || 2 || 2
+
+ ||  ||  ||  Projekt nie zakłada, działań z zakresu telemedycyny lub telemedycyny w opiece domowej, w szczególności w zakresie współpracy POZ z AOS lub szpitalem ||  || 0 || 
+
+23 || Wsparcie działań z zakresu realizacji programów profilaktycznych || W wyniku realizacji projektu zostanie wsparty podmiot POZ, który zapewnia zwiększenie liczby realizowanych działań profilaktycznych poprzez wdrożenie planów  profilaktycznych. / Sposób weryfikacji kryterium: na podstawie oświadczenia zawartego we wniosku o udzielenie grantu oraz załączonego Planu Działań Profilaktycznych. ||  Projekt zakłada działania mające na celu zwiększenie liczby realizowanych działań profilaktycznych poprzez wdrożenie planów działań profilaktycznych. Warunkiem przyznania punktu jest przedłożenie planu działań profilaktycznych, stanowiącego załącznik do Wniosku. || 1 || 1 || 1
+
+ ||  ||  || Projekt nie zapewnia zwiększenia liczby realizowanych działań profilaktycznych poprzez wdrożenie programów profilaktycznych ||  || 0 || 
+
+24 || Wsparcie działań z zakresu wzmocnienia infrastruktury POZ || W wyniku realizacji projektu zostanie wsparty podmiot POZ, który zapewnia rozwój infrastruktury, w tym cyfryzację placówki. / Sposób weryfikacji kryterium: na podstawie informacji zawartych we wniosku o udzielenie grantu. || Projekt zakłada zapewnienie rozwoju infrastruktury, w tym cyfryzację placówki || 1 || 1 || 1
+
+ ||  ||  || Projekt nie zakłada  zapewnienia rozwoju infrastruktury, w tym cyfryzacji placówki ||  || 0 || 
+
+25  || Kompleksowość udzielania świadczeń gwarantowanych POZ || W wyniku realizacji projektu zostanie wsparty podmiot POZ posiadający umowę o udzielanie świadczeń gwarantowanych w ramach POZ w przedmiocie: / • świadczenia lekarza POZ, lub / • świadczenia pielęgniarki POZ, lub / • świadczenia położnej POZ. / Sposób weryfikacji kryterium: na podstawie informacji zawartych w umowie z NFZ o udzielanie świadczeń opieki zdrowotnej. || Podmiot POZ posiada umowę na realizację dwóch zakresów świadczeń gwarantowanych  || 1 / 1 || 1 || 2
+
+ ||  ||  || Podmiot POZ posiada umowę na realizację wszystkich zakresów świadczeń gwarantowanych ||  || 2 || 
+
+ ||  ||  || Podmiot POZ posiada umowę na realizację jednego zakresu udzielania świadczeń gwarantowanych ||  || 0 || 
+
+26 || Wsparcie podmiotów POZ zapewniających wysoką jakość świadczeń || W wyniku realizacji projektu zostanie wsparty podmiot POZ, który posiada akredytację w ochronie zdrowia (w formie certyfikatu akredytacyjnego) udzieloną przez ministra właściwego do spraw zdrowia  / Sposób weryfikacji kryterium: na podstawie wykazu POZ posiadających aktualny certyfikat akredytacji – publikowanego przez Centrum Monitorowania Jakości w Ochronie Zdrowia. || Podmiot POZ posiada aktualny certyfikat akredytacji || 1 || 1 || 1
+
+ ||  ||  || Podmiot POZ nie posiada aktualnego certyfikatu akredytacji ||  || 0 || 
+
+27 || Wsparcie podmiotów POZ zapewniających dodatkowe rozwiązania dla osób z niepełnosprawnościami || W wyniku realizacji projektu zostanie wsparty podmiot POZ, którzy zapewnia/w wyniku realizacji projektu zapewni dostęp do rozwiązań dla osób ze szczególnymi potrzebami, które wykraczają poza wymogi minimalne (obligatoryjne) zawarte w dokumencie Standard dostępności dla POZ wypracowanym w ramach rządowego programu „Dostępność Plus”.Podmiot zapewni w ramach projektu tzw. rozwiązania ponadstandardowe (wykraczające poza standardy obligatoryjne) co musi przekładać się na realną poprawę dostępu osób ze szczególnymi potrzebami do powstałej infrastruktury i stanowić dodatkowe udogodnienie w stosunku do wymogów minimalnych (obligatoryjnych) opisanych w ww. standardach. / Sposób weryfikacji kryterium: na podstawie informacji zawartej we wniosku o udzielenie grantu zawierającej opis, w jaki sposób projekt zapewni dodatkowe rozwiązania dla osób z niepełnosprawnościami. || Podmiot POZ zapewnia / w wyniku realizacji projektu zapewni co najmniej jedno z  rozwiązań  służących zapewnieniu dostępności osobom ze szczególnymi potrzebami wykraczających poza obligatoryjne standardy dostępności || 1 || 1 || 1
+
+ ||  ||  || Podmiot POZ nie zapewnia / w wyniku realizacji projektu nie zapewni dostępu do  rozwiązań dla osób z niepełnosprawnościami wykraczających  poza wymogi obligatoryjne ||  || 0 || 
+
+28 || Premiowanie podmiotów POZ uczestniczących w procesie  podnoszenia świadomości i promocji działań  antydyskryminacyjnych || W wyniku realizacji projektu zostanie wsparty podmiot POZ, którzy zapewnia/w wyniku realizacji projektu zapewni prowadzenie działań edukacyjnych i informacyjnych mających na celu podnoszenie świadomości i kompetencji personelu medycznego w odniesieniu do potrzeb grup osób narażonych na dyskryminację w placówkach ochrony zdrowia, a grupy te zostały ujęte w postanowieniach programu FEnIKS (priorytet VI) oraz analizie równościowej sporządzonej dla priorytetu VI FEnIKS. / Sposób weryfikacji kryterium: na podstawie informacji zawartych we wniosku o udzielenie grantu na temat planowanych działaniach edukacyjnych i informacyjnych || Podmiot POZ przedstawił zrealizowany lub przewidywany do realizacji plan działań edukacyjnych i informacyjnych w zakresie działań antydyskryminacyjnych || 1 || 1 || 1
+
+ ||  ||  || Podmiot POZ nie przedstawił zrealizowanego lub przewidywanego do realizacji planu działań edukacyjnych i informacyjnych w zakresie działań antydyskryminacyjnych ||  || 0 || 
+
+29 || Premiowanie podmiotów POZ realizujących działania, które są komplementarne do innych projektów finansowanych ze środków UE (również realizowanych we wcześniejszych okresach programowania), ze środków krajowych lub innych źródeł. || W wyniku realizacji projektu zostanie wsparty podmiot POZ, którzy realizuje/planuje realizować działania komplementarne do innych projektów finansowanych ze środków UE. / Sposób weryfikacji kryterium: na podstawie informacji zawartych we wniosku o udzielenie grantu. || Podmiot POZ przedstawił informację na temat działań, które realizuje/przewiduje do realizacji, a które są komplementarne do innych projektów finansowanych ze środków UE (również realizowanych we wcześniejszych okresach programowania), ze środków krajowych lub innych źródeł || 1 || 1 || 1
+
+ ||  ||  || Podmiot POZ nie realizuje/nie przewiduje realizacji działań komplementarnych do innych projektów finansowanych ze środków UE ||  || 0 || 
+
+30 || Zastosowanie elementów z zakresu gospodarki o obiegu zamkniętym, poprawy efektywności energetycznej, OZE, ochrony przyrody (w tym różnorodności biologicznej) oraz adaptacji do zmian klimatu || W wyniku realizacji projektu zostanie wsparty podmiot POZ, który realizuje projekt zgodnie ze standardem stosowania elementów z zakresu gospodarki o obiegu zamkniętym, poprawy efektywności energetycznej, OZE, ochrony przyrody (w tym różnorodności biologicznej) oraz adaptacji do zmian klimatu. / Sposób weryfikacji kryterium: na podstawie informacji zawartych we wniosku o udzielenie grantu. || W ramach projektu zostały zastosowane rozwiązania w zakresie gospodarki o obiegu zamkniętym (wynikające z „Mapy drogowej Transformacji w kierunku gospodarki o obiegu zamkniętym”) || 1 || 1 || 3
+
+ ||  ||  || W ramach projektu zostały zastosowane rozwiązania w zakresie odporności i adaptacji do zmian klimatu ||  || 1 || 
+
+ ||  ||  || W ramach projektu zostały zastosowane elementy w zakresie poprawy efektywności energetycznej lub OZE ||  || 1 || 
+
+ ||  ||  || W ramach projektu nie zostały zastosowane elementy w zakresie gospodarki o obiegu zamkniętym, poprawy efektywności energetycznej, OZE, ochrony przyrody (w tym różnorodności biologicznej) oraz adaptacji do zmian klimatu ||  || 0 || 
+
+31 || Kompleksowy charakter projektu dla podmiotów poszkodowanych w powodzi || W wyniku realizacji projektu zostanie wsparte podmiot, który przewiduje różnorodne działania umożliwiające kompleksowe rozwiązanie zidentyfikowanych potrzeb wynikających z powodzi, która miała miejsce na obszarach, o których mowa w aktach wykonawczych wydanych na podstawie art. 2 ustawy z dnia 11 sierpnia 2011 r. o szczególnych zasadach odbudowy, remontów, przebudowy i rozbiórek obiektów budowlanych zniszczonych lub uszkodzonych w wyniku działania żywiołu (Dz. U. z 2024 r. poz. 1190). / Sposób weryfikacji kryterium: na podstawie informacji zawartych we wniosku o udzielenie grantu oraz zaświadczenia od organu administracji rządowej lub samorządowej potwierdzające, że podmiot POZ we wskazanym MUŚ poniósł szkodę w wyniku ww. powodzi || Podmiot przewiduje realizację przedsięwzięcia inwestycyjnego we wszystkich 3 kategoriach zakresu rzeczowego(roboty budowlane, doposażenie w sprzęt i wyposażenie medyczne oraz doposażenie IT) umożliwiające kompleksowe rozwiązanie zidentyfikowanych potrzeb w podmiocie powstałych na skutek powodzi. / Podmiot przewiduje realizację przedsięwzięcia inwestycyjnego w  2 kategoriach zakresu rzeczowego(roboty budowlane, doposażenie w sprzęt i wyposażenie medyczne oraz doposażenie IT) umożliwiające kompleksowe rozwiązanie zidentyfikowanych potrzeb w podmiocie powstałych na skutek powodzi. / Podmiot przewiduje realizację przedsięwzięcia inwestycyjnego w 1 kategorii zakresu rzeczowego(roboty budowlane, doposażenie w sprzęt i wyposażenie medyczne oraz doposażenie IT) umożliwiające kompleksowe rozwiązanie zidentyfikowanych potrzeb w podmiocie powstałych na skutek powodzi. ||  || 10 || 
+
+ ||  ||  ||  ||  || 9 || 
+
+ ||  ||  ||  ||  || 8 || 

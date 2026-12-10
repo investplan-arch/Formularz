@@ -570,3 +570,9 @@ UWAGA dla obchodów: zgłoszenia z formularza kapitalownia.pl przychodzą od kon
 - 10.12 ok. 8.15: właściciel wysłał draft z terminami (7.54) i polecił poprawić umowę. Umowa SPLOT v2 (KRS, Fijałkowski, terminy 16.12/22.12, zwrot 850 przy naszej winie § 4 ust. 4, zakres rozliczenia § 1 ust. 4, bez formularza) WYSŁANA mailem. Fakturę 850 wysyła właściciel. Czekamy na skan i przelew, potem wniosek do 16.12.
 - 10.12 ok. 8.30: właściciel wysłał Fijałkowskiemu fakturę 3/12/2026 na 850 zł (termin 11.12) z prośbą o potwierdzenie przelewu i skan umowy. Czekamy.
 - 10.12 ok. 8.35 na polecenie właściciela WYSŁANE: Kaczkowski (wersja 4 PROO + analiza 2021), Czinar (PROO v1 + 10 pytań, odp. do 12.12), SGA Białystok (SPLOT v2 + 10 pytań, odp. do 18.12). Przed wysyłką sprawdzone wątki, bez nowych wiadomości klientów.
+
+## Kampania FEnIKS POZ (III nabór, do 7.01.2027)
+- 8.12.2026: właściciel zaakceptował mail i wysyłkę. Wysłano 34 maile wariantu A (placówki odrzucone w I lub II naborze), adresy z KRS i TED. Lista i status: `mailing/feniks-poz-2027-odrzuceni.json` (pole `wyslano`). Szablon: `mailing/feniks-poz/szablon.py`. Kompendium: `kompendium_feniks_poz.md`. Ceny nie podajemy, właściciel jeszcze decyduje.
+- Odpowiedzi: bezpłatna analiza pisma z oceną, potem oferta. Kto odpisze „nie”, trafia do `nie_odpisuj.json`.
+- Źródła adresów: KRS, TED (API po NIP, tylko placówki z przetargami), e-Zamówienia (BZP, po nazwie zamawiającego). Biała lista MF ma dzienny limit, pozostałe NIP-y sprawdzać kolejnego dnia. CEIDG token: właściciel odmówił 8.12. API NFZ i RPWDL zablokowane (Incapsula, captcha), nie obchodzimy.
+- 4 adresy imienne pracowników z TED pominięte.

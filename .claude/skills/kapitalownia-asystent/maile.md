@@ -4,7 +4,7 @@ Ustalenie właściciela z 23.10.2026. Wzór wizualny i zasady pierwszego maila s
 
 ## Zasady
 
-- Bez imienia klienta w powitaniu i bez imienia i nazwiska właściciela w podpisie. Powitanie „Dzień dobry,”, podpis „Pozdrawiam / Kapitałownia / kontakt@kapitalownia.pl · kapitalownia.pl”.
+- Bez imienia klienta w powitaniu i bez imienia i nazwiska właściciela w podpisie. Powitanie „Dzień dobry,”, podpis „Pozdrawiam / Kapitałownia / kontakt@kapitalownia.pl · kapitalownia.pl”. Po „Dzień dobry,” nowy akapit zaczynasz wielką literą. Każda linia podpisu też zaczyna się wielką literą (np. „Doradztwo w pozyskiwaniu…”). Polecenie właściciela z 9.12.2026.
 - Wysyłasz zawsze dwie wersje naraz, `htmlBody` i `body` (zwykły tekst z tymi samymi nagłówkami wielkimi literami).
 - Sekcje w tej kolejności, pomijasz te, które nie pasują: DLA KOGO? (ciemna ramka z wyróżnionym zdaniem „Pana/Pani sytuacja spełnia te warunki” albo neutralnie „Ta sytuacja spełnia warunki”), WARUNKI (tabela parametr i wartość), KTO CO ROBI, KOSZT (osobna jasna ramka), NASTĘPNY KROK.
 - Link do płatności musi być widoczny jako zwykły podkreślony link z pełnym adresem, a nie tylko przycisk. Gmail w trybie ciemnym usuwa tło przycisku i napis znika. Przycisk wolno dodać tylko z obramowaniem i kolorem tekstu, który działa na jasnym i ciemnym tle.

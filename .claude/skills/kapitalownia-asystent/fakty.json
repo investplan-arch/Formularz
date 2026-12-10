@@ -1128,6 +1128,26 @@
    ],
    "sprawdzono": "2026-12-08T07:28",
    "waznosc_dni": 365
+  },
+  {
+   "tekst": "Cena FEnIKS POZ (druga sesja, 8.12.2026 08:23): 2200 zł netto (2706 zł brutto) na start, 3% netto grantu po podpisaniu umowy o powierzenie grantu, rozliczenie 2% netto, gwarancja ponownego wniosku bez nowej opłaty na start. ROZBIEŻNOŚĆ z 2900 + 3%, do decyzji właściciela.",
+   "wartosci": [
+    "2200",
+    "2706",
+    "3%",
+    "2%"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md",
+   "tagi": [
+    "cena"
+   ],
+   "slowa": [
+    "FEnIKS",
+    "POZ",
+    "grant NFZ"
+   ],
+   "sprawdzono": "2026-12-08T08:23",
+   "waznosc_dni": 365
   }
  ]
 }
