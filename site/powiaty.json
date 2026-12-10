@@ -1,0 +1,4 @@
+{
+  "opis": "Pilotaż stron powiatowych /nabory/pup-<sub>/ (9.12.2026). Lista stała, żeby adresy nie znikały. Wybrane urzędy z największą liczbą trwających naborów w site/nabory.json z 9.12.2026. Dane urzędu z narzedzia/nabory/urzedy-pracy.json. Strona bez trwających naborów dostaje noindex.",
+  "pilot": ["swiecie", "plonsk", "skierniewice", "tarnow", "strzelin", "lask", "zabkowiceslaskie", "lodz", "ryki", "parczew"]
+}

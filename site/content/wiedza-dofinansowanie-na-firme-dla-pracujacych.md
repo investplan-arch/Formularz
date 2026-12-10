@@ -1,6 +1,6 @@
 ---
-title: Dofinansowanie na firmę dla osób pracujących 2026 | Kapitałownia
-description: Pracujesz na etacie albo na zleceniu i chcesz założyć firmę? Sprawdź, które źródła są dla Ciebie otwarte, a które wymagają odejścia z pracy. PUP, PFRON, LGD i pożyczka BGK.
+title: Dotacja na firmę dla pracujących na etacie 2027, co dostaniesz | Kapitałownia
+description: Pracujesz na etacie albo zleceniu? Pożyczka Wsparcie w starcie do 186 tys. zł bez rezygnacji z pracy i premia z LGD są dla Ciebie otwarte. Sprawdź, co wymaga odejścia z pracy.
 path: /wiedza/dofinansowanie-na-firme-dla-pracujacych/
 layout: article
 date: 2026-10-22
@@ -8,9 +8,13 @@ hero:
   eyebrow: Wiedza
   title: Dofinansowanie na firmę, gdy pracujesz na etacie. Co jest dla Ciebie otwarte?
   lead: Etat albo zlecenie zamyka dotację z urzędu pracy, ale nie zamyka wszystkich drzwi. Pokazujemy, z czego możesz skorzystać bez rezygnacji z pracy i kiedy odejście z pracy się opłaca.
+  image: praca-canva
+og: og-dofinansowanie-na-firme-dla-pracujacych.png
 ---
 
 Osoba pracująca na etacie albo na umowie zlecenia nie dostanie dotacji z urzędu pracy, bo ta wymaga statusu bezrobotnego. Bez odchodzenia z pracy możesz natomiast starać się o pożyczkę Pierwszy biznes - Wsparcie w starcie z BGK, jeśli Twój średni miesięczny przychód z ostatnich 3 miesięcy nie przekracza przeciętnego wynagrodzenia, oraz o premię z Lokalnej Grupy Działania, jeśli mieszkasz na jej obszarze. Środki PFRON także wymagają, żeby nie pozostawać w zatrudnieniu.
+
+Ten poradnik jest dla osób, które pracują i chcą założyć firmę. Jeśli prowadzisz firmę i szukasz dofinansowania do zatrudnienia pracownika, przeczytaj poradnik [Dofinansowanie dla pracodawców](/wiedza/dofinansowanie-dla-pracodawcow/).
 
 ## Dlaczego etat zamyka dotację z urzędu pracy
 
@@ -26,12 +30,12 @@ To główne źródło dla osób pracujących. Program prowadzi BGK, a pożyczki 
 
 | Parametr | Wartość |
 |---|---|
-| Kwota | do 20-krotności przeciętnego wynagrodzenia, przy danych za II kw. 2026 r. 184 662,60 zł |
+| Kwota | do 20-krotności przeciętnego wynagrodzenia, przy danych za III kw. 2026 r. 186 340,20 zł |
 | Oprocentowanie | 0,25% w skali roku |
 | Spłata | do 7 lat, karencja do 12 miesięcy |
 | Opłaty i prowizje | brak |
 
-Osoba pracująca kwalifikuje się, gdy jej średni miesięczny przychód z ostatnich 3 miesięcy nie przekracza przeciętnego wynagrodzenia. Liczy się suma przychodów, czyli wynagrodzenie, zlecenia, zasiłki i inne wpływy. Przeciętne wynagrodzenie za II kwartał 2026 roku według komunikatu Prezesa GUS z 10 sierpnia 2026 roku to 9233,13 zł.
+Osoba pracująca kwalifikuje się, gdy jej średni miesięczny przychód z ostatnich 3 miesięcy nie przekracza przeciętnego wynagrodzenia. Liczy się suma przychodów, czyli wynagrodzenie, zlecenia, zasiłki i inne wpływy. Przeciętne wynagrodzenie za III kwartał 2026 roku według komunikatu Prezesa GUS z 9 listopada 2026 roku to 9317,01 zł.
 
 Jest jedna ważna różnica. Umorzenie części pożyczki, do 6-krotności przeciętnego wynagrodzenia i nie więcej niż 50% kwoty, przysługuje osobom, które mogłyby dostać dotację z urzędu pracy, na przykład bezrobotnym. Osoba, która dostała pożyczkę wyłącznie z powodu niskiego przychodu, spłaca całość. Dlatego w biznesplanie dla pracującego zakładamy pełną spłatę od pierwszego miesiąca po karencji.
 
@@ -68,7 +72,7 @@ Zanim złożysz wypowiedzenie, sprawdź, czy w Twoim urzędzie pracy jest otwart
 
 ## Jak możemy pomóc
 
-Sprawdzamy, które źródła są dla Ciebie otwarte przy obecnej pracy, i przygotowujemy biznesplan oraz wniosek do pośrednika Wsparcia w starcie, LGD albo urzędu pracy. Płacisz 850 zł przy zamówieniu i 1050 zł po przyznaniu środków. Jeśli nie wiesz jeszcze, czy odejść z pracy, zacznij od [bezpłatnej oceny szans](/ocena-szans/). Decyzję o przyznaniu środków zawsze podejmuje instytucja.
+Sprawdzamy, które źródła są dla Ciebie otwarte przy obecnej pracy, i przygotowujemy biznesplan oraz wniosek do pośrednika Wsparcia w starcie, LGD albo urzędu pracy. Wycenę przygotowujemy po krótkim opisie Twojej sprawy, a część wynagrodzenia płacisz dopiero po przyznaniu środków. Jeśli nie wiesz jeszcze, czy odejść z pracy, zacznij od [bezpłatnej oceny szans](/ocena-szans/). Decyzję o przyznaniu środków zawsze podejmuje instytucja.
 
 ## Źródła
 

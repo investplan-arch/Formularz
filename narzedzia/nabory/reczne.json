@@ -1,0 +1,69 @@
+{
+  "opis": "Nabory dodawane ręcznie, sprawdzone w regulaminach i ogłoszeniach. Każdy wpis musi mieć źródło. Wpis ze statusem ciagly nie ma terminu końca.",
+  "nabory": [
+    {
+      "id": "niw-proo-1a-2027",
+      "tytul": "PROO 1a 2027, rozwój organizacji obywatelskich",
+      "program": "Program Rozwoju Organizacji Obywatelskich (NIW)",
+      "instytucja": "Narodowy Instytut Wolności",
+      "od": "2026-11-16", "do": "2026-12-16", "godzina": "12.00",
+      "woj": ["polska"], "adresaci": ["ngo"], "forma": "dotacja",
+      "kwota": "ścieżka 1 od 30 do 50 tys. zł, ścieżki 2 i 3 od 150 do 500 tys. zł",
+      "naCo": "Rozwój instytucjonalny organizacji: sprzęt, biuro, szkolenia, strategia, komunikacja.",
+      "kto": "Fundacje, stowarzyszenia i inne organizacje obywatelskie. Ścieżka 1 dla organizacji zarejestrowanych przed 1 listopada 2024 r.",
+      "url": "https://niw.gov.pl/",
+      "usluga": "/fundacje-i-stowarzyszenia/"
+    },
+    {
+      "id": "niw-nowefio-2027",
+      "tytul": "NOWEFIO 2027, projekty organizacji obywatelskich",
+      "program": "Fundusz Inicjatyw Obywatelskich NOWEFIO (NIW)",
+      "instytucja": "Narodowy Instytut Wolności",
+      "od": "2026-11-16", "do": "2026-12-16", "godzina": "12.00",
+      "woj": ["polska"], "adresaci": ["ngo"], "forma": "dotacja",
+      "kwota": "priorytety 2 do 4 od 100 do 300 tys. zł",
+      "naCo": "Projekty organizacji na rzecz społeczności, realizowane od kwietnia 2027 r., bez wkładu własnego.",
+      "kto": "Organizacje obywatelskie zarejestrowane do 31 grudnia 2025 r.",
+      "url": "https://niw.gov.pl/",
+      "usluga": "/fundacje-i-stowarzyszenia/"
+    },
+    {
+      "id": "splot-2-0",
+      "tytul": "SPLOT Wartości 2.0, duże granty dla organizacji (nabór 4/SPLOT/GD/2026)",
+      "program": "SPLOT Wartości 2.0, program CERV",
+      "instytucja": "Sieć SPLOT, operatorzy regionalni",
+      "od": "2026-10-27", "do": "2026-12-28", "godzina": "12.00",
+      "woj": ["polska"], "adresaci": ["ngo"], "forma": "dotacja",
+      "kwota": "od 10 do 15 tys. euro",
+      "naCo": "Projekty lokalnych organizacji trwające od 6 do 12 miesięcy, start od czerwca do lipca 2027 r.",
+      "kto": "Organizacje pozarządowe, fundacje, koła gospodyń wiejskich, OSP, spółdzielnie socjalne i spółki non profit.",
+      "url": "http://siecsplot.pl/splot-wartosci/",
+      "usluga": "/fundacje-i-stowarzyszenia/"
+    },
+    {
+      "id": "feniks-poz-iii",
+      "tytul": "FEnIKS dla POZ, trzeci nabór grantów NFZ",
+      "program": "Fundusze Europejskie na Infrastrukturę, Klimat, Środowisko, wsparcie POZ",
+      "instytucja": "Narodowy Fundusz Zdrowia",
+      "od": "2026-12-07", "do": "2027-01-07", "godzina": "23.59",
+      "woj": ["polska"], "adresaci": ["zdrowie"], "forma": "dotacja",
+      "kwota": "do 300, 450 albo 600 tys. zł zależnie od liczby pacjentów na liście aktywnej",
+      "naCo": "Sprzęt medyczny, sprzęt IT i oprogramowanie oraz roboty budowlane bez zmiany kubatury.",
+      "kto": "Podmioty udzielające świadczeń POZ z umową z NFZ albo podpisujące ją najpóźniej w dniu umowy o grant.",
+      "url": "https://feniks.nfz.gov.pl/index.php/2026/11/26/ogloszenie-o-trzecim-naborze-wnioskow/"
+    },
+    {
+      "id": "wsparcie-w-starcie",
+      "tytul": "Pierwszy biznes, Wsparcie w starcie, pożyczka na założenie firmy",
+      "program": "Pożyczka BGK Wsparcie w starcie",
+      "instytucja": "Bank Gospodarstwa Krajowego i pośrednicy finansowi",
+      "od": null, "do": null, "ciagly": true,
+      "woj": ["polska"], "adresaci": ["start"], "forma": "pozyczka",
+      "kwota": "do 20-krotności przeciętnego wynagrodzenia, oprocentowanie 0,25% rocznie",
+      "naCo": "Pożyczka na rozpoczęcie działalności, z możliwością umorzenia części po roku.",
+      "kto": "Osoby planujące firmę, także pracujące z zarobkami do przeciętnego wynagrodzenia.",
+      "url": "https://www.bgk.pl/",
+      "usluga": "/wsparcie-w-starcie/"
+    }
+  ]
+}

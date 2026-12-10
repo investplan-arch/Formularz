@@ -8,18 +8,20 @@ hero:
   eyebrow: Wiedza
   title: Dotacja z PUP, PFRON, LGD czy pożyczka BGK, co wybrać na start?
   lead: Cztery najczęstsze źródła pieniędzy na założenie firmy różnią się kwotą, warunkami i tym, czy trzeba je oddać. Porównujemy je i podpowiadamy, w jakiej kolejności działać, jeśli chcesz skorzystać z dwóch.
+  image: porownanie-grafika
+og: og-pup-pfron-lgd-czy-pozyczka.png
 ---
 
 Najlepsze źródło finansowania na start zależy od Twojego statusu i potrzeb. Dotacja z urzędu pracy jest dla osób bezrobotnych i kilku innych grup, środki PFRON dla osób z orzeczoną niepełnosprawnością, premia z LGD dla mieszkańców obszarów objętych lokalną strategią rozwoju, a pożyczka „Pierwszy biznes - Wsparcie w starcie” dla osób, które potrzebują wyższej kwoty i są w stanie ją spłacić. Dwa źródła bezzwrotne na ten sam cel zwykle się wykluczają, a łączenie dotacji z pożyczką wymaga ostrożności i sprawdzenia regulaminów. Poniżej porównanie i praktyczna kolejność działań.
 
 ## Porównanie czterech źródeł
 
-Kwoty w tabeli to górne limity z przepisów lub zasad programu. Konkretny urząd, LGD albo pośrednik może mieć niższy limit. Przeliczenia na złotówki opierają się na przeciętnym wynagrodzeniu za II kwartał 2026 roku (9233,13 zł według komunikatu Prezesa GUS z 10 sierpnia 2026 roku) i zmieniają się co kwartał.
+Kwoty w tabeli to górne limity z przepisów lub zasad programu. Konkretny urząd, LGD albo pośrednik może mieć niższy limit. Przeliczenia na złotówki opierają się na przeciętnym wynagrodzeniu za III kwartał 2026 roku (9317,01 zł według komunikatu Prezesa GUS z 9 listopada 2026 roku) i zmieniają się co kwartał.
 
 | | Dotacja PUP | Środki PFRON | Premia LGD | Wsparcie w starcie |
 |---|---|---|---|---|
 | Forma | bezzwrotne środki z Funduszu Pracy | bezzwrotne środki PFRON przyznawane przez starostę | bezzwrotna premia w ramach LEADER | pożyczka preferencyjna |
-| Maks. kwota | do 6-krotności przeciętnego wynagrodzenia (55 398,78 zł), urząd ustala własny limit, w 2026 roku najczęściej 30-40 tys. zł | do 6-krotności, do 15-krotności (138 496,95 zł) przy zobowiązaniu do prowadzenia firmy min. 24 miesiące | według ogłoszenia o naborze i LSR | do 20-krotności (184 662,60 zł) |
+| Maks. kwota | do 6-krotności przeciętnego wynagrodzenia (55 902,06 zł), urząd ustala własny limit, w 2026 roku najczęściej 30-40 tys. zł | do 6-krotności, do 15-krotności (139 755,15 zł) przy zobowiązaniu do prowadzenia firmy min. 24 miesiące | według ogłoszenia o naborze i LSR | do 20-krotności (186 340,20 zł) |
 | Dla kogo | głównie osoby bezrobotne zarejestrowane w PUP, bez działalności w ostatnich 12 miesiącach | osoby z orzeczeniem zarejestrowane w PUP jako bezrobotne lub poszukujące pracy, niepozostające w zatrudnieniu | mieszkańcy obszaru objętego LSR spełniający warunki naboru | m.in. bezrobotni, osoby niepracujące, pracujący z przychodem do przeciętnego wynagrodzenia, studenci ostatniego roku, opiekunowie osób z niepełnosprawnościami |
 | Zwrot | nie, jeśli firma działa min. 12 miesięcy i warunki umowy są spełnione | nie, jeśli warunki umowy są spełnione | nie, jeśli biznesplan zostanie zrealizowany | tak, spłata do 7 lat, karencja w spłacie kapitału do 12 miesięcy |
 | Zabezpieczenie | tak, np. poręczenie, zależnie od urzędu | tak, zależnie od starosty | zależnie od zasad naboru | tak, np. weksel z poręczeniem, zależnie od pośrednika |
@@ -117,7 +119,7 @@ Częsty błąd to założenie firmy zaraz po otrzymaniu pierwszych środków i d
 
 ## Jak możemy pomóc
 
-Pomagamy wybrać źródło finansowania i przygotowujemy wnioski do PUP, PFRON, LGD oraz dokumenty do pożyczki Wsparcie w starcie. Płacisz 850 zł przy zamówieniu i 1050 zł po przyznaniu środków. Jeśli wahasz się między kilkoma programami, zacznij od [konsultacji](/zamow/#usluga-konsultacja), na której przejdziemy przez Twoją sytuację. Decyzję o przyznaniu środków zawsze podejmuje instytucja.
+Pomagamy wybrać źródło finansowania i przygotowujemy wnioski do PUP, PFRON, LGD oraz dokumenty do pożyczki Wsparcie w starcie. Część wynagrodzenia płacisz dopiero po przyznaniu środków. Jeśli wahasz się między kilkoma programami, zacznij od [konsultacji](/kontakt/?usluga=konsultacja), na której przejdziemy przez Twoją sytuację. Decyzję o przyznaniu środków zawsze podejmuje instytucja.
 
 ## Źródła
 

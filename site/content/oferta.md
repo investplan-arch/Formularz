@@ -6,6 +6,11 @@ hero:
   eyebrow: Oferta
   title: Zakres naszej pomocy
   lead: Zajmujemy się całą drogą od pomysłu do kompletnego wniosku. Możesz zlecić nam pełną dokumentację albo wybrany jej element.
+  cta: Bezpłatna ocena szans
+  ctaHref: /ocena-szans/
+  secondary: Napisz do nas
+  secondaryHref: /kontakt/
+  image: zespol
 ---
 
 ::: cards services
@@ -52,5 +57,5 @@ Pomagamy jednostkom OSP pozyskać środki na sprzęt, wyposażenie i szkolenia, 
 ::: section note
 ## O cenach
 
-Ceny usług znajdziesz w [cenniku](/zamow/), gdzie możesz też zamówić usługę i zapłacić online. Przy nietypowym zakresie przygotowujemy wycenę indywidualną, zanim zaczniemy pracę.
+Każdą usługę wyceniamy po krótkim opisie sprawy, zanim zaczniemy pracę. [Napisz do nas](/kontakt/), a odpiszemy z propozycją zakresu i wyceną.
 :::

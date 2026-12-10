@@ -5,13 +5,33 @@ service: Zakładanie fundacji i wnioski grantowe
 path: /fundacje-i-stowarzyszenia/
 hero:
   eyebrow: Organizacje pozarządowe
-  title: Załóż fundację i zdobądź pierwszy grant
-  lead: Przygotowujemy statut i dokumenty do KRS, a potem pomagamy znaleźć konkurs i napisać wniosek, żeby fundacja miała z czego działać. Założenie fundacji kosztuje 1490 zł, z czego 800 zł płacisz dopiero po wpisie do KRS.
-  cta: Zobacz cennik dla organizacji
-  ctaHref: /zamow/#usluga-fundacja-grant
-  secondary: Napisz na Messengerze
-  secondaryHref: https://m.me/1235937636280516
+  title: Wnioski grantowe i obsługa projektów dla organizacji
+  lead: Pracujemy z fundacjami, stowarzyszeniami, kołami gospodyń i OSP, od organizacji, które dopiero powstają, po duże projekty za kilkaset tysięcy złotych. Dobieramy program, piszemy wniosek i pomagamy w rozliczeniu.
+  cta: Duże projekty grantowe
+  ctaHref: /duze-projekty/
+  secondary: Bezpłatna ocena organizacji
+  secondaryHref: /kontakt/?usluga=ngo
+  image: organizacje
 ---
+
+::: cards white foto
+## Wybierz swoją ścieżkę
+
+### Prowadzę dużą organizację
+![Spotkanie zespołu przy stole](/assets/foto/spotkanie-800.webp)
+Projekty za kilkaset tysięcy złotych i więcej, NIW PROO ścieżki 2 i 3, fundusze europejskie, konkursy wieloletnie. Oferta i umowa na piśmie.
+[Duże projekty grantowe](/duze-projekty/)
+
+### Organizacja działa i szuka grantu
+![Warsztaty organizacji](/assets/foto/organizacje-800.webp)
+Dobieramy konkurs do historii i planów organizacji, piszemy wniosek z budżetem i harmonogramem, a po przyznaniu środków pomagamy w rozliczeniu.
+[Zapytaj o wniosek](/kontakt/?usluga=ngo)
+
+### Zakładam fundację
+![Podpisywanie dokumentów](/assets/foto/dokumenty-800.webp)
+Statut, dokumenty do KRS i pierwszy wniosek grantowy, żeby nowa fundacja miała z czego działać od początku.
+[Jak założyć fundację](/wiedza/jak-zalozyc-fundacje/)
+:::
 
 ::: section steps
 ## Założenie fundacji krok po kroku
@@ -21,7 +41,7 @@ hero:
 3. **Wniosek do KRS** Przygotowujemy wniosek o wpis i załączniki. Składasz go przez Portal Rejestrów Sądowych, a my prowadzimy Cię przez każdy ekran. Wystarczy profil zaufany.
 4. **Po rejestracji** Dostajesz listę obowiązków z terminami, w tym zgłoszenie danych do urzędu skarbowego, konto bankowe i zasady księgowości fundacji.
 
-Koszty, opłaty w KRS i wszystkie formalności opisujemy w poradniku [jak założyć fundację krok po kroku](/wiedza/jak-zalozyc-fundacje/).
+Koszty, opłaty w KRS i wszystkie formalności opisujemy w poradniku [jak założyć fundację krok po kroku](/wiedza/jak-zalozyc-fundacje/). Co zmienia się od 1 stycznia 2027, czyli KSeF, małe granty i wkład własny, zebraliśmy w artykule [fundacja i stowarzyszenie od 1 stycznia 2027](/wiedza/zmiany-ngo-2027/).
 :::
 
 ::: section note
@@ -31,7 +51,7 @@ Opłata sądowa za wpis fundacji do KRS wynosi 250 zł, a gdy fundacja ma prowad
 :::
 
 ::: services ids=fundacja,fundacja-grant,ngo
-## Cennik dla organizacji
+## Usługi dla organizacji
 :::
 
 ::: section

@@ -7,12 +7,13 @@ hero:
   eyebrow: Kwalifikacja i kontakt
   title: Sprawdź, czy się kwalifikujesz
   lead: Formularz zajmie kilka minut. Pytania dopasują się do Twojej sytuacji. Odpiszemy e-mailem ze wstępną oceną i propozycją dalszych kroków.
+  image: praca
 ---
 
 ## Co dalej
 
 1. Czytamy zgłoszenie i sprawdzamy dostępne programy.
 2. Odpisujemy e-mailem ze wstępną oceną.
-3. Jeśli widzimy szansę, odpisujemy z ceną i linkiem do zamówienia.
+3. Jeśli widzimy szansę, przygotowujemy ofertę z zakresem, terminem i wynagrodzeniem.
 
-Bez telefonu i dokumentów na tym etapie.
+Na tym etapie nie potrzebujemy dokumentów.

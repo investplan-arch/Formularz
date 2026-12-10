@@ -9,6 +9,8 @@ hero:
   eyebrow: Wiedza
   title: Jak dostać pożyczkę Wsparcie w starcie na założenie firmy?
   lead: Pożyczkę z programu BGK dostaje się u regionalnego pośrednika, który ocenia biznesplan i Twoją zdolność do spłaty. Wyjaśniamy, kto może się o nią starać, co przygotować i kiedy ma przewagę nad dotacją.
+  image: wsparcie-start
+og: og-wsparcie-w-starcie-jak-dostac-pozyczke.png
 ---
 
 Pożyczkę „Pierwszy biznes - Wsparcie w starcie” dostaniesz wtedy, gdy należysz do jednej z grup uprawnionych w programie, złożysz wniosek u pośrednika finansowego obsługującego Twój region i przekonasz go biznesplanem, że firma będzie w stanie spłacać raty. Pośrednik nie sprawdza tylko formalności. Ocenia pomysł, liczby i zabezpieczenie, a decyzję podejmuje samodzielnie. Poniżej opisujemy, jak ten proces wygląda od strony praktycznej i na co zwrócić uwagę, zanim złożysz dokumenty.
@@ -29,7 +31,7 @@ Pełną i aktualną listę grup oraz dodatkowe warunki (na przykład dotyczące 
 
 ## Ile można pożyczyć i na jak długo
 
-Maksymalna kwota pożyczki na podjęcie działalności to 20-krotność przeciętnego wynagrodzenia. Przy przeciętnym wynagrodzeniu za II kwartał 2026 roku, które GUS podał w komunikacie z 10 sierpnia 2026 roku (9233,13 zł), daje to 184 662,60 zł. Kwota zmienia się co kwartał, dlatego przed złożeniem wniosku zapytaj pośrednika, od którego wskaźnika liczy limit w Twojej sprawie.
+Maksymalna kwota pożyczki na podjęcie działalności to 20-krotność przeciętnego wynagrodzenia. Przy przeciętnym wynagrodzeniu za III kwartał 2026 roku, które GUS podał w komunikacie z 9 listopada 2026 roku (9317,01 zł), daje to 186 340,20 zł. Kwota zmienia się co kwartał, dlatego przed złożeniem wniosku zapytaj pośrednika, od którego wskaźnika liczy limit w Twojej sprawie.
 
 Spłata może trwać do 7 lat. Możesz też skorzystać z karencji w spłacie kapitału do 12 miesięcy. To duże ułatwienie w pierwszym roku, kiedy firma dopiero zdobywa klientów.
 
@@ -100,21 +102,21 @@ Rachunek wygląda tak.
 3. Podziel kwotę przez liczbę miesięcy spłaty kapitału. Otrzymasz część kapitałową raty.
 4. Dolicz odsetki według oprocentowania z umowy. Przy niskim oprocentowaniu ta część jest niewielka, ale nie pomijaj jej w prognozie.
 
-Przykład rachunkowy wygląda tak. Przy pożyczce 100 000 zł, 12 miesiącach karencji i spłacie kapitału w 72 miesiącach część kapitałowa raty to około 1389 zł miesięcznie. Do tego dochodzą odsetki. Przy maksymalnej kwocie z II kwartału 2026 roku (184 662,60 zł) i tych samych założeniach część kapitałowa to około 2565 zł miesięcznie. To przykład arytmetyczny, a nie oferta. Rzeczywisty harmonogram ustala pośrednik w umowie, w tym to, czy w okresie karencji płacisz odsetki.
+Przykład rachunkowy wygląda tak. Przy pożyczce 100 000 zł, 12 miesiącach karencji i spłacie kapitału w 72 miesiącach część kapitałowa raty to około 1389 zł miesięcznie. Do tego dochodzą odsetki. Przy maksymalnej kwocie z III kwartału 2026 roku (186 340,20 zł) i tych samych założeniach część kapitałowa to około 2588 zł miesięcznie. To przykład arytmetyczny, a nie oferta. Rzeczywisty harmonogram ustala pośrednik w umowie, w tym to, czy w okresie karencji płacisz odsetki.
 
 Tę ratę trzeba wpisać do prognozy przepływów pieniężnych od pierwszego miesiąca po karencji. Jeśli w prognozie firma nie ma na nią pieniędzy, pośrednik to zauważy.
 
 
 ## Czy część pożyczki można umorzyć
 
-Tak. Według BGK część kapitału może zostać umorzona, maksymalnie do 6-krotności przeciętnego wynagrodzenia i nie więcej niż 50% wartości pożyczki. Przy przeciętnym wynagrodzeniu za II kwartał 2026 roku (9233,13 zł) górna granica to 55 398,78 zł. Warunki są dwa. Firma musi działać co najmniej 12 miesięcy i nie możesz mieć zaległości w spłacie rat.
+Tak. Według BGK część kapitału może zostać umorzona, maksymalnie do 6-krotności przeciętnego wynagrodzenia i nie więcej niż 50% wartości pożyczki. Przy przeciętnym wynagrodzeniu za III kwartał 2026 roku (9317,01 zł) górna granica to 55 902,06 zł. Warunki są dwa. Firma musi działać co najmniej 12 miesięcy i nie możesz mieć zaległości w spłacie rat.
 
 Umorzenie nie dzieje się samo. Składasz wniosek u pośrednika, a szczegóły opisuje regulamin projektu. Osoby pracujące, które biorą pożyczkę bez odchodzenia z pracy, nie mają prawa do umorzenia, dlatego w ich prognozie zakładamy spłatę całej kwoty. Umorzenie pożyczki wyklucza też późniejszą dotację z urzędu pracy na ten sam cel.
 
 
 ## Pożyczka na utworzenie stanowiska pracy
 
-W ramach programu BGK funkcjonuje też druga pożyczka, na utworzenie stanowiska pracy dla osoby bezrobotnej. Według strony BGK jej wysokość to do 6-krotności przeciętnego wynagrodzenia (przy danych za II kwartał 2026 roku to 55 398,78 zł), bez opłat i prowizji, ze spłatą do 3 lat. Mogą z niej skorzystać przedsiębiorcy, a także między innymi niepubliczne przedszkola, szkoły, żłobki, kluby dziecięce, podmioty świadczące usługi rehabilitacyjne i producenci rolni.
+W ramach programu BGK funkcjonuje też druga pożyczka, na utworzenie stanowiska pracy dla osoby bezrobotnej. Według strony BGK jej wysokość to do 6-krotności przeciętnego wynagrodzenia (przy danych za III kwartał 2026 roku to 55 902,06 zł), bez opłat i prowizji, ze spłatą do 3 lat. Mogą z niej skorzystać przedsiębiorcy, a także między innymi niepubliczne przedszkola, szkoły, żłobki, kluby dziecięce, podmioty świadczące usługi rehabilitacyjne i producenci rolni.
 
 Na utworzonym stanowisku trzeba zatrudnić osobę bezrobotną zarejestrowaną w urzędzie pracy. Skierowanie z urzędu nie jest konieczne. Jeśli zatrudnienie trwa krócej niż 12 miesięcy albo pożyczkobiorca narusza inne warunki umowy, może być zobowiązany do zwrotu pożyczki z odsetkami. Wniosek składa się u pośrednika obsługującego obszar, w którym prowadzona jest działalność. Wsparcie ze środków publicznych na utworzenie tego samego miejsca pracy może pochodzić tylko z jednego źródła, więc nie połączysz tej pożyczki na przykład z refundacją z urzędu pracy na to samo stanowisko.
 
@@ -146,7 +148,7 @@ Przed decyzją uczciwie oceń ryzyko. Pożyczkę spłaca się niezależnie od te
 
 ## Jak możemy pomóc
 
-Przygotowujemy biznesplan z prognozą spłaty, wniosek i listę załączników według wzoru Twojego pośrednika. Płacisz 850 zł przy zamówieniu i 1050 zł dopiero po przyznaniu pożyczki. Decyzję podejmuje pośrednik, my odpowiadamy za jakość i kompletność dokumentów. Jeśli nie masz pewności, czy pożyczka to dobry wybór, zacznij od [oceny szans](/ocena-szans/) albo zajrzyj na stronę [Wsparcie w starcie](/wsparcie-w-starcie/).
+Przygotowujemy biznesplan z prognozą spłaty, wniosek i listę załączników według wzoru Twojego pośrednika. Część wynagrodzenia płacisz dopiero po przyznaniu pożyczki. Decyzję podejmuje pośrednik, my odpowiadamy za jakość i kompletność dokumentów. Jeśli nie masz pewności, czy pożyczka to dobry wybór, zacznij od [oceny szans](/ocena-szans/) albo zajrzyj na stronę [Wsparcie w starcie](/wsparcie-w-starcie/).
 
 ## Źródła
 

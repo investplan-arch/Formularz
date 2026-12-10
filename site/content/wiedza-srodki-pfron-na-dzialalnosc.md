@@ -1,6 +1,6 @@
 ---
-title: Środki PFRON na działalność gospodarczą 2026 | Kapitałownia
-description: Środki PFRON na założenie firmy z art. 12a. Kto może je dostać, kiedy 6, a kiedy 15-krotność, jak złożyć wniosek, zabezpieczenie i różnice wobec dotacji z PUP.
+title: Środki PFRON na założenie firmy 2027, do 139 tys. zł bez zwrotu | Kapitałownia
+description: Środki PFRON na działalność to do 15-krotności przeciętnego wynagrodzenia, czyli do 139 755 zł bez zwrotu. Kto je dostanie, jakie są warunki z art. 12a i jak przygotować wniosek.
 path: /wiedza/srodki-pfron-na-dzialalnosc/
 layout: article
 date: 2026-10-14
@@ -8,6 +8,8 @@ hero:
   eyebrow: Wiedza
   title: Środki PFRON na rozpoczęcie działalności. Komu przysługują i ile można dostać?
   lead: Osoba z orzeczeniem o niepełnosprawności może dostać jednorazowe środki PFRON na założenie firmy. Wyjaśniamy warunki, wysokość, procedurę i to, czym ta forma różni się od dotacji z urzędu pracy.
+  image: pfron-start
+og: og-srodki-pfron-na-dzialalnosc.png
 ---
 
 Środki PFRON na rozpoczęcie działalności to bezzwrotne wsparcie z art. 12a ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych. Może je dostać osoba z orzeczeniem o niepełnosprawności, która jest zarejestrowana w powiatowym urzędzie pracy jako bezrobotna albo jako poszukująca pracy i nie pozostaje w zatrudnieniu. Kwota wynosi do 6-krotności przeciętnego wynagrodzenia, a przy zobowiązaniu do prowadzenia firmy przez co najmniej 24 miesiące do 15-krotności. Umowę zawiera się ze starostą, a w praktyce sprawę prowadzi powiatowy urząd pracy.
@@ -38,8 +40,8 @@ Wysokość wsparcia zależy od tego, na jak długo zobowiązujesz się prowadzi�
 
 | Zobowiązanie | Górny limit z ustawy | Kwota przy wynagrodzeniu za II kw. 2026 |
 |---|---|---|
-| Prowadzenie firmy co najmniej 12 miesięcy | do 6-krotności | do 55 398,78 zł |
-| Prowadzenie firmy co najmniej 24 miesiące | do 15-krotności | do 138 496,95 zł |
+| Prowadzenie firmy co najmniej 12 miesięcy | do 6-krotności | do 55 902,06 zł |
+| Prowadzenie firmy co najmniej 24 miesiące | do 15-krotności | do 139 755,15 zł |
 
 To górne granice z ustawy. Starosta ustala własne limity w ogłoszeniu o naborze i bywają one wyraźnie niższe. Przykładowo PUP w Czarnkowie w naborze z maja 2026 r. podawał maksymalnie 40 000 zł. Inne urzędy mogą mieć inne kwoty, dlatego zawsze czytaj ogłoszenie swojego powiatu. Aktualne limity orientacyjnie policzysz w [kalkulatorze dotacji](/kalkulator-dotacji/).
 
@@ -130,7 +132,7 @@ Osoba z niepełnosprawnością prowadząca działalność gospodarczą lub gospo
 
 ## Jak możemy pomóc
 
-Kapitałownia przygotowuje wnioski o środki PFRON na rozpoczęcie działalności razem z biznesplanem i specyfikacją zakupów. Pomagamy też ocenić, czy w Twojej sytuacji lepiej sprawdzi się wariant 12 czy 24-miesięczny. Zacznij od [oceny szans](/ocena-szans/) albo przejdź do [zamówienia wniosku](/zamow/). Decyzję o przyznaniu środków zawsze podejmuje starosta.
+Kapitałownia przygotowuje wnioski o środki PFRON na rozpoczęcie działalności razem z biznesplanem i specyfikacją zakupów. Pomagamy też ocenić, czy w Twojej sytuacji lepiej sprawdzi się wariant 12 czy 24-miesięczny. Zacznij od [oceny szans](/ocena-szans/) albo [napisz do nas](/kontakt/?usluga=pfron). Decyzję o przyznaniu środków zawsze podejmuje starosta.
 
 ## Źródła
 

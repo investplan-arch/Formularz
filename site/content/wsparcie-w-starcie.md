@@ -1,6 +1,6 @@
 ---
-title: Pożyczka Wsparcie w starcie 2026 i 2027, umorzenie i biznesplan | Kapitałownia
-description: Pożyczka Wsparcie w starcie z BGK do 184 tys. zł na 0,25%, z umorzeniem do 50%. Kto może ją dostać, jak wygląda spłata i jak przygotować biznesplan dla pośrednika.
+title: Wsparcie w starcie 2027, pożyczka BGK z umorzeniem | Kapitałownia
+description: Pożyczka Wsparcie w starcie z BGK do 186 tys. zł na 0,25%, z umorzeniem do 50%. Kto może ją dostać, jak wygląda spłata i jak przygotować biznesplan dla pośrednika.
 service: Biznesplan i wniosek o pożyczkę Wsparcie w starcie
 path: /wsparcie-w-starcie/
 hero:
@@ -9,8 +9,9 @@ hero:
   lead: Preferencyjna pożyczka z Banku Gospodarstwa Krajowego dla osób, które chcą założyć własną firmę. Pomagamy sprawdzić, czy możesz z niej skorzystać, i przygotowujemy biznesplan oraz dokumenty dla pośrednika.
   cta: Sprawdź, czy się kwalifikujesz
   ctaHref: /kontakt/?usluga=wws
-  secondary: Cena i zamówienie
-  secondaryHref: /zamow/#usluga-wws
+  secondary: Napisz na Messengerze
+  secondaryHref: https://m.me/1235937636280516
+  image: wsparcie-start
 ---
 
 ::: section
@@ -24,11 +25,11 @@ Najważniejsze parametry według BGK (stan z 22 października 2026 roku).
 
 | Parametr | Wartość |
 |---|---|
-| Kwota | do 20-krotności przeciętnego wynagrodzenia, przy danych za II kw. 2026 r. 184 662,60 zł |
+| Kwota | do 20-krotności przeciętnego wynagrodzenia, przy danych za III kw. 2026 r. 186 340,20 zł |
 | Oprocentowanie | 0,25% w skali roku |
 | Spłata | do 7 lat |
 | Karencja | do 12 miesięcy |
-| Umorzenie | do 6-krotności przeciętnego wynagrodzenia (55 398,78 zł), nie więcej niż 50% pożyczki, po 12 miesiącach działalności i bez zaległości w ratach |
+| Umorzenie | do 6-krotności przeciętnego wynagrodzenia (55 902,06 zł), nie więcej niż 50% pożyczki, po 12 miesiącach działalności i bez zaległości w ratach |
 | Opłaty i prowizje | brak |
 
 Osoby pracujące mogą dostać pożyczkę bez rezygnacji z etatu, ale bez umorzenia. Co jeszcze jest otwarte dla osób na etacie, opisujemy w poradniku o [dofinansowaniu na firmę dla pracujących](/wiedza/dofinansowanie-na-firme-dla-pracujacych/).
@@ -88,9 +89,9 @@ Biznesplan opieramy na Twoich danych. Nie dopisujemy klientów, zamówień ani d
 :::
 
 ::: services ids=wws
-## Ile kosztuje przygotowanie dokumentów
+## Jak się rozliczamy
 
-Płacisz 850 zł przy zamówieniu. Jeśli pośrednik przyzna Ci pożyczkę, dopłacasz 1050 zł. Jeśli nie, na tym kończą się Twoje koszty.
+Wynagrodzenie dzielimy na dwie części. Drugą płacisz dopiero wtedy, gdy pośrednik przyzna Ci pożyczkę, a przy odmowie jej nie płacisz. Wycenę dostajesz po krótkim opisie sprawy.
 :::
 
 ::: section note

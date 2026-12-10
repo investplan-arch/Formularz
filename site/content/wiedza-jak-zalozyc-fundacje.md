@@ -1,6 +1,6 @@
 ---
-title: Jak założyć fundację krok po kroku w 2026 | Kapitałownia
-description: Jak założyć fundację w 2026 roku. Statut, akt notarialny, fundusz założycielski, wniosek do KRS przez internet, opłaty, CRBR i pierwsze obowiązki po rejestracji.
+title: Ile kosztuje założenie fundacji w 2027? Koszty, KRS i konto | Kapitałownia
+description: Ile kosztuje założenie fundacji. Wpis do KRS 250 zł, z działalnością gospodarczą 500 zł i 100 zł ogłoszenia, do tego notariusz. Statut, akt notarialny i wniosek do KRS krok po kroku.
 path: /wiedza/jak-zalozyc-fundacje/
 layout: article
 date: 2026-10-22
@@ -8,6 +8,8 @@ hero:
   eyebrow: Wiedza
   title: Jak założyć fundację krok po kroku?
   lead: Fundację zakłada się w kilku krokach, od celu i statutu, przez notariusza, po wpis do KRS. Wyjaśniamy kolejność, koszty i to, co trzeba zrobić zaraz po rejestracji, żeby fundacja mogła startować w konkursach grantowych.
+  image: fundacja-canva
+og: og-jak-zalozyc-fundacje.png
 ---
 
 Fundację zakłada fundator, czyli osoba fizyczna albo prawna, która składa oświadczenie o jej ustanowieniu w formie aktu notarialnego i przeznacza na nią majątek. Potem fundator albo zarząd przyjmuje statut i składa przez internet wniosek o wpis do Krajowego Rejestru Sądowego. Fundacja uzyskuje osobowość prawną z chwilą wpisu do KRS. Podstawą jest ustawa z 6 kwietnia 1984 roku o fundacjach.
@@ -58,6 +60,12 @@ Wpis do KRS to dopiero początek. Zaraz po nim trzeba zrobić kilka rzeczy.
 3. **Zgłoszenie danych uzupełniających do urzędu skarbowego** na formularzu NIP-8. NIP fundacja dostaje automatycznie przy wpisie do KRS.
 4. **Księgowość** według ustawy o rachunkowości. Fundacja prowadzi pełną księgowość, choć może korzystać z uproszczeń dla organizacji pozarządowych.
 5. **Sprawozdania** finansowe co roku, a sprawozdanie z działalności do właściwego ministra według zasad z ustawy o fundacjach.
+
+## Konto i subkonto fundacji
+
+Fundacja otwiera rachunek bankowy na swoją nazwę po wpisie do KRS. Bank prosi zwykle o numer KRS, NIP, REGON i statut oraz o dokument, który wskazuje osoby uprawnione do reprezentacji, czyli zarząd.
+
+Subkonto, czyli dodatkowy rachunek do głównego konta, zakłada się w tym samym banku, najczęściej w bankowości internetowej albo w oddziale. Przydaje się do oddzielenia pieniędzy z konkretnego grantu albo darowizn na wybrany cel. Część grantodawców wymaga w umowie dotacji wyodrębnionego rachunku dla środków z projektu, dlatego warto sprawdzić to przed podpisaniem umowy.
 
 ## Fundacja czy stowarzyszenie
 

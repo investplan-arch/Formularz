@@ -8,6 +8,8 @@ hero:
   eyebrow: Wiedza
   title: Premia z LGD na start firmy. Jak to działa w latach 2023-2027?
   lead: Wsparcie z Lokalnej Grupy Działania to konkurs punktowy, w którym liczy się miejsce zamieszkania, pomysł dopasowany do lokalnej strategii i dobrze policzony biznesplan. Wyjaśniamy, jak przygotować się do naboru.
+  image: lgd-gemini
+og: og-premia-lgd-na-start.png
 ---
 
 Lokalna Grupa Działania (LGD) może sfinansować założenie firmy osobie, która mieszka na obszarze wiejskim objętym jej lokalną strategią rozwoju i nie prowadziła ostatnio działalności gospodarczej. W perspektywie 2023-2027 pieniądze pochodzą z Planu Strategicznego dla Wspólnej Polityki Rolnej (PS WPR, interwencja I.13.1 LEADER/RLKS), a wnioski wybiera Rada LGD w konkursie punktowym. Kwota, kryteria i terminy są inne w każdej LGD, dlatego zawsze zaczynasz od ogłoszenia i regulaminu naboru swojej grupy.
@@ -121,7 +123,7 @@ Jeśli nie wiesz, czy LGD to dla Ciebie najlepsza droga, porównaj ją z dotacj�
 
 ## Jak możemy pomóc
 
-Kapitałownia przygotowuje wnioski i biznesplany do LGD w całej Polsce, zdalnie. Analizujemy LSR i kryteria Twojej grupy, liczymy możliwe punkty i budujemy spójny budżet. O przyznaniu wsparcia decyduje Rada LGD i samorząd województwa, ale dobrze przygotowany wniosek daje Ci uczciwą szansę w konkursie. Zacznij od [bezpłatnej oceny szans](/ocena-szans/) albo zobacz [zakres i cenę usługi](/zamow/).
+Kapitałownia przygotowuje wnioski i biznesplany do LGD w całej Polsce, zdalnie. Analizujemy LSR i kryteria Twojej grupy, liczymy możliwe punkty i budujemy spójny budżet. O przyznaniu wsparcia decyduje Rada LGD i samorząd województwa, ale dobrze przygotowany wniosek daje Ci uczciwą szansę w konkursie. Zacznij od [bezpłatnej oceny szans](/ocena-szans/) albo [napisz do nas](/kontakt/).
 
 ## Źródła
 

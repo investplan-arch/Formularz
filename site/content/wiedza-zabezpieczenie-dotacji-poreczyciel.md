@@ -1,6 +1,6 @@
 ---
-title: Zabezpieczenie dotacji z PUP i poręczyciel | Kapitałownia
-description: Zabezpieczenie dotacji z urzędu pracy w 2026 r. Jakie formy dopuszczają przepisy, czego PUP wymaga od poręczyciela i co zrobić, gdy go nie masz.
+title: Kto może być poręczycielem dotacji z urzędu pracy w 2027 | Kapitałownia
+description: Ile musi zarabiać poręczyciel dotacji z PUP, ilu poręczycieli trzeba i co wybrać zamiast żyranta. Weksel, blokada środków, gwarancja bankowa i akt notarialny w praktyce urzędów.
 path: /wiedza/zabezpieczenie-dotacji-poreczyciel/
 layout: article
 date: 2026-10-14
@@ -8,6 +8,8 @@ hero:
   eyebrow: Wiedza
   title: Zabezpieczenie dotacji z urzędu pracy. Kto może być poręczycielem i co, jeśli go nie masz?
   lead: Bez zabezpieczenia zwrotu urząd nie podpisze umowy o dotację. Wyjaśniamy, jakie formy przewidują przepisy, jak różnią się wymagania wobec poręczycieli w poszczególnych PUP i jakie ryzyko bierze na siebie osoba, która poręcza.
+  image: zabezpieczenie-gemini
+og: og-zabezpieczenie-dotacji-poreczyciel.png
 ---
 
 Zanim urząd pracy przeleje dotację na założenie firmy, musisz ustanowić zabezpieczenie jej zwrotu. Katalog dopuszczalnych form wynika z rozporządzenia wydanego do ustawy o rynku pracy i służbach zatrudnienia z 2025 r. Najczęściej wybierane jest poręczenie, ale nie jest jedyną drogą. Szczegółowe wymagania, na przykład ilu poręczycieli potrzeba i jaki muszą mieć dochód, ustala już każdy powiatowy urząd pracy w swoim regulaminie. Dlatego to, co wystarcza w jednym powiecie, w sąsiednim może okazać się za mało.
@@ -126,7 +128,7 @@ Uczciwa rozmowa z poręczycielem o biznesplanie i o tym, co się stanie przy prz
 
 ## Jak możemy pomóc
 
-Kapitałownia przygotowuje kompletne wnioski do PUP i pomaga dobrać formę zabezpieczenia do regulaminu Twojego urzędu. Decyzję o przyznaniu środków i akceptacji zabezpieczenia zawsze podejmuje urząd. Jeśli nie wiesz, czy Twoi poręczyciele spełnią wymagania, zacznij od [oceny szans](/ocena-szans/) albo umów [konsultację](/zamow/#usluga-konsultacja).
+Kapitałownia przygotowuje kompletne wnioski do PUP i pomaga dobrać formę zabezpieczenia do regulaminu Twojego urzędu. Decyzję o przyznaniu środków i akceptacji zabezpieczenia zawsze podejmuje urząd. Jeśli nie wiesz, czy Twoi poręczyciele spełnią wymagania, zacznij od [oceny szans](/ocena-szans/) albo umów [konsultację](/kontakt/?usluga=konsultacja).
 
 ## Źródła
 

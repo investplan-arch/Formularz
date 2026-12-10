@@ -8,6 +8,8 @@ hero:
   eyebrow: Wiedza
   title: Najczęstsze błędy we wniosku o dotację i jak ich uniknąć
   lead: Większość odrzuconych wniosków nie przegrywa przez zły pomysł, tylko przez braki formalne, niespójne liczby albo krok zrobiony w złej kolejności. Pokazujemy, co sprawdzić, zanim złożysz dokumenty.
+  image: bledy-canva
+og: og-bledy-we-wniosku-o-dotacje.png
 ---
 
 Wnioski o dotację z urzędu pracy, środki PFRON czy wsparcie z Lokalnej Grupy Działania najczęściej wracają albo przepadają z trzech powodów. Pierwszy to braki formalne, takie jak brak podpisu, załącznika czy złożenie dokumentów po terminie. Drugi to słabości merytoryczne, czyli biznesplan, który nie przekonuje, i wydatki bez uzasadnienia. Trzeci to błędy proceduralne, gdy ktoś rejestruje firmę albo robi zakupy przed podpisaniem umowy. Każdy z nich da się wyeliminować, jeśli przed złożeniem wniosku przejdziesz go punkt po punkcie.
@@ -76,7 +78,7 @@ Jeśli dopiero zaczynasz, kolejność kroków opisujemy w przewodniku [dotacja z
 
 ## Jak możemy pomóc
 
-Jeśli masz już gotowy wniosek, Kapitałownia może go sprawdzić przed złożeniem. Usługa [sprawdzenia wniosku](/zamow/#usluga-sprawdzenie) kosztuje 249 zł, a uwagi dostajesz w ciągu 3 dni roboczych. Wskazujemy braki formalne, niespójne liczby i słabe miejsca biznesplanu. Decyzję o przyznaniu środków zawsze podejmuje urząd, PFRON lub LGD, ale poprawiony wniosek nie przepadnie przez błędy, których dało się uniknąć.
+Jeśli masz już gotowy wniosek, Kapitałownia może go sprawdzić przed złożeniem. Przy [sprawdzeniu wniosku](/kontakt/?usluga=sprawdzenie) uwagi dostajesz w ciągu 3 dni roboczych. Wskazujemy braki formalne, niespójne liczby i słabe miejsca biznesplanu. Decyzję o przyznaniu środków zawsze podejmuje urząd, PFRON lub LGD, ale poprawiony wniosek nie przepadnie przez błędy, których dało się uniknąć.
 
 ## Źródła
 

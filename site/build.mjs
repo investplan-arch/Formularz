@@ -12,6 +12,8 @@ import { execFileSync } from 'node:child_process';
 import matter from 'gray-matter';
 import { marked } from 'marked';
 import { formHtml } from './templates/form.mjs';
+import { naboryModul } from './templates/nabory.mjs';
+import { oczyscNabory } from '../narzedzia/nabory/wspolne.mjs';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const args = Object.fromEntries(process.argv.slice(2).map(a => {
@@ -53,6 +55,10 @@ const firmaText = firmaFilled
 const firmaFooter = firmaFilled ? `NIP ${firma.nip}` : '';
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+// Mapa naborów (dane robota narzedzia/nabory): potrzebne na stronie głównej i w /nabory/
+const naboryDane = oczyscNabory(existsSync(join(root, 'nabory.json')) ? readJson('nabory.json').nabory : []);
+const nb = naboryDane.length ? naboryModul({ nabory: naboryDane, ...readJson('wojewodztwa.json'), esc, dzis: updated,
+  urzedy: JSON.parse(readFileSync(join(root, '..', 'narzedzia', 'nabory', 'urzedy-pracy.json'), 'utf8')).urzedy, pilot: readJson('powiaty.json').pilot }) : null;
 const pln = n => n.toLocaleString('pl-PL').replace(/ /g, ' ') + ' zł';
 const zl = n => n.toLocaleString('pl-PL', { minimumFractionDigits: 2, maximumFractionDigits: 2 }).replace(/\s/g, '\u00a0') + '\u00a0zł';
 
@@ -96,14 +102,17 @@ function opinieHtml() {
   </figure>`).join('')}</div>`;
 }
 
+const programFoto = { pup: 'pup-start', pfron: 'pfron-start', wws: 'wsparcie-start', lgd: 'lgd-gemini' };
 function programCard(g) {
   const row = (label, value) => `<div class="program__row"><dt>${label}</dt><dd>${value}</dd></div>`;
+  const foto = programFoto[g.id] || 'zespol';
   return `<article class="program" id="program-${g.id}">
+    <img class="program__img" src="/assets/foto/${foto}-800.webp" alt="" width="800" height="533" loading="lazy" decoding="async">
     <header class="program__head">
       <p class="program__type"><span class="tag${g.typ.startsWith('Pożyczka') ? ' tag--yellow' : g.typ === 'Premia' ? ' tag--green' : ''}">${esc(g.typ)}</span></p>
       <h3>${esc(g.nazwa)}</h3>
     </header>
-    <div class="program__amount"><span class="program__amount-label">Kwota</span><strong>${esc(g.kwota)}</strong><p>${esc(g.kwotaUwaga)}</p></div>
+    <div class="program__amount"><span class="program__amount-label">Kwota</span><strong>${g.krotnosc ? 'do ' + pln(Math.floor(g.krotnosc * wyn.kwota)) : esc(g.kwota)}</strong><p>${esc(g.kwotaUwaga.replace('{max}', g.krotnoscMax ? pln(Math.floor(g.krotnoscMax * wyn.kwota)) : ''))}${g.krotnosc ? ` <span class="program__source">Liczone od przeciętnego wynagrodzenia z GUS za ${esc(wyn.okres)} (${zl(wyn.kwota)}).</span>` : ''}</p></div>
     <dl class="program__rows">
       ${row('Dla kogo', esc(g.dlaKogo))}
       ${row('Forma', esc(g.forma))}
@@ -112,8 +121,7 @@ function programCard(g) {
       ${row('Plusy i minusy', `<ul class="pm">${g.plusy.map(p => `<li class="pm--plus">${esc(p)}</li>`).join('')}${g.minusy.map(m => `<li class="pm--minus">${esc(m)}</li>`).join('')}</ul>`)}
     </dl>
     <div class="program__actions">
-      <a class="btn btn--primary" href="/kontakt/?usluga=${g.usluga}">Sprawdź kwalifikację</a>
-      ${uslugi.some(u => u.id === g.usluga && buyable(u)) ? `<a class="btn btn--ghost" href="/zamow/#usluga-${g.usluga}">Zamów wniosek</a>` : ''}
+      <a class="btn btn--primary" href="/kontakt/?usluga=${g.usluga}">Zapytaj o wniosek</a>
     </div>
     ${g.link ? `<p class="program__more"><a class="textlink" href="${g.link}">Wszystko o programie${arrow}</a></p>` : ''}
   </article>`;
@@ -122,7 +130,7 @@ function programCompact(g) {
   return `<a class="pcompact" href="${g.link || `/finansowanie-na-start/#program-${g.id}`}">
     <span class="tag${g.typ.startsWith('Pożyczka') ? ' tag--yellow' : g.typ === 'Premia' ? ' tag--green' : ''}">${esc(g.typ)}</span>
     <span class="pcompact__name">${esc(g.nazwa)}</span>
-    <span class="pcompact__amount">${esc(g.kwota)}</span>
+    <span class="pcompact__amount">${g.krotnosc ? 'do ' + pln(Math.floor(g.krotnosc * wyn.kwota)) : esc(g.kwota)}</span>
     <span class="pcompact__who">${esc(g.dlaKogo)}</span>
     <span class="pcompact__more">Warunki i źródła${arrow}</span>
   </a>`;
@@ -138,7 +146,16 @@ function sourcesHtml() {
   </aside>`;
 }
 
+// Cennik nie jest publiczny: ceny pokazujemy tylko na niezindeksowanej stronie /zamow/ (właściciel 7.12.2026)
+let cenyWidoczne = false;
 function serviceCard(u) {
+  if (!cenyWidoczne) return `<article class="service service--lekka" id="usluga-${u.id}">
+    <span class="card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${IKONY_USLUG[u.id] || ikonaKarty(u.nazwa)}</svg></span>
+    <h3>${esc(u.nazwa)}</h3>
+    <p>${esc(u.opis)}</p>
+    <ul class="checklist">${u.zakres.map(z => `<li>${esc(z)}</li>`).join('')}</ul>
+    <a class="card__link service__link" href="/kontakt/?usluga=${u.id}">Zapytaj o wycenę${arrow}</a>
+  </article>`;
   const priced = typeof u.cena === 'number';
   const buy = buyable(u);
   const fee = typeof u.successFee === 'number' ? u.successFee : 0;
@@ -177,34 +194,61 @@ const heroLimity = [
   { nazwa: 'Środki PFRON', x: 15, link: '/finansowanie-na-start/#program-pfron', opis: 'bezzwrotnie, dla osób z orzeczeniem o niepełnosprawności' },
   { nazwa: 'Pożyczka Wsparcie w starcie', x: 20, link: '/wsparcie-w-starcie/', opis: '0,25% rocznie, także dla pracujących z zarobkami do średniej krajowej' }
 ];
-function homeHeroHtml(hero) {
-  const start = uslugi.find(u => u.id === 'pup');
-  const price = start && typeof start.cena === 'number' && start.successFee
-    ? `<p class="hero__price"><strong>Wniosek z biznesplanem za ${pln(start.cena + start.successFee)}.</strong> Płacisz ${pln(start.cena)} na start, a ${pln(start.successFee)} dopiero po przyznaniu środków. Jeśli wniosek nie przejdzie, drugiej części nie płacisz.</p>`
-    : '';
-  const proof = [
-    opinie.length ? `<li><a href="#opinie"><span class="hero__stars" aria-hidden="true">${star.repeat(5)}</span>5 na 5 w opiniach klientów</a></li>` : '',
-    ...site.stats.filter(st => st.value != null).map(st => `<li>${esc(st.value)} ${esc(st.label)}</li>`),
-    firmaFooter ? `<li>firma w CEIDG, ${esc(firmaFooter)}</li>` : ''
-  ].filter(Boolean).join('');
-  const rows = heroLimity.map(l => `<li><a href="${l.link}"><span class="hero-panel__name">${esc(l.nazwa)}</span><span class="hero-panel__amount">do ${pln(Math.floor(l.x * wyn.kwota))}</span><span class="hero-panel__note">${esc(l.opis)}</span></a></li>`).join('');
-  const messenger = site.messenger ? `<a class="btn btn--ghost btn--large" href="${esc(site.messenger)}" rel="noopener">Napisz na Messengerze</a>` : '';
-  return `<section class="hero hero--home">
-    <div class="wrap"><h1 class="hero__title">${esc(hero.title)}</h1></div>
-    <div class="wrap hero__grid">
-      <div class="hero__text">
-        ${hero.lead ? `<p class="lead">${esc(hero.lead)}</p>` : ''}
-        <p class="hero__actions"><a class="btn btn--primary btn--large" href="${hero.ctaHref || '/ocena-szans/'}">${esc(hero.cta || 'Bezpłatna ocena szans')}</a>${messenger}</p>
-        ${price}
-        ${proof ? `<ul class="hero__proof">${proof}</ul>` : ''}
+function proofHtml(wariant = 'a') {
+  const ikony = {
+    czas: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+    wniosek: '<path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 14l2 2 4-4"/>',
+    wykres: '<path d="M4 19h16M7 16V10M12 16V6M17 16v-4"/>',
+    gwiazda: '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>'
+  };
+  const dane = [
+    ['czas', '4 lata', 'przygotowujemy wnioski i biznesplany'],
+    ['wniosek', '211', 'wniosków z przyznanym dofinansowaniem'],
+    ['wykres', '86%', 'skuteczności złożonych wniosków'],
+    ...(opinie.length ? [['gwiazda', '5/5', '<a href="#opinie">średnia ocen w opiniach klientów</a>']] : [])
+  ];
+  const ikona = k => `<span class="proof__icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">${ikony[k]}</svg></span>`;
+  const lista = `<ul class="proof__list">${dane.map(([k, v, l]) => `<li>${wariant === 'b' ? ikona(k) : ''}<span class="proof__value">${v}</span><span class="proof__label">${l}</span></li>`).join('')}</ul>`;
+  if (wariant === 'b') return `<section class="proof proof--b" aria-labelledby="liczby-h"><div class="wrap">
+      <h2 id="liczby-h">Kapitałownia w liczbach</h2>
+      <p class="proof__sub">Pracujemy zdalnie z klientami z całej Polski. Firma wpisana do CEIDG${firmaFooter ? `, ${esc(firmaFooter)}` : ''}.</p>
+      ${lista}
+    </div></section>`;
+  return `<section class="proof proof--a" aria-label="Doświadczenie Kapitałowni"><div class="wrap">
+      ${lista}
+      <p class="proof__note">Pracujemy zdalnie z klientami z całej Polski. Firma wpisana do CEIDG${firmaFooter ? `, ${esc(firmaFooter)}` : ''}.</p>
+      <div class="programs-strip"><p class="programs-strip__label">Przygotowujemy wnioski do programów</p><ul>${['Narodowy Instytut Wolności', 'Fundusze Europejskie', 'PFRON', 'Bank Gospodarstwa Krajowego', 'Urzędy pracy', 'Lokalne Grupy Działania', 'Krajowy Fundusz Szkoleniowy', 'Konkursy samorządów'].map(n => `<li>${n}</li>`).join('')}</ul></div>
+    </div></section>`;
+}
+// Dane firmy i uczciwie o szansach w dwóch kolumnach (strona O nas)
+function firmaHtml(md) {
+  const [, prawa = ''] = md.split(/^## Uczciwie o szansach\s*$/m);
+  return `<section class="section section--firma"><div class="wrap"><div class="firma-grid">
+      <div class="firma-grid__dane">
+        <h2>Dane firmy</h2>
+        <p>Jednoosobowa działalność gospodarcza wpisana do CEIDG. Za każdą płatność wystawiamy fakturę, a pełne dane rejestrowe sprawdzisz w CEIDG po numerze NIP.</p>
+        <dl>
+          <dt>NIP</dt><dd>${esc(firma.nip)}</dd>
+          <dt>E-mail</dt><dd><a href="mailto:${esc(site.email)}">${esc(site.email)}</a></dd>
+          <dt>Kontakt</dt><dd>${site.messenger ? `<a href="${esc(site.messenger)}" rel="noopener">Messenger</a>` : ''}${site.facebook ? `, <a href="${esc(site.facebook)}" rel="noopener">Facebook</a>` : ''}</dd>
+        </dl>
       </div>
-      <aside class="hero-panel" aria-labelledby="hero-panel-h">
-        <h2 class="hero-panel__title" id="hero-panel-h">Ile można dostać na start</h2>
-        <ul class="hero-panel__list">${rows}<li><a href="/finansowanie-na-start/#program-lgd"><span class="hero-panel__name">Premia z Lokalnej Grupy Działania</span><span class="hero-panel__amount hero-panel__amount--text">kwota z ogłoszenia LGD</span><span class="hero-panel__note">dla firm na obszarze działania LGD</span></a></li></ul>
-        <p class="hero-panel__foot">Górne limity z ustawy, liczone od przeciętnego wynagrodzenia z GUS za ${esc(wyn.okres)}. <a href="/kalkulator-dotacji/">Policz w kalkulatorze</a></p>
-      </aside>
+      <div class="firma-grid__szanse prose"><h2>Uczciwie o szansach</h2>${md2html(prawa.trim())}</div>
+    </div></div></section>`;
+}
+function homeHeroHtml(hero) {
+  const stat = (v, l) => `<li><span class="proof__value">${v}</span><span class="proof__label">${l}</span></li>`;
+  const ocena = opinie.length ? stat('5/5', `<a href="#opinie">średnia ocen w opiniach klientów</a>`) : '';
+  return `<section class="hero hero--photo">
+    <img class="hero__bg" src="/assets/foto/hero-warszawa-1280.webp" srcset="/assets/foto/hero-warszawa-800.webp 800w, /assets/foto/hero-warszawa-1280.webp 1280w, /assets/foto/hero-warszawa-1920.webp 1920w" sizes="100vw" alt="" width="1920" height="1282" fetchpriority="high" decoding="async">
+    <div class="wrap hero__inner">
+      <p class="eyebrow">Doradztwo w pozyskiwaniu dotacji i pożyczek</p>
+      <h1 class="hero__title">${esc(hero.title)}</h1>
+      ${hero.lead ? `<p class="lead">${esc(hero.lead)}</p>` : ''}
+      <p class="hero__actions"><a class="btn btn--light btn--large" href="${hero.ctaHref || '/ocena-szans/'}">${esc(hero.cta || 'Bezpłatna ocena szans')}</a><a class="btn btn--outline-light btn--large" href="/nabory/">Zobacz aktualne nabory</a></p>
     </div>
-  </section>`;
+  </section>
+  ${proofHtml('a')}`;
 }
 function kalkulatorHtml() {
   const rows = limity.map(l => `<tr data-limit="${(l.x * wyn.kwota).toFixed(2)}">
@@ -239,6 +283,8 @@ const pytania = [
   { name: 'srodki', q: 'Czy w przeszłości przyznano Ci bezzwrotne środki publiczne na założenie firmy?', opts: [['nie', 'Nie'], ['tak', 'Tak'], ['niewiem', 'Nie wiem']] },
   { name: 'miejsce', q: 'Gdzie chcesz prowadzić firmę?', opts: [['wies', 'Na wsi albo w mniejszej miejscowości'], ['miasto', 'W dużym mieście'], ['niewiem', 'Jeszcze nie wiem']] }
 ];
+const gc = /^[a-z0-9-]{2,40}$/.test(site.statystyki?.goatcounter || '') ? site.statystyki.goatcounter : '';
+const WOJ_OCENA = ['dolnośląskie', 'kujawsko-pomorskie', 'lubelskie', 'lubuskie', 'łódzkie', 'małopolskie', 'mazowieckie', 'opolskie', 'podkarpackie', 'podlaskie', 'pomorskie', 'śląskie', 'świętokrzyskie', 'warmińsko-mazurskie', 'wielkopolskie', 'zachodniopomorskie'];
 function ocenaHtml() {
   const fs = pytania.map((p, i) => `<fieldset class="quiz__q" id="q-${p.name}">
       <legend><span class="quiz__n">${i + 1} z ${pytania.length}</span>${esc(p.q)}</legend>
@@ -258,8 +304,26 @@ function ocenaHtml() {
     <p class="quiz__summary" id="ocena-suma"></p>
     <ul class="quiz__list" id="ocena-lista"></ul>
     <p class="quiz__disclaimer">To wstępna ocena na podstawie ogólnych warunków programów. Ostateczne zasady określa regulamin konkretnego urzędu, LGD albo pośrednika, dlatego przed zamówieniem sprawdzamy je w Twoim przypadku.</p>
-    ${(() => { const s = uslugi.find(u => u.id === 'pup'); return s && s.successFee ? `<p class="quiz__price" id="ocena-cena" hidden>Biznesplan i wniosek przygotujemy za ${pln(s.cena + s.successFee)}. ${pln(s.cena)} płacisz na start, a ${pln(s.successFee)} dopiero po przyznaniu środków. Jeśli wniosek nie przejdzie, drugiej części nie płacisz. Dokumenty dostajesz w ciągu 7 dni od wypełnienia formularza.</p>` : ''; })()}
+    <p class="quiz__price" id="ocena-cena" hidden>Wniosek z biznesplanem przygotujemy w ciągu 7 dni od wypełnienia formularza. Część wynagrodzenia płacisz dopiero po przyznaniu środków, a jeśli wniosek nie przejdzie, drugiej części nie płacisz.</p>
     <p class="hero__actions"><a class="btn btn--primary btn--large" id="ocena-cta" href="/kontakt/">Poproś o bezpłatną ocenę</a>${site.messenger ? `<a class="btn btn--ghost btn--large" href="${esc(site.messenger)}" rel="noopener">Napisz na Messengerze</a>` : ''}</p>
+    <form class="quiz__zapis" id="ocena-zapis" novalidate>
+      <h3>Wyślij mi wynik i sprawdź nabór w moim powiecie</h3>
+      <p>Sprawdzimy, czy Twój urząd pracy albo LGD ma ogłoszony nabór, i odpiszemy e-mailem z konkretną kwotą. Bezpłatnie i bez zobowiązań.</p>
+      <div class="field-row">
+        <div class="field"><label for="z-imie">Imię <span class="optional">(opcjonalnie)</span></label><input id="z-imie" name="imie" type="text" maxlength="80" autocomplete="given-name"></div>
+        <div class="field"><label for="z-email">Adres e-mail</label><input id="z-email" name="email" type="email" required maxlength="160" autocomplete="email" inputmode="email" spellcheck="false" autocapitalize="off"><p class="field__error" id="z-email-error" hidden></p></div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label for="z-woj">Województwo</label><select id="z-woj" name="wojewodztwo" required><option value="">Wybierz</option>${WOJ_OCENA.map(w => `<option value="${w}">${w}</option>`).join('')}</select><p class="field__error" id="z-woj-error" hidden></p></div>
+        <div class="field"><label for="z-miejsce">Powiat albo miejscowość</label><input id="z-miejsce" name="miejscowosc" type="text" required maxlength="100" autocomplete="address-level2"><p class="field__error" id="z-miejsce-error" hidden></p></div>
+      </div>
+      <div class="field"><label for="z-branza">Jaką firmę chcesz założyć? <span class="optional">(opcjonalnie)</span></label><input id="z-branza" name="start_branza" type="text" maxlength="200" autocomplete="off"></div>
+      <div class="field field--consent"><label class="check"><input type="checkbox" name="zgoda" value="tak" id="z-zgoda" required> Zapoznałem(-am) się z <a href="/polityka-prywatnosci/">polityką prywatności</a> i chcę otrzymać odpowiedź z oceną.</label><p class="field__error" id="z-zgoda-error" hidden></p></div>
+      <div class="field field--consent"><label class="check"><input type="checkbox" name="powiadomienia" value="tak" id="z-powiadomienia"> Chcę dostawać od Kapitałowni e-mailem informacje o naborach dotacji w moim powiecie. Zgodę mogę wycofać w każdej chwili. <span class="optional">(opcjonalnie)</span></label></div>
+      <div class="hp" aria-hidden="true"><label for="z-www">Nie wypełniaj tego pola</label><input id="z-www" name="www" type="text" tabindex="-1" autocomplete="off"></div>
+      <p class="quiz__actions"><button class="btn btn--primary btn--large" type="submit">Wyślij mi wynik</button></p>
+      <p class="form-status" id="ocena-zapis-status" role="status" hidden></p>
+    </form>
   </section>
   <noscript><p class="note">Ocena działa w przeglądarce z włączonym JavaScriptem. Możesz od razu wypełnić <a href="/kontakt/">formularz kwalifikacyjny</a>, a ocenimy Twoją sytuację e-mailem.</p></noscript>`;
 }
@@ -283,11 +347,42 @@ function renderPlain(md) {
 function sectionHead(md) {
   return md.trim() ? `<div class="section__head prose">${md2html(md)}</div>` : '';
 }
+// Ikona karty dobierana po słowach w tytule
+const IKONY = [
+  [/niw|instytut|organizac|fundacj|stowarzysz|społeczn/i, '<path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/>'],
+  [/europ|fundusz|program/i, '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18"/>'],
+  [/konkurs|samorząd|minister|grant/i, '<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/>'],
+  [/infrastruk|wyposaż|inwestyc|remont/i, '<path d="M3 21h18M6 21V8l6-4 6 4v13"/><path d="M10 12h4M10 16h4"/>'],
+  [/prywat|korporac|firm/i, '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>'],
+  [/rozw|strateg/i, '<path d="M4 19h16M7 16l4-5 3 3 5-7"/>'],
+  [/region|lokal|mapa|nabor/i, '<path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>'],
+  [/ocen|szans|sprawdz/i, '<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/>'],
+  [/kalkul|kwot|policz/i, '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h2M8 15h2M12 15h2M16 11v4"/>'],
+  [/zakład|start|pierwsz/i, '<path d="M12 3c3 2 5 6 5 10l-2 3H9l-2-3c0-4 2-8 5-10z"/><path d="M9 19h6M10 22h4"/>']
+];
+const IKONY_USLUG = {
+  fundacja: '<path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/>',
+  'fundacja-grant': '<path d="M12 3c3 2 5 6 5 10l-2 3H9l-2-3c0-4 2-8 5-10z"/><path d="M9 19h6M10 22h4"/>',
+  ngo: '<path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 14l2 2 4-4"/>',
+  'pozyczka-rozwojowa': '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>',
+  digit: '<rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/>',
+  kfs: '<path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11v5c3 2 7 2 10 0v-5"/>',
+  feng: '<path d="M4 19h16M7 16l4-5 3 3 5-7"/>',
+  biznesplan: '<path d="M4 19h16M7 16V10M12 16V6M17 16v-4"/>',
+  sprawdzenie: '<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/>',
+  konsultacja: '<path d="M4 5h16v11H9l-5 4z"/>'
+};
+function ikonaKarty(t) {
+  return (IKONY.find(([re]) => re.test(t)) || [, '<path d="M5 12l4 4L19 6"/>'])[1];
+}
 function renderBlock(type, extra, md) {
   const cond = (extra.match(/if=([\w-]+)/) || [])[1];
   if (cond === 'platnosci' && !payments) return '';
   if (cond === 'bez-platnosci' && payments) return '';
   const cls = extra ? ' ' + extra.split(/\s+/).filter(x => !x.includes('=')).map(x => `section--${x}`).join(' ') : '';
+  if (type === 'nabory') return nb ? `<section class="section section--nabory-home${cls}"><div class="wrap">${sectionHead(md)}${nb.wkrotce(4)}<p class="nb-home__more"><a class="btn btn--ghost" href="/nabory/">Zobacz wszystkie nabory na mapie</a></p></div></section>` : '';
+  if (type === 'proof') return proofHtml(extra.includes('b') ? 'b' : 'a');
+  if (type === 'firma') return firmaHtml(md);
   if (type === 'stats') return `<section class="section section--stats"><div class="wrap">${sectionHead(md)}${statsHtml()}</div></section>`;
   if (type === 'programs') {
     const ids = (extra.match(/ids=([\w,-]+)/) || [])[1];
@@ -302,6 +397,8 @@ function renderBlock(type, extra, md) {
     const list = ids ? ids.split(',').map(id => uslugi.find(u => u.id === id)).filter(Boolean) : uslugi;
     return `<section class="section section--services"><div class="wrap">${sectionHead(md)}<div class="services${list.length === 1 ? ' services--single' : ''}">${list.map(serviceCard).join('')}</div></div></section>`;
   }
+  // Sekcja z podtytułami ### to w praktyce lista kart: pokazujemy ją jako karty z ikonami
+  if (type === 'section' && !extra.trim() && /^### /m.test(md)) return renderBlock('cards', '', md);
   if (type === 'cards') {
     const [intro, ...items] = md.split(/^### /m);
     const cards = items.map(item => {
@@ -309,7 +406,10 @@ function renderBlock(type, extra, md) {
       let link = '';
       const lm = (rest[rest.length - 1] || '').trim().match(/^\[([^\]]+)\]\(([^)]+)\)$/);
       if (lm) { rest.pop(); link = `<a class="card__link" href="${lm[2]}">${lm[1]}${arrow}</a>`; }
-      return `<article class="card"><h3>${title.trim()}</h3>${md2html(rest.join('\n'))}${link}</article>`;
+      const im = rest.length && rest[0].trim().match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
+      const img = im ? (rest.shift(), `<img class="card__img" src="${im[2]}" alt="${esc(im[1])}" width="900" height="600" loading="lazy" decoding="async">`) : '';
+      const ico = img ? '' : `<span class="card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ikonaKarty(title)}</svg></span>`;
+      return `<article class="card${img ? ' card--foto' : ' card--ikona'}">${img}${ico}<h3>${title.trim()}</h3>${md2html(rest.join('\n'))}${link}</article>`;
     }).join('');
     const cols = items.length % 3 === 0 ? 3 : items.length === 4 ? 4 : 2;
     return `<section class="section${cls}"><div class="wrap">${sectionHead(intro)}<div class="cards cards--${cols}">${cards}</div></div></section>`;
@@ -356,7 +456,15 @@ function layout(page, bodyHtml, extraHead = '') {
   const nav = site.nav.map(n => `<li><a href="${n.href}"${path.startsWith(n.href) ? ' aria-current="page"' : ''}>${n.label}</a></li>`).join('');
   const hero = page.hero || {};
   const isHome = page.layout === 'home';
-  const heroHtml = isHome ? homeHeroHtml(hero) : `<section class="hero">
+  const heroHtml = isHome ? homeHeroHtml(hero) : page.noHero ? '' : hero.image ? `<section class="hero hero--photo hero--sub">
+    <img class="hero__bg" src="/assets/foto/${hero.image}-1600.webp" srcset="/assets/foto/${hero.image}-800.webp 800w, /assets/foto/${hero.image}-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="1067" fetchpriority="high" decoding="async">
+    <div class="wrap hero__inner">
+      ${hero.eyebrow ? `<p class="eyebrow">${esc(hero.eyebrow)}</p>` : ''}
+      <h1 class="hero__title">${esc(hero.title || page.title)}</h1>
+      ${hero.lead ? `<p class="lead">${esc(hero.lead)}</p>` : ''}
+      ${hero.cta ? `<p class="hero__actions"><a class="btn btn--light btn--large" href="${hero.ctaHref || '/ocena-szans/'}">${esc(hero.cta)}</a>${hero.secondary ? `<a class="btn btn--outline-light btn--large" href="${hero.secondaryHref}">${esc(hero.secondary)}</a>` : ''}</p>` : ''}
+    </div>
+  </section>` : `<section class="hero">
     <div class="wrap">
       <div class="hero__text">
         <h1>${esc(hero.title || page.title)}</h1>
@@ -379,7 +487,8 @@ function layout(page, bodyHtml, extraHead = '') {
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Strona główna', item: site.url + '/' },
       ...(page.layout === 'article' ? [{ '@type': 'ListItem', position: 2, name: 'Poradniki', item: site.url + '/wiedza/' }] : []),
-      { '@type': 'ListItem', position: page.layout === 'article' ? 3 : 2, name: hero.title || page.title, item: canonical }
+      ...(page.crumb ? [{ '@type': 'ListItem', position: 2, name: page.crumb.name, item: site.url + page.crumb.item }] : []),
+      { '@type': 'ListItem', position: page.layout === 'article' || page.crumb ? 3 : 2, name: hero.title || page.title, item: canonical }
     ]
   })}</script>` : '';
   // Strony usług: Service powiązany z organizacją ze strony głównej
@@ -397,10 +506,10 @@ function layout(page, bodyHtml, extraHead = '') {
     knowsAbout: ['dotacja z urzędu pracy', 'środki PFRON na działalność', 'pożyczka BGK Pierwszy biznes - Wsparcie w starcie', 'premia z Lokalnej Grupy Działania', 'biznesplan', 'wnioski grantowe dla NGO', 'dotacje dla OSP'],
     hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Usługi Kapitałowni', itemListElement: uslugi.map(u => ({
       '@type': 'Offer', itemOffered: { '@type': 'Service', name: u.nazwa, description: u.opis },
-      ...(typeof u.cena === 'number' ? { price: u.cena, priceCurrency: 'PLN' } : {})
     })) },
     ...(site.facebook ? { sameAs: [site.facebook] } : {})
   })}</script>` : '';
+  const gcTag = gc && mode === 'production' ? `<script data-goatcounter="https://${gc}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>` : '';
   const verify = isHome && mode === 'production' ? Object.entries({ 'google-site-verification': site.weryfikacja?.google, 'msvalidate.01': site.weryfikacja?.bing })
     .filter(([, v]) => v).map(([k, v]) => `<meta name="${k}" content="${esc(v)}">`).join('\n') : '';
   const previewBar = mode === 'preview' ? '<div class="preview-bar" role="note">Wersja robocza do akceptacji. Formularz i płatności w podglądzie nie działają.</div>' : '';
@@ -415,6 +524,7 @@ function layout(page, bodyHtml, extraHead = '') {
 <meta name="description" content="${esc(page.description)}">
 ${robots}
 ${verify}
+${gcTag}
 ${page.noindex ? '' : `<link rel="canonical" href="${canonical}">`}
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
@@ -422,7 +532,7 @@ ${page.noindex ? '' : `<link rel="canonical" href="${canonical}">`}
 <meta property="og:title" content="${esc(page.title)}">
 <meta property="og:description" content="${esc(page.description)}">
 <meta property="og:url" content="${canonical}">
-<meta property="og:image" content="${site.url}/assets/og.png">
+<meta property="og:image" content="${site.url}/assets/${page.og || 'og.png'}">
 <meta name="theme-color" content="#f7f6f3">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -442,8 +552,12 @@ ${previewBar}
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu"><span class="nav-toggle__bar" aria-hidden="true"></span><span class="nav-toggle__label">Menu</span></button>
     <nav class="site-nav" id="menu" aria-label="Główne menu">
       <ul>${nav}</ul>
-      <a class="btn btn--primary btn--small" href="/ocena-szans/"${path === '/ocena-szans/' ? ' aria-current="page"' : ''}>Bezpłatna ocena szans</a>
+      <span class="site-nav__social">
+        ${site.facebook ? `<a class="icon-link" href="${esc(site.facebook)}" rel="noopener" aria-label="Kapitałownia na Facebooku">${fbIcon}</a>` : ''}
+        ${site.messenger ? `<a class="icon-link" href="${esc(site.messenger)}" rel="noopener" aria-label="Napisz na Messengerze"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.4 2 2 6.1 2 11.6c0 2.9 1.2 5.4 3.1 7.1v3.3l3-1.7c1.2.3 2.5.5 3.9.5 5.6 0 10-4.1 10-9.6S17.6 2 12 2zm1 12.9-2.5-2.7-5 2.7 5.5-5.8 2.6 2.7 4.9-2.7z"/></svg></a>` : ''}
+      </span>
     </nav>
+    <a class="btn btn--primary btn--small header-cta" href="/kontakt/"><span class="header-cta__dlugo">Zapytaj o wniosek</span><span class="header-cta__krotko">Zapytaj</span></a>
   </div>
 </header>
 <main id="tresc">
@@ -476,14 +590,13 @@ ${ctaBand}
         <ul class="site-footer__links">
           <li><a href="/rozwoj-firmy/">Rozwój firmy</a></li>
           <li><a href="/oferta/#rolnicy">Rolnicy</a></li>
-          <li><a href="/fundacje-i-stowarzyszenia/">Fundacje i stowarzyszenia</a></li>
+          <li><a href="/fundacje-i-stowarzyszenia/">Fundacje i stowarzyszenia</a></li><li><a href="/duze-projekty/">Duże projekty grantowe</a></li>
           <li><a href="/dotacje-dla-osp/">Dotacje dla OSP</a></li>
         </ul>
       </div>
       <div>
         <p class="site-footer__head">Współpraca</p>
         <ul class="site-footer__links">
-          <li><a href="/zamow/">Cennik i zamówienie</a></li>
           <li><a href="/wspolpraca/">Jak pracujemy</a></li>
           <li><a href="/faq/">Częste pytania</a></li>
           <li><a href="/wiedza/">Poradniki</a></li>
@@ -538,14 +651,34 @@ let todos = 0;
 // Artykuły z sekcji Wiedza: lista potrzebna do strony /wiedza/ i do powiązanych tekstów
 const plDate = d => new Intl.DateTimeFormat('pl-PL', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(d));
 const slugify = t => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
+// Grupa poradnika: decyduje o ramce w bocznej kolumnie i o tym, co pokazać w „Przeczytaj też”
+const GRUPY_ARTYKULOW = {
+  '/wiedza/feniks-poz/': 'poz',
+  '/wiedza/kfs-2027/': 'firma',
+  '/wiedza/dofinansowanie-dla-pracodawcow/': 'firma',
+  '/wiedza/zmiany-ngo-2027/': 'ngo',
+  '/wiedza/jak-zalozyc-fundacje/': 'ngo',
+};
+const grupaArtykulu = path => GRUPY_ARTYKULOW[path] || 'start';
+const ASIDE_CTA_STRONY = {
+  '/wiedza/dofinansowanie-dla-pracodawcow/': { tytul: 'Zatrudniasz pracownika?', tekst: 'Sprawdzimy, czy Twój urząd pracy ma nabór, i przygotujemy wniosek o refundację stanowiska pracy.', href: '/kontakt/', przycisk: 'Zapytaj o wniosek' },
+};
+const ASIDE_CTA = {
+  start: { tytul: 'Potrzebujesz pomocy z wnioskiem?', tekst: 'Sprawdzimy, czy program pasuje do Twojej sytuacji. Ocena jest bezpłatna.', href: '/ocena-szans/', przycisk: 'Bezpłatna ocena szans' },
+  poz: { tytul: 'Wniosek FEnIKS dla przychodni', tekst: 'Napisz, w jakiej gminie jest przychodnia i co chcecie kupić. Sprawdzimy warunki i odpiszemy.', href: '/kontakt/', przycisk: 'Zapytaj o wniosek' },
+  firma: { tytul: 'Wniosek o środki KFS', tekst: 'Sprawdzimy priorytety Twojego urzędu pracy i przygotujemy wniosek.', href: '/kontakt/?usluga=kfs', przycisk: 'Zapytaj o wniosek' },
+  ngo: { tytul: 'Fundacja albo stowarzyszenie?', tekst: 'Dobierzemy konkurs do organizacji i napiszemy wniosek grantowy.', href: '/kontakt/?usluga=ngo', przycisk: 'Zapytaj o wniosek' },
+};
 const articles = readdirSync(join(root, 'content')).filter(f => f.endsWith('.md')).map(f => {
   const { data, content } = matter(readFileSync(join(root, 'content', f), 'utf8'));
   if (data.layout !== 'article') return null;
   const words = stripComments(content).replace(/[#*|>\[\]()-]/g, ' ').split(/\s+/).filter(Boolean).length;
   return { ...data, words, minutes: Math.max(1, Math.round(words / 200)) };
 }).filter(Boolean).sort((a, b) => String(b.date).localeCompare(String(a.date)) || a.hero.title.localeCompare(b.hero.title, 'pl'));
-const articleCard = a => `<a class="acard" href="${a.path}">
-    <span class="acard__meta">${a.minutes} min czytania</span>
+const NAZWY_GRUP = { start: 'Start firmy', firma: 'Firmy i KFS', ngo: 'Fundacje i NGO', poz: 'Przychodnie POZ' };
+const articleCard = a => `<a class="acard${a.hero.image ? ' acard--foto' : ''}" href="${a.path}" data-grupa="${grupaArtykulu(a.path)}">
+    ${a.hero.image ? `<img class="acard__img" src="/assets/foto/${a.hero.image}-800.webp" alt="" width="800" height="533" loading="lazy" decoding="async">` : ''}
+    <span class="acard__meta">${NAZWY_GRUP[grupaArtykulu(a.path)]} · ${a.minutes} min czytania</span>
     <span class="acard__title">${esc(a.hero.title)}</span>
     <span class="acard__desc">${esc(a.description)}</span>
     <span class="acard__more">Czytaj${arrow}</span>
@@ -559,10 +692,13 @@ function articleHtml(page, body) {
     return `<h2 id="${id}">${t}</h2>`;
   }).replace(/<table>/g, '<div class="table-wrap" tabindex="0" role="region" aria-label="Tabela, przewiń w bok"><table class="prose-table">').replace(/<\/table>/g, '</table></div>');
   const me = articles.find(a => a.path === page.path) || { minutes: 1 };
-  const related = articles.filter(a => a.path !== page.path).slice(0, 3);
+  const grupaMe = grupaArtykulu(page.path);
+  const inne = articles.filter(a => a.path !== page.path);
+  const related = [...inne.filter(a => grupaArtykulu(a.path) === grupaMe), ...inne.filter(a => grupaArtykulu(a.path) !== grupaMe)].slice(0, 3);
+  const cta = ASIDE_CTA_STRONY[page.path] || ASIDE_CTA[grupaMe];
   const tocHtml = toc.length > 2 ? `<nav class="toc" aria-label="Spis treści"><p class="toc__title">W tym artykule</p><ol>${toc.filter(([id]) => !/^(zrodla|jak-mozemy-pomoc)$/.test(id)).map(([id, t]) => `<li><a href="#${id}">${t}</a></li>`).join('')}</ol></nav>` : '';
   return `<section class="section"><div class="wrap article">
-      <aside class="article__aside">${tocHtml}</aside>
+      <aside class="article__aside">${tocHtml}<div class="aside-cta"><p class="aside-cta__title">${cta.tytul}</p><p>${cta.tekst}</p><a class="btn btn--primary btn--small" href="${cta.href}">${cta.przycisk}</a></div></aside>
       <div class="article__main">
         <p class="article__meta">Aktualizacja ${plDate(page.updated || page.date)} · ${me.minutes} min czytania · Kapitałownia</p>
         <div class="prose article__body">${html}</div>
@@ -574,19 +710,23 @@ const pages = [];
 for (const file of readdirSync(join(root, 'content')).filter(f => f.endsWith('.md'))) {
   const { data, content } = matter(readFileSync(join(root, 'content', file), 'utf8'));
   const page = { ...data, source: file };
+  cenyWidoczne = page.path === '/zamow/';
   todos += (content.match(/<!--\s*TODO/g) || []).length;
   page.lastmod = lastmodOf([join('content', file), ...deps(content)]);
   const body = content
     .replaceAll('{{firma}}', firmaText)
     .replaceAll('{{email}}', site.email)
-    .replaceAll('{{updated}}', updatedText);
+    .replaceAll('{{updated}}', updatedText)
+    .replaceAll('{{statystyki}}', gc
+      ? 'Strona nie używa plików cookies ani pikseli reklamowych. Liczbę odwiedzin mierzymy narzędziem GoatCounter, które nie zapisuje plików cookies, nie śledzi Cię między stronami i nie przechowuje adresu IP, a dane przechowuje zbiorczo.'
+      : 'Strona nie używa plików cookies, narzędzi analitycznych, pikseli reklamowych ani zewnętrznych czcionek.');
   let html, extraHead = '';
   if (page.layout === 'faq') {
     const faq = renderFaq(body);
     html = faq.html;
     extraHead = `<script type="application/ld+json">${JSON.stringify(faq.ld)}</script>`;
   } else if (page.layout === 'contact') {
-    const options = uslugi.map(u => [u.id, u.nazwa]);
+    const options = uslugi.filter(u => !u.nieaktywna).map(u => [u.id, u.nazwa]);
     const ico = {
       mail: '<path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5zm2.2.5 6.8 5.2L18.8 7zM19 8.9l-6.4 4.9a1 1 0 0 1-1.2 0L5 8.9V17h14z"/>',
       fb: '<path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H8v3h2.4V21z"/>',
@@ -612,12 +752,14 @@ for (const file of readdirSync(join(root, 'content')).filter(f => f.endsWith('.m
     extraHead = `<script type="application/ld+json">${JSON.stringify({
       '@context': 'https://schema.org', '@type': 'Article', headline: page.hero.title, description: page.description,
       datePublished: String(page.date), dateModified: String(page.updated || page.date), inLanguage: 'pl',
-      mainEntityOfPage: site.url + page.path, image: site.url + '/assets/og.png',
+      mainEntityOfPage: site.url + page.path, image: site.url + '/assets/' + (page.og || 'og.png'),
       author: { '@type': 'Organization', '@id': site.url + '/#organizacja', name: site.name, url: site.url + '/' },
       publisher: { '@type': 'Organization', name: site.name, logo: { '@type': 'ImageObject', url: site.url + '/assets/apple-touch-icon.png' } }
     })}</script>`;
   } else if (page.layout === 'wiedza') {
-    html = `<section class="section"><div class="wrap">${sectionHead(body)}<div class="acards">${articles.map(articleCard).join('')}</div></div></section>`;
+    const grupyObecne = Object.keys(NAZWY_GRUP).filter(g => articles.some(a => grupaArtykulu(a.path) === g));
+    const filtry = `<div class="afiltry" role="group" aria-label="Pokaż poradniki" hidden><button type="button" class="afiltr" data-filtr="" aria-pressed="true">Wszystkie</button>${grupyObecne.map(g => `<button type="button" class="afiltr" data-filtr="${g}" aria-pressed="false">${NAZWY_GRUP[g]}</button>`).join('')}</div>`;
+    html = `<section class="section"><div class="wrap">${sectionHead(body)}${filtry}<div class="acards" id="acards">${articles.map(articleCard).join('')}</div></div></section>`;
   } else if (page.layout === 'legal') {
     html = `<section class="section"><div class="wrap narrow prose prose--legal">${md2html(body)}</div></section>`;
   } else {
@@ -629,12 +771,57 @@ for (const file of readdirSync(join(root, 'content')).filter(f => f.endsWith('.m
   writeFileSync(target, layout(page, html, extraHead));
 }
 
+// Mapa naborów: /nabory/ i podstrona dla każdego naboru (dane z robota narzedzia/nabory)
+if (nb) {
+  const nabory = naboryDane;
+  const zapisz = (page, html) => {
+    page.lastmod = updated; pages.push(page);
+    const target = join(out, fileFor(page.path));
+    mkdirSync(dirname(target), { recursive: true });
+    writeFileSync(target, layout(page, html));
+  };
+  zapisz({ path: '/nabory/', layout: 'nabory', title: 'Aktualne nabory dotacji i pożyczek, mapa naborów | Kapitałownia',
+    description: `Mapa naborów: ${nb.aktywne.length} trwających i nadchodzących naborów dotacji, grantów i pożyczek z funduszy UE, urzędów pracy, NIW, NFZ i BGK. Filtry po województwie i odbiorcy, aktualizacja codziennie.`,
+    hero: { title: 'Mapa naborów' }, noHero: true }, nb.strona);
+  const tytuly = new Set();
+  for (const n of nabory) {
+    const d = nb.szczegoly(n);
+    let t = n.tytul.length > 80 ? n.tytul.slice(0, 80).replace(/[\s,]+\S*$/, '') : n.tytul;
+    if (tytuly.has(t)) t += `, ${n.numer || n.powiat || n.slug}`;
+    if (tytuly.has(t)) t += ` (${n.slug})`;
+    tytuly.add(t);
+    zapisz({ path: `/nabory/${n.slug}/`, layout: 'nabor', title: `${t} | Nabory Kapitałownia`, description: nb.opis(n),
+      hero: { title: n.tytul }, crumb: { name: 'Mapa naborów', item: '/nabory/' }, noindex: n.status === 'zakonczony' }, d.html);
+  }
+  for (const p of nb.powiatowe) {
+    if (nabory.some(n => `/nabory/${n.slug}/` === p.path)) throw new Error(`Kolizja adresu strony powiatowej z naborem: ${p.path}`);
+    zapisz({ path: p.path, layout: 'nabory', title: p.title, description: p.description, hero: { title: p.title }, noHero: true, noindex: p.noindex, crumb: { name: 'Mapa naborów', item: '/nabory/' } }, p.html);
+  }
+  for (const p of nb.podstrony) zapisz({ path: p.path, layout: 'nabory', title: p.title, description: p.description, hero: { title: p.title }, noHero: true, crumb: { name: 'Mapa naborów', item: '/nabory/' } }, p.html);
+  console.log(`Mapa naborów: ${nabory.length} naborów, ${nb.aktywne.length} aktywnych, ${nb.podstrony.length} stron zbiorczych, ${nb.powiatowe.length} stron urzędów pracy`);
+}
+
 // Pliki publiczne: .htaccess, obsługa formularza, robots, sitemap
 if (!flat) cpSync(join(root, 'public'), out, { recursive: true });
 if (mode === 'production') {
+  if (gc && !flat) {
+    // Licznik GoatCounter wymaga poluzowania CSP tylko o jego dwa adresy
+    const ht = join(out, '.htaccess');
+    writeFileSync(ht, readFileSync(ht, 'utf8').replace("script-src 'self';", "script-src 'self' https://gc.zgo.at; connect-src 'self' https://" + gc + ".goatcounter.com;").replace("img-src 'self' data:;", "img-src 'self' data: https://" + gc + ".goatcounter.com;"));
+  }
   writeFileSync(join(out, 'robots.txt'), `User-agent: *\nDisallow: /api/\n\nSitemap: ${site.url}/sitemap.xml\n`);
   const urls = pages.filter(p => !p.noindex).map(p => `  <url><loc>${site.url}${p.path}</loc><lastmod>${p.lastmod}</lastmod></url>`).join('\n');
   writeFileSync(join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);
+  // llms.txt dla wyszukiwarek AI (ChatGPT, Claude, Perplexity): krótki opis i najważniejsze strony, bez cen
+  const wpis = p => `- [${p.title.split(' | ')[0]}](${site.url}${p.path})${p.description ? ': ' + p.description : ''}`;
+  const widoczne = pages.filter(p => !p.noindex && p.title);
+  const poradniki = widoczne.filter(p => p.path.startsWith('/wiedza/') && p.path !== '/wiedza/');
+  const nab = widoczne.filter(p => p.path === '/nabory/' || (p.path.startsWith('/nabory/') && p.layout === 'nabory'));
+  const uslugi = widoczne.filter(p => !p.path.startsWith('/wiedza/') && !p.path.startsWith('/nabory/') && !/polityka|regulamin|404/.test(p.path));
+  writeFileSync(join(out, 'llms.txt'), [`# Kapitałownia`, '',
+    `> Kapitałownia (kapitalownia.pl, NIP 7393982505) przygotowuje wnioski i biznesplany: dotacja z urzędu pracy na założenie firmy, środki PFRON, premia LGD, pożyczka Wsparcie w starcie, pożyczki dla firm, KFS, granty dla fundacji i stowarzyszeń oraz zakładanie fundacji. Działa zdalnie w całej Polsce, od 4 lat. Strona prowadzi też codziennie aktualizowaną mapę naborów z urzędów pracy i programów unijnych.`, '',
+    'Kwoty i terminy w poradnikach pochodzą z ustaw, regulaminów i ogłoszeń instytucji. Wiążący jest zawsze regulamin konkretnego naboru.', '',
+    '## Usługi i strony główne', ...uslugi.map(wpis), '', '## Poradniki', ...poradniki.map(wpis), '', '## Nabory', ...nab.map(wpis), ''].join('\n'));
 } else {
   writeFileSync(join(out, 'robots.txt'), 'User-agent: *\nDisallow: /\n');
   if (!flat) {

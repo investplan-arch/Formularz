@@ -168,6 +168,37 @@ for (const [type, fill] of Object.entries(scenarios)) {
   });
 }
 
+test('ocena szans zapisuje wynik z powiatem i zgodą na powiadomienia', async () => {
+  const p = await browser.newPage({ viewport: { width: 390, height: 844 } });
+  try {
+    await p.goto(base + '/ocena-szans/');
+    for (const [n, v] of [['status', 'bezrobotny'], ['firma', 'nie'], ['orzeczenie', 'nie'], ['opiekun', 'nie'], ['srodki', 'nie'], ['miejsce', 'wies']]) {
+      await p.click(`input[name="${n}"][value="${v}"]`, { force: true });
+    }
+    await p.click('#ocena button[type="submit"]');
+    await p.waitForSelector('#ocena-wynik:not([hidden])');
+    // Bez zgody i e-maila formularz nie wysyła
+    const before = mailCount();
+    await p.click('#ocena-zapis button[type="submit"]');
+    assert.equal(await p.getAttribute('#z-email', 'aria-invalid'), 'true');
+    await p.fill('#z-imie', 'TEST');
+    await p.fill('#z-email', 'test@example.com');
+    await p.selectOption('#z-woj', 'lubelskie');
+    await p.fill('#z-miejsce', 'powiat bialski');
+    await p.check('#z-zgoda', { force: true });
+    await p.check('#z-powiadomienia', { force: true });
+    await p.waitForTimeout(3100);
+    await p.click('#ocena-zapis button[type="submit"]');
+    await p.waitForSelector('#ocena-zapis-status.form-status--ok', { timeout: 5000 });
+    assert.equal(mailCount(), before + 1);
+    const m = lastMail();
+    assert.match(m.subject, /^\[TEST\] Ocena szans ze strony: Planuje założyć firmę, lubelskie/);
+    assert.match(m.body, /powiat bialski/);
+    assert.match(m.body, /Zgoda na e-maile o naborach w powiecie: TAK/);
+    assert.match(m.body, /Pasuje wstępnie: Dotacja z urzędu pracy/);
+  } finally { await p.close(); }
+});
+
 test('walidacja w przeglądarce blokuje błędny e-mail i brak wyboru', async () => {
   const p = await browser.newPage();
   try {
@@ -213,9 +244,9 @@ test('menu mobilne otwiera się i zamyka klawiszem Escape', async () => {
   const p = await browser.newPage({ viewport: { width: 390, height: 844 } });
   try {
     await p.goto(base + '/');
-    assert.equal(await p.isVisible('#menu a[href="/zamow/"]'), false);
+    assert.equal(await p.isVisible('#menu a[href="/o-nas/"]'), false);
     await p.click('.nav-toggle');
-    assert.ok(await p.isVisible('#menu a[href="/zamow/"]'));
+    assert.ok(await p.isVisible('#menu a[href="/o-nas/"]'));
     await p.keyboard.press('Escape');
     assert.equal(await p.getAttribute('.nav-toggle', 'aria-expanded'), 'false');
     const overflow = await p.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
@@ -225,7 +256,7 @@ test('menu mobilne otwiera się i zamyka klawiszem Escape', async () => {
 
 test('brak naruszeń dostępności (axe, poziom WCAG AA)', async () => {
   const axe = readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
-  for (const path of ['/', '/oferta/', '/finansowanie-na-start/', '/zamow/', '/kontakt/', '/zamowienie/', '/faq/', '/regulamin/', '/polityka-prywatnosci/', '/404.html']) {
+  for (const path of ['/', '/nabory/', '/oferta/', '/finansowanie-na-start/', '/zamow/', '/kontakt/', '/zamowienie/', '/faq/', '/regulamin/', '/polityka-prywatnosci/', '/404.html']) {
     const p = await browser.newPage();
     try {
       await p.goto(base + path);
@@ -244,7 +275,7 @@ test('lista usług w config.php zgadza się z site/uslugi.json', () => {
 
 test('cennik bez ceny i linku Stripe kieruje do wyceny, a nie do płatności', () => {
   const h = readFileSync(join(dist, 'zamow/index.html'), 'utf8');
-  const uslugi = JSON.parse(readFileSync(join(root, 'site/uslugi.json'), 'utf8')).uslugi;
+  const uslugi = JSON.parse(readFileSync(join(root, 'site/uslugi.json'), 'utf8')).uslugi.filter(u => !u.nieaktywna);
   for (const u of uslugi) {
     assert.match(h, new RegExp(`id="usluga-${u.id}"`));
     if (typeof u.cena !== 'number' || !u.stripe) assert.match(h, new RegExp(`href="/kontakt/\\?usluga=${u.id}"`));
@@ -253,14 +284,17 @@ test('cennik bez ceny i linku Stripe kieruje do wyceny, a nie do płatności', (
   for (const [, href] of h.matchAll(/href="(https:\/\/buy\.stripe\.com[^"]*)"/g)) assert.match(href, /^https:\/\/buy\.stripe\.com\//);
 });
 
-test('pierwszy ekran pokazuje kwoty, cenę z płatnością po sukcesie i dowody zaufania', () => {
+test('pierwszy ekran: zdjęcie, nagłówek pod frazę, bez cen i kwot, pasek doświadczenia', () => {
   const h = readFileSync(join(dist, 'index.html'), 'utf8');
-  const hero = h.split('class="hero hero--home"')[1].split('</section>')[0];
-  assert.match(hero, /do 184\u00a0662 zł|do 184 662 zł/);
-  assert.match(hero, /850 zł na start/);
-  assert.match(hero, /211 wniosków ocenionych pozytywnie/);
-  assert.match(hero, /NIP 7393982505/);
+  const hero = h.split('class="hero hero--photo"')[1].split('</section>')[0];
+  assert.match(hero, /<h1[^>]*>Dotacje i pożyczki dla firm/);
+  assert.match(hero, /hero-warszawa-1280\.webp/);
   assert.match(hero, /href="\/ocena-szans\/"/);
+  assert.match(hero, /href="\/nabory\/"/);
+  assert.doesNotMatch(hero, /\d\s?zł/);
+  const proof = h.split('class="proof proof--a"')[1].split('</section>')[0];
+  for (const t of ['4 lata', '211', 'wniosków z przyznanym dofinansowaniem', '86%', 'NIP 7393982505']) assert.ok(proof.includes(t), t);
+  assert.doesNotMatch(h.split('<main')[0] + h.split('class="site-nav"')[1].split('</nav>')[0], /href="\/zamow\/"/);
 });
 
 test('link z programu wybiera usługę w formularzu', async () => {
@@ -293,7 +327,7 @@ test('ankieta po płatności wymaga usługi i oznacza wiadomość jako zamówien
   assert.ok((await r.json()).errors.usluga);
 });
 
-const allPaths = ['/', '/oferta/', '/finansowanie-na-start/', '/rozwoj-firmy/', '/fundacje-i-stowarzyszenia/', '/wspolpraca/', '/faq/', '/zamow/', '/kontakt/', '/zamowienie/', '/regulamin/', '/polityka-prywatnosci/', '/dziekujemy/', '/404.html'];
+const allPaths = ['/', '/nabory/', '/oferta/', '/finansowanie-na-start/', '/rozwoj-firmy/', '/fundacje-i-stowarzyszenia/', '/wspolpraca/', '/faq/', '/zamow/', '/kontakt/', '/zamowienie/', '/regulamin/', '/polityka-prywatnosci/', '/dziekujemy/', '/404.html'];
 
 test('każda podstrona bez poziomego przewijania przy 320, 768, 1024 i 1440 px', async () => {
   for (const width of [320, 768, 1024, 1440]) {
@@ -317,7 +351,16 @@ test('brak błędów w konsoli i niezaładowanych zasobów', async () => {
   try {
     for (const path of allPaths.filter(x => x !== '/404.html')) {
       await p.goto(base + path, { waitUntil: 'networkidle' });
-      const broken = await p.evaluate(() => [...document.images].filter(i => !i.complete || i.naturalWidth === 0).map(i => i.src));
+      // Obrazy z loading=lazy poniżej ekranu jeszcze się nie wczytały, więc sprawdzamy je zapytaniem do serwera
+      const broken = await p.evaluate(async () => {
+        const bad = [];
+        for (const i of document.images) {
+          if (i.complete && i.naturalWidth > 0) continue;
+          if (i.loading === 'lazy' && !i.complete) { const r = await fetch(i.currentSrc || i.src, { method: 'HEAD' }); if (r.ok) continue; }
+          bad.push(i.src);
+        }
+        return bad;
+      });
       assert.deepEqual(broken, [], path);
       const fonts = await p.evaluate(async () => { await document.fonts.ready; return [...document.fonts].filter(f => f.status === 'error').map(f => f.family); });
       assert.deepEqual(fonts, [], path);
@@ -358,7 +401,7 @@ test('bez JavaScriptu formularz pokazuje wszystkie sekcje i da się go wysłać'
     await p.goto(base + '/kontakt/');
     for (const t of ['start', 'firma', 'rolnik', 'ngo', 'inne']) assert.ok(await p.isVisible(`fieldset[data-type="${t}"]`), t);
     await p.setViewportSize({ width: 390, height: 844 });
-    assert.ok(await p.isVisible('#menu a[href="/zamow/"]'), 'menu bez JavaScriptu jest rozwinięte');
+    assert.ok(await p.isVisible('#menu a[href="/o-nas/"]'), 'menu bez JavaScriptu jest rozwinięte');
     await p.setViewportSize({ width: 1280, height: 900 });
     await p.check('input[value="inne"]', { force: true });
     await p.fill('#f-inne_kto', 'Spółdzielnia');
@@ -432,7 +475,7 @@ test('stopka na telefonie ma odstęp od linii podziału', async () => {
 test('usługi z ceną pokazują opłatę początkową, success fee i łączny koszt', () => {
   const h = readFileSync(join(dist, 'zamow/index.html'), 'utf8');
   const uslugi = JSON.parse(readFileSync(join(root, 'site/uslugi.json'), 'utf8')).uslugi;
-  for (const u of uslugi.filter(x => typeof x.cena === 'number' && x.successFee)) {
+  for (const u of uslugi.filter(x => typeof x.cena === 'number' && x.successFee && !x.nieaktywna)) {
     const card = h.split(`id="usluga-${u.id}"`)[1].split('</article>')[0];
     assert.match(card, new RegExp(`${u.cena} zł`));
     if (typeof u.successFee === 'string') {
@@ -445,4 +488,53 @@ test('usługi z ceną pokazują opłatę początkową, success fee i łączny ko
     }
     assert.ok(card.includes(u.stripe ? `href="${u.stripe}"` : `href="/kontakt/?usluga=${u.id}"`));
   }
+});
+
+test('mapa naborów: województwo z mapy filtruje listę, a każdy nabór ma podstronę z linkiem do ogłoszenia', async () => {
+  const { nabory } = JSON.parse(readFileSync(join(root, 'site/nabory.json'), 'utf8'));
+  assert.ok(nabory.length > 0, 'brak naborów w site/nabory.json');
+  for (const n of nabory) {
+    const f = join(dist, 'nabory', n.slug, 'index.html');
+    assert.ok(existsSync(f), `brak podstrony ${n.slug}`);
+    assert.ok(readFileSync(f, 'utf8').includes('Oficjalne ogłoszenie'), n.slug);
+  }
+  const p = await browser.newPage({ viewport: { width: 1280, height: 900 } });
+  try {
+    await p.goto(base + '/nabory/');
+    const all = await p.locator('#nb-lista > li:not([hidden])').count();
+    await p.locator('.pl-map__woj[data-woj="lubelskie"]').dispatchEvent('click');
+    assert.equal(await p.locator('select[name=woj]').inputValue(), 'lubelskie');
+    assert.match(await p.textContent('#nb-licznik'), /lubelskie/);
+    const woj = await p.locator('#nb-lista > li:not([hidden])').evaluateAll(li => li.map(l => l.dataset.woj));
+    assert.ok(woj.every(w => /lubelskie|polska/.test(w)), 'na liście nabór spoza województwa');
+    assert.ok(woj.length <= all);
+    assert.match(p.url(), /#woj-lubelskie$/);
+  } finally { await p.close(); }
+});
+
+test('strony urzędów pracy (pilotaż): każdy urząd z powiaty.json ma stronę z jego naborami, linkiem do urzędu i zapisem na alert', () => {
+  const { pilot } = JSON.parse(readFileSync(join(root, 'site/powiaty.json'), 'utf8'));
+  const { nabory } = JSON.parse(readFileSync(join(root, 'site/nabory.json'), 'utf8'));
+  assert.ok(pilot.length >= 5 && pilot.length <= 20);
+  for (const sub of pilot) {
+    const f = join(dist, 'nabory', `pup-${sub}`, 'index.html');
+    assert.ok(existsSync(f), `brak strony pup-${sub}`);
+    const h = readFileSync(f, 'utf8');
+    assert.ok(h.includes(`https://${sub}.praca.gov.pl/`), `brak linku do urzędu ${sub}`);
+    assert.ok(h.includes('id="alert-naborow"'), `brak alertu na pup-${sub}`);
+    for (const n of nabory.filter(n => n.zrodlo === `${sub}.praca.gov.pl` && n.status !== 'zakonczony')) assert.ok(h.includes(`/nabory/${n.slug}/`), `pup-${sub} nie linkuje do ${n.slug}`);
+    assert.doesNotMatch(h.replace(/<[^>]+>/g, ' '), /\d\s?zł\b[^.]*(koszt|opłat|płatne)/i);
+  }
+});
+
+test('cennik nie jest publiczny: poza stroną zamówienia i płatności nie ma naszych cen ani linków do cennika', () => {
+  const ceny = /(?:^|[^\d])(850|1050|1900|1490|249|149|690|1290|2490|3900|990|3100|650|2250)(?:\s|&nbsp;| )?zł/;
+  for (const f of htmlFiles()) {
+    if (/[\\/](zamow|platnosc|regulamin|nabory)[\\/]/.test(f)) continue;
+    const h = readFileSync(f, 'utf8');
+    const text = h.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ');
+    assert.doesNotMatch(text, ceny, `cena w ${f}`);
+    assert.doesNotMatch(h, /href="\/zamow\//, `link do cennika w ${f}`);
+  }
+  assert.match(readFileSync(join(dist, 'zamow', 'index.html'), 'utf8'), /noindex/);
 });

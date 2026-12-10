@@ -8,6 +8,8 @@ hero:
   eyebrow: Wiedza
   title: Jak dostać dotację z urzędu pracy krok po kroku?
   lead: Przechodzimy przez cały proces po kolei, od rejestracji w urzędzie pracy do rozliczenia zakupów. Przy każdym etapie piszemy, na co uważać i co sprawdzić w regulaminie swojego urzędu.
+  image: pup-start
+og: og-dotacja-z-urzedu-pracy-krok-po-kroku.png
 ---
 
 Dotację z urzędu pracy (formalnie jednorazowe środki na podjęcie działalności gospodarczej) może dostać przede wszystkim osoba zarejestrowana w powiatowym urzędzie pracy jako bezrobotna, która w ostatnich 12 miesiącach nie prowadziła firmy. Droga do pieniędzy ma stałą kolejność. Najpierw rejestracja w PUP, potem nabór, wniosek z biznesplanem, ocena, umowa i zabezpieczenie. Dopiero po podpisaniu umowy zakładasz firmę, robisz zakupy i je rozliczasz. Najwięcej problemów bierze się z pomylenia tej kolejności albo z pominięcia zapisów regulaminu konkretnego urzędu.
@@ -26,7 +28,7 @@ Najważniejsze warunki wyglądają tak.
 - Gotowość do prowadzenia firmy co najmniej 12 miesięcy. Jeśli działalność zakończy się wcześniej, trzeba zwrócić środki z odsetkami ustawowymi.
 - Możliwość przyjęcia pomocy de minimis.
 
-Maksymalna kwota to 6-krotność przeciętnego wynagrodzenia z dnia zawarcia umowy. Według komunikatu Prezesa GUS za II kwartał 2026 r. daje to 55 398,78 zł, ale kwota zmienia się co kwartał. W praktyce urzędy ustalają własny, niższy limit. W naborach 2026 najczęściej było to 30-40 tys. zł, na przykład PUP w Sulęcinie w naborze z marca 2026 r. podał kwotę 30 000 zł.
+Maksymalna kwota to 6-krotność przeciętnego wynagrodzenia z dnia zawarcia umowy. Według komunikatu Prezesa GUS za III kwartał 2026 r. daje to 55 902,06 zł, ale kwota zmienia się co kwartał. W praktyce urzędy ustalają własny, niższy limit. W naborach 2026 najczęściej było to 30-40 tys. zł, na przykład PUP w Sulęcinie w naborze z marca 2026 r. podał kwotę 30 000 zł.
 
 Warto pamiętać, że dotacja jest świadczeniem uznaniowym. Urząd przyznaje ją w ramach rocznego limitu środków i to on podejmuje decyzję. Spełnienie warunków formalnych otwiera drogę do oceny, ale nie przesądza o wyniku.
 
@@ -132,7 +134,7 @@ Przed rozpoczęciem pracy nad wnioskiem przejdź przez tę listę.
 
 ## Jak możemy pomóc
 
-Kapitałownia przygotowuje wnioski o dotację z urzędu pracy dla klientów z całej Polski, zgodnie ze wzorem i regulaminem konkretnego urzędu. Koszt to 850 zł przy zamówieniu i 1050 zł po przyznaniu środków, a przy odmowie płacisz tylko 850 zł. Decyzję zawsze podejmuje urząd. Jeśli chcesz najpierw sprawdzić swoją sytuację, skorzystaj z [oceny szans](/ocena-szans/).
+Kapitałownia przygotowuje wnioski o dotację z urzędu pracy dla klientów z całej Polski, zgodnie ze wzorem i regulaminem konkretnego urzędu. Część wynagrodzenia płacisz dopiero po przyznaniu środków, a przy odmowie jej nie płacisz. Decyzję zawsze podejmuje urząd. Jeśli chcesz najpierw sprawdzić swoją sytuację, skorzystaj z [oceny szans](/ocena-szans/).
 
 ## Źródła
 

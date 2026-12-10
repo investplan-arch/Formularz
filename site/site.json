@@ -7,6 +7,10 @@
   "messenger": "https://m.me/1235937636280516",
   "nav": [
     {
+      "href": "/nabory/",
+      "label": "Nabory"
+    },
+    {
       "href": "/finansowanie-na-start/",
       "label": "Start firmy"
     },
@@ -19,16 +23,16 @@
       "label": "Fundacje i NGO"
     },
     {
-      "href": "/zamow/",
-      "label": "Cennik"
-    },
-    {
-      "href": "/wspolpraca/",
-      "label": "Jak pracujemy"
-    },
-    {
       "href": "/wiedza/",
       "label": "Poradniki"
+    },
+    {
+      "href": "/o-nas/",
+      "label": "O nas"
+    },
+    {
+      "href": "/kontakt/",
+      "label": "Kontakt"
     }
   ],
   "firma": {
@@ -45,7 +49,11 @@
     },
     {
       "value": 211,
-      "label": "wniosków ocenionych pozytywnie"
+      "label": "wniosków z przyznanym dofinansowaniem"
+    },
+    {
+      "text": "86%",
+      "label": "skuteczności złożonych wniosków"
     },
     {
       "text": "cała Polska",
@@ -56,5 +64,9 @@
     "_opis": "Kody weryfikacyjne Google Search Console i Bing Webmaster Tools. Tag trafia na stronę główną tylko wtedy, gdy kod jest wpisany.",
     "google": "",
     "bing": ""
+  },
+  "statystyki": {
+    "_opis": "Licznik odwiedzin GoatCounter (bez ciasteczek, bez banera zgody). Wpisz sam kod konta, np. kapitalownia dla kapitalownia.goatcounter.com. Pusty kod wyłącza licznik.",
+    "goatcounter": "dawid02"
   }
 }

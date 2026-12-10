@@ -91,6 +91,8 @@ $typeFields = [
 $wojewodztwa = ['dolnośląskie', 'kujawsko-pomorskie', 'lubelskie', 'lubuskie', 'łódzkie', 'małopolskie', 'mazowieckie', 'opolskie', 'podkarpackie', 'podlaskie', 'pomorskie', 'śląskie', 'świętokrzyskie', 'warmińsko-mazurskie', 'wielkopolskie', 'zachodniopomorskie'];
 
 $errors = [];
+// Alert naborów: krótki zapis (e-mail, województwo, powiat), bez pól kwalifikacyjnych
+$isAlert = clean('zrodlo', 40) === 'alert-naborow';
 $type = clean('rodzaj', 20);
 if (!isset($types[$type])) $errors['rodzaj'] = 'Wybierz, kim jesteś.';
 
@@ -99,7 +101,7 @@ if (isset($types[$type])) {
     $rows['Rodzaj klienta'] = $types[$type];
     foreach ($typeFields[$type] as $name => [$label, $required]) {
         $v = oneLine(clean($name));
-        if ($required && $v === '') $errors[$name] = 'To pole jest wymagane.';
+        if ($required && $v === '' && !$isAlert) $errors[$name] = 'To pole jest wymagane.';
         if ($v !== '') $rows[$label] = $v;
     }
     if ($type === 'start' && isset($_POST['start_zrodla']) && is_array($_POST['start_zrodla'])) {
@@ -118,6 +120,17 @@ $woj = clean('wojewodztwo', 40);
 if (!in_array($woj, $wojewodztwa, true)) $errors['wojewodztwo'] = 'Wybierz województwo.';
 else $rows['Województwo'] = $woj;
 if (($m = oneLine(clean('miejscowosc', 100))) !== '') $rows['Miejscowość lub powiat'] = $m;
+
+$zrodlo = oneLine(clean('zrodlo', 40));
+if ($zrodlo !== '') $rows['Źródło zgłoszenia'] = $zrodlo;
+$alertyRodzaje = ['start' => 'Dotacja na założenie firmy', 'kfs' => 'KFS', 'firma' => 'Dotacje i pożyczki dla firm', 'ngo' => 'Granty dla organizacji'];
+if ($isAlert) {
+    $ar = clean('alert_rodzaj', 20);
+    $rows['Alert naborów, rodzaj'] = $alertyRodzaje[$ar] ?? 'nie podano';
+    if ($m === '') $errors['miejscowosc'] = 'Wpisz powiat albo miejscowość.';
+    $_POST['powiadomienia'] = 'tak';
+}
+if (($_POST['powiadomienia'] ?? '') === 'tak') $rows['Zgoda na e-maile o naborach w powiecie'] = 'TAK (zaznaczona przez klienta)';
 
 $budzet = oneLine(clean('budzet', 40));
 if ($budzet !== '') $rows['Budżet'] = $budzet;
@@ -139,7 +152,8 @@ if ($errors) {
 // Zgłoszenia testowe oznacza się słowem TEST na początku opisu
 $isTest = str_starts_with(mb_strtoupper($opis), 'TEST') || str_starts_with(mb_strtoupper($imie), 'TEST');
 
-$subject = ($isTest ? '[TEST] ' : '') . ($isOrder ? '[ZAMÓWIENIE] Ankieta po płatności: ' : 'Zgłoszenie ze strony: ') . $types[$type] . ', ' . $woj;
+$subject = ($isTest ? '[TEST] ' : '') . ($isOrder ? '[ZAMÓWIENIE] Ankieta po płatności: ' : ($zrodlo === 'ocena-szans' ? 'Ocena szans ze strony: ' : 'Zgłoszenie ze strony: ')) . $types[$type] . ', ' . $woj;
+if ($isAlert) $subject = ($isTest ? '[TEST] ' : '') . 'Alert naborów: ' . ($rows['Alert naborów, rodzaj'] ?? '') . ', ' . $woj . ', ' . $m;
 $lines = [$isOrder ? 'Ankieta po opłaceniu zamówienia. Sprawdź płatność w panelu Stripe po adresie e-mail klienta.' : 'Nowe zgłoszenie z formularza na kapitalownia.pl', ''];
 if ($imie !== '') $lines[] = 'Imię: ' . $imie;
 $lines[] = 'E-mail: ' . $email;
