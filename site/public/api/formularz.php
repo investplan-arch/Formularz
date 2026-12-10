@@ -78,6 +78,7 @@ $types = [
     'firma' => 'Firma lub spółka',
     'rolnik' => 'Gospodarstwo rolne',
     'ngo' => 'Fundacja lub stowarzyszenie',
+    'poz' => 'Przychodnia POZ (FEnIKS)',
     'inne' => 'Inna sytuacja',
 ];
 // Pola wymagane i opisy dla każdego rodzaju klienta
@@ -86,6 +87,7 @@ $typeFields = [
     'firma' => ['firma_forma' => ['Forma prawna', true], 'firma_staz' => ['Staż firmy', true], 'firma_branza' => ['Branża', true], 'firma_cel' => ['Cel finansowania', true]],
     'rolnik' => ['rolnik_cel' => ['Cel', true], 'rolnik_profil' => ['Profil gospodarstwa', false]],
     'ngo' => ['ngo_forma' => ['Forma organizacji', true], 'ngo_staz' => ['Od kiedy działa', true], 'ngo_obszar' => ['Obszar działań', true], 'ngo_zasieg' => ['Zasięg projektu', false]],
+    'poz' => ['poz_gmina' => ['Gmina MUŚ', true], 'poz_pacjenci' => ['Pacjenci na liście aktywnej', true], 'poz_historia' => ['Wcześniejsze nabory FEnIKS', true]],
     'inne' => ['inne_kto' => ['Kogo dotyczy', true]],
 ];
 $wojewodztwa = ['dolnośląskie', 'kujawsko-pomorskie', 'lubelskie', 'lubuskie', 'łódzkie', 'małopolskie', 'mazowieckie', 'opolskie', 'podkarpackie', 'podlaskie', 'pomorskie', 'śląskie', 'świętokrzyskie', 'warmińsko-mazurskie', 'wielkopolskie', 'zachodniopomorskie'];
@@ -107,6 +109,10 @@ if (isset($types[$type])) {
     if ($type === 'start' && isset($_POST['start_zrodla']) && is_array($_POST['start_zrodla'])) {
         $src = array_slice(array_filter(array_map(fn($s) => is_string($s) ? oneLine(mb_substr($s, 0, 60)) : '', $_POST['start_zrodla'])), 0, 6);
         if ($src) $rows['Interesujące źródła'] = implode(', ', $src);
+    }
+    if ($type === 'poz' && isset($_POST['poz_zakres']) && is_array($_POST['poz_zakres'])) {
+        $zak = array_slice(array_filter(array_map(fn($s) => is_string($s) ? oneLine(mb_substr($s, 0, 60)) : '', $_POST['poz_zakres'])), 0, 6);
+        if ($zak) $rows['Zakres FEnIKS'] = implode(', ', $zak);
     }
 }
 

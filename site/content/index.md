@@ -5,7 +5,7 @@ path: /
 layout: home
 hero:
   title: Dotacje i pożyczki dla firm, osób zakładających działalność i organizacji
-  lead: Sprawdzamy, z którego programu możesz skorzystać, i przygotowujemy kompletny wniosek z biznesplanem, zgodny z regulaminem naboru. Urzędy pracy, PFRON, Lokalne Grupy Działania, BGK, Narodowy Instytut Wolności i fundusze europejskie.
+  lead: Sprawdzamy, z którego programu możesz skorzystać, i przygotowujemy kompletny wniosek z biznesplanem, zgodny z regulaminem naboru. Urzędy pracy, PFRON, Lokalne Grupy Działania, BGK, Narodowy Instytut Wolności, NFZ i fundusze europejskie.
   cta: Bezpłatna ocena szans
   ctaHref: /ocena-szans/
 ---
@@ -35,6 +35,14 @@ Wnioski do Narodowego Instytutu Wolności, funduszy europejskich i konkursów sa
 ![Pole zboża o zachodzie słońca](/assets/foto/rolnicy-900.webp)
 Rozwój gospodarstwa albo działalność pozarolnicza na wsi. Sprawdzamy nabory dostępne w Twoim regionie.
 [Oferta dla rolników](/oferta/#rolnicy)
+:::
+
+::: section note
+## Prowadzisz przychodnię POZ?
+
+Trwa III nabór grantów NFZ FEnIKS dla POZ, do 7 stycznia 2027 r. Przychodnia może dostać do 600 tys. zł na sprzęt medyczny, IT i dostosowanie gabinetów, bez wkładu własnego. Przygotowujemy cały wniosek z załącznikami, a ocena szans jest bezpłatna.
+
+[Wniosek FEnIKS dla przychodni](/feniks-poz/)
 :::
 
 
