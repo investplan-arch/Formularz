@@ -569,3 +569,4 @@ UWAGA dla obchodów: zgłoszenia z formularza kapitalownia.pl przychodzą od kon
 - Google Business Profile: film weryfikacyjny odrzucony 10.12, trzeba nagrać nowy (właściciel).
 - 10.12 ok. 8.15: właściciel wysłał draft z terminami (7.54) i polecił poprawić umowę. Umowa SPLOT v2 (KRS, Fijałkowski, terminy 16.12/22.12, zwrot 850 przy naszej winie § 4 ust. 4, zakres rozliczenia § 1 ust. 4, bez formularza) WYSŁANA mailem. Fakturę 850 wysyła właściciel. Czekamy na skan i przelew, potem wniosek do 16.12.
 - 10.12 ok. 8.30: właściciel wysłał Fijałkowskiemu fakturę 3/12/2026 na 850 zł (termin 11.12) z prośbą o potwierdzenie przelewu i skan umowy. Czekamy.
+- 10.12 ok. 8.35 na polecenie właściciela WYSŁANE: Kaczkowski (wersja 4 PROO + analiza 2021), Czinar (PROO v1 + 10 pytań, odp. do 12.12), SGA Białystok (SPLOT v2 + 10 pytań, odp. do 18.12). Przed wysyłką sprawdzone wątki, bez nowych wiadomości klientów.
