@@ -205,7 +205,7 @@ Nabór trwa miesiąc, a w środku są święta i Nowy Rok. Tak rozkładamy prac�
 
 Przygotowujemy kompletny wniosek FEnIKS dla POZ. Dobieramy zakres z katalogu NFZ i przygotowujemy harmonogram z szacowaniem wartości. Piszemy uzasadnienia wszystkich 18 kryteriów obowiązkowych i załączniki, za które są punkty. Oddajemy komplet gotowy do podpisu. Po stronie przychodni zostają dane, wybór sprzętu i podpis. Przy przychodniach odrzuconych w I albo II naborze zaczynamy od sprawdzenia, co zdecydowało o ocenie.
 
-[Wyślij krótkie zgłoszenie](/kontakt/), podaj gminę placówki, liczbę pacjentów na liście aktywnej i to, co chcesz kupić. Bezpłatnie ocenimy, na jaki grant i ile punktów placówka może liczyć. Do końca naboru zostało mniej niż pięć tygodni, w tym święta.
+[Wyślij krótkie zgłoszenie](/feniks-poz/#zgloszenie), podaj gminę placówki, liczbę pacjentów na liście aktywnej i to, co chcesz kupić. Bezpłatnie ocenimy, na jaki grant i ile punktów placówka może liczyć. Do końca naboru zostało mniej niż pięć tygodni, w tym święta.
 
 ## Źródła
 

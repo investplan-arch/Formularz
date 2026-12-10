@@ -592,6 +592,7 @@ ${ctaBand}
           <li><a href="/oferta/#rolnicy">Rolnicy</a></li>
           <li><a href="/fundacje-i-stowarzyszenia/">Fundacje i stowarzyszenia</a></li><li><a href="/duze-projekty/">Duże projekty grantowe</a></li>
           <li><a href="/dotacje-dla-osp/">Dotacje dla OSP</a></li>
+          <li><a href="/feniks-poz/">FEnIKS dla przychodni POZ</a></li>
         </ul>
       </div>
       <div>
@@ -746,7 +747,9 @@ for (const file of readdirSync(join(root, 'content')).filter(f => f.endsWith('.m
         ${contactRow('/faq/', 'faq', 'Masz pytania?', 'Zobacz FAQ')}
       </ul>
     </aside>`;
-    html = `<section class="section section--form"><div class="wrap form-layout">${formHtml({ mode, uslugi: options, order: Boolean(page.order) })}<aside class="form-aside form-aside--steps">${md2html(body)}</aside>${contacts}</div></section>`;
+    // Treść przed znacznikiem <!-- formularz --> idzie nad formularz (strony usług), reszta do bocznej kolumny.
+    const [przed, po] = body.includes('<!-- formularz -->') ? body.split('<!-- formularz -->') : ['', body];
+    html = `${przed.trim() ? renderBody(przed) : ''}<section class="section section--form" id="zgloszenie"><div class="wrap form-layout">${formHtml({ mode, uslugi: options, order: Boolean(page.order), rodzaj: page.rodzaj || '', zrodlo: page.zrodlo || '' })}<aside class="form-aside form-aside--steps">${md2html(po)}</aside>${contacts}</div></section>`;
   } else if (page.layout === 'article') {
     html = articleHtml(page, body);
     extraHead = `<script type="application/ld+json">${JSON.stringify({

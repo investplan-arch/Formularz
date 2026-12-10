@@ -50,6 +50,9 @@ Pomagamy rolnikom i domownikom, którzy chcą rozwinąć gospodarstwo albo uruch
 ### Fundacje i stowarzyszenia {#ngo}
 Przygotowujemy wnioski do konkursów grantowych, pomagamy zaplanować działania, budżet i rezultaty projektu. [Więcej o wsparciu NGO](/fundacje-i-stowarzyszenia/)
 
+### Przychodnie POZ {#poz}
+Przygotowujemy wnioski o grant NFZ FEnIKS dla POZ na sprzęt medyczny, sprzęt IT i dostosowanie pomieszczeń. Dobieramy zakres z katalogu NFZ i uzasadniamy wszystkie kryteria obowiązkowe. [Wniosek FEnIKS dla przychodni](/feniks-poz/)
+
 ### Ochotnicze Straże Pożarne {#osp}
 Pomagamy jednostkom OSP pozyskać środki na sprzęt, wyposażenie i szkolenia, między innymi z programu Fundacji ORLEN Razem dla bezpieczeństwa. [Więcej o dotacjach dla OSP](/dotacje-dla-osp/)
 :::
