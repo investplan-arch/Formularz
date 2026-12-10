@@ -1093,28 +1093,6 @@
    "waznosc_dni": 31
   },
   {
-   "tekst": "Cena FEnIKS POZ (właściciel 8.12.2026): wniosek 2900 zł na start i 3% po przyznaniu, rozliczenie 2% grantu, przy remoncie 3%",
-   "wartosci": [
-    "2900 zł",
-    "3%",
-    "2%",
-    "9000 zł",
-    "6000 zł",
-    "300 tys. zł"
-   ],
-   "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md",
-   "tagi": [
-    "cena"
-   ],
-   "slowa": [
-    "FEnIKS",
-    "Feniks",
-    "POZ"
-   ],
-   "sprawdzono": "2026-12-08T07:22",
-   "waznosc_dni": 365
-  },
-  {
    "tekst": "FEnIKS POZ, zalecenia grantodawcy 11/2026: dopuszcza się zakup licencji na oprogramowanie w chmurze; oprogramowanie ma obejmować miejsce udzielania świadczeń z umowy, przy użyciu w innych miejscach kwalifikowalna część proporcjonalna; chat boty w chmurze niekwalifikowalne",
    "wartosci": [],
    "zrodlo": "https://feniks.nfz.gov.pl/wp-content/uploads/2026/11/Zalecenia-grantodawcy.pdf",
@@ -1130,10 +1108,10 @@
    "waznosc_dni": 365
   },
   {
-   "tekst": "Cena FEnIKS POZ (druga sesja, 8.12.2026 08:23): 2200 zł netto (2706 zł brutto) na start, 3% netto grantu po podpisaniu umowy o powierzenie grantu, rozliczenie 2% netto, gwarancja ponownego wniosku bez nowej opłaty na start. ROZBIEŻNOŚĆ z 2900 + 3%, do decyzji właściciela.",
+   "tekst": "Cena FEnIKS POZ (właściciel 10.12.2026): 2600 zł netto (3198 zł brutto) na start, 3% netto grantu po podpisaniu umowy o powierzenie grantu, gwarancja ponownego wniosku w kolejnym naborze bez nowej opłaty na start, rozliczenie osobno 2% netto",
    "wartosci": [
-    "2200",
-    "2706",
+    "2600",
+    "3198",
     "3%",
     "2%"
    ],
@@ -1143,10 +1121,11 @@
    ],
    "slowa": [
     "FEnIKS",
+    "Feniks",
     "POZ",
     "grant NFZ"
    ],
-   "sprawdzono": "2026-12-08T08:23",
+   "sprawdzono": "2026-12-10T10:00",
    "waznosc_dni": 365
   }
  ]

@@ -1,6 +1,6 @@
 # FEnIKS dla POZ (NFZ), wiedza i analiza ceny
 
-Stan na 7.12.2026. Fakty o naborze sprawdzone na stronie NFZ i zapisane w `fakty.json` (słowa FEnIKS, Feniks, POZ). Cena zatwierdzona przez właściciela 8.12.2026 i wpisana do `wiedza.md`: wniosek 2900 zł na start i 3% po przyznaniu, rozliczenie 2% (przy remoncie 3%).
+Stan na 7.12.2026. Fakty o naborze sprawdzone na stronie NFZ i zapisane w `fakty.json` (słowa FEnIKS, Feniks, POZ). Cena zatwierdzona przez właściciela 10.12.2026 i wpisana do `wiedza.md`: 2600 zł netto (3198 zł brutto) na start i 3% netto grantu po podpisaniu umowy z NFZ, gwarancja ponownego wniosku bez nowej opłaty na start, rozliczenie osobno 2% netto. Wcześniejsze stawki (2900 zł oraz 2200 zł netto) nie obowiązują.
 
 ## Nabór (źródło: feniks.nfz.gov.pl, ogłoszenie z 26.11.2026)
 - Program FEnIKS, przedsięwzięcie „Wsparcie podstawowej opieki zdrowotnej (POZ)”, grantodawca NFZ.
