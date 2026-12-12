@@ -38,3 +38,10 @@ Po krokach 1 do 4, a przed wersją roboczą maila, osobny pomocnik (subagent) cz
 - Poprawki wprowadzasz sam, tylko na faktach od klienta i z regulaminu. Czego nie da się poprawić bez nowych danych, idzie jako [DO POTWIERDZENIA] do pytań w mailu. Nie dopisujesz liczb ani działań, których klient nie podał.
 - Po poprawkach jeszcze raz kroki 1 i 4 (sumy i styl), potem nowy docx.
 - Właściciel dostaje krótkie zestawienie przed i po (punkty i 5 zmian).
+
+## 6. Układ jak w generatorze (polecenie właściciela z 12.12.2026)
+Każdy wniosek dla klienta ma układ 1:1 z polami generatora, z tymi samymi nazwami i numeracją pól oraz licznikiem znaków przy polach z limitem, żeby klient kopiował pole po polu.
+- PROO 1a: `regulaminy/proo_1a_2027_oferta_pola_generatora.txt` (materiał pomocniczy NIW).
+- NOWEFIO: `regulaminy/nowefio_2027_oferta_pola_generatora.txt` (tytuł do 25 znaków, syntetyczny opis do 1000, opis potrzeby do 10 000, dostępność do 5000).
+- SPLOT: `regulaminy/splot_4_GD_2026_wzor_wniosku.txt` (pola 1 do 23c).
+- Oświadczenia NIW nr 12 (AI) i nr 13 (wsparcie zewnętrznego podmiotu przygotowującego oferty odpłatnie): klient zaznacza zgodnie z prawdą.

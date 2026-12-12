@@ -1,0 +1,396 @@
+Wpisz datę rejestracji organizacji (datę rejestracji w KRS lub innym rejestrze):
+
+Data rejestracji organizacji: ........................
+
+Od daty rejestracji organizacji zależy wysokości kwoty zależy możliwość aplikowania w wybranej ścieżce PROO 1a 2027.
+
+Wpisz wysokość najwyższego przychodu Wnioskodawcy z trzech ostatnich, zamkniętych lat budżetowych
+
+Wysokość najwyższego przychodu z jednego zamkniętego roku budżetowego Wnioskodawcy z ostatnich trzech lat: ......................
+
+Kwotę można znaleźć w sprawozdaniu finansowym organizacji.
+
+Od wysokości kwoty zależy wysokości kwoty zależy możliwość aplikowania w wybranej ścieżce PROO 1a 2027.
+
+W przypadku zakwalifikowania Wniosku do dofinansowania niezbędne będzie przedstawienie dokumentu potwierdzającego prawdziwość wpisanych danych pod rygorem odstąpienia od podpisania umowy.
+
+W przypadku organizacji zarejestrowanych w 2026 roku lub w 2025, które nie posiadają zamkniętego roku budżetowego, należy wpisać 0 zł.
+
+Proszę zaznaczyć te zdania, które są prawdziwe w stosunku do Wnioskodawcy:
+
+-   Przychód Wnioskodawcy roczny w ramach jednego z trzech ostatnich zamkniętych lat budżetowych wynosi więcej niż 10 mln zł;
+
+-   Są Państwo organizacją uprawnioną do uzyskania dotacji w ramach Rządowego Programu Polski Inkubator Rzemiosła: Związkiem Rzemiosła Polskiego, izbą rzemiosła i przedsiębiorczości, cechem rzemiosł i przedsiębiorczości, zarejestrowanym w rejestrze stowarzyszeń Krajowego Rejestru Sądowego;
+
+Podmiotami nieuprawnionymi są m.in.:
+
+-   Podmioty, których przychód w ramach jednego z trzech ostatnich zamkniętych lat budżetowych wynosi więcej niż 10 mln zł;
+
+-   Organizacje uprawnione do uzyskania dotacji w ramach Rządowego Programu Polski Inkubator Rzemiosła: Związek Rzemiosła Polskiego (ZRP); izby rzemiosła i przedsiębiorczości; cechy rzemiosł i przedsiębiorczości, zarejestrowane w rejestrze stowarzyszeń Krajowego Rejestru Sądowego.
+
+Czy organizacja posiada działającą, własną stronę internetową, na której publikowane są sprawozdania finansowe organizacji z co najmniej dwóch ostatnich zamkniętych lat budżetowych:
+
+-   Tak - proszę podać prawidłowy link prowadzący do miejsca na stronie, na której opublikowane są sprawozdania:
+
+    -   Jeżeli tak to pole do wklejenia linku z adresem: .......................
+
+-   Nie
+
+OFERTA REALIZACJI ZADANIA PUBLICZNEGO*,
+
+O KTÓREJ MOWA W ART. 14 UST. 1 USTAWY Z DNIA 24 KWIETNIA 2003 R.
+O DZIAŁALNOŚCI POŻYTKU PUBLICZNEGO I O WOLONTARIACIE
+(DZ. U. Z 2022 R. POZ. 1327, Z PÓŹN. ZM.)
+
+SKŁADANA W 2027 ROKU NA PODSTAWIE
+
+PROGRAMU PROO - KONKURS PROO 2027 – PRIORYTET 1a
+
+Wniosek numer: …
+
+I. Podstawowe informacje o złożonej ofercie
+
++-------------------------------------------------------------------------------------+---------------------------------------------------------------------------+
+| 1. Organ administracji publicznej,                                                  | Narodowy Instytut Wolności – Centrum Rozwoju Społeczeństwa Obywatelskiego |
+|                                                                                     |                                                                           |
+| do którego jest adresowana oferta                                                   |                                                                           |
++=====================================================================================+===========================================================================+
+| 2. Rodzaj zadania publicznego[1]⁾                                                   |                                                                           |
++-------------------------------------------------------------------------------------+---------------------------------------------------------------------------+
+| Powierzenie (brak wkładu własnego) /Wsparcie (planowane wniesienie wkładu własnego) |                                                                           |
++-------------------------------------------------------------------------------------+---------------------------------------------------------------------------+
+| Ścieżka                                                                             | 1/2/3                                                                     |
++-------------------------------------------------------------------------------------+---------------------------------------------------------------------------+
+| Głowna sfera działalności pożytku publicznego Wnioskodawcy                          |                                                                           |
++-------------------------------------------------------------------------------------+---------------------------------------------------------------------------+
+
+II. Dane oferenta(-tów)
+
++---------------------------------------------------------------------------+-----------------------+----------------------+
+| 1. Dane Wnioskodawcy                                                      |                       |                      |
+|                                                                           |                       |                      |
+| Nazwa:                                                                    |                       |                      |
+|                                                                           |                       |                      |
+| Forma prawna:                                                             |                       |                      |
+|                                                                           |                       |                      |
+| Numer w rejestrze:                                                        |                       |                      |
+|                                                                           |                       |                      |
+| Numer NIP:                                                                |                       |                      |
+|                                                                           |                       |                      |
+| REGON:                                                                    |                       |                      |
+|                                                                           |                       |                      |
+| Dokładny adres                                                            |                       |                      |
+|                                                                           |                       |                      |
+|   ----------------------------------------------------------------------- |                       |                      |
+|   Miejscowość:                                                            |                       |                      |
+|   ------------------------------------ ---------------------------------- |                       |                      |
+|   Ulica, nr domu, nr lokalu:                                              |                       |                      |
+|                                                                           |                       |                      |
+|   Województwo:                                                            |                       |                      |
+|                                                                           |                       |                      |
+|   Powiat:                                                                 |                       |                      |
+|                                                                           |                       |                      |
+|   Gmina:                                                                  |                       |                      |
+|                                                                           |                       |                      |
+|   Kod pocztowy:                                                           |                       |                      |
+|                                                                           |                       |                      |
+|   Poczta:                                                                 |                       |                      |
+|   ----------------------------------------------------------------------- |                       |                      |
+|                                                                           |                       |                      |
+| Dane teleadresowe                                                         |                       |                      |
+|                                                                           |                       |                      |
+|   ----------------------------------------------------------------------- |                       |                      |
+|   Telefon:                                                                |                       |                      |
+|   ----------------------------------- ----------------------------------- |                       |                      |
+|   Fax:                                                                    |                       |                      |
+|                                                                           |                       |                      |
+|   Adres e-mail:                                                           |                       |                      |
+|                                                                           |                       |                      |
+|   WWW:                                                                    |                       |                      |
+|   ----------------------------------------------------------------------- |                       |                      |
++===========================================================================+=======================+======================+
+| Czy Oferent jest podatnikiem VAT?                                         |                       |                      |
+|                                                                           |                       |                      |
+| TAK/NIE                                                                   |                       |                      |
++---------------------------------------------------------------------------+-----------------------+----------------------+
+| 2. Dane osoby upoważnionej do składania wyjaśnień dotyczących oferty      |                       |                      |
++---------------------------------------------------------------------------+-----------------------+----------------------+
+| Imię i nazwisko                                                           | Numer telefonu        | Adres e-mail         |
++---------------------------------------------------------------------------+-----------------------+----------------------+
+|                                                                           |                       |                      |
++---------------------------------------------------------------------------+-----------------------+----------------------+
+
+III. Opis zadania
+
+[TABLE]
+
++---------------------------------------------------------------------------------+----------------------------+-----------+------------------------------------------------------------+-----------------------------------------------------------------------------+
+| 6. Dodatkowe informacje dotyczące rezultatów realizacji zadania publicznego[2]⁾ |                            |           |                                                            |                                                                             |
+|                                                                                 |                            |           |                                                            |                                                                             |
+| Co warto opisać?                                                                |                            |           |                                                            |                                                                             |
+|                                                                                 |                            |           |                                                            |                                                                             |
+| -   nazwę rezultatu;                                                            |                            |           |                                                            |                                                                             |
+|                                                                                 |                            |           |                                                            |                                                                             |
+| -   wartość bazową;                                                             |                            |           |                                                            |                                                                             |
+|                                                                                 |                            |           |                                                            |                                                                             |
+| -   wartości pośrednie;                                                         |                            |           |                                                            |                                                                             |
+|                                                                                 |                            |           |                                                            |                                                                             |
+| -   wartość docelową;                                                           |                            |           |                                                            |                                                                             |
+|                                                                                 |                            |           |                                                            |                                                                             |
+| -   sposób pomiaru;                                                             |                            |           |                                                            |                                                                             |
+|                                                                                 |                            |           |                                                            |                                                                             |
+| -   źródło danych.                                                              |                            |           |                                                            |                                                                             |
+|                                                                                 |                            |           |                                                            |                                                                             |
+| Najczęstsze błędy                                                               |                            |           |                                                            |                                                                             |
+|                                                                                 |                            |           |                                                            |                                                                             |
+| -   wskaźniki mierzą działania zamiast zmiany;                                  |                            |           |                                                            |                                                                             |
+|                                                                                 |                            |           |                                                            |                                                                             |
+| -   brak wartości bazowej;                                                      |                            |           |                                                            |                                                                             |
+|                                                                                 |                            |           |                                                            |                                                                             |
+| -   brak metodologii pomiaru;                                                   |                            |           |                                                            |                                                                             |
+|                                                                                 |                            |           |                                                            |                                                                             |
+| -   arbitralne wartości docelowe;                                               |                            |           |                                                            |                                                                             |
+|                                                                                 |                            |           |                                                            |                                                                             |
+| -   brak wskaźników jakościowych;                                               |                            |           |                                                            |                                                                             |
+|                                                                                 |                            |           |                                                            |                                                                             |
+| -   jeden wskaźnik mierzy kilka różnych efektów;                                |                            |           |                                                            |                                                                             |
+|                                                                                 |                            |           |                                                            |                                                                             |
+| -   dokument księgowy wskazywany jako źródło potwierdzające zmianę społeczną.   |                            |           |                                                            |                                                                             |
+|                                                                                 |                            |           |                                                            |                                                                             |
+| Pamiętaj o narastającym rozpisaniu rezultatów!                                  |                            |           |                                                            |                                                                             |
++=================================================================================+============================+===========+============================================================+=============================================================================+
+| Nazwa rezultatu                                                                 | Typ rezultatu              | Działanie | Planowany poziom osiągnięcia rezultatów (wartość docelowa) | Sposób monitorowania rezultatów / źródło informacji o osiągnięciu wskaźnika |
+|                                                                                 |                            |           |                                                            |                                                                             |
+|                                                                                 | (ilościowy lub jakościowy) |           |                                                            |                                                                             |
++---------------------------------------------------------------------------------+----------------------------+-----------+------------------------------------------------------------+-----------------------------------------------------------------------------+
+|                                                                                 |                            |           | Wartość bazowa:                                            |                                                                             |
+|                                                                                 |                            |           |                                                            |                                                                             |
+|                                                                                 |                            |           | Rok 2027:                                                  |                                                                             |
+|                                                                                 |                            |           |                                                            |                                                                             |
+|                                                                                 |                            |           | Rok 2028:                                                  |                                                                             |
+|                                                                                 |                            |           |                                                            |                                                                             |
+|                                                                                 |                            |           | Wartość docelowa:                                          |                                                                             |
++---------------------------------------------------------------------------------+----------------------------+-----------+------------------------------------------------------------+-----------------------------------------------------------------------------+
+|                                                                                 |                            |           | Wartość bazowa:                                            |                                                                             |
+|                                                                                 |                            |           |                                                            |                                                                             |
+|                                                                                 |                            |           | Rok 2027:                                                  |                                                                             |
+|                                                                                 |                            |           |                                                            |                                                                             |
+|                                                                                 |                            |           | Rok 2028:                                                  |                                                                             |
+|                                                                                 |                            |           |                                                            |                                                                             |
+|                                                                                 |                            |           | Wartość docelowa:                                          |                                                                             |
++---------------------------------------------------------------------------------+----------------------------+-----------+------------------------------------------------------------+-----------------------------------------------------------------------------+
+|                                                                                 |                            |           | …..                                                        |                                                                             |
++---------------------------------------------------------------------------------+----------------------------+-----------+------------------------------------------------------------+-----------------------------------------------------------------------------+
+
+IV. Charakterystyka oferenta
+
++----------------------------------------------------------------------------------------------------------------------+
+|   1. Informacja o wcześniejszej działalności oferenta, w szczególności w zakresie, którego dotyczy zadanie publiczne |
+|                                                                                                                      |
+|   Co warto opisać?                                                                                                   |
+|                                                                                                                      |
+| -   potwierdzenie kompetencji do realizacji zaplanowanych działań                                                    |
+|                                                                                                                      |
+| -   doświadczenie                                                                                                    |
+|                                                                                                                      |
+| -   współprace, które wspierają know-how                                                                             |
+|                                                                                                                      |
+|   Najczęstsze błędy                                                                                                  |
+|                                                                                                                      |
+| -   ogólne opisy doświadczenia;                                                                                      |
+|                                                                                                                      |
+| -   brak przykładów projektów;                                                                                       |
+|                                                                                                                      |
+| -   brak efektów wcześniejszych działań;                                                                             |
+|                                                                                                                      |
+| -   brak doświadczenia w działaniach rozwojowych.                                                                    |
++======================================================================================================================+
+|                                                                                                                      |
++----------------------------------------------------------------------------------------------------------------------+
+|   2. Zasoby kadrowe, rzeczowe i finansowe oferenta, które będą wykorzystane do realizacji zadania                    |
+|                                                                                                                      |
+|   Najczęstsze błędy                                                                                                  |
+|                                                                                                                      |
+| -   brak kwalifikacji osób;                                                                                          |
+|                                                                                                                      |
+| -   brak przypisania ról;                                                                                            |
+|                                                                                                                      |
+| -   brak informacji o zasobach technicznych;                                                                         |
+|                                                                                                                      |
+| -   brak informacji o sytuacji finansowej;                                                                           |
+|                                                                                                                      |
+| -   pełne uzależnienie projektu od dotacji.                                                                          |
++----------------------------------------------------------------------------------------------------------------------+
+|                                                                                                                      |
++----------------------------------------------------------------------------------------------------------------------+
+| Zarządzanie realizacją zaplanowanych działań                                                                         |
+|                                                                                                                      |
+| Co warto opisać?                                                                                                     |
+|                                                                                                                      |
+| -   podział odpowiedzialności;                                                                                       |
+|                                                                                                                      |
+| -   sposób monitorowania postępów;                                                                                   |
+|                                                                                                                      |
+| -   komunikację w projekcie;                                                                                         |
+|                                                                                                                      |
+| -   podejmowanie decyzji;                                                                                            |
+|                                                                                                                      |
+| -   zarządzanie ryzykiem.                                                                                            |
+|                                                                                                                      |
+| -   Najczęstsze błędy                                                                                                |
+|                                                                                                                      |
+| -   brak analizy ryzyka;                                                                                             |
+|                                                                                                                      |
+| -   brak monitoringu;                                                                                                |
+|                                                                                                                      |
+| -   brak procedur reagowania na problemy;                                                                            |
+|                                                                                                                      |
+| -   odpowiedzialność skupiona w jednej osobie;                                                                       |
+|                                                                                                                      |
+| -   opis bardzo ogólny.                                                                                              |
++----------------------------------------------------------------------------------------------------------------------+
+|                                                                                                                      |
++----------------------------------------------------------------------------------------------------------------------+
+
+V. Kalkulacja przewidywanych kosztów realizacji zadania publicznego
+
+[TABLE]
+
+  -------------------------------------------------------------------------------------------------------------------------------------------
+  Źródła finansowania kosztów realizacji zadania w 2027 roku                                                                    
+  ------------------------------------------------------------ ------------------------------------------------ --------------- -------------
+  Lp.                                                          Źródło finansowania kosztów realizacji zadania   Wartość [PLN]   Udział [%]
+
+  1.                                                           Suma wszystkich kosztów realizacji zadania                       100
+
+  2.                                                           Planowana dotacja w ramach niniejszej oferty                     
+
+  2.1                                                          Wydatki bieżące w ramach dotacji                                 
+
+  2.2                                                          Wydatki inwestycyjne bieżące w ramach dotacji                    
+
+  3.                                                           Wkład własny[3]⁾                                                 
+
+  3.1.                                                         Wkład własny finansowy                                           
+
+  3.2.                                                         Wkład własny niefinansowy (osobowy i rzeczowy)                   
+
+  3.2.1                                                        Wkład własny rzeczowy                                            
+
+  3.2.2                                                        Wkład własny osobowy                                             
+
+  3.3                                                          Świadczenia pieniężne od odbiorców zadania                       
+  -------------------------------------------------------------------------------------------------------------------------------------------
+
+Analogiczne tabele dla kolejnych lat budżetowych
+
+  ----------------------------------------------------------------------------------------------------------------------------------------------------
+  V.B Źródła finansowania kosztów realizacji zadania - całość zadania                                                                    
+  --------------------------------------------------------------------- ------------------------------------------------ --------------- -------------
+  Lp.                                                                   Źródło finansowania kosztów realizacji zadania   Wartość [PLN]   Udział [%]
+
+  1.                                                                    Suma wszystkich kosztów realizacji zadania                       100
+
+  2.                                                                    Planowana dotacja w ramach niniejszej oferty                     
+
+  2.1                                                                   Wydatki bieżące w ramach dotacji                                 
+
+  2.2                                                                   Wydatki inwestycyjne bieżące w ramach dotacji                    
+
+  3.                                                                    Wkład własny[4]⁾                                                 
+
+  3.1.                                                                  Wkład własny finansowy                                           
+
+  3.2.                                                                  Wkład własny niefinansowy (osobowy i rzeczowy)                   
+
+  3.2.1                                                                 Wkład własny rzeczowy                                            
+
+  3.2.2                                                                 Wkład własny osobowy                                             
+
+  3.3                                                                   Świadczenia pieniężne od odbiorców zadania                       
+  ----------------------------------------------------------------------------------------------------------------------------------------------------
+
+VI. Inne informacje
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Inne działania, które mogą mieć znaczenie przy ocenie oferty, w tym odnoszące się do kalkulacji przewidywanych kosztów oraz oświadczeń zawartych w sekcji VII. |
+|                                                                                                                                                                |
+| Co warto opisać?                                                                                                                                               |
+|                                                                                                                                                                |
+| -   sposób kalkulacji kosztów;                                                                                                                                 |
+|                                                                                                                                                                |
+| -   powiązanie kosztów z działaniami;                                                                                                                          |
+|                                                                                                                                                                |
+| -   uzasadnienie wysokości wydatków;                                                                                                                           |
+|                                                                                                                                                                |
+| -   koszty utrzymania rezultatów.                                                                                                                              |
+|                                                                                                                                                                |
+| Najczęstsze błędy związane z budżetem:                                                                                                                         |
+|                                                                                                                                                                |
+| -   koszty ryczałtowe bez kalkulacji;                                                                                                                          |
+|                                                                                                                                                                |
+| -   brak rozeznania rynku;                                                                                                                                     |
+|                                                                                                                                                                |
+| -   brak uzasadnienia zakupu sprzętu;                                                                                                                          |
+|                                                                                                                                                                |
+| -   koszty niepowiązane z działaniami;                                                                                                                         |
+|                                                                                                                                                                |
+| -   koszty nieuwzględnione w opisie projektu;                                                                                                                  |
+|                                                                                                                                                                |
+| -   błędna kwalifikacja wydatków inwestycyjnych;                                                                                                               |
+|                                                                                                                                                                |
+| -   nieproporcjonalnie wysokie koszty administracyjne.                                                                                                         |
++================================================================================================================================================================+
+|                                                                                                                                                                |
++----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+VII. Oświadczenia
+
+Oświadczam, że:
+
+1.  oferent* składający niniejszą ofertę są podmiotami uprawnionymi do udziału w konkursie;
+
+2.  proponowane zadanie publiczne będzie realizowane wyłącznie w zakresie działalności pożytku publicznego oferenta;
+
+3.  oferent składający niniejszą ofertę nie działają w celu osiągnięcia zysku oraz przeznaczają całość dochodu na realizację celów statutowych oraz nie przeznaczają zysku do podziału między swoich udziałowców, akcjonariuszy i pracowników (tylko spółki akcyjne, spółki z o.o., koła gospodyń wiejskich oraz kluby sportowe będące spółkami);
+
+4.  pobieranie świadczeń pieniężnych od odbiorców zadania będzie się odbywać wyłącznie w ramach prowadzonej odpłatnej działalności pożytku publicznego (tylko Oferenci, którzy w ofercie zaplanują pobieranie wpłat i opłat od adresatów zadania);
+
+5.  oferent* składający niniejszą ofertę nie zalega(-ją) z opłacaniem należności z tytułu zobowiązań podatkowych; ZALEGA/NIE ZALEGA
+
+6.  oferent* składający niniejszą ofertę nie zalega(-ją) z opłacaniem należności z tytułu składek na ubezpieczenia społeczne; ZALEGA/NIE ZALEGA
+
+7.  dane zawarte w części II niniejszej oferty są zgodne z Krajowym Rejestrem Sądowym / właściwą ewidencją;
+
+8.  wszystkie informacje podane w ofercie oraz załącznikach są zgodne z aktualnym stanem prawnym
+    i faktycznym;
+
+9.  oferent* składający niniejszą ofertę nie znajdują się w rejestrze podmiotów wykluczonych z możliwości otrzymywania środków przeznaczonych na realizację programów finansowanych z udziałem środków europejskich.
+
+10. w zakresie związanym z otwartym konkursem ofert, w tym z gromadzeniem, przetwarzaniem i przekazywaniem danych osobowych, a także wprowadzaniem ich do systemów informatycznych, przetwarzanie danych osobowych odbywa się zgodnie z przepisami Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE, w tym w szczególności, że osoby, których dotyczą te dane, złożyły stosowne oświadczenia.
+
+11. Oferent składający ofertę nie otrzymuje dotacji podmiotowej bezpośrednio z budżetu państwa.
+
+12. Oferta została przygotowana przy wsparciu narzędzi sztucznej inteligencji (AI) TAK/NIE
+
+  Jeżeli TAK – pole tekstowe:
+
+  Proszę wskazać w jaki sposób wykorzystano narzędzia sztucznej inteligencji przy przygotowaniu oferty? W których częściach oferty?
+
+  -----------------------------------------------------------------------
+
+  -----------------------------------------------------------------------
+
+13. Oferta została przygotowana przy wsparciu zewnętrznego podmiotu zajmującego się odpłatnym przygotowaniem ofert w ramach konkursów dotacyjnych TAK/NIE
+
+................................................................. Data ........................................................
+
+(podpis osoby upoważnionej lub podpisy osób upoważnionych do składania oświadczeń woli w imieniu oferentów)
+
+[1] ⁾ Wypełnić jedynie w przypadku, gdy oferta została złożona w związku z ogłoszonym przez organ otwartym konkursem ofert. Należy wskazać rodzaj zadania, o którym mowa w art. 13 ust. 2 pkt 1 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie, wynikający z ogłoszenia o otwartym konkursie ofert.
+
+[2] ⁾ Organ w ogłoszeniu o otwartym konkursie ofert może odstąpić od wymogu składania dodatkowych informacji dotyczących rezultatów w realizacji zadania publicznego, jeżeli rodzaj zadania uniemożliwia ich określenie.
+
+[3] ⁾ Suma pól 3.1. i 3.2.
+
+[4] ⁾ Suma pól 3.1. i 3.2.
