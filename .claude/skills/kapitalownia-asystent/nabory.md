@@ -4,6 +4,25 @@
 
 Najświeższe nabory urzędów pracy z całej Polski pobierasz skryptem `skrypty/nabory_pup.py` (opis w zrodla.md). Ten plik aktualizuj co kilka tygodni.
 
+## Aktualizacja 13.12.2026 (LGD i start, okno grudzień 2026 do stycznia 2027)
+
+Sprawdzone 13.12.2026. Nabory „projektów grantowych” na stronach urzędów marszałkowskich składa LGD, a fundacje, stowarzyszenia i KGW składają potem wnioski o powierzenie grantu do LGD według jej ogłoszenia.
+
+| Nabór | Termin | Dla kogo, kwota | Źródło |
+|---|---|---|---|
+| LGD Ziemia Chełmońskiego (Żabia Wola, okolice Grodziska Maz. i Sochaczewa), Start DG | 30.12.2026 do 10.02.2027, PUE ARiMR | osoby fizyczne zameldowane od roku na wiejskim obszarze LSR, bez firmy przez ostatni rok, numer EP, do 100 000 zł | sochaczew.org.pl (23.11.2026), ziemiachelmonskiego.pl |
+| LGD Kaszubska Droga (Łęczyce, Luzino, Linia, Szemud), Start agroturystyka nr 21/2026 i Start zagroda edukacyjna nr 20/2026 | 20.11 do 18.12.2026 | osoby fizyczne, 50 do 150 tys. zł, do 85%, refundacja | kaszubskadroga.pl |
+| LGD Kaszubska Droga, P.2.5 włączenie społeczne nr 22/2026 | 20.11 do 18.12.2026 | JST i NGO, 50 000 zł, NGO 100% | kaszubskadroga.pl |
+| LGD Z Nami Warto (Pyzdry, Września, Miłosław i in.), mała infrastruktura nr 2/2026/OW | od 7.12.2026, koniec 21.12.2026 albo 11.01.2027 (rozbieżność w ogłoszeniu) | LGD i NGO, 50 do 250 tys. zł, 100% | znamiwarto.pl |
+| Ostrzeszowska LGD, współpraca nr 8/2026 | 10 do 28.12.2026 | limit 70 929 zł, warunki nieodczytane | olgd.org.pl/node/1354, dprow.umww.pl |
+| LGD Nyskie Księstwo Jezior i Gór nr 3/2026 (dziedzictwo) i 4/2026 (infrastruktura, tylko JSFP) | 16 do 30.12.2026 | nr 3 osoby fizyczne i prawne, 50 do 150 tys. zł, 100% | pswpr.opolskie.pl (1.12.2026) |
+| LGD Partnerstwo Borów Niemodlińskich nr 10/2026 (dziedzictwo, parafie i NGO) | 4 do 18.12.2026 (lista marszałka pisze „planowany”) | 50 do 300 tys. zł, 90% | pswpr.opolskie.pl |
+| Dolny Śląsk, LGD Kwiat Lnu, Ślężanie, Gromnik (wnioski LGD o projekty grantowe) | do 15.12, 21.12, 28.12.2026, 4.01.2027, Gromnik 16 do 30.12.2026 | po zatwierdzeniu LGD ogłosi konkursy grantowe dla NGO | umwd.dolnyslask.pl |
+| Wielkopolska, Unia Nadwarciańska, granty 4/2026/G (12 do 15 tys. zł) i 5/2026/G (do 8 tys. zł, aktywizacja kobiet) | terminy do potwierdzenia | KGW z rejestru ARiMR i z KRS, NGO | unianadwarcianska.pl |
+| LGD Polesie (Cyców, Ludwin, Łęczna, Puchaczów, Spiczyn, Urszulin, Wierzbica), projekt grantowy P.3.3 | planowany XII 2026, ogłoszenia brak | NGO, JSFP, 75 000 euro | harmonogram LGD (screen właściciela) |
+
+Na start z urzędu pracy w grudniu brak otwartych naborów (ostatnie Wąbrzeźno do 8.12, Bydgoszcz do 4.12, Kępno do 30.11, Łęczna do 30.11). Wsparcie w starcie: LFR (lubelskie, mazowieckie, podlaskie, warmińsko-mazurskie) ostatni nabór 29.09.2026, małopolskie i podkarpackie 16.06.2026, następne bez daty. Nie sprawdzono: podlaskie, warmińsko-mazurskie, kujawsko-pomorskie (strony urzędów niedostępne z tej sesji), małopolskie i świętokrzyskie (błąd 503), lubuskie, zachodniopomorskie i śląskie tylko częściowo.
+
 ## Aktualizacja 29.10.2026 (sprawdzone źródła)
 
 | Program | Termin | Dla kogo | Źródło |
