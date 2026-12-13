@@ -828,7 +828,8 @@
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
    "priorytet": 0,
    "wyslano": "2026-12-10",
-   "wersja": "B v2, stopka graficzna"
+   "wersja": "B v2, stopka graficzna",
+   "odmowa": "2026-12-10 „nie skorzystamy”, nie pisać"
   },
   {
    "nip": "9521848884",
@@ -2809,7 +2810,8 @@
    "forma": "spółka z ograniczoną odpowiedzialnością",
    "priorytet": 1,
    "wyslano": "2026-12-13",
-   "wersja": "B v2"
+   "wersja": "B v2",
+   "uwaga": "13.12 mail poszedł dwa razy (dwie sesje równolegle), nie ponawiać"
   },
   {
    "nip": "6931919530",
@@ -2819,7 +2821,8 @@
    "forma": "spółka cywilna",
    "priorytet": 1,
    "wyslano": "2026-12-13",
-   "wersja": "B v2"
+   "wersja": "B v2",
+   "uwaga": "13.12 mail poszedł dwa razy (dwie sesje równolegle), nie ponawiać"
   },
   {
    "nip": "8992224125",
@@ -2829,7 +2832,8 @@
    "forma": "spółka z ograniczoną odpowiedzialnością",
    "priorytet": 1,
    "wyslano": "2026-12-13",
-   "wersja": "B v2"
+   "wersja": "B v2",
+   "uwaga": "13.12 mail poszedł dwa razy (dwie sesje równolegle), nie ponawiać"
   },
   {
    "nip": "6112727242",
@@ -2839,7 +2843,8 @@
    "forma": "spółka z ograniczoną odpowiedzialnością",
    "priorytet": 1,
    "wyslano": "2026-12-13",
-   "wersja": "B v2"
+   "wersja": "B v2",
+   "uwaga": "13.12 mail poszedł dwa razy (dwie sesje równolegle), nie ponawiać"
   },
   {
    "nip": "8821806547",
@@ -2849,7 +2854,8 @@
    "forma": "spółka cywilna",
    "priorytet": 1,
    "wyslano": "2026-12-13",
-   "wersja": "B v2"
+   "wersja": "B v2",
+   "uwaga": "13.12 mail poszedł dwa razy (dwie sesje równolegle), nie ponawiać"
   },
   {
    "nip": "8951757988",
@@ -2859,7 +2865,8 @@
    "forma": "spółka z ograniczoną odpowiedzialnością",
    "priorytet": 1,
    "wyslano": "2026-12-13",
-   "wersja": "B v2"
+   "wersja": "B v2",
+   "uwaga": "13.12 mail poszedł dwa razy (dwie sesje równolegle), nie ponawiać"
   },
   {
    "nip": "6111865545",
@@ -2869,7 +2876,8 @@
    "forma": "spółka z ograniczoną odpowiedzialnością",
    "priorytet": 1,
    "wyslano": "2026-12-13",
-   "wersja": "B v2"
+   "wersja": "B v2",
+   "uwaga": "13.12 mail poszedł dwa razy (dwie sesje równolegle), nie ponawiać"
   },
   {
    "nip": "8992418898",
@@ -2879,7 +2887,8 @@
    "forma": "spółka z ograniczoną odpowiedzialnością",
    "priorytet": 1,
    "wyslano": "2026-12-13",
-   "wersja": "B v2"
+   "wersja": "B v2",
+   "uwaga": "13.12 mail poszedł dwa razy (dwie sesje równolegle), nie ponawiać"
   },
   {
    "nip": "8831692915",
@@ -2887,7 +2896,9 @@
    "email": "ewolinska@op.pl",
    "miasto": "Duszniki-Zdrój",
    "forma": "spółka partnerska",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-13",
+   "wersja": "B v2 (krok zadania, 13.12)"
   },
   {
    "nip": "6931921165",
@@ -2895,7 +2906,9 @@
    "email": "astra_med@poczta.onet.pl",
    "miasto": "Głogów",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-13",
+   "wersja": "B v2 (krok zadania, 13.12)"
   },
   {
    "nip": "8821810201",
