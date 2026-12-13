@@ -1270,7 +1270,9 @@
    "email": "zdrowie@spzla-katowice.pl",
    "miasto": "Katowice",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6412186336",
@@ -1278,7 +1280,9 @@
    "email": "biuro@psruda.com.pl",
    "miasto": "Ruda Śląska",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6321753077",
@@ -1286,7 +1290,9 @@
    "email": "sekretariat@szpital.jaworzno.pl",
    "miasto": "Jaworzno",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "9372174178",
@@ -1294,7 +1300,9 @@
    "email": "kierownik@sgzozjasienica.pl",
    "miasto": "Jasienica",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6342299376",
@@ -1302,7 +1310,8 @@
    "email": "szpital@kco.katowice.pl",
    "miasto": "Katowice",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (onkolog)"
   },
   {
    "nip": "5471851852",
@@ -1310,7 +1319,9 @@
    "email": "olk@olk.bielsko.pl",
    "miasto": "Bielsko-Biała",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "5751653596",
@@ -1318,7 +1329,9 @@
    "email": "sekretariat@spzozlubliniec.pl",
    "miasto": "Lubliniec",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "9591354621",
@@ -1326,7 +1339,9 @@
    "email": "biuro@gozlopuszno.pl",
    "miasto": "Łopuszno",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej bez celu osiągania zysku",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6631309069",
@@ -1334,7 +1349,8 @@
    "email": "momp.skarzysko@gmail.com",
    "miasto": "Skarżysko-Kamienna",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (medycyny pracy)"
   },
   {
    "nip": "6641828612",
@@ -1342,7 +1358,9 @@
    "email": "zoz_pawlow@poczta.onet.pl",
    "miasto": "Pawłów",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej bez celu osiągania zysku",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6572189674",
@@ -1350,7 +1368,9 @@
    "email": "zozrakow@wp.pl",
    "miasto": "Raków",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6641780609",
@@ -1358,7 +1378,9 @@
    "email": "szoz@neostrada.pl",
    "miasto": "Wąchock",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6561830417",
@@ -1366,7 +1388,9 @@
    "email": "dyrekcja@gozwodzislaw.pl",
    "miasto": "Wodzisław",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6581707329",
@@ -1374,7 +1398,9 @@
    "email": "pzozruda@tlen.pl",
    "miasto": "Ruda Maleniecka",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6581728320",
@@ -1382,7 +1408,9 @@
    "email": "zoz@falkow.pl",
    "miasto": "Fałków",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6561928145",
@@ -1390,7 +1418,9 @@
    "email": "gozklu@op.pl",
    "miasto": "Kluczewsko",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej bez celu osiągania zysku",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8641577743",
@@ -1398,7 +1428,9 @@
    "email": "szpital@sand.pl",
    "miasto": "Sandomierz",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8661455641",
@@ -1406,7 +1438,9 @@
    "email": "sekretariat@szpitalstaszow.pl",
    "miasto": "Staszów",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8641589611",
@@ -1414,7 +1448,9 @@
    "email": "spzoz@spzoz-samborzec.pl",
    "miasto": "Samborzec",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej bez celu osiągania zysku",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8631483874",
@@ -1422,7 +1458,9 @@
    "email": "spzozozarow@interia.pl",
    "miasto": "Ożarów",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6581708139",
@@ -1430,7 +1468,9 @@
    "email": "spzoz@spzozgowarczow.pl",
    "miasto": "Gowarczów",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6631652672",
@@ -1438,7 +1478,9 @@
    "email": "spzozblizyn@gmail.com",
    "miasto": "Bliżyn",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej bez celu osiągania zysku",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8631509119",
@@ -1446,7 +1488,9 @@
    "email": "biuro@spzozopatow.pl",
    "miasto": "Opatów",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej bez celu osiągania zysku",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6551793956",
@@ -1454,7 +1498,9 @@
    "email": "biuro@spzpoz.busko.pl",
    "miasto": "Busko-Zdrój",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej bez celu osiągania zysku",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8471389237",
@@ -1462,7 +1508,9 @@
    "email": "goz@wieliczki.pl",
    "miasto": "Wieliczki",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "5711503502",
@@ -1470,7 +1518,9 @@
    "email": "spgzoz@gminarybno.pl",
    "miasto": "Rybno",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "7441484344",
@@ -1478,7 +1528,9 @@
    "email": "kancelaria@szpital.ilawa.pl",
    "miasto": "Iława",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "7431641641",
@@ -1486,7 +1538,9 @@
    "email": "sekretariat@zozlw.pl",
    "miasto": "Lidzbark Warmiński",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8491373268",
@@ -1494,7 +1548,9 @@
    "email": "sekretariat@szpitalpisz.pl",
    "miasto": "Pisz",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8471348706",
@@ -1502,7 +1558,9 @@
    "email": "goz@kowaleoleckie.eu",
    "miasto": "Kowale Oleckie",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "7451593187",
@@ -1510,7 +1568,9 @@
    "email": "dyrektor@szpital.szczytno.pl",
    "miasto": "Szczytno",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "7392966303",
@@ -1518,7 +1578,9 @@
    "email": "sekretariat@szpitaldobremiasto.pl",
    "miasto": "Dobre Miasto",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "7431644875",
@@ -1526,7 +1588,9 @@
    "email": "gzlo@op.pl",
    "miasto": "Galiny",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "7392955794",
@@ -1534,7 +1598,8 @@
    "email": "szpital@wss.olsztyn.pl",
    "miasto": "Olsztyn",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (wojewódzk)"
   },
   {
    "nip": "6222263660",
@@ -1542,7 +1607,9 @@
    "email": "spzoz@sosnie.pl",
    "miasto": "Sośnie",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "9680667385",
@@ -1550,7 +1617,9 @@
    "email": "spzoz_opatowek@op.pl",
    "miasto": "Opatówek",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6971598635",
@@ -1558,7 +1627,8 @@
    "email": "wsw@wsw.leszno.pl",
    "miasto": "Leszno",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (wojewódzk)"
   },
   {
    "nip": "8522191262",
@@ -1566,7 +1636,8 @@
    "email": "sekretariat@womp.szczecin.pl",
    "miasto": "Szczecin",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (wojewódzk)"
   },
   {
    "nip": "8531375642",
@@ -1574,7 +1645,9 @@
    "email": "alicjadrews@wp.pl",
    "miasto": "Przelewice",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8531381826",
@@ -1582,7 +1655,9 @@
    "email": "przychodnia@warnice.pl",
    "miasto": "Warnice",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6691072702",
@@ -1590,7 +1665,9 @@
    "email": "zozpolanow@wp.pl",
    "miasto": "Polanów",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6721717837",
@@ -1598,7 +1675,9 @@
    "email": "wsplswid@wp.pl",
    "miasto": "Świdwin",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "5861988300",
@@ -1606,7 +1685,9 @@
    "email": "wspl@wspl-gdynia.pl",
    "miasto": "Gdynia",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8392567526",
@@ -1614,7 +1695,9 @@
    "email": "wsplspzoz.ustka@wp.pl",
    "miasto": "Lędowo-Osiedle",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "5471843060",
@@ -1622,7 +1705,9 @@
    "email": "sekretariat@wspl.bielsko.pl",
    "miasto": "Bielsko-Biała",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "9261473713",
@@ -1630,7 +1715,9 @@
    "email": "wsplspzoz_gubin@post.pl",
    "miasto": "Gubin",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "5992449029",
@@ -1638,7 +1725,9 @@
    "email": "wspl@wsplgorzow.pl",
    "miasto": "Gorzów Wielkopolski",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8212065540",
@@ -1646,7 +1735,9 @@
    "email": "przychodnia@wspl.siedlce.pl",
    "miasto": "Siedlce",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "9591289935",
@@ -1654,7 +1745,9 @@
    "email": "wsplkielce@gmail.com",
    "miasto": "Kielce",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej bez celu osiągania zysku",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "5422533448",
@@ -1662,7 +1755,9 @@
    "email": "sekretariat@wspl.com.pl",
    "miasto": "Białystok",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6551665170",
@@ -1670,7 +1765,8 @@
    "email": "biuro@szpitalwojskowy.pl",
    "miasto": "Busko-Zdrój",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (uzdrow)"
   },
   {
    "nip": "6751199442",
@@ -1678,7 +1774,8 @@
    "email": "info@su.krakow.pl",
    "miasto": "Kraków",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (uniwersyt)"
   },
   {
    "nip": "5213639970",
@@ -1686,7 +1783,9 @@
    "email": "przychodnia@zzoz.com.pl",
    "miasto": "Warszawa",
    "forma": "jednostka budżetowa",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8522211119",
@@ -1694,7 +1793,8 @@
    "email": "szpital@usk1.szczecin.pl",
    "miasto": "Szczecin",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (uniwersyt)"
   },
   {
    "nip": "9570730409",
@@ -1702,7 +1802,8 @@
    "email": "info@uck.gda.pl",
    "miasto": "Gdańsk",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (uniwersyt)"
   },
   {
    "nip": "7282246128",
@@ -1710,7 +1811,8 @@
    "email": "poczta@csk.umed.pl",
    "miasto": "Łódź",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (kliniczn)"
   },
   {
    "nip": "8132892063",
@@ -1718,7 +1820,9 @@
    "email": "sekretariat@szpitalmswia.rzeszow.pl",
    "miasto": "Rzeszów",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "5832580921",
@@ -1726,7 +1830,9 @@
    "email": "sekretariat@zozmswia.gda.pl",
    "miasto": "Gdańsk",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "5261723881",
@@ -1734,7 +1840,8 @@
    "email": "sekretariat@coms.pl",
    "miasto": "Warszawa",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 skrzynka nieodpowiednia, służbowa resortowa albo literówka"
   },
   {
    "nip": "8221398471",
@@ -1742,7 +1849,8 @@
    "email": "23blt.medyczna@ron.mil.pl",
    "miasto": "Barcząca",
    "forma": "jednostka budżetowa bez celu osiągania zysku",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (baza lotnictwa)"
   },
   {
    "nip": "5791927841",
@@ -1750,7 +1858,8 @@
    "email": "1128.malbork@gmail.com",
    "miasto": "Malbork",
    "forma": "jednostka budżetowa",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (baza lotnictwa)"
   },
   {
    "nip": "5221017208",
@@ -1758,7 +1867,8 @@
    "email": "1bltr.sekcjamedyczna@gmail.com",
    "miasto": "Warszawa",
    "forma": "jednostka budżetowa",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (baza lotnictwa)"
   },
   {
    "nip": "8550005892",
@@ -1766,7 +1876,8 @@
    "email": "a.stempel@mw.mil.pl",
    "miasto": "Świnoujście",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (komenda)"
   },
   {
    "nip": "7540003589",
@@ -1774,7 +1885,8 @@
    "email": "g.tymkiewicz@ron.mil.pl",
    "miasto": "Opole",
    "forma": "jednostka budżetowa",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (jednostka wojskowa)"
   },
   {
    "nip": "7162664892",
@@ -1782,7 +1894,9 @@
    "email": "spzozjanowiec1@wp.pl",
    "miasto": "Janowiec",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "1990039213",
@@ -1790,7 +1904,9 @@
    "email": "goz@gogolin.pl",
    "miasto": "Gogolin",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8111723639",
@@ -1798,7 +1914,9 @@
    "email": "sekretariat@przychodniatczow.pl",
    "miasto": "Tczów",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "7420007389",
@@ -1806,7 +1924,8 @@
    "email": "marek.makarewicz@strazgraniczna.pl",
    "miasto": "Kętrzyn",
    "forma": "jednostka budżetowa bez celu osiągania zysku",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (straży granicznej)"
   },
   {
    "nip": "7951661176",
@@ -1814,7 +1933,8 @@
    "email": "pzoz.bieszczadzki@strazgraniczna.pl",
    "miasto": "Przemyśl",
    "forma": "jednostka budżetowa bez celu osiągania zysku",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (straży granicznej)"
   },
   {
    "nip": "5631565688",
@@ -1822,7 +1942,8 @@
    "email": "sz.nosg@strazgraniczna.pl",
    "miasto": "Chełm",
    "forma": "jednostka budżetowa bez celu osiągania zysku",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (straży granicznej)"
   },
   {
    "nip": "8691910937",
@@ -1830,7 +1951,9 @@
    "email": "spzoz@szczurowa.pl",
    "miasto": "Szczurowa",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "7962838939",
@@ -1838,7 +1961,9 @@
    "email": "gzozilza@gmail.com",
    "miasto": "Iłża",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6312541341",
@@ -1846,7 +1971,8 @@
    "email": "4wog.wmed@ron.mil.pl",
    "miasto": "Gliwice",
    "forma": "jednostka budżetowa",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (oddział gospodarczy)"
   },
   {
    "nip": "7991949742",
@@ -1854,7 +1980,9 @@
    "email": "chlewiskaspzoz@gmail.com",
    "miasto": "Chlewiska",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6010080676",
@@ -1862,7 +1990,9 @@
    "email": "spzoz@klwow.pl",
    "miasto": "Klwów",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8272304103",
@@ -1870,7 +2000,9 @@
    "email": "przychodnia@gozburzenin.pl",
    "miasto": "Burzenin",
    "forma": "jednostka budżetowa",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "5361902991",
@@ -1878,7 +2010,8 @@
    "email": "jw4809.sm@ron.mil.pl",
    "miasto": "Zegrze",
    "forma": "jednostka budżetowa",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (oddział gospodarczy)"
   },
   {
    "nip": "8522588284",
@@ -1886,7 +2019,8 @@
    "email": "m.matulka@ron.mil.pl",
    "miasto": "Szczecin",
    "forma": "jednostka budżetowa",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (oddział gospodarczy)"
   },
   {
    "nip": "5060111875",
@@ -1894,7 +2028,8 @@
    "email": "41blsz@ron.mil.pl",
    "miasto": "Dęblin",
    "forma": "jednostka budżetowa",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (baza lotnictwa)"
   },
   {
    "nip": "8451975009",
@@ -1902,7 +2037,8 @@
    "email": "ambulatoriumjw4352@wp.pl",
    "miasto": "Giżycko",
    "forma": "jednostka budżetowa",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (oddział gospodarczy)"
   },
   {
    "nip": "9562288838",
@@ -1910,7 +2046,8 @@
    "email": "12wog.4932@wp.mil.pl",
    "miasto": "Toruń",
    "forma": "jednostka budżetowa",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (oddział gospodarczy)"
   },
   {
    "nip": "7792404661",
@@ -1918,7 +2055,8 @@
    "email": "14wog@wp.mil.pl",
    "miasto": "Poznań",
    "forma": "jednostka budżetowa bez celu osiągania zysku",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (oddział gospodarczy)"
   },
   {
    "nip": "5542603039",
@@ -1926,7 +2064,8 @@
    "email": "ambulatorium_ozjftc@ron.mil.pl",
    "miasto": "Bydgoszcz",
    "forma": "jednostka budżetowa",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (oddział zabezpieczenia)"
   },
   {
    "nip": "2530325900",
@@ -1934,7 +2073,8 @@
    "email": "16wog@wp.mil.pl",
    "miasto": "Oleszno",
    "forma": "jednostka budżetowa",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (oddział gospodarczy)"
   },
   {
    "nip": "8951897962",
@@ -1942,7 +2082,8 @@
    "email": "2wog.wydz.med@ron.mil.pl",
    "miasto": "Wrocław",
    "forma": "jednostka budżetowa",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (oddział gospodarczy)"
   },
   {
    "nip": "9671354089",
@@ -1950,7 +2091,8 @@
    "email": "11wog.ambulatorium@ron.mil.pl",
    "miasto": "Bydgoszcz",
    "forma": "jednostka budżetowa",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (oddział gospodarczy)"
   },
   {
    "nip": "8762449139",
@@ -1958,7 +2100,8 @@
    "email": "n.preuss@ron.mil.pl",
    "miasto": "Grudziądz",
    "forma": "jednostka budżetowa",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (oddział gospodarczy)"
   },
   {
    "nip": "5783109861",
@@ -1966,7 +2109,8 @@
    "email": "21wogbartoszyce@wp.pl",
    "miasto": "Elbląg",
    "forma": "jednostka budżetowa bez celu osiągania zysku",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (oddział gospodarczy)"
   },
   {
    "nip": "5750009108",
@@ -1974,7 +2118,8 @@
    "email": "ma.thomas@ron.mil.pl",
    "miasto": "Lubliniec",
    "forma": "jednostka budżetowa",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (jednostka wojskowa)"
   },
   {
    "nip": "7360007172",
@@ -1982,7 +2127,8 @@
    "email": "l.krauzowicz@ron.mil.pl",
    "miasto": "Kościelisko",
    "forma": "jednostka budżetowa",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (ośrodek szkoleniowo)"
   },
   {
    "nip": "5080091845",
@@ -1990,7 +2136,9 @@
    "email": "osrodek@gminasiemkowice.pl",
    "miasto": "Siemkowice",
    "forma": "jednostka budżetowa",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "7962932928",
@@ -1998,7 +2146,8 @@
    "email": "42bazalotnictwaszkolnego@gmail.com",
    "miasto": "Radom",
    "forma": "jednostka budżetowa",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (baza lotnictwa)"
   },
   {
    "nip": "7343539676",
@@ -2006,7 +2155,8 @@
    "email": "pzoz.karpacki@strazgraniczna.pl",
    "miasto": "Nowy Sącz",
    "forma": "jednostka budżetowa bez celu osiągania zysku",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (straży granicznej)"
   },
   {
    "nip": "5423224755",
@@ -2014,7 +2164,8 @@
    "email": "25wog.sekretariat@ron.mil.pl",
    "miasto": "Białystok",
    "forma": "jednostka budżetowa",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (oddział gospodarczy)"
   },
   {
    "nip": "5821629374",
@@ -2022,7 +2173,9 @@
    "email": "kontakt.gozploskinia@gmail.com",
    "miasto": "Płoskinia",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "5821629405",
@@ -2030,7 +2183,9 @@
    "email": "gozlelkowo@wp.pl",
    "miasto": "Lelkowo",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "5090069244",
@@ -2038,7 +2193,9 @@
    "email": "spzoz.sienno@wp.pl",
    "miasto": "Sienno",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "5320015017",
@@ -2046,7 +2203,8 @@
    "email": "wofitm@poczta.onet.pl",
    "miasto": "Celestynów",
    "forma": "jednostka budżetowa",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (farmacji)"
   },
   {
    "nip": "5170346645",
@@ -2054,7 +2212,8 @@
    "email": "34wog@ron.mil.pl",
    "miasto": "Rzeszów",
    "forma": "jednostka budżetowa",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (oddział gospodarczy)"
   },
   {
    "nip": "7712918637",
@@ -2062,7 +2221,8 @@
    "email": "ksiegowosc@spzozgorzkowice.pl",
    "miasto": "Gorzkowice",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 skrzynka nieodpowiednia, służbowa resortowa albo literówka"
   },
   {
    "nip": "6312737452",
@@ -2070,7 +2230,8 @@
    "email": "jakub.sobolewski@ron.mil.pl",
    "miasto": "Gliwice",
    "forma": "jednostka budżetowa",
-   "priorytet": 0
+   "priorytet": 0,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (jednostka wojskowa)"
   },
   {
    "nip": "8993067225",
@@ -2078,7 +2239,9 @@
    "email": "sekretariat@szpitalboleslawiec.pl",
    "miasto": "Wrocław",
    "forma": "samodzielny publiczny zakład opieki zdrowotnej",
-   "priorytet": 0
+   "priorytet": 0,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6161449458",
@@ -2086,7 +2249,9 @@
    "email": "przychodnia.medvita@gmail.com",
    "miasto": "Lwówek Śląski",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8862491951",
@@ -2094,7 +2259,9 @@
    "email": "nowemiasto@pro.onet.pl",
    "miasto": "Wałbrzych",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6131409885",
@@ -2102,7 +2269,9 @@
    "email": "jaroluban@poczta.onet.pl",
    "miasto": "Lubań",
    "forma": "spółka cywilna",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8992738574",
@@ -2110,7 +2279,9 @@
    "email": "agaw255@wp.pl",
    "miasto": "Wrocław",
    "forma": "spółka partnerska",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8993056090",
@@ -2118,7 +2289,9 @@
    "email": "sanafamilia@wp.pl",
    "miasto": "Wrocław",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6151805489",
@@ -2126,7 +2299,9 @@
    "email": "familiapiensk@interia.pl",
    "miasto": "Pieńsk",
    "forma": "spółka cywilna",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8842303343",
@@ -2134,7 +2309,9 @@
    "email": "nzoz_medicus2@poczta.onet.pl",
    "miasto": "Żarów",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8811499670",
@@ -2142,7 +2319,9 @@
    "email": "piotredytaniebudek@gmail.com",
    "miasto": "Bystrzyca Kłodzka",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8982162055",
@@ -2150,7 +2329,9 @@
    "email": "praktyka.kubicki@protonmail.com",
    "miasto": "Wrocław",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8831639648",
@@ -2158,7 +2339,9 @@
    "email": "medicuspolanica@gmail.com",
    "miasto": "Polanica-Zdrój",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8943124872",
@@ -2166,7 +2349,9 @@
    "email": "plr@rumiankowa.pl",
    "miasto": "Wrocław",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8971592361",
@@ -2174,7 +2359,9 @@
    "email": "dmatu@poczta.onet.pl",
    "miasto": "Wrocław",
    "forma": "spółka cywilna",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8992943340",
@@ -2182,7 +2369,9 @@
    "email": "elzbietagigiel@gmail.com",
    "miasto": "Wrocław",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8943158150",
@@ -2190,7 +2379,9 @@
    "email": "anna.kozieja_xl@wp.pl",
    "miasto": "Wrocław",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8961594737",
@@ -2198,7 +2389,9 @@
    "email": "biura@certamed.pl",
    "miasto": "Smolec",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6131387178",
@@ -2206,7 +2399,9 @@
    "email": "meditlesna@poczta.onet.pl",
    "miasto": "Leśna",
    "forma": "spółka cywilna",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6151749822",
@@ -2214,7 +2409,9 @@
    "email": "medica@onet.pl",
    "miasto": "Zgorzelec",
    "forma": "spółka cywilna",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8982315926",
@@ -2222,7 +2419,9 @@
    "email": "zarzad@gabinetylekarskie.pl",
    "miasto": "Wrocław",
    "forma": "spółka komandytowa",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8992882213",
@@ -2230,7 +2429,9 @@
    "email": "leszekpal51@gmail.com",
    "miasto": "Wrocław",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8943079752",
@@ -2238,7 +2439,9 @@
    "email": "kalotajulia@gmail.com",
    "miasto": "Wrocław",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8961266364",
@@ -2246,7 +2449,9 @@
    "email": "sekretariat@medcom.pl",
    "miasto": "Wojkowice",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "9121712359",
@@ -2254,7 +2459,9 @@
    "email": "hipokratesolawa@gmail.com",
    "miasto": "Oława",
    "forma": "spółka cywilna",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8831642900",
@@ -2262,7 +2469,9 @@
    "email": "3202404@wp.pl",
    "miasto": "Kudowa-Zdrój",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8992754389",
@@ -2270,7 +2479,9 @@
    "email": "marlenakaz@poczta.onet.pl",
    "miasto": "Wrocław",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6151765175",
@@ -2278,7 +2489,9 @@
    "email": "zakladleczniczyeuromed@gmail.com",
    "miasto": "ZGORZELEC",
    "forma": "spółka jawna",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "9161281167",
@@ -2286,7 +2499,9 @@
    "email": "ajask@wp.pl",
    "miasto": "Milicz",
    "forma": "spółka cywilna",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8851514200",
@@ -2294,7 +2509,9 @@
    "email": "nzoz_medicus@wp.pl",
    "miasto": "Radków",
    "forma": "spółka cywilna",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6912133691",
@@ -2302,7 +2519,8 @@
    "email": "ksiegowosc@medyk.legnica.pl",
    "miasto": "Legnica",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "pominieto": "2026-12-11 skrzynka nieodpowiednia, służbowa resortowa albo literówka"
   },
   {
    "nip": "8941833972",
@@ -2310,7 +2528,9 @@
    "email": "ewavanbuuren@gmail.com",
    "miasto": "Wrocław",
    "forma": "spółka cywilna",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8811384056",
@@ -2318,7 +2538,9 @@
    "email": "anatol122@wp.pl",
    "miasto": "Stronie Śląskie",
    "forma": "spółka cywilna",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8862529062",
@@ -2326,7 +2548,9 @@
    "email": "unimed@unimed.pl",
    "miasto": "Głuszyca",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "9111762031",
@@ -2334,7 +2558,9 @@
    "email": "remedium2@wp.pl",
    "miasto": "Międzybórz",
    "forma": "spółka cywilna",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6112847207",
@@ -2342,7 +2568,9 @@
    "email": "gorajewscy@interia.pl",
    "miasto": "Jelenia Góra",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8862564762",
@@ -2350,7 +2578,9 @@
    "email": "3202591@wp.pl",
    "miasto": "Mieroszów",
    "forma": "spółka cywilna",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8871648145",
@@ -2358,7 +2588,9 @@
    "email": "nzoz.bardo@wp.pl",
    "miasto": "Bardo",
    "forma": "spółka cywilna",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8992413056",
@@ -2366,7 +2598,9 @@
    "email": "renataglow@op.pl",
    "miasto": "Wrocław",
    "forma": "spółka cywilna",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8871648725",
@@ -2374,7 +2608,9 @@
    "email": "nzoz.zdrowie@wp.pl",
    "miasto": "Ząbkowice Śląskie",
    "forma": "spółka jawna",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8961305242",
@@ -2382,7 +2618,9 @@
    "email": "nzozkamieniec@op.pl",
    "miasto": "Kamieniec Wrocławski",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6111119374",
@@ -2390,7 +2628,9 @@
    "email": "zulzdrowie@wp.pl",
    "miasto": "Jelenia Góra",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6931919576",
@@ -2398,7 +2638,9 @@
    "email": "przychodnia_puls@poczta.fm",
    "miasto": "Głogów",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8942648917",
@@ -2406,7 +2648,9 @@
    "email": "info@opti-med.com.pl",
    "miasto": "Wrocław",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8992408167",
@@ -2414,7 +2658,9 @@
    "email": "grzegorzs1@gazeta.pl",
    "miasto": "Wrocław-Śródmieście",
    "forma": "spółka cywilna",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6151765241",
@@ -2422,7 +2668,9 @@
    "email": "edamed1@gmail.com",
    "miasto": "Zgorzelec",
    "forma": "spółka cywilna",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8942686384",
@@ -2430,7 +2678,8 @@
    "email": "phm@phm.com.pl",
    "miasto": "Wrocław-Fabryczna",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (instytut)"
   },
   {
    "nip": "8831670859",
@@ -2438,7 +2687,9 @@
    "email": "arta@mp.pl",
    "miasto": "Lewin Kłodzki",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8942686473",
@@ -2446,7 +2697,9 @@
    "email": "sekretariat@biogenes.pl",
    "miasto": "Wrocław",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8862564756",
@@ -2454,7 +2707,9 @@
    "email": "dfzdrowie@op.pl",
    "miasto": "Boguszów-Gorce",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6912136643",
@@ -2462,7 +2717,9 @@
    "email": "tatrzanska@tatrzanska.legnica.pl",
    "miasto": "Legnica",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8961310800",
@@ -2470,7 +2727,9 @@
    "email": "nzoz.kama@gmail.com",
    "miasto": "Kąty Wrocławskie",
    "forma": "spółka cywilna",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8981974130",
@@ -2478,7 +2737,9 @@
    "email": "amavita@wp.pl",
    "miasto": "Wrocław",
    "forma": "spółka partnerska",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "9121712282",
@@ -2486,7 +2747,9 @@
    "email": "przychodnia@medica.olawa.pl",
    "miasto": "Oława",
    "forma": "spółka cywilna",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8842307418",
@@ -2494,7 +2757,9 @@
    "email": "sekretariat@eskulap.swidnica.pl",
    "miasto": "Świdnica",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8811363410",
@@ -2502,7 +2767,9 @@
    "email": "nzoz-stronie@wp.pl",
    "miasto": "Stronie Śląskie",
    "forma": "spółka cywilna",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6112620739",
@@ -2510,7 +2777,9 @@
    "email": "zahorscy_mc@jg.home.pl",
    "miasto": "Piechowice",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6131404965",
@@ -2518,7 +2787,9 @@
    "email": "twoj_lekarz@wp.pl",
    "miasto": "Lubań",
    "forma": "spółka cywilna",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "8821868117",
@@ -2526,7 +2797,9 @@
    "email": "nzozdcm@home.pl",
    "miasto": "Dzierżoniów",
    "forma": "spółka z ograniczoną odpowiedzialnością",
-   "priorytet": 1
+   "priorytet": 1,
+   "wyslano": "2026-12-11",
+   "wersja": "B v2, stopka graficzna"
   },
   {
    "nip": "6931936942",
@@ -3166,7 +3439,8 @@
    "email": "mmichalewska@flt.krasnik.pl",
    "miasto": "Kraśnik",
    "forma": "spółka akcyjna",
-   "priorytet": 1
+   "priorytet": 1,
+   "pominieto": "2026-12-11 placówka spoza grupy POZ (fabryka)"
   },
   {
    "nip": "5372479289",
