@@ -81,3 +81,4 @@ Ceny Doradcy365 są z oferty sprzed ok. 2,5 roku i mogą być nieaktualne. Nie z
 - https://doradcy365.pl/produkt/dotacja-feniks-dzialanie-6-1-wsparcie-podstawowej-opieki-zdrowotnej/
 - https://dotacje-online.pl/success-fee-flat-fee/
 - https://strefapoz.pl/feniks-na-spokojnie/
+- Przychodnia w Pile (formularz ze strony 13.12.2026): pierwszy formularz FEnIKS, wersja robocza z ceną gotowa.
