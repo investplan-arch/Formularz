@@ -48,7 +48,7 @@ Podawaj linki dokładnie w tej postaci.
 
 Pierwszy kontakt najczęściej przychodzi przez Messengera na profilu Kapitałowni. Adres kapitalownia@gmail.com to skrzynka wewnętrzna, na którą trafiają formularze. Klientom podajemy kontakt@kapitalownia.pl.
 
-Dokumentację piszemy na podstawie formularza klienta pod adresem https://formularz.kapitalownia.pl/. Formularz wysyłasz przy domykaniu sprzedaży. Po płatności przez link 850 zł Stripe sam przekierowuje klienta do tego formularza, więc ponownie wysyłasz go tylko wtedy, gdy klient go nie wypełnił albo zamknął stronę. Nie wysyłaj klientom adresu kapitalownia.pl/zamowienie/ ani starego linku investplan-arch.github.io/Formularz/.
+Dokumentację piszemy na podstawie formularza klienta pod adresem https://formularz.kapitalownia.pl/. Formularz wysyłasz po potwierdzeniu przelewu 850 zł (Stripe nieużywany od 9.12.2026), a ponownie tylko wtedy, gdy klient go nie wypełnił. Nie wysyłaj klientom adresu kapitalownia.pl/zamowienie/ ani starego linku investplan-arch.github.io/Formularz/.
 
 ## Cennik
 
@@ -79,7 +79,7 @@ SPLOT 2.0 (sprawdzone w regulaminie 4/SPLOT/GD/2026, 2.11.2026): 850 zł na star
 | Wniosek NIW PROO 1a ścieżka 2 lub 3, 150 do 500 tys. zł (właściciel 6.11.2026, kwoty brutto) | 2250 zł | 1,5% przyznanej dotacji | 2250 zł plus 1,5% dotacji |
 | Wniosek NIW NOWEFIO 2027, 100 do 300 tys. zł (właściciel 6.11.2026, kwoty brutto) | 1500 zł | 1,5% przyznanej dotacji | 1500 zł plus 1,5% dotacji |
 
-Zasady z regulaminu, potwierdzone przez właściciela, wyglądają tak. 850 zł klient płaci przy zamówieniu przez Stripe. 1050 zł jest należne tylko wtedy, gdy instytucja przyzna środki na podstawie naszych dokumentów. Prosimy o nie e-mailem po tym, jak klient poinformuje o pozytywnej decyzji, z terminem 14 dni. Gdy środków nie przyznano, klient nie płaci nic więcej, a 850 zł nie wraca, bo pokrywa wykonaną pracę. Konsument ma 14 dni na odstąpienie od umowy. Jeśli poprosił o wcześniejsze rozpoczęcie, płaci za pracę wykonaną do odstąpienia.
+Zasady z regulaminu, potwierdzone przez właściciela, wyglądają tak. 850 zł klient płaci przy zamówieniu przelewem. 1050 zł jest należne tylko wtedy, gdy instytucja przyzna środki na podstawie naszych dokumentów. Prosimy o nie e-mailem po tym, jak klient poinformuje o pozytywnej decyzji, z terminem 14 dni. Gdy środków nie przyznano, klient nie płaci nic więcej, a 850 zł nie wraca, bo pokrywa wykonaną pracę. Konsument ma 14 dni na odstąpienie od umowy. Jeśli poprosił o wcześniejsze rozpoczęcie, płaci za pracę wykonaną do odstąpienia.
 
 ### Jak podajesz cenę
 
