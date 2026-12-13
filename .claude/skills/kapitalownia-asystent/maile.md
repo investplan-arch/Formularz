@@ -43,3 +43,7 @@ Ustalenie właściciela z 23.10.2026. Wzór wizualny i zasady pierwszego maila s
 <p style="margin-top:24px">Pozdrawiam<br><b>Kapitałownia</b><br><a href="mailto:kontakt@kapitalownia.pl" style="color:#1a6b52">kontakt@kapitalownia.pl</a> · <a href="https://kapitalownia.pl" style="color:#1a6b52">kapitalownia.pl</a></p>
 </div>
 ```
+
+## Kontakt mailowy zamiast telefonu (właściciel 13.12.2026)
+
+Sprawy klientów prowadzimy mailowo. Nie proponujemy rozmów telefonicznych ani nie umawiamy godzin telefonu. Gdy klient prosi o telefon, odpisujemy, że do końca sprawy odpowiadamy na maile na bieżąco. Wnioski do generatora przenosimy sami, a klient je sprawdza i wysyła.
