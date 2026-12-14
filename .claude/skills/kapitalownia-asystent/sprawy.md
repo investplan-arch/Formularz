@@ -802,3 +802,15 @@ UWAGA dla obchodów: zgłoszenia z formularza kapitalownia.pl przychodzą od kon
 - Oświadczenie 3 zostaje „Nie dotyczy”, w mailu jest sprostowanie.
 - OTWARTE: czy rodzice płacą za zajęcia (darowizny 84 554 zł a „udział bezpłatny”), kto płaci wpisowe, kto bierze wynagrodzenie z kosztów obsługi (Norbert i Elżbieta są wolontariuszami), 180 czy 60 rodziców, brak zaległości. Różnica 500 zł w sprawozdaniu 2025, pusty REGON w profilu.
 - Mail do klientki w wersji roboczej (wątek 1a240e37ab8f0351), czeka na „wyślij”.
+
+## Runda sesji z Chrome, 14.12.2026 ok. 22.40–22.55, komentarze w grupach (poprawianie błędów)
+
+Przejrzane grupy: NGO Polska, NGO, Wsparcie dla NGO, Formalności w NGO, DOTACJE Unijne 2024-2027, Dotacje • Fundusze • LGD, NGO Konkursy Granty Dotacje, Mazowieckie konkursy dla NGO, NOWEFIO/FIO konkurs dla NGO, Kapitał dla Fundacji i NGO. 5 komentarzy jako Kapitałownia, wszystkie widoczne po publikacji.
+
+- AI Embassy, 127659064629445/2230976214297709. Pisali o terminie 31 grudnia dla „Waszej organizacji”. Sprostowane, że dotyczy fundacji (art. 12 ustawy o fundacjach), nie stowarzyszeń, a OPP ze sprawozdaniami w bazie NIW są zwolnione (art. 12 ust. 2a).
+- NOWEFIO/FIO, FIOforum/29737587739213830. W dyskusji padło, że samo złożenie oferty nie podlega sprawdzaniu podobieństwa. Regulamin NOWEFIO 2027 s. 30, kryterium 3 i przypis 12, obejmuje też oferty innych podmiotów złożone w tym samym konkursie, próg 90%.
+- FitFinanse, 434338129371071/1165440752927468. „100 tys. zł dla woj. śląskiego” bez warunków. Dopisane warunki Start DG z LGD (wytyczne MRiRW 27(1), IV.2 i IV.2.1, do 65% kosztów). Autorka nie podała programu, więc komentarz jest warunkowy.
+- Monika Paczkowska, formalnosciwngo/3472330749822741. Ktoś napisał, że zwrot wolontariuszowi to pranie pieniędzy. Podany art. 45 ust. 2 ustawy o pożytku.
+- CheerfulFish6824, 434338129371071/1164690563002487. Chce otworzyć firmę od nowego roku i potem szukać dotacji, kujawsko-pomorskie. Ostrzeżenie o kolejności i pytanie o rejestrację w PUP. Możliwy klient, sprawdzić odpowiedź.
+
+Sprawdzone i bez błędów, nie prostować: Marta Jędro, Społeczne Agencje Najmu FERS 5.1 (regulamin III edycji, pkt 4.1, SAN może być wnioskodawcą) oraz „Ochrona zabytków” 2027.
