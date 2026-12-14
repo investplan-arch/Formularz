@@ -754,3 +754,11 @@ UWAGA dla obchodów: zgłoszenia z formularza kapitalownia.pl przychodzą od kon
 - Mail z pytaniami i instrukcją jest w wersji roboczej r3567775254292354022 (wątek 1a26421754a212f5), czeka na „wyślij”. Odpowiedzi do 15.12 godz. 12.00, nabór do 16.12 godz. 12.00.
 - Klientka przysłała dane logowania mailem. Nie używamy ich ani nie zapisujemy, w mailu prośba o zmianę hasła.
 - SPLOT 2.0 (opłacony, nabór do 28.12): zaplanować inne koszty niż w PROO.
+
+## 14.12.2026 późnym wieczorem, Jemielnickie Stowarzyszenie Muzyczne, PROO 1a nr 110611 wpisany w generatorze
+- Nowy wniosek, ścieżka 1, powierzenie, 50 000 zł, wkład 0, rozwój 38 680 i statutowe 11 320. Części I do VI wpisane i porównane z podglądem. Status „Niezłożony”, oświadczeń VII nie zaznaczaliśmy. Składa klient.
+- Wersja 2 przerobiona: 4 działania zamiast 7 (każde z kosztem), zakupy po podpisaniu umowy, ryzyka, ochrona małoletnich, prawa do nut. Tytuł skrócony, generator przyjmuje do 100 znaków.
+- Ekspert: 77/100 (próg 80). Potem weszły jego poprawki, bez kolejnej oceny (szacował 81 do 83 po poprawkach i odpowiedziach klienta).
+- WYKRYTE: klient pisał „dochód”, a generator pyta o przychód; sprzeczne informacje o dotacjach; projekt z budżetu obywatelskiego na 2027 (ryzyko podwójnego finansowania); niejasna stawka 100 zł/h; inny telefon w profilu generatora niż w mailu.
+- Mail z pytaniami i instrukcją w wersji roboczej (wątek 1a264f9b399419ed), czeka na „wyślij”. Odpowiedzi do 15.12 godz. 12.00, nabór do 16.12 godz. 12.00.
+- Czinar: mail z pytaniami WYSŁANY 14.12 o 21.50.
