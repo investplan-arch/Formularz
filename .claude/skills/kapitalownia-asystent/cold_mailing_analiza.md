@@ -68,3 +68,25 @@ Follow-up 2 (po 9 dniach, ostatni):
 > (stopka jak w A)
 
 Follow-upy B: jak w A, w pierwszym zamiast „poprawność” zdanie o progach grantu 300, 450 i 600 tys. zł zależnie od liczby pacjentów (fakt z kompendium).
+
+## 8. Bezpieczna wysyłka z Gmaila, audyt skrzynki 14.12.2026
+**Ustawienia domeny kapitalownia.pl (sprawdzone w DNS):**
+- SPF `v=spf1 a mx ~all` (serwer poczty hostingu 46.242.243.20). Formularz ze strony wysyła z 46.105.128.215, którego nie ma w SPF (raport DMARC: softfail). Do dopisania: `ip4:46.105.128.215`.
+- DKIM selektor `dkim`, klucz 2048 bitów, przechodzi. DMARC `p=none` z raportami na kontakt@. To minimum, które Gmail, Yahoo i Microsoft wymagają, jest spełnione.
+- Brak Google Postmaster Tools. Bez niego nie widzimy wskaźnika spamu (próg Gmaila 0,1–0,3%). Rejestracja: postmaster.google.com, dodanie domeny i rekord TXT.
+
+**Jak wysyłamy (Wysłane w Gmailu):**
+- 8.12 ok. 280 maili w kilku wiadomościach UDW, 9–11.12 ponad 200 wątków dziennie, 14.12 ok. 55. Plan kolejki to 200–300 dziennie z jednej skrzynki.
+- Każdy mail ok. 37 KB, bo ma obrazek stopki. Wysyłka co ok. 90 sekund, równe odstępy wyglądają na automat.
+- 10.12 Gmail odpowiedział 421-4.7.28 (nietypowa ilość niezamówionej poczty), czyli limit opinii o nadawcy już przekroczony.
+- Kolejka B: 3190 adresów do wysyłki, 770 domen, w tym wp.pl 672, gmail.com 570, op.pl 215, onet 331, interia 173. 49 adresów ma martwe domeny (NXDOMAIN albo brak MX), czyli pewne odbicia. Skrypt `narzedzia/sprawdz_mx.py` oznacza je przed wysyłką.
+- Z tej samej domeny i skrzynki idą maile do płacących klientów, więc blokada uderza w klientów.
+
+**Zasady bezpiecznej wysyłki (od teraz):**
+1. Przed każdą partią `python3 narzedzia/sprawdz_mx.py <lista> --zapisz` i pomijanie `martwa_domena`.
+2. Najwyżej 30–50 maili dziennie z jednej skrzynki, nieregularne odstępy 3–8 minut, wtorek–czwartek 8–12, nigdy UDW.
+3. Zwykły tekst, bez obrazka i bez linku w pierwszym mailu.
+4. Najpierw adresy w domenach własnych przychodni (np. @przychodnia.pl), potem darmowe skrzynki. Adresy gmail.com na końcu i w mniejszych partiach, bo to Gmail dał 421.
+5. Każde „nie”, odbicie i autoodpowiedź o zmianie adresu od razu do `nie_odpisuj`, nowy adres tylko wtedy, gdy podany w autoodpowiedzi.
+6. Stop całej wysyłki na 48 h po każdym 421 albo 550 od Gmaila i przy odbiciach powyżej 2% w partii.
+7. Docelowo cold maile z osobnej domeny (np. kapitalownia-dotacje.pl) i osobnej skrzynki, rozgrzewanej 4 tygodnie, a kapitalownia.pl tylko do klientów. „Wyślij jako” w Gmailu i tak kończy się w styczniu 2027.
