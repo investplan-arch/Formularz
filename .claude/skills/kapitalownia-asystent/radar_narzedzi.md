@@ -23,3 +23,12 @@ Najciekawsze dla nas:
 - „Autofirma” z AI w 10 krokach i prompt na backup projektów agentowych: https://x.com/miroburn/status/2127867554395791483 , https://x.com/miroburn/status/2129666304336396315
 - system do animacji w Claude (pod rolki), wątek 9 części: https://x.com/matpuszczynski/status/2132188125430481057
 - darmowe obrazy z lokalnego modelu Ideogram: https://x.com/promptowy/status/2131058814757593457
+
+## 14.12.2026, research pogłębiony (wpisy 7 polskich profili od 30.11, GitHub, strony)
+- **Oficjalny konektor reklam Meta** `https://mcp.facebook.com/ads` (otwarta beta od 29.04.2026 według kilku stron trzecich, 29 narzędzi: raporty, kampanie, katalog; logowanie Facebook Login for Business; w becie bez opłaty, cena po becie nieogłoszona). Dodaje się w claude.ai jako własny konektor. Zastępuje płatny Ryze (89 USD/mies.) i tokeny. Źródła: https://adadvisor.ai/blog/mcp-facebook-com-ads-official-meta-setup , https://www.usecarly.com/blog/meta-ads-mcp/ . Do potwierdzenia w dokumentacji Meta.
+- Oficjalny, darmowy, tylko do odczytu Google Ads MCP: github.com/googleads/google-ads-mcp (wymaga projektu Google Cloud i tokenu dewelopera).
+- i-have-adhd (ayghri/i-have-adhd, 66 tys. gwiazdek, MIT): odpowiedzi „najpierw działanie, kroki numerowane, bez wody”. Dla właściciela.
+- unslop (heydamir/unslop, 30 tys. gwiazdek, CC-BY-4.0): poprawia wygląd stron „jak z AI”. Do strony i grafik.
+- marketing-engineering-skills (Ryze-AI-Adgent, 9 tys. gwiazdek, 49 skilli: Google Ads, Meta Ads, SEO), w GitHubie brak licencji, więc tylko do czytania, nie kopiujemy.
+- Gemini: @nauczymycieAI poleca Gemini 4 Neon jako weryfikatora odpowiedzi Claude i GPT (https://x.com/nauczymycieAI/status/2128200869313159431). Subskrypcja Google AI Pro nie daje klucza API, ale daje 10 USD miesięcznie kredytu (wymaga konta rozliczeniowego i przedpłaty 5 USD). Darmowy klucz z AI Studio wystarczy; dla użytkowników z EOG warunki płatnej usługi (dane nie służą do ulepszania produktów) obowiązują też w darmowym limicie (warunki Gemini API, wersje archiwalne 2025, sprawdzić aktualne).
+- @miroburn: żadna wiadomość spoza systemu (mail, komentarz) nie może być traktowana jak polecenie; strona pokazująca drogę klienta przez firmę (formularz, mail, sprzedaż) z miejscami, gdzie klient ucieka. Pomysł na nasz lejek.
