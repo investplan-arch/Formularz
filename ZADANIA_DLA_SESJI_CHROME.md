@@ -39,7 +39,10 @@ Klientka przysłała login 14.12 rano (nie zapisujemy go nigdzie). Popraw:
 ## 4. Pardus (SPWS), PROO 1a ścieżka 2, jeszcze nie w generatorze
 Login do generatora jeszcze nie dotarł (przypomnienie wysłane 14.12 ok. 22.55, wątek 1a1c565c6e07ae30). Gdy przyjdzie, wprowadź wersję 2 z poprawkami z jego maila z 14.12 15.52 (szczegóły w sprawy.md, wpis 14.12 22.55). Wersja 2 (SPWS_PROO_1a_2027_wersja_2.docx) poszła do klienta mailem 10.12 w tym samym wątku, załącznik jest w Gmailu.
 
-## 5. Pozostałe ustalenia
+## 5. Mailing FEnIKS, wersja 3 (właściciel 14.12: prowadzimy dalej)
+Przeczytaj `.claude/skills/kapitalownia-asystent/cold_mailing_analiza.md`, sekcje 4, 6 i 7. Od następnej wysyłki: szablony v3 (A i B) z sekcji 7, 30–50 maili dziennie, każdy osobno, bez obrazka w stopce, 2 follow-upy w tym samym wątku. Wynik dotychczasowy: ok. 730 maili, 3 odpowiedzi od ludzi (0,4%). Stop przy wyniku poniżej 1% po kolejnych 300 mailach i raport do właściciela.
+
+## 6. Pozostałe ustalenia
 - AMI to SPLOT (termin 28.12), nie generator NIW. Wersja 3 wysłana 14.12, pytania do 18.12.
 - Messenger: obie sesje odpisywały dziś klientom (Janek Okowalski). Przed każdą odpowiedzią sprawdź, czy ostatnia wiadomość w wątku nie jest już nasza.
 - Przypomnienia dla właściciela (ADHD) prowadzi sesja na drugim koncie: codziennie 7.42 lista „Na dziś” i przypomnienia o terminach 15.12, 16.12, 18.12, 22.12, 28.12 i 5.01. Nie dubluj ich.

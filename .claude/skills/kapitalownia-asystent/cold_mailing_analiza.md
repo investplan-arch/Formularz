@@ -38,3 +38,33 @@
 3. Lead magnet: darmowa checklista FEnIKS w PDF za zostawienie maila (zgoda na kontakt w formularzu).
 4. Partnerzy, którzy sami mają kontakt z przychodniami (dostawcy sprzętu jak MESI). Pierwszy kontakt przez formularz na ich stronie albo telefon do działu partnerstw to też informacja handlowa, więc do decyzji właściciela.
 5. Jeśli właściciel zostaje przy mailach: osobna domena, wersja v2 A (najlepsza), partie po 30–50 dziennie, temat 2–4 słowa, 2 follow-upy, stop przy odpowiedziach poniżej 1% po 300 mailach.
+
+## 6. Decyzja właściciela 14.12.2026
+Właściciel zna ryzyko z art. 398 PKE i decyduje: mailing FEnIKS prowadzimy dalej. Ograniczamy ryzyko i poprawiamy wynik według sekcji 4: każde „nie” od razu na listę `nie_odpisuj`, bez UDW, małe partie, krótki tekst, rezygnacja w treści.
+
+## 7. Wersja 3 maili FEnIKS (do użycia przez sesję prowadzącą mailing)
+Zasady: zwykły tekst bez obrazka, temat 3–4 słowa bez liczb, treść do 70 słów, jedno pytanie, NIP i rezygnacja w stopce, 30–50 maili dziennie, każdy osobno, wtorek–czwartek 8–12, 2 follow-upy w tym samym wątku (po 4 i po 9 dniach), stop kampanii, gdy po 300 mailach odpowiedzi od ludzi poniżej 1%.
+
+**A, odrzuceni w I lub II naborze.** Temat: `wniosek FEnIKS z {I/II} naboru`
+> Dzień dobry,
+> według listy NFZ wniosek {nazwa krótka} w {II} naborze FEnIKS {został oceniony negatywnie}. W III naborze można złożyć nowy wniosek na to samo miejsce, termin mija 7 stycznia.
+> Najczęściej odpadały błędy w kryteriach obowiązkowych, a te przygotowujemy w całości.
+> Czy sprawdzić bezpłatnie pismo z oceną i powiedzieć, co zmienić?
+> Pozdrawiam
+> Kapitałownia, NIP 7393982505
+> Jeśli to nie do Państwa, wystarczy odpisać „nie”, a adres usuniemy.
+
+Follow-up 1 (po 4 dniach, ta sama rozmowa):
+> Dodam jedno. Pula III naboru to 267 mln zł, mniej niż w II naborze, więc tym razem o grancie mogą zdecydować punkty, a nie sama poprawność. Część punktów daje dobrze opisany plan profilaktyki i dostępności. Przesłać, ile punktów może zdobyć {nazwa krótka}?
+
+Follow-up 2 (po 9 dniach, ostatni):
+> Nie chcę zaśmiecać skrzynki, to ostatnia wiadomość. Jeśli przychodnia składa wniosek sama albo z kimś innym, powodzenia. Gdyby przed 7 stycznia przydała się kontrola kryteriów, wystarczy odpisać.
+
+**B, nie składali wcześniej.** Temat: `grant NFZ, {miasto}`
+> Dzień dobry,
+> piszę do {nazwa krótka} w {miasto}. Przychodnia z umową NFZ na POZ może w III naborze FEnIKS dostać grant na sprzęt medyczny, IT i remont bez wkładu własnego, wnioski do 7 stycznia.
+> Przygotowujemy cały wniosek z kryteriami i załącznikami punktowanymi, przychodnia wybiera sprzęt i podpisuje.
+> Przesłać krótką ocenę, na jaki grant może liczyć placówka?
+> (stopka jak w A)
+
+Follow-upy B: jak w A, w pierwszym zamiast „poprawność” zdanie o progach grantu 300, 450 i 600 tys. zł zależnie od liczby pacjentów (fakt z kompendium).
