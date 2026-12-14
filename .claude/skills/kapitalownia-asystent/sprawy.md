@@ -721,4 +721,12 @@ UWAGA dla obchodów: zgłoszenia z formularza kapitalownia.pl przychodzą od kon
 - NOWEFIO 109337 poprawione w generatorze (pole o dostępności): do sali przy ul. Wspólnej prowadzą schody, przy wejściu pomagają pracownicy fundacji. Zapis sprawdzony po ponownym otwarciu. PROO 110273 bez zmian. Oba „Niezłożony”.
 - Potwierdzone przez klienta: plany i najwyższy przychód 2 125 368,08 zł. Ok. 270 tys. zł to nasze wyliczenie (przychód 2025 r. minus dotacje, NIMiT, bilety, warsztaty), we wnioskach go nie ma.
 - OTWARTE: (1) członkini Rady Fundacji jest zatrudniona w fundacji jako księgowa, możliwa niezgodność z art. 20 ust. 1 pkt 4 ustawy o działalności pożytku publicznego (podległość służbowa), klient ma to skonsultować z prawnikiem; (2) czy fundacja odlicza VAT w PROO i w NOWEFIO, bo część sprzedaży jest zwolniona, w razie „nie” poprawić opis i kwoty netto; (3) podstawa podpisywania umów z prezesem przez wiceprezes, w KRS jest „prezes jednoosobowo”.
-- Odpowiedź do klienta jest w wersji roboczej r1518450155074940436 (wątek 1a1a8225b596f27b), czeka na „wyślij”. Prosi, żeby nie składać wniosków przed wyjaśnieniem VAT, odpowiedzi do 15.12 godz. 12.00.
+- Odpowiedź do klienta WYSŁANA 14.12 o 20.21 przez właściciela (wątek 1a1a8225b596f27b). Prosi, żeby nie składać wniosków przed wyjaśnieniem VAT, odpowiedzi do 15.12 godz. 12.00.
+
+## 14.12.2026 wieczorem, Matusik (Instytut Dialogu), oba wnioski poprawione w generatorze
+- PROO 109944 (50 000 zł) i NOWEFIO 109949 (300 000 zł) poprawione, zapis sprawdzony w podglądzie, kwoty bez zmian, oba „Niezłożony”, część VII pusta. Składa klient.
+- Dodani partnerzy z deklaracji z 14.12: Poradnia Psychologiczno-Pedagogiczna i Państwowa Szkoła Muzyczna w Szczecinku. Deklaracji jest 6, wskaźnik zostaje minimum 4. OPS, MOPS i kluby seniora opisane jako potencjalnie zainteresowane.
+- Strategia Szczecinka POTWIERDZONA: uchwała XLII/305/2026 z 29.10.2026 w BIP (bip.szczecinek.pl/uchwala/7685), w załączniku 46,8% i 50%. Wcześniejszy zapis „nie udało się potwierdzić” jest nieaktualny.
+- Ekspert: PROO 75, potem 78/100, NOWEFIO 72, potem 78/100 (próg 80). Po drugiej ocenie wpisano jeszcze 4 i 5 poprawek, bez kolejnej oceny. Brakuje głównie danych o dorobku fundacji.
+- Pytania do klienta: liczby z pracy fundacji, zestaw ADOS-2, rozbicie 1 500 zł i 60% czynszu, termin 24 rat i wykupu do 30.06.2029, kto podpisze umowę z prezes.
+- Mail z listą nowych zobowiązań i instrukcją złożenia jest w wersji roboczej r-590127786320622317 (wątek 1a1cb64edf94dc47), czeka na „wyślij”. Odpowiedzi do 15.12 godz. 12.00.
