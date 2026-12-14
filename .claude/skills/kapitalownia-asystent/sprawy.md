@@ -698,3 +698,12 @@ UWAGA dla obchodów: zgłoszenia z formularza kapitalownia.pl przychodzą od kon
 - List intencyjny Adgar wydano tylko na konkurs m.st. Warszawy, nie załączać do NIW bez nowego listu.
 - Mail do klienta z pytaniami i instrukcją złożenia WYSŁANY 14.12 na polecenie właściciela (wątek 1a1a8225b596f27b), czekamy na odpowiedzi do 15.12. Zastępuje zapowiedź wspólnego telefonu z maila z 14.12 rano.
 - Generator, nowe ustalenia: w PROO ścieżce 3 są dwa stałe działania, nr 1 strategia i nr 2 „Audyt zewnętrzny”. Wartości rezultatów w kolejnych latach nie mogą być niższe od bazowej, więc przy liczeniu narastająco baza to 0. Pole o podmiocie zewnętrznym w NOWEFIO ma min. 10 znaków.
+
+## 14.12.2026 ok. 16.20, Niezłomni Sercem wpisani do generatora NIW
+- PROO 1a ś1 nr 110321 (50 000 zł), części I do VI zapisane bez błędów walidacji, „Niezłożony”, część VII pusta. Składa klientka.
+- Wpisane 3 listy intencyjne MOPS z 14.12 (Dzienny Dom Senior+ 40, Klub Seniora Osiedle Młodych 40, Klub Seniora Świdnica 20 zainteresowanych), sale bezpłatne, winda przy Rynku 39/40, uchwały Rady i Fundatorów. Data rejestracji z KRS to 26.07.2022, w wersji 5 była błędnie data aktu notarialnego.
+- Ekspert przed poprawkami 69/100 (próg 80), po poprawkach szacował 79–83. Bez ponownej oceny.
+- Do potwierdzenia przez klientkę: pokrewieństwo w Radzie (§ 12 ust. 5 statutu), prowadzone dotąd zajęcia z seniorami, działalność w 2026 r., zgoda Oleksandry Dubovyk i Karoliny Mac, 60 godzin Rady, szacunek liczby osób.
+- Zmiany statutu (§ 5 pkt 19) nie było w KRS w odpisie ze stanem na 1.12.2026. We wniosku napisane, że wymaga wpisu.
+- Mail do klientki w wersji roboczej r5003718493512655665 (wątek 1a2113b98095fd6f), czeka na „wyślij”.
+- Generator: w ścieżce 1 nie ma stałego działania ani wartości pośrednich rezultatów, nie ma kosztów administracyjnych ani pola na załączniki.
