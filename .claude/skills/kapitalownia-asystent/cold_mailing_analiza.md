@@ -73,7 +73,7 @@ Follow-upy B: jak w A, w pierwszym zamiast „poprawność” zdanie o progach g
 **Ustawienia domeny kapitalownia.pl (sprawdzone w DNS):**
 - SPF `v=spf1 a mx ~all` (serwer poczty hostingu 46.242.243.20). Formularz ze strony wysyła z 46.105.128.215, którego nie ma w SPF (raport DMARC: softfail). Do dopisania: `ip4:46.105.128.215`.
 - DKIM selektor `dkim`, klucz 2048 bitów, przechodzi. DMARC `p=none` z raportami na kontakt@. To minimum, które Gmail, Yahoo i Microsoft wymagają, jest spełnione.
-- Brak Google Postmaster Tools. Bez niego nie widzimy wskaźnika spamu (próg Gmaila 0,1–0,3%). Rejestracja: postmaster.google.com, dodanie domeny i rekord TXT.
+- Google Postmaster Tools: kapitalownia.pl dodana i zweryfikowana 14.12.2026 (konto kapitalownia@gmail.com), stan „No issues”. Wskaźnik spamu (próg Gmaila 0,1–0,3%) sprawdzać raz w tygodniu i przed każdą większą partią.
 
 **Jak wysyłamy (Wysłane w Gmailu):**
 - 8.12 ok. 280 maili w kilku wiadomościach UDW, 9–11.12 ponad 200 wątków dziennie, 14.12 ok. 55. Plan kolejki to 200–300 dziennie z jednej skrzynki.
