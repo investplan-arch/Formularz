@@ -26,6 +26,10 @@ Odpowiedzi klientki z 14.12 20.46:
 - Czekają 2 odpowiedzi: czy O. Dubovyk i K. Mac ustnie zgadzają się na wpisanie (jeśli nie, opisz role bez nazwisk) oraz czy Rada potwierdza około 60 godzin pomocy i comiesięczne przyjmowanie zestawień godzin prezes (jeśli nie, usuń 60 godzin, zostaw przyjmowanie zestawień).
 
 ## 3. Max Dance, NOWEFIO nr 109592
+**ZROBIONE 14.12 ok. 22.40 (sesja z Chrome).** Poprawki zapisane roboczo i porównane z podglądem, oferta niezłożona. Dwie zmiany wobec listy poniżej:
+- Oświadczenie nr 3 **zostaje „Nie dotyczy”**. Przypis w generatorze i regulamin mówią, że dotyczy tylko spółek, KGW i klubów będących spółkami. Nie pisać klientom stowarzyszeniom, że ma być „Tak”.
+- Punkty 5 i 6 klientka miała już ustawione na „nie zalega”. Podgląd pokazuje to w treści zdania, dlatego wyglądały na puste.
+
 Klientka przysłała login 14.12 rano (nie zapisujemy go nigdzie). Popraw:
 - Najwyższy przychód: **141 054,00 zł** (było 141 000,54).
 - Pole dostępności: usuń znacznik [DO POTWIERDZENIA…] i wpisz: „Sala w Węgrowie jest dostępna dla osób na wózku, ma podjazd i znajduje się na parterze.”

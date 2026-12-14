@@ -795,3 +795,10 @@ UWAGA dla obchodów: zgłoszenia z formularza kapitalownia.pl przychodzą od kon
 - WYKRYTE: klient pisał „dochód”, a generator pyta o przychód; sprzeczne informacje o dotacjach; projekt z budżetu obywatelskiego na 2027 (ryzyko podwójnego finansowania); niejasna stawka 100 zł/h; inny telefon w profilu generatora niż w mailu.
 - Mail z pytaniami i instrukcją w wersji roboczej (wątek 1a264f9b399419ed), czeka na „wyślij”. Odpowiedzi do 15.12 godz. 12.00, nabór do 16.12 godz. 12.00.
 - Czinar: mail z pytaniami WYSŁANY 14.12 o 21.50.
+
+## 14.12.2026 późnym wieczorem, Max Dance, NOWEFIO nr 109592 poprawiony w generatorze
+- Przychód 141 054,00, dostępność, opis AI, start działania 6 od 1.01.2028 (było 1.12.2028), 21 poprawek treści po ocenie eksperta. Kosztorys bez zmian, 200 000 zł. Oferta niezłożona, składa klientka.
+- Ekspert przed poprawkami: 63/100 (próg 80). Po wszystkich poprawkach szacował ok. 77, ale część czeka na klientkę, więc teraz jest mniej. Bez ponownej oceny.
+- Oświadczenie 3 zostaje „Nie dotyczy”, w mailu jest sprostowanie.
+- OTWARTE: czy rodzice płacą za zajęcia (darowizny 84 554 zł a „udział bezpłatny”), kto płaci wpisowe, kto bierze wynagrodzenie z kosztów obsługi (Norbert i Elżbieta są wolontariuszami), 180 czy 60 rodziców, brak zaległości. Różnica 500 zł w sprawozdaniu 2025, pusty REGON w profilu.
+- Mail do klientki w wersji roboczej (wątek 1a240e37ab8f0351), czeka na „wyślij”.
