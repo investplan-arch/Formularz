@@ -704,10 +704,12 @@ input[aria-invalid="true"] { border-color: var(--danger); }
     }
     var stop = typeof AbortController === 'function' ? new AbortController() : null;
     var limit = setTimeout(function () { if (stop) stop.abort(); }, 10000);
+    // 15.12.2026: FormSubmit od 5.12 zwraca sukces, ale maile nie dochodzą. Każde zgłoszenie idzie więc zawsze także przez kapitalownia.pl.
+    var zp = zapas().catch(function () {});
     fetch('https://formsubmit.co/ajax/kapitalownia@gmail.com', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(dane), signal: stop ? stop.signal : undefined })
       .then(function (r) { return r.json(); })
       .then(function (r) { clearTimeout(limit); if (!r || String(r.success) !== 'true') throw new Error('formsubmit'); udane(); })
-      .catch(function () { clearTimeout(limit); return zapas().then(udane); })
+      .catch(function () { clearTimeout(limit); return zp.then(udane); })
       .catch(function () {
         info.hidden = false; info.className = 'sent fail';
         info.innerHTML = 'Wynik jest gotowy, ale zgłoszenie nie doszło do nas. Napiszcie na <a href="mailto:kontakt@kapitalownia.pl">kontakt@kapitalownia.pl</a> i dopiszcie nazwę organizacji.';
