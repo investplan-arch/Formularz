@@ -39,6 +39,14 @@ Po krokach 1 do 4, a przed wersją roboczą maila, osobny pomocnik (subagent) cz
 - Po poprawkach jeszcze raz kroki 1 i 4 (sumy i styl), potem nowy docx.
 - Właściciel dostaje krótkie zestawienie przed i po (punkty i 5 zmian).
 
+## 5b. Druga para oczu: Gemini (polecenie właściciela z 14.12.2026)
+Po ocenie eksperta (krok 5) i poprawkach, a przed wersją roboczą maila:
+1. `python3 narzedzia/gemini.py --plik <regulamin z regulaminy/> --plik <wniosek .md> --pytanie "Sprawdź fakty, kwoty, terminy, limity znaków i zgodność z regulaminem. Wypisz rozbieżności z cytatem."` Skrypt sam usuwa e-maile, telefony i PESEL. Imion, nazwisk i adresów klientów nie wysyłasz, a jeśli są w treści, wysyłasz kopię z nazwą „Organizacja X”.
+2. Każdą uwagę Gemini sprawdzasz sam w regulaminie albo w danych od klienta. Uwagę przyjmujesz tylko wtedy, gdy źródło ją potwierdza. Gemini nie jest źródłem faktów.
+3. Wynik zapisujesz w pliku `<wniosek>_gemini.md` obok wniosku: uwaga, decyzja (przyjęta / odrzucona) i dlaczego, ze wskazaniem źródła.
+4. Po przyjętych zmianach jeszcze raz sumy (sumy_budzetu.py) i limity znaków. W raporcie dla właściciela jedno zdanie: ile uwag Gemini, ile przyjętych.
+Gdy klucza Gemini nie ma (błąd 400/403), pomijasz ten krok i piszesz to w raporcie.
+
 ## 6. Układ jak w generatorze (polecenie właściciela z 12.12.2026)
 Każdy wniosek dla klienta ma układ 1:1 z polami generatora, z tymi samymi nazwami i numeracją pól oraz licznikiem znaków przy polach z limitem, żeby klient kopiował pole po polu.
 - PROO 1a: `regulaminy/proo_1a_2027_oferta_pola_generatora.txt` (materiał pomocniczy NIW).
