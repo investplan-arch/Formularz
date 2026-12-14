@@ -1,5 +1,7 @@
 # Otwarte sprawy (stan na 20.10.2026, 16:30)
 
+> **DECYZJA WŁAŚCICIELA: Gmail wyłącza „Wyślij jako” dla adresów spoza Gmaila w styczniu 2027** (support.google.com/mail/answer/17101213). Wysyłka z kapitalownia@gmail.com jako kontakt@kapitalownia.pl przestanie działać. Opcje: Google Workspace albo poczta hostingu. Szczegóły w radar_narzedzi.md.
+
 > **PILNE 15.12 przed południem: przeczytaj `ZADANIA_DLA_SESJI_CHROME.md` w katalogu głównym repo** (poprawki w generatorze NIW: Wikingowie 110331, Niezłomni 110321, Max Dance 109592, obiecane klientom). Po zrobieniu usuń tę linijkę.
 
 
