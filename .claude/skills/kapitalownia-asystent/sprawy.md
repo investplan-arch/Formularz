@@ -762,3 +762,16 @@ UWAGA dla obchodów: zgłoszenia z formularza kapitalownia.pl przychodzą od kon
 - Mail z pytaniami i instrukcją jest w wersji roboczej r3567775254292354022 (wątek 1a26421754a212f5), czeka na „wyślij”. Odpowiedzi do 15.12 godz. 12.00, nabór do 16.12 godz. 12.00.
 - Klientka przysłała dane logowania mailem. Nie używamy ich ani nie zapisujemy, w mailu prośba o zmianę hasła.
 - SPLOT 2.0 (opłacony, nabór do 28.12): zaplanować inne koszty niż w PROO.
+
+## 14.12.2026 ok. 21.50, stan wersji roboczych i wysłanych (sprawdzone w Gmailu)
+- WYSŁANE 14.12 (wersji roboczych już nie ma): Underdog 11.05 (wątek 1a22c577146e4c0f), Matusik 20.01 (r-590127786320622317), OSP Łazy 20.21, Scena Współczesna 20.28 (r5266119470528820521), Czinar 20.50 (r3567775254292354022). Wysłuchani 14.07 (prośba o wprowadzenie wniosku), Out of the Boxes 13.57 (przypomnienie o umowie, przelewie i pytaniach), Acelatus 15.26 (skan umowy, faktura).
+- CZEKAJĄ NA NAS (klient napisał ostatni, nic od nas po tym):
+  - **Wikingowie** 20.31: wniosek przeczytany, „jest ok”, odpowiedzi na czerwono, część VII wypełnił sam bez opisu użycia AI (do dopisania), jutro może rozmawiać.
+  - **Niezłomni Sercem** 19.46: odpowiedzi na pytania. W Radzie Fundacji jest były mąż prezeski, sprawdzić § 12 ust. 5 statutu i zapis o wynagrodzeniu i kontroli Rady przed złożeniem.
+  - **Jemielnica** 19.24: pyta, czy wniosek jest już uzupełniony w generatorze NIW.
+  - **Pardus** 15.52: odpowiedzi na pytania (zawody od 80 do ok. 140 zawodników).
+  - **Katarzyna Mielewczyk** (FEnIKS, Piła) 16.03: pyta, jak przygotujemy wniosek „w kolejnym naborze”, skoro III nabór jest ostatni. Dotyczy gwarancji z ceny FEnIKS, sprawdzić, czy kolejny nabór jest pewny, zanim odpiszemy.
+  - **Max Dance** 6.59: sala dostępna dla osób na wózku (podjazd, parter), przysłała dane logowania (nie zapisujemy). Brak naszej odpowiedzi w wątku.
+- Wersje robocze na środę 16.12 (oferty SPLOT, wysłać tylko po złożeniu NIW): Matusik r-4769050290458113997, Underdog r2838588390100825161, Wysłuchani r-2281768732588785927, Niezłomni r4665286044016919539. TS Orzeł r2853640858287293186 (13.12, nie wysłana).
+- Nieaktualne wersje robocze z 12.12 (zastąpione wysłanymi mailami, do usunięcia za zgodą właściciela): Jemielnica r1378975913076271837 i r6071992917674970482, Kaczkowski r4555422293503719658, Underdog r-112739704848991621, Wikingowie r-5120055919852493851.
+- Żaden wniosek NIW nie jest jeszcze złożony (wszystkie „Niezłożony”), nabór do 16.12 godz. 12.00.
