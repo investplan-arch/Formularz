@@ -689,3 +689,12 @@ UWAGA dla obchodów: zgłoszenia z formularza kapitalownia.pl przychodzą od kon
 - Ekspert przed poprawkami: PROO 75/100, NOWEFIO 65/100 (próg 80). Poprawki tylko w opisach, kwoty bez zmian, bez ponownej oceny.
 - Odpowiedź do klienta (chciał do 11.30) jest w wersji roboczej w wątku 1a22c577146e4c0f, czeka na „wyślij”. Starą wersję r-112739704848991621 (telefon 11.30) można usunąć.
 - Generator, nowe ustalenia: lista ścieżek PROO wymaga odpowiedzi o stronie ze sprawozdaniami. Nazwa działania min. 10 znaków, sposób monitorowania min. 20. Każde działanie musi mieć koszt większy od 0 (NOWEFIO w dowolnym roku). Stała pozycja „Rozwój instytucjonalny” w NOWEFIO przechodzi, gdy wszystkie jej pola są puste.
+
+## 14.12.2026, Scena Współczesna wpisana do generatora NIW
+- PROO 1a ś3 nr 110273 (500 000 zł) i NOWEFIO P2 nr 109337 (300 000 zł), części I do VI zapisane bez błędów walidacji, oba „Niezłożony”, część VII pusta. Składa klient.
+- Uwzględnione maile klienta z 13.12 (200 spektakli, koordynatorzy, księgowa, aneks do końca lutego 2027, źródła czynszu, sprawozdania Centrum 2024 i 2025).
+- Ekspert przed poprawkami: PROO 76/100, NOWEFIO 72/100 (próg 80). Po naniesieniu poprawek nie było ponownej oceny, szacunek eksperta to 83–86 i 81–85. Kwoty roczne bez zmian.
+- Do potwierdzenia przez klienta: VAT (zaznaczone TAK), ok. 270 tys. zł innych przychodów w 2025 r., zatrudnienie członka Rady Fundacji przy OPP, podpisywanie umów z członkami zarządu, dostępność sali Wspólna, najwyższy przychód.
+- List intencyjny Adgar wydano tylko na konkurs m.st. Warszawy, nie załączać do NIW bez nowego listu.
+- Odpowiedź do klienta jest w wersji roboczej w wątku 1a1a8225b596f27b, czeka na „wyślij”. Zastępuje zapowiedź wspólnego telefonu z maila z 14.12 rano.
+- Generator, nowe ustalenia: w PROO ścieżce 3 są dwa stałe działania, nr 1 strategia i nr 2 „Audyt zewnętrzny”. Wartości rezultatów w kolejnych latach nie mogą być niższe od bazowej, więc przy liczeniu narastająco baza to 0. Pole o podmiocie zewnętrznym w NOWEFIO ma min. 10 znaków.
