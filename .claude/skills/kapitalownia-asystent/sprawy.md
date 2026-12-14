@@ -705,5 +705,5 @@ UWAGA dla obchodów: zgłoszenia z formularza kapitalownia.pl przychodzą od kon
 - Ekspert przed poprawkami 69/100 (próg 80), po poprawkach szacował 79–83. Bez ponownej oceny.
 - Do potwierdzenia przez klientkę: pokrewieństwo w Radzie (§ 12 ust. 5 statutu), prowadzone dotąd zajęcia z seniorami, działalność w 2026 r., zgoda Oleksandry Dubovyk i Karoliny Mac, 60 godzin Rady, szacunek liczby osób.
 - Zmiany statutu (§ 5 pkt 19) nie było w KRS w odpisie ze stanem na 1.12.2026. We wniosku napisane, że wymaga wpisu.
-- Mail do klientki w wersji roboczej r5003718493512655665 (wątek 1a2113b98095fd6f), czeka na „wyślij”.
+- Mail do klientki z pytaniami i instrukcją złożenia WYSŁANY 14.12 na polecenie właściciela (wątek 1a2113b98095fd6f), czekamy na odpowiedzi do 15.12 godz. 12.00. Zastępuje telefon z 14.12 godz. 16.00.
 - Generator: w ścieżce 1 nie ma stałego działania ani wartości pośrednich rezultatów, nie ma kosztów administracyjnych ani pola na załączniki.
