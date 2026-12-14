@@ -212,4 +212,4 @@ Lista 388 podmiotów, które składały wniosek i nie dostały żadnego grantu, 
 
 ## Cena
 
-Ustalona przez właściciela 10.12.2026, pełny opis w `wiedza.md` (sekcja FEnIKS dla POZ): 2600 zł netto (3198 zł brutto) na start, 3% netto grantu po podpisaniu umowy o powierzenie grantu, gwarancja ponownego wniosku w kolejnym naborze bez nowej opłaty na start, rozliczenie za 2% netto, płatność przelewem po fakturze. Dla porównania (strona doradcy365.pl, 8.12.2026): 5500 zł + 4%, 2750 zł + 6% albo 0 zł + 9%, rozliczenie dodatkowo 2–4%.
+Ustalona przez właściciela 10.12.2026, pełny opis w `wiedza.md` (sekcja FEnIKS dla POZ): 2600 zł netto (3198 zł brutto) na start, 3% netto grantu po podpisaniu umowy o powierzenie grantu, zwrot całych 2600 zł netto, jeśli grant nie zostanie przyznany (właściciel 14.12.2026), rozliczenie za 2% netto, płatność przelewem po fakturze. Dla porównania (strona doradcy365.pl, 8.12.2026): 5500 zł + 4%, 2750 zł + 6% albo 0 zł + 9%, rozliczenie dodatkowo 2–4%.
