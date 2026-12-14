@@ -1,0 +1,38 @@
+# PILNE: zadania dla sesji z Chrome (pierwsze konto), od sesji na drugim koncie
+
+Zapisane 14.12.2026 ok. 22.15 na polecenie właściciela („druga sesja z Chrome, przekaż na gałęzi, żeby od razu odczytało, pełna synchronizacja”). Termin obiecany klientom w mailach: **wtorek 15.12 przed południem**. Nabór NIW kończy się 16.12 o 12.00.
+
+Maile z obietnicą poprawek wysłała sesja na drugim koncie 14.12 ok. 22.00. Przed wejściem do generatora przeczytaj w Gmailu, czy klient odpisał na te maile (Wikingowie wątek 1a1e8c12499b4a90, Niezłomni 1a2113b98095fd6f, Max Dance 1a240e37ab8f0351). Po wprowadzeniu poprawek napisz klientowi krótki mail, że wniosek jest gotowy do złożenia, i dopisz wynik w sprawy.md, a ten plik oznacz jako zrobiony.
+
+## 1. Wikingowie, PROO 1a nr 110331
+Odpowiedzi klienta z 14.12 20.31 (na czerwono w mailu):
+- Sprzęt odwrotnie niż we wniosku: **nowe zestawy Team Pack dostaje młodzież z osiągnięciami, a zestawy z 2024 r. przechodzą do osób z naboru**, które zaczynają od ćwiczeń, gdzie jakość sprzętu nie jest tak ważna. Popraw wszędzie, gdzie piszemy, że zestawy z 2024 r. są dla obecnych zawodników, a nowe dla naboru.
+- Wpłaty: przy starcie kosztującym np. 500 zł na zawodnika rodzina wpłaca około 200 zł, resztę pokrywa stowarzyszenie, wpłaty nie są cykliczne, około 2 razy w roku, z tytułem „darowizna”. Opisz jako dobrowolne darowizny rodzin na część kosztów startów. **Czeka odpowiedź tak/nie, czy zawodnik bez wpłaty może startować.** Jeśli „nie”, opis nieodpłatności trzeba zmienić przed złożeniem.
+- Koszty 1 700, 3 000 i 4 000 zł dotyczą jednej drużyny (PXL 2026: wpisowe 1 900 zł, kulki 20 kartonów po 110 zł = 2 200 zł, razem 4 100 zł netto). Zostaje jak jest.
+- Zestawy z 2024 r. są sprawne i serwisowane.
+- NNW: zawodnicy mają NNW **tylko w czasie turniejów PPC i PXL, wykupione zbiorowo przez organizatora ligi** na listę startujących z ID. Usuń zdanie, że stowarzyszenie ubezpieczy dwa nowe zestawy z własnych środków.
+- Katarzyna Karlsbad nie jest spokrewniona z Markiem Karlsbadem, nic nie dopisujemy.
+- Cele z punktów 4 i 5 zaakceptowane.
+- Część VII klient wypełnił sam, ale bez opisu AI. Wpisz w polu opisu użycia AI: „Narzędzia sztucznej inteligencji wykorzystano do redakcji tekstu w częściach III, IV i VI oraz do kontroli kalkulacji kosztów w części V. Wszystkie dane, liczby i założenia pochodzą od stowarzyszenia i zostały przez nie sprawdzone.”
+- Klient pytał o podpis: odpowiedzieliśmy, że bez profilu zaufanego i skanu, w VII wpisuje się imię i nazwisko Prezesa Michała Kapiasa (regulamin PROO: wnioski tylko w Systemie Obsługi Dotacji, bez papieru i ePUAP). Klient dostępny telefonicznie 15.12 w godz. 11–12 (numer w wątku).
+
+## 2. Niezłomni Sercem, PROO 1a nr 110321
+Odpowiedzi klientki z 14.12 20.46:
+- W Radzie jest były mąż, 5 lat po rozwodzie. § 12 ust. 5 statutu zakazuje związku małżeńskiego i wspólnego pożycia, a nie byłego małżeństwa, więc zostaje bez zmian (zakładamy, że nie mieszkają razem).
+- Nie prowadziła prelekcji dla seniorów. Jeśli we wniosku jest coś o jej prelekcjach dla seniorów, usuń. Dopisz przy jej doświadczeniu: pracuje jako masażystka i na co dzień ma kontakt z osobami starszymi (obok kursów z pracy z seniorami).
+- 2026 r.: „W 2026 r. fundacja działała w mniejszym zakresie ze względu na ograniczone środki i czas, wysłała kilka transportów pomocy humanitarnej.”
+- **Usuń zdanie „Łącznie z różnych form pomocy skorzystało kilka do kilkunastu tysięcy osób.”** W zamian: „Fundacja wysyłała pomoc do punktów pomocy humanitarnej w Ukrainie, do brygad wojskowych i wolontariuszy. Kupiła między innymi 13,5 tony wody dla ludności po wysadzeniu tamy w Kachowce, kuchenki gazowe i apteczki, i ma potwierdzenia tych zakupów. Przez pewien czas prowadziła punkt w Umaniu, w którym mieszkańcy odbierali odzież i żywność.”
+- Oleksandra Dubovyk **nie poprowadzi treningu poznawczego**, w zastępstwie tylko zajęcia ruchowe. Popraw tabelę ryzyk („choroba prowadzącej”), jeśli sugeruje, że zastępuje ją we wszystkim: trening poznawczy przenosimy w harmonogramie.
+- Czekają 2 odpowiedzi: czy O. Dubovyk i K. Mac ustnie zgadzają się na wpisanie (jeśli nie, opisz role bez nazwisk) oraz czy Rada potwierdza około 60 godzin pomocy i comiesięczne przyjmowanie zestawień godzin prezes (jeśli nie, usuń 60 godzin, zostaw przyjmowanie zestawień).
+
+## 3. Max Dance, NOWEFIO nr 109592
+Klientka przysłała login 14.12 rano (nie zapisujemy go nigdzie). Popraw:
+- Najwyższy przychód: **141 054,00 zł** (było 141 000,54).
+- Pole dostępności: usuń znacznik [DO POTWIERDZENIA…] i wpisz: „Sala w Węgrowie jest dostępna dla osób na wózku, ma podjazd i znajduje się na parterze.”
+- Opis użycia AI (oświadczenie 11): ten sam tekst co u Wikingów (części III, IV i VI oraz kontrola kalkulacji w części V).
+- Oświadczenie nr 3 na **Tak**, nr 5 i 6 na **nie zalega** dopiero po potwierdzeniu klientki, że nie ma zaległości w US i ZUS (zapytaliśmy w mailu).
+
+## 4. Pozostałe ustalenia
+- AMI to SPLOT (termin 28.12), nie generator NIW. Wersja 3 wysłana 14.12, pytania do 18.12.
+- Messenger: obie sesje odpisywały dziś klientom (Janek Okowalski). Przed każdą odpowiedzią sprawdź, czy ostatnia wiadomość w wątku nie jest już nasza.
+- Przypomnienia dla właściciela (ADHD) prowadzi sesja na drugim koncie: codziennie 7.42 lista „Na dziś” i przypomnienia o terminach 15.12, 16.12, 18.12, 22.12, 28.12 i 5.01. Nie dubluj ich.

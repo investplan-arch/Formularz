@@ -1,5 +1,8 @@
 # Otwarte sprawy (stan na 20.10.2026, 16:30)
 
+> **PILNE 15.12 przed południem: przeczytaj `ZADANIA_DLA_SESJI_CHROME.md` w katalogu głównym repo** (poprawki w generatorze NIW: Wikingowie 110331, Niezłomni 110321, Max Dance 109592, obiecane klientom). Po zrobieniu usuń tę linijkę.
+
+
 Przed odpowiedzią zawsze czytasz całą rozmowę na Messengerze, bo stan mógł się zmienić. Po każdej zmianie aktualizujesz ten plik.
 
 ## Klienci w toku
@@ -785,3 +788,10 @@ UWAGA dla obchodów: zgłoszenia z formularza kapitalownia.pl przychodzą od kon
 - **Messenger**: Janek Okowalski (etat do końca roku) dostał odpowiedź o rejestracji w PUP po końcu umowy i pytanie o pomysł.
 - UWAGA: poprawki w generatorze dla Wikingów, Niezłomnych i Max Dance musi wprowadzić sesja z dostępem do Chrome właściciela (ta sesja w chmurze nie ma generatora). Termin obiecany klientom: 15.12 przed południem.
 - Przypomnienia dla właściciela (ADHD, prośba 14.12): codziennie 7.42 „Poranna lista spraw” (trig_01WUcp9HsyfBSCNHmxsbAdri) oraz jednorazowe: 15.12 9.30 NIW poprawki, 16.12 8.00 NIW ostatni dzień, 18.12 9.00 SPLOT odpowiedzi, 22.12 9.00 SPLOT wersje końcowe, 28.12 8.00 SPLOT ostatni dzień, 5.01 9.00 FEnIKS.
+## 14.12.2026 późnym wieczorem, Jemielnickie Stowarzyszenie Muzyczne, PROO 1a nr 110611 wpisany w generatorze
+- Nowy wniosek, ścieżka 1, powierzenie, 50 000 zł, wkład 0, rozwój 38 680 i statutowe 11 320. Części I do VI wpisane i porównane z podglądem. Status „Niezłożony”, oświadczeń VII nie zaznaczaliśmy. Składa klient.
+- Wersja 2 przerobiona: 4 działania zamiast 7 (każde z kosztem), zakupy po podpisaniu umowy, ryzyka, ochrona małoletnich, prawa do nut. Tytuł skrócony, generator przyjmuje do 100 znaków.
+- Ekspert: 77/100 (próg 80). Potem weszły jego poprawki, bez kolejnej oceny (szacował 81 do 83 po poprawkach i odpowiedziach klienta).
+- WYKRYTE: klient pisał „dochód”, a generator pyta o przychód; sprzeczne informacje o dotacjach; projekt z budżetu obywatelskiego na 2027 (ryzyko podwójnego finansowania); niejasna stawka 100 zł/h; inny telefon w profilu generatora niż w mailu.
+- Mail z pytaniami i instrukcją w wersji roboczej (wątek 1a264f9b399419ed), czeka na „wyślij”. Odpowiedzi do 15.12 godz. 12.00, nabór do 16.12 godz. 12.00.
+- Czinar: mail z pytaniami WYSŁANY 14.12 o 21.50.
