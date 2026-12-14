@@ -36,7 +36,10 @@ Klientka przysłała login 14.12 rano (nie zapisujemy go nigdzie). Popraw:
 - Opis użycia AI (oświadczenie 11): ten sam tekst co u Wikingów (części III, IV i VI oraz kontrola kalkulacji w części V).
 - Oświadczenie nr 3 na **Tak**, nr 5 i 6 na **nie zalega** dopiero po potwierdzeniu klientki, że nie ma zaległości w US i ZUS (zapytaliśmy w mailu).
 
-## 4. Pozostałe ustalenia
+## 4. Pardus (SPWS), PROO 1a ścieżka 2, jeszcze nie w generatorze
+Login do generatora jeszcze nie dotarł (przypomnienie wysłane 14.12 ok. 22.55, wątek 1a1c565c6e07ae30). Gdy przyjdzie, wprowadź wersję 2 z poprawkami z jego maila z 14.12 15.52 (szczegóły w sprawy.md, wpis 14.12 22.55). Wersja 2 (SPWS_PROO_1a_2027_wersja_2.docx) poszła do klienta mailem 10.12 w tym samym wątku, załącznik jest w Gmailu.
+
+## 5. Pozostałe ustalenia
 - AMI to SPLOT (termin 28.12), nie generator NIW. Wersja 3 wysłana 14.12, pytania do 18.12.
 - Messenger: obie sesje odpisywały dziś klientom (Janek Okowalski). Przed każdą odpowiedzią sprawdź, czy ostatnia wiadomość w wątku nie jest już nasza.
 - Przypomnienia dla właściciela (ADHD) prowadzi sesja na drugim koncie: codziennie 7.42 lista „Na dziś” i przypomnienia o terminach 15.12, 16.12, 18.12, 22.12, 28.12 i 5.01. Nie dubluj ich.
