@@ -739,3 +739,18 @@ UWAGA dla obchodów: zgłoszenia z formularza kapitalownia.pl przychodzą od kon
 - Mail do klienta WYSŁANY 14.12 (wątek 1a20c550f8288823), 11 pytań, nowe zobowiązania i instrukcja złożenia. Odpowiedzi do 15.12 godz. 12.00, potem poprawki w generatorze. Nabór do 16.12 godz. 12.00.
 - Główne braki: 10 czy 17 wyjazdów w 2025 r., przykłady akcji, liczebność MDP, FSUSR 15 000 zł, cel dotacji 2 500 zł, właściciel remizy, ważność KPP.
 - Klient przysłał dane logowania mailem. Nie używamy ich ani nie zapisujemy, poproszony o zmianę hasła po złożeniu.
+
+## 14.12.2026 późnym wieczorem, Scena Współczesna, odpowiedź w sprawie Rady i VAT
+- Klient: członkini Rady, która prowadzi księgowość, ma odejść z Rady. Nową osobę wybiera Rada Fundatorów (§ 22 statutu), Rada musi mieć minimum 3 osoby. W PROO VAT netto zostaje, w NOWEFIO czekamy na jedno zdanie od księgowej.
+- Po odpowiedzi poprawić w PROO 110273 zapis „od 2020 r. na umowę o pracę”, bo umowa skończyła się 31.10.
+- Mail jest w wersji roboczej r5266119470528820521 (wątek 1a1a8225b596f27b), czeka na „wyślij”.
+
+## 14.12.2026 późnym wieczorem, Fundacja Agnieszki Czinar, PROO 1a nr 110586 wpisany w generatorze
+- Nowy wniosek, ścieżka 1, powierzenie, 50 000 zł, wkład 0, rozwój 35 300 i statutowe 14 700. Części I do VI wpisane i porównane z podglądem. Status „Niezłożony”, oświadczeń VII nie zaznaczaliśmy. Składa klientka.
+- Wersja 4 przerobiona: 7 działań zamiast 9 (każde z kosztem), terminy zakupów po podpisaniu umowy, książka po konsultacji psychologa, ryzyka, standardy ochrony małoletnich.
+- Ekspert: 72, po pierwszej korekcie 73/100 (próg 80). Potem weszły jego poprawki tekstu, bez kolejnej oceny (szacował ok. 78, a po odpowiedziach klientki ok. 81).
+- WYKRYTE: lista sprzętu ma te same sumy, które wcześniej klientka podała jako netto; w KRS brak wzmianek o sprawozdaniach za 2019 i 2022; na czinar.pl nie ma sprawozdań, więc w części I jest „Nie”; zarząd jednoosobowy, a § 14 wymaga dwóch innych członków do umów z członkiem zarządu; księgowość prowadzi dziś prezes, wpisany Robert Zwoliński na czas zadania.
+- Dorobek uzupełniony ze źródeł publicznych: 42 wpisy na blogu, 7 filmów na YouTube.
+- Mail z pytaniami i instrukcją jest w wersji roboczej r3567775254292354022 (wątek 1a26421754a212f5), czeka na „wyślij”. Odpowiedzi do 15.12 godz. 12.00, nabór do 16.12 godz. 12.00.
+- Klientka przysłała dane logowania mailem. Nie używamy ich ani nie zapisujemy, w mailu prośba o zmianę hasła.
+- SPLOT 2.0 (opłacony, nabór do 28.12): zaplanować inne koszty niż w PROO.
