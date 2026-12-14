@@ -817,3 +817,4 @@ Przejrzane grupy: NGO Polska, NGO, Wsparcie dla NGO, Formalności w NGO, DOTACJE
 - CheerfulFish6824, 434338129371071/1164690563002487. Chce otworzyć firmę od nowego roku i potem szukać dotacji, kujawsko-pomorskie. Ostrzeżenie o kolejności i pytanie o rejestrację w PUP. Możliwy klient, sprawdzić odpowiedź.
 
 Sprawdzone i bez błędów, nie prostować: Marta Jędro, Społeczne Agencje Najmu FERS 5.1 (regulamin III edycji, pkt 4.1, SAN może być wnioskodawcą) oraz „Ochrona zabytków” 2027.
+- 14.12 ok. 23.15 Messenger: Sylwester A. Naguszewski (stowarzyszenie miłośników wiatraków, chcą przenosić, remontować i udostępniać zabytkowe wiatraki) odpisał po miesiącu na wiadomość o SPLOT z 9.11. Odpisane: SPLOT nie sfinansuje samego remontu (priorytety CERV, regulamin kryterium 1), pasowałby projekt angażujący mieszkańców; pytanie, czy są w KRS. Jeśli zarejestrowani, rozważyć NIW i LGD.
