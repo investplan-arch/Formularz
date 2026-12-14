@@ -71,7 +71,7 @@ Follow-upy B: jak w A, w pierwszym zamiast „poprawność” zdanie o progach g
 
 ## 8. Bezpieczna wysyłka z Gmaila, audyt skrzynki 14.12.2026
 **Ustawienia domeny kapitalownia.pl (sprawdzone w DNS):**
-- SPF `v=spf1 a mx ~all` (serwer poczty hostingu 46.242.243.20). Formularz ze strony wysyła z 46.105.128.215, którego nie ma w SPF (raport DMARC: softfail). Do dopisania: `ip4:46.105.128.215`.
+- SPF `v=spf1 a mx ~all` (serwer poczty home.pl 46.242.243.20, NS dns.home.pl). Softfail z 46.105.128.215 w raporcie DMARC to serwer vsh215.proinet.pl, czyli przekierowanie u odbiorcy, a nie nasz nadawca (formularz wysyła przez mail() na home.pl). Tego IP NIE dopisujemy do SPF. SPF nie wymaga zmian.
 - DKIM selektor `dkim`, klucz 2048 bitów, przechodzi. DMARC `p=none` z raportami na kontakt@. To minimum, które Gmail, Yahoo i Microsoft wymagają, jest spełnione.
 - Google Postmaster Tools: kapitalownia.pl dodana i zweryfikowana 14.12.2026 (konto kapitalownia@gmail.com), stan „No issues”. Wskaźnik spamu (próg Gmaila 0,1–0,3%) sprawdzać raz w tygodniu i przed każdą większą partią.
 
