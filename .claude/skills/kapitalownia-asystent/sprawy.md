@@ -707,3 +707,12 @@ UWAGA dla obchodów: zgłoszenia z formularza kapitalownia.pl przychodzą od kon
 - Zmiany statutu (§ 5 pkt 19) nie było w KRS w odpisie ze stanem na 1.12.2026. We wniosku napisane, że wymaga wpisu.
 - Mail do klientki z pytaniami i instrukcją złożenia WYSŁANY 14.12 na polecenie właściciela (wątek 1a2113b98095fd6f), czekamy na odpowiedzi do 15.12 godz. 12.00. Zastępuje telefon z 14.12 godz. 16.00.
 - Generator: w ścieżce 1 nie ma stałego działania ani wartości pośrednich rezultatów, nie ma kosztów administracyjnych ani pola na załączniki.
+
+## 14.12.2026 ok. 16.26, Wikingowie wpisani do generatora NIW
+- PROO 1a ś1 nr 110331 (wartość 79 956 zł, dotacja 50 000 zł, środki własne 29 956 zł), części I do VI zapisane bez błędów walidacji i porównane po ponownym otwarciu, „Niezłożony”, część VII pusta. Składa klient.
+- Wszystkie uwagi klienta z wątku są uwzględnione. Przychód 203 659 zł za 2025 r. sprawdzony na skanie sprawozdania (2024 r. to 93 829 zł).
+- Ekspert przed poprawkami 71/100 (próg 80), po poprawkach szacował około 81, przedział 78–83. Bez ponownej oceny. Najwięcej dałyby jeszcze oferty na usługi i podpisana umowa sponsorska na 2027 r.
+- Zmiany względem wersji 7: działanie 11 (koordynacja) przeniesione do zarządzania, bo generator nie przyjmuje działań bez kosztów. Umowa sponsorska „w przygotowaniu”, zestawy z 2024 r. opisane, ceny usług jako szacunki, cel 46 700 zł na sezon 2028, udział programu z 5 klubami, karta umiejętności, drugi dzień próbny we wrześniu.
+- Do potwierdzenia przez klienta PRZED złożeniem: czy wpłaty zawodników są dobrowolne (jeśli są warunkiem udziału, opis nieodpłatności jest nieprawdziwy), czy koszty dni i startów dotyczą samej drużyny młodzieżowej, stan zestawów z 2024 r., NNW i ubezpieczenie sprzętu, pokrewieństwo Katarzyny Karlsbad z koordynatorem, nowe cele.
+- Mail do klienta z pytaniami i instrukcją złożenia jest w wersji roboczej w wątku 1a1e8c12499b4a90, czeka na „wyślij”. Właściciel napisał klientowi o 15.07, że wniosek będzie już złożony, mail to prostuje.
+- Generator: przy „Wsparciu” wkład własny wpisuje się w V.B 3.1, a w kosztorysie zaznacza się pozycje współfinansowane.
