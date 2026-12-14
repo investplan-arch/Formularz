@@ -730,3 +730,12 @@ UWAGA dla obchodów: zgłoszenia z formularza kapitalownia.pl przychodzą od kon
 - Ekspert: PROO 75, potem 78/100, NOWEFIO 72, potem 78/100 (próg 80). Po drugiej ocenie wpisano jeszcze 4 i 5 poprawek, bez kolejnej oceny. Brakuje głównie danych o dorobku fundacji.
 - Pytania do klienta: liczby z pracy fundacji, zestaw ADOS-2, rozbicie 1 500 zł i 60% czynszu, termin 24 rat i wykupu do 30.06.2029, kto podpisze umowę z prezes.
 - Mail z listą nowych zobowiązań i instrukcją złożenia jest w wersji roboczej r-590127786320622317 (wątek 1a1cb64edf94dc47), czeka na „wyślij”. Odpowiedzi do 15.12 godz. 12.00.
+
+## 14.12.2026 wieczorem, OSP Łazy, PROO 1a nr 105452 wpisany w generatorze
+- Cała treść III, IV, V i VI wpisana i porównana z podglądem, bez różnic. 51 500 zł, dotacja 50 000, wkład 1 500, inwestycyjne 13 500. Status „Niezłożony”. Oświadczeń VII nie zmieniano (klient zaznaczył sam, puste są punkt 9 i opis AI w 12). Składa klient.
+- Błędy zapisu u klienta: puste nazwy kosztów i puste pola 3.2.1, 3.2.2 i 3.3 w źródłach finansowania (trzeba wpisać 0). Pole REGON jest zablokowane, to nie brak.
+- Ekspert: 75, potem 80/100 (próg 80). Po drugiej ocenie weszły jeszcze 4 drobne poprawki, bez kolejnej oceny.
+- WAŻNE: na liście rezerwowej jest wniosek OSP nr 97819 (Moc Małych Społeczności 2026, 50 000 zł) z agregatem 9 000, laptopem, drukarką i rzutnikiem. W części VI i w ryzykach jest zapis o braku podwójnego finansowania i pierwszeństwie PROO, do potwierdzenia przez klienta.
+- Mail do klienta WYSŁANY 14.12 (wątek 1a20c550f8288823), 11 pytań, nowe zobowiązania i instrukcja złożenia. Odpowiedzi do 15.12 godz. 12.00, potem poprawki w generatorze. Nabór do 16.12 godz. 12.00.
+- Główne braki: 10 czy 17 wyjazdów w 2025 r., przykłady akcji, liczebność MDP, FSUSR 15 000 zł, cel dotacji 2 500 zł, właściciel remizy, ważność KPP.
+- Klient przysłał dane logowania mailem. Nie używamy ich ani nie zapisujemy, poproszony o zmianę hasła po złożeniu.
