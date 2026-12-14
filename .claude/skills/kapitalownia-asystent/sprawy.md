@@ -680,3 +680,12 @@ UWAGA dla obchodów: zgłoszenia z formularza kapitalownia.pl przychodzą od kon
   Pomijamy: zestawy programistyczne, kolejne skille marketingowe i humanizery (mamy już swoje). Katalog do przeglądania: aiready.pl/skille (246 skilli). Nieczynne dziś: auto-mate.space (domena wygasła), gildiaai.pl (adres się nie otwiera). Promptowego i Świata AI jako forum nie znaleziono.
   Tematy: wywiad z klientem po 5 pytań zamiast długiego formularza; testy na ok. 20 prawdziwych rozmowach; jeden skill do jednego zadania z listą popełnionych błędów; usługa sprawdzenia gotowego wniosku pisanego przez AI (cena to decyzja właściciela).
   Do naprawy u nas, nic nie zmieniono: hook blokada_maili.py ma matcher mcp__Gmail__, a w tej sesji narzędzia Gmaila mają nazwę z identyfikatorem, więc blokada tu NIE działa. Przy błędnym JSON oba hooki kończą się kodem 1, który nie blokuje. Sprzeczność: scenariusze.md C7b i styl.md od linii 109 w sprawie pytania „czy to bot”.
+
+## 14.12.2026 ok. 11.10, Underdog wpisany do generatora NIW
+- Matusik: mail z instrukcją wyszedł 14.12 o 9.29, Łukasz Matusik odpisał 9.55, właściciel odpowiedział „Zapoznaje się” (10.23).
+- **Underdog**: PROO 1a ś2 nr 109959 (297 820 zł) i NOWEFIO P2 nr 109962 (253 600 zł), części I do VI zapisane, oba „Niezłożony”, część VII pusta. Składa klient.
+- BLOKER: profil w generatorze ma NIP 7551934707, KRS i wykaz VAT podają 7551941794, numer domu jest w polu lokalu. Klient poprawia w „Organizacje” przed złożeniem.
+- Do potwierdzenia przez klienta: VAT TAK/NIE (puste), strona ze sprawozdaniami (roboczo „Nie”), 5 grup w NOWEFIO.
+- Ekspert przed poprawkami: PROO 75/100, NOWEFIO 65/100 (próg 80). Poprawki tylko w opisach, kwoty bez zmian, bez ponownej oceny.
+- Odpowiedź do klienta (chciał do 11.30) jest w wersji roboczej w wątku 1a22c577146e4c0f, czeka na „wyślij”. Starą wersję r-112739704848991621 (telefon 11.30) można usunąć.
+- Generator, nowe ustalenia: lista ścieżek PROO wymaga odpowiedzi o stronie ze sprawozdaniami. Nazwa działania min. 10 znaków, sposób monitorowania min. 20. Każde działanie musi mieć koszt większy od 0 (NOWEFIO w dowolnym roku). Stała pozycja „Rozwój instytucjonalny” w NOWEFIO przechodzi, gdy wszystkie jej pola są puste.
