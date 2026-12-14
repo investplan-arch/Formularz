@@ -696,5 +696,5 @@ UWAGA dla obchodów: zgłoszenia z formularza kapitalownia.pl przychodzą od kon
 - Ekspert przed poprawkami: PROO 76/100, NOWEFIO 72/100 (próg 80). Po naniesieniu poprawek nie było ponownej oceny, szacunek eksperta to 83–86 i 81–85. Kwoty roczne bez zmian.
 - Do potwierdzenia przez klienta: VAT (zaznaczone TAK), ok. 270 tys. zł innych przychodów w 2025 r., zatrudnienie członka Rady Fundacji przy OPP, podpisywanie umów z członkami zarządu, dostępność sali Wspólna, najwyższy przychód.
 - List intencyjny Adgar wydano tylko na konkurs m.st. Warszawy, nie załączać do NIW bez nowego listu.
-- Odpowiedź do klienta jest w wersji roboczej w wątku 1a1a8225b596f27b, czeka na „wyślij”. Zastępuje zapowiedź wspólnego telefonu z maila z 14.12 rano.
+- Mail do klienta z pytaniami i instrukcją złożenia WYSŁANY 14.12 na polecenie właściciela (wątek 1a1a8225b596f27b), czekamy na odpowiedzi do 15.12. Zastępuje zapowiedź wspólnego telefonu z maila z 14.12 rano.
 - Generator, nowe ustalenia: w PROO ścieżce 3 są dwa stałe działania, nr 1 strategia i nr 2 „Audyt zewnętrzny”. Wartości rezultatów w kolejnych latach nie mogą być niższe od bazowej, więc przy liczeniu narastająco baza to 0. Pole o podmiocie zewnętrznym w NOWEFIO ma min. 10 znaków.
