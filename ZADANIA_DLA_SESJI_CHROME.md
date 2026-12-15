@@ -46,3 +46,13 @@ Przeczytaj `.claude/skills/kapitalownia-asystent/cold_mailing_analiza.md`, sekcj
 - AMI to SPLOT (termin 28.12), nie generator NIW. Wersja 3 wysłana 14.12, pytania do 18.12.
 - Messenger: obie sesje odpisywały dziś klientom (Janek Okowalski). Przed każdą odpowiedzią sprawdź, czy ostatnia wiadomość w wątku nie jest już nasza.
 - Przypomnienia dla właściciela (ADHD) prowadzi sesja na drugim koncie: codziennie 7.42 lista „Na dziś” i przypomnienia o terminach 15.12, 16.12, 18.12, 22.12, 28.12 i 5.01. Nie dubluj ich.
+
+
+## 7. PILNE 15.12 ok. 10.00: Fundacja Wysłuchani, wprowadzić wersję 3 PROO 1a do generatora
+Justyna Żuk przysłała 15.12 o 9.49 dane logowania do generatora NIW (są w jej mailu w wątku „NIW 2027, PROO 1a dla Fundacji Wysłuchani”, w Gmailu; hasła nie zapisujemy w repo) i prosi o wprowadzenie wersji 3 wniosku. Wersja 3 jest w tym samym wątku (załącznik z 10.12). Wprowadzić wszystkie pola, zapisać bez błędów, nie składać. Klientka sama sprawdzi i złoży, potem zmieni hasło. Po wprowadzeniu dopisać numer wniosku w sprawy.md. Potwierdzenie dla klientki czeka w wersji roboczej r-4037931413799995157.
+
+## 8. Niezłomni 110321, dodatkowa poprawka z 14.12 23.07
+Usunąć „60 godzin” pracy Rady, zostaje samo przyjmowanie zestawień. Osoby do zastępstw (p. Oleksandra i p. Karolina) wiedzą, że są wpisane.
+
+## 9. Pardus (SPWS), nadal brak loginu
+15.12 9.53 zaakceptował wersję 2; A. Atanassow nie jest i nie był w zarządzie (tylko zewnętrzny wykonawca systemu). Wersja robocza odpowiedzi z prośbą o login do 15.00: r-5525898397033951441.
