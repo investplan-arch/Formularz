@@ -1140,6 +1140,402 @@
     "cena",
     "SPLOT"
    ]
+  },
+  {
+   "tekst": "Programy Ministra KiDN 2027 Gry wideo, Moda, Design, Nowe media: nabór w systemie SOP do 18 stycznia 2027 r., możliwość złożenia wniosku wyłącza się 19 stycznia 2027 o godz. 00:00; operator Instytut Przemysłów Kreatywnych",
+   "wartosci": [
+    "18 stycznia 2027",
+    "18.01.2027",
+    "18.01",
+    "18 stycznia",
+    "19 stycznia",
+    "00:00",
+    "2027"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/regulaminy/mkidn_2027_gry_wideo_regulamin.txt:550",
+   "tagi": [
+    "warunek",
+    "MKiDN"
+   ],
+   "slowa": [
+    "MKiDN",
+    "Programy Ministra",
+    "IPK",
+    "gry wideo",
+    "gier",
+    "moda",
+    "mody",
+    "design",
+    "nowe media",
+    "sektor kreatywn"
+   ],
+   "sprawdzono": "2026-12-15T23:53",
+   "waznosc_dni": 365
+  },
+  {
+   "tekst": "Programy MKiDN 2027 Gry wideo, Moda, Design, Nowe media: dotacja od 25 000 zł do 400 000 zł, preferowany maksymalny udział środków MKiDN 80% budżetu zadania (wkład własny min. 20%), bez możliwości wnioskowania o kwotę wyższą",
+   "wartosci": [
+    "25 000 zł",
+    "25 000",
+    "25 tys.",
+    "400 000 zł",
+    "400 000",
+    "400 tys.",
+    "80%",
+    "20%"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/regulaminy/mkidn_2027_gry_wideo_regulamin.txt:1594",
+   "tagi": [
+    "warunek",
+    "MKiDN"
+   ],
+   "slowa": [
+    "MKiDN",
+    "Programy Ministra",
+    "IPK",
+    "gry wideo",
+    "gier",
+    "moda",
+    "mody",
+    "design",
+    "nowe media",
+    "sektor kreatywn"
+   ],
+   "sprawdzono": "2026-12-15T23:53",
+   "waznosc_dni": 365
+  },
+  {
+   "tekst": "Programy MKiDN 2027 Gry wideo, Moda, Design, Nowe media: jeden wnioskodawca może złożyć maksymalnie 1 wniosek w programie; zadania tylko roczne, realizacja 1.01.2027 - 31.12.2027",
+   "wartosci": [
+    "1 wniosek",
+    "jeden wniosek",
+    "1.01.2027",
+    "01.01.2027",
+    "31.12.2027",
+    "31 grudnia 2027",
+    "2027"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/regulaminy/mkidn_2027_gry_wideo_regulamin.txt:1448",
+   "tagi": [
+    "warunek",
+    "MKiDN"
+   ],
+   "slowa": [
+    "MKiDN",
+    "Programy Ministra",
+    "IPK",
+    "gry wideo",
+    "gier",
+    "moda",
+    "mody",
+    "design",
+    "nowe media",
+    "sektor kreatywn"
+   ],
+   "sprawdzono": "2026-12-15T23:53",
+   "waznosc_dni": 365
+  },
+  {
+   "tekst": "Programy MKiDN 2027 Gry wideo, Moda, Design, Nowe media: wnioski mogą składać samorządowe instytucje kultury (bez współprowadzonych z ministrem), osoby fizyczne prowadzące działalność gospodarczą i podmioty gospodarcze wpisane do CEIDG, KRS lub ewidencji uczelni niepublicznych (działalność niezawieszona w dniu składania wniosku) oraz organizacje pozarządowe; osoba fizyczna bez działalności nie może",
+   "wartosci": [
+    "CEIDG",
+    "KRS"
+   ],
+   "zrodlo": "https://www.gov.pl/attachment/9d3e4214-e3e6-4d15-b7b2-b595afb1c4d0",
+   "tagi": [
+    "warunek",
+    "MKiDN"
+   ],
+   "slowa": [
+    "MKiDN",
+    "Programy Ministra",
+    "IPK",
+    "gry wideo",
+    "gier",
+    "moda",
+    "mody",
+    "design",
+    "nowe media",
+    "sektor kreatywn"
+   ],
+   "sprawdzono": "2026-12-15T23:53",
+   "waznosc_dni": 365
+  },
+  {
+   "tekst": "Budżety Programów MKiDN 2027: Gry wideo 15 000 000 zł, Moda 10 000 000 zł, Design 5 000 000 zł, Nowe media 3 000 000 zł (łącznie 33 mln zł, w etapie konkursowym odpowiednio 12 750 000, 8 500 000, 4 250 000 i 2 550 000 zł)",
+   "wartosci": [
+    "15 000 000 zł",
+    "15 mln zł",
+    "15 mln",
+    "10 000 000 zł",
+    "10 mln zł",
+    "10 mln",
+    "5 000 000 zł",
+    "5 mln zł",
+    "5 mln",
+    "3 000 000 zł",
+    "3 mln zł",
+    "3 mln",
+    "33 mln zł",
+    "33 mln",
+    "12 750 000",
+    "8 500 000",
+    "4 250 000",
+    "2 550 000"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/regulaminy/mkidn_2027_gry_wideo_regulamin.txt:225",
+   "tagi": [
+    "warunek",
+    "MKiDN"
+   ],
+   "slowa": [
+    "MKiDN",
+    "Programy Ministra",
+    "IPK",
+    "gry wideo",
+    "gier",
+    "moda",
+    "mody",
+    "design",
+    "nowe media",
+    "sektor kreatywn"
+   ],
+   "sprawdzono": "2026-12-15T23:53",
+   "waznosc_dni": 365
+  },
+  {
+   "tekst": "Programy MKiDN 2027 (sektory kreatywne): z dotacji nie można finansować wydatków majątkowych, inwestycyjnych, środków trwałych ani wartości niematerialnych i prawnych niezależnie od wartości, ani wynagrodzenia osoby fizycznej prowadzącej działalność gospodarczą będącej beneficjentem; koszty dodatkowe (obsługa biurowa, prawna, PR, finansowa) max 10% dotacji i max 30 000 zł; ponad 10% dotacji na koszty spoza wykazu to błąd formalny",
+   "wartosci": [
+    "10%",
+    "30 000 zł",
+    "30 000"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/regulaminy/mkidn_2027_gry_wideo_regulamin.txt:2043",
+   "tagi": [
+    "warunek",
+    "MKiDN"
+   ],
+   "slowa": [
+    "MKiDN",
+    "Programy Ministra",
+    "IPK",
+    "gry wideo",
+    "gier",
+    "moda",
+    "mody",
+    "design",
+    "nowe media",
+    "sektor kreatywn"
+   ],
+   "sprawdzono": "2026-12-15T23:53",
+   "waznosc_dni": 365
+  },
+  {
+   "tekst": "Programy MKiDN 2027 (sektory kreatywne): wkład własny tylko finansowy, nie liczy się wycena pracy wolontariuszy ani wkładu rzeczowego; dopuszczony barter ujęty w księgach; można wnioskować o wyższy udział dotacji lub 100% z uzasadnieniem",
+   "wartosci": [
+    "100%",
+    "80%",
+    "20%"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/regulaminy/mkidn_2027_gry_wideo_regulamin.txt:2077",
+   "tagi": [
+    "warunek",
+    "MKiDN"
+   ],
+   "slowa": [
+    "MKiDN",
+    "Programy Ministra",
+    "IPK",
+    "gry wideo",
+    "gier",
+    "moda",
+    "mody",
+    "design",
+    "nowe media",
+    "sektor kreatywn"
+   ],
+   "sprawdzono": "2026-12-15T23:53",
+   "waznosc_dni": 365
+  },
+  {
+   "tekst": "Programy MKiDN 2027: ocena wniosku max 100 pkt (ocena podstawowa eksperta 0-60 pkt, rekomendacja eksperta 0-40 pkt tylko przy min. 45 pkt w ocenie podstawowej, ocena organizacyjna może obniżyć wynik o 1-10 pkt); rekomendacji nie dostaje zadanie z oceną końcową poniżej 60 pkt; rezerwa ministra od 40 pkt; brak trybu odwoławczego w dokumentach",
+   "wartosci": [
+    "100 pkt",
+    "60 pkt",
+    "40 pkt",
+    "45 pkt",
+    "0-60",
+    "0-40",
+    "1-10"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/regulaminy/mkidn_2027_zarzadzenie_zasady_oceny.txt:434",
+   "tagi": [
+    "warunek",
+    "MKiDN"
+   ],
+   "slowa": [
+    "MKiDN",
+    "Programy Ministra",
+    "IPK",
+    "gry wideo",
+    "gier",
+    "moda",
+    "mody",
+    "design",
+    "nowe media",
+    "sektor kreatywn"
+   ],
+   "sprawdzono": "2026-12-15T23:53",
+   "waznosc_dni": 365
+  },
+  {
+   "tekst": "Programy MKiDN 2027: kto złoży wniosek do 4 stycznia 2027 r., dostaje od instytucji zarządzającej mailem informację o błędach i uchybieniach formalnych; uchybienia poprawia się w 7 dni; wyniki naboru do 3 miesięcy od zamknięcia naboru",
+   "wartosci": [
+    "4 stycznia 2027",
+    "4.01.2027",
+    "4 stycznia",
+    "7 dni",
+    "3 miesięcy",
+    "3 miesiące"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/regulaminy/mkidn_2027_gry_wideo_regulamin.txt:590",
+   "tagi": [
+    "warunek",
+    "MKiDN"
+   ],
+   "slowa": [
+    "MKiDN",
+    "Programy Ministra",
+    "IPK",
+    "gry wideo",
+    "gier",
+    "moda",
+    "mody",
+    "design",
+    "nowe media",
+    "sektor kreatywn"
+   ],
+   "sprawdzono": "2026-12-15T23:53",
+   "waznosc_dni": 365
+  },
+  {
+   "tekst": "Programy MKiDN 2027 (sektory kreatywne): dofinansowanie dla przedsiębiorstw wyłącznie jako pomoc de minimis, limit 300 000 euro na jedno przedsiębiorstwo w okresie trzech lat",
+   "wartosci": [
+    "300 000 €",
+    "300 000 euro",
+    "300 000",
+    "3 lat",
+    "trzech lat"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/regulaminy/mkidn_2027_gry_wideo_regulamin.txt:1295",
+   "tagi": [
+    "warunek",
+    "MKiDN"
+   ],
+   "slowa": [
+    "MKiDN",
+    "Programy Ministra",
+    "IPK",
+    "gry wideo",
+    "gier",
+    "moda",
+    "mody",
+    "design",
+    "nowe media",
+    "sektor kreatywn"
+   ],
+   "sprawdzono": "2026-12-15T23:53",
+   "waznosc_dni": 365
+  },
+  {
+   "tekst": "Programy IPK 2025/2026 (poprzednicy programów MKiDN 2027, dane historyczne): Polska_Kreatywni Moda 30 dotacji na 789 wniosków (3,8%), Rozwój Sektorów Kreatywnych 60 na 676 (8,9%), Program Wsparcia Gier Wideo 20 na 270 (7,4%); razem 110 na 1735 (6,3%); najniższa ocena z dotacją ok. 79-80 pkt",
+   "wartosci": [
+    "30",
+    "789",
+    "3,8%",
+    "60",
+    "676",
+    "8,9%",
+    "20",
+    "270",
+    "7,4%",
+    "110",
+    "1735",
+    "6,3%",
+    "79 pkt",
+    "80 pkt",
+    "1 na 16",
+    "1 na 26"
+   ],
+   "zrodlo": "https://ipk.gov.pl/programy/polska-kreatywni-moda-pkm-2025-2026",
+   "tagi": [
+    "warunek",
+    "MKiDN",
+    "historia"
+   ],
+   "slowa": [
+    "MKiDN",
+    "Programy Ministra",
+    "IPK",
+    "gry wideo",
+    "gier",
+    "moda",
+    "mody",
+    "design",
+    "nowe media",
+    "sektor kreatywn"
+   ],
+   "sprawdzono": "2026-12-15T23:53",
+   "waznosc_dni": 365
+  },
+  {
+   "tekst": "Program MKiDN Moda 2027: produkcja pilotażowa lub krótkoseryjna kolekcji maksymalnie 2 lub 3 sety prototypów po 35 sztuk każdy (sformułowanie regulaminu, do doprecyzowania w IPK)",
+   "wartosci": [
+    "35 sztuk",
+    "35 szt.",
+    "2 lub 3"
+   ],
+   "zrodlo": "https://www.gov.pl/attachment/041092a6-771c-4764-a2b1-8182180a0cc3",
+   "tagi": [
+    "warunek",
+    "MKiDN"
+   ],
+   "slowa": [
+    "moda",
+    "mody",
+    "kolekcj",
+    "MKiDN"
+   ],
+   "sprawdzono": "2026-12-15T23:53",
+   "waznosc_dni": 365
+  },
+  {
+   "tekst": "Stan 15.12.2026: nabór do programów MKiDN 2027 Gry wideo, Moda, Design, Nowe media ogłoszony, wnioski w SOP do 18.01.2027, formularze w SOP jeszcze nieuruchomione (MKiDN poinformuje o uruchomieniu)",
+   "wartosci": [
+    "18.01.2027",
+    "18 stycznia 2027",
+    "18 stycznia",
+    "15.12.2026"
+   ],
+   "zrodlo": "https://www.gov.pl/web/kultura/programy-2027",
+   "tagi": [
+    "nabor",
+    "MKiDN"
+   ],
+   "slowa": [
+    "MKiDN",
+    "Programy Ministra",
+    "IPK",
+    "gry wideo",
+    "gier",
+    "moda",
+    "mody",
+    "design",
+    "nowe media",
+    "sektor kreatywn"
+   ],
+   "sprawdzono": "2026-12-15T23:53",
+   "waznosc_dni": 3
   }
  ]
 }
