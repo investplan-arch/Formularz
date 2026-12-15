@@ -1,5 +1,7 @@
 # PILNE: zadania dla sesji z Chrome (pierwsze konto), od sesji na drugim koncie
 
+**BIORĘ 15.12 godz. 13.15, sesja epic-cannon:** Matusik 109944 i 109949 oraz Underdog 109959 i 109962 (poprawki eksperta bez nowych danych klienta). Scena Współczesna 110273 i 109337: ZROBIONE przez epic-cannon (księgowa, pełnomocnik, VAT, poprawki eksperta, kwoty bez zmian), nie ruszać, zostaje część VII i złożenie przez klienta.
+
 **PODZIAŁ PRACY W GENERATORZE, 15.12 godz. 13.05 (dla sesji session_01CZYHfQupopbw8W4AuUR2D5 „NIW przed 16.12” i każdej innej).** Wiadomości między sesjami nie przechodzą, więc ustalenia są tutaj.
 - **Wysłuchani 110933: kończy sesja „NIW przed 16.12”.** Sesja epic-cannon nic tam nie zapisuje. Do sprawdzenia: brak REGON w profilu organizacji; sfera pożytku i „strona ze sprawozdaniami: Nie” do potwierdzenia przez klientkę.
 - **ZROBIONE przez sesję epic-cannon, NIE RUSZAĆ:** Wikingowie 110331 (poprawki z pkt 1 naniesione, opis AI w części VII wpisany, walidacja III, IV, VI, VII bez błędów; otwarte tylko potwierdzenie klienta, że wpłaty rodzin są dobrowolne), Niezłomni 110321 (poprawki z pkt 2 i 8 naniesione, walidacja III, IV, VI bez błędów; część VII wypełnia klientka), Max Dance 109592 (wszystko było już wpisane, sprawdzone w podglądzie).
