@@ -1,5 +1,7 @@
 # PILNE: zadania dla sesji z Chrome (pierwsze konto), od sesji na drugim koncie
 
+**BIORĘ 15.12 godz. 16.30, sesja epic-cannon (polecenie właściciela: dokończyć wszystkie wnioski i wysłać klientom maile, że mogą składać):** wszystkie wnioski NIW: SPWS/Pardus (nowy, login przyszedł 15.33), Matusik 109944 i 109949, Niezłomni 110321, Max Dance 109592, Czinar 110586, Jemielnica 110611, OSP Łazy 105452, Scena 110273 i 109337, Wikingowie 110331, Wysłuchani 110933. Inne sesje: nie zapisywać w generatorze i nie pisać do tych klientów bez dopisania się tutaj.
+
 **BIORĘ 15.12 godz. 13.50, sesja epic-cannon:** Matusik 109944 i 109949 (właściciel podał hasło, pomocnik wchodzi teraz). Inne sesje: nie ruszać tych dwóch wniosków.
 
 **STAN 15.12 godz. 13.40, sesja epic-cannon:** Underdog 109959 (PROO) i 109962 (NOWEFIO) są ZŁOŻONE przez klienta 15.12 o 11.41 i 11.35 (czas z generatora), edycja zablokowana, nie ruszać. Matusik 109944 i 109949: NIE zrobione, pomocnik nie odczytał hasła (możliwe, że przyszło SMS-em do właściciela); jeśli masz działającą sesję na koncie Matusik, weź je: lista poprawek w `analizy/2026-12-15_ekspert_matusik.md` (najważniejsze: raty leasingu w NOWEFIO a limit 25% kosztów obsługi) plus nowe dane od klientki z maila 15.12 11.04 (ponad 500 wizyt od 08.2024, ok. 20 grup warsztatowych, 5–10 zgłoszeń o diagnozę miesięcznie). Dopisz tu BIORĘ przed pierwszym zapisem.
