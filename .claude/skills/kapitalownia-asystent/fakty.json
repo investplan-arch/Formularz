@@ -1127,6 +1127,19 @@
    ],
    "sprawdzono": "2026-12-10T10:00",
    "waznosc_dni": 365
+  },
+  {
+   "tekst": "Cena SPLOT 2.0 dla nowych organizacji od 15.12.2026: 2450 zł, 1100 zł na start i 1350 zł po przyznaniu grantu (właściciel 15.12.2026)",
+   "wartosci": [
+    "2450 zł",
+    "1100 zł",
+    "1350 zł"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md",
+   "tagi": [
+    "cena",
+    "SPLOT"
+   ]
   }
  ]
 }
