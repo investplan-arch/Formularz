@@ -1,0 +1,51 @@
+ŹRÓDŁO: https://www.gov.pl/attachment/a7292c47-1637-46cf-9bbd-dae6faae9a32 | Analiza marketingowa - Szablon (docx, obowiązkowy załącznik do zadań prototypowych w Gry wideo 2027) | pobrano 2026-12-15 | tekst z PDF (pdftotext -layout, zbite spacje); numery stron w treści jako samotne liczby przed słowem Strona
+Analiza marketingowa - Szablon
+ANALIZA MARKETINGOWA
+1.
+Tytuł gry wideo
+Wpisz docelowy tytuł gry lub nazwę roboczą, którą posługujecie się wewnętrznie.
+2.
+Gatunek
+Podaj gatunek gry oraz ewentualnie podgatunki.
+3.
+Pozycjonowanie
+Wyjaśnij, jak gra będzie pozycjonowana na rynku. (np. „Indie premium dla graczy szukających głębokich narracji”, „gra rodzinna dostępna na Switcha”, „niskobudżetowa gra retro dla fanów pixel artu”.) Uwzględnij np. niszę, segment rynku, poziom trudności, platformy.
+4.
+Cena i dystrybucja
+Określ planowaną cenę gry oraz sposób jej dystrybucji.
+5.
+Opis / Elevator Pitch
+Napisz krótką, zwięzłą prezentację gry, która w kilku zdaniach będzie zachęcać odbiorcę (np. inwestora lub gracza), Powinna ona zawierać unikalny pomysł, styl i klimat gry.
+(max. 500 znaków)
+6.
+Gameplay
+Opisz, na czym polega rozgrywka. Napisz, co gracz robi w grze. (np. eksploruje, rozwiązuje zagadki, walczy, buduje, podejmuje decyzje moralne itd.) Uwzględnij główne mechaniki i styl interakcji.
+(max. 500 znaków)
+7.
+Konkurencja
+Wskaż gry, z którymi Twoja gra będzie konkurować. Podaj od 2 do 5 tytułów, które są podobne pod względem gatunku, odbiorców lub stylu. Możesz też krótko skomentować, czym Twoja gra się od nich różni (np. bardziej niszowa, bardziej dostępna, z innym klimatem).
+8.
+Key Features
+Wymień najważniejsze cechy gry. (np. „nieliniowa fabuła z pięcioma zakończeniami”, „stylizowana grafika nawiązująca do secesji”, „polska ścieżka dźwiękowa nagrana przez kwartet smyczkowy”, „symulacja relacji społecznych”).
+9.
+Target / Odbiorca
+Opisz, kto będzie odbiorcą gry. Uwzględnij grupy demograficzne (wiek, płeć, kraj/region), platformy (PC, konsole, mobile), poziom doświadczenia graczy, zainteresowania (np. „fani gier z silną narracją i stylizowaną grafiką”). Możesz dodać insighty o ich zachowaniach konsumenckich.
+(max. 1.000 znaków)
+10.
+Media
+Wskaż planowane kanały promocji.
+(max. 500 znaków)
+11.
+USP – Unique Selling Point
+Napisz, co wyróżnia Twoją grę na tle innych. Dlaczego ktoś miałby zagrać właśnie w nią?
+(max. 500 znaków)
+12.
+Analiza SWOT
+Strength – Mocne strony
+Co stanowi o sile Twojej gry?
+Weakness - Słabe strony
+Co może stanowić ograniczenie Twojej gry?
+Opportunity – Szanse
+Jakie trendy lub zjawiska rynkowe możesz wykorzystać?
+Threat – Zagrożenia
+Jakie czynniki mogą zagrozić sukcesowi gry?
