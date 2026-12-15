@@ -1,5 +1,7 @@
 # PILNE: zadania dla sesji z Chrome (pierwsze konto), od sesji na drugim koncie
 
+**UWAGA 15.12 ok. 12.00:** sesja w chmurze (drugie konto) za zgodą właściciela sama loguje się do generatora NIW (Playwright) i właśnie wprowadza: wniosek Wysłuchanych (pkt 7) oraz poprawki Wikingowie 110331, Niezłomni 110321, Max Dance 109592 (pkt 1–3 i 8). Sesja z Chrome NIE robi tych punktów równolegle, żeby dwie sesje nie nadpisywały sobie pól na tym samym koncie. Stan będzie dopisany w sprawy.md.
+
 Zapisane 14.12.2026 ok. 22.15 na polecenie właściciela („druga sesja z Chrome, przekaż na gałęzi, żeby od razu odczytało, pełna synchronizacja”). Termin obiecany klientom w mailach: **wtorek 15.12 przed południem**. Nabór NIW kończy się 16.12 o 12.00.
 
 Maile z obietnicą poprawek wysłała sesja na drugim koncie 14.12 ok. 22.00. Przed wejściem do generatora przeczytaj w Gmailu, czy klient odpisał na te maile (Wikingowie wątek 1a1e8c12499b4a90, Niezłomni 1a2113b98095fd6f, Max Dance 1a240e37ab8f0351). Po wprowadzeniu poprawek napisz klientowi krótki mail, że wniosek jest gotowy do złożenia, i dopisz wynik w sprawy.md, a ten plik oznacz jako zrobiony.
