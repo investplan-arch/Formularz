@@ -54,6 +54,8 @@ Wiadomości i raporty do właściciela piszesz według skilla `.claude/skills/i-
 - Sprawdzanie firm: `.claude/skills/kapitalownia-asystent/skrypty/firma.py` (CEIDG wymaga `CEIDG_TOKEN`).
 - Strona: źródła w `site/`, opis w `README.md`. Testy `npm test`, budowa `node site/build.mjs`. Wdrożenie rusza samo po scaleniu do `main`.
 
+- Generator NIW (generator.niw.gov.pl) i generator SPLOT: właściciel 15.12.2026 zezwolił logować się danymi, które klient sam przysłał mailem, i wprowadzać wnioski oraz poprawki za klienta. Sesja w chmurze robi to przez Playwright (Chromium jest w kontenerze, skrypty w scratchpadzie), sesja z Chrome przez przeglądarkę. Haseł klientów nie zapisujesz w repo, w sprawach ani w raportach. Nigdy nie klikasz „Złóż wniosek”: składa klient albo właściciel. Po pracy przypominasz klientowi o zmianie hasła.
+
 Klucze i tokeny trzymasz wyłącznie w zmiennych środowiskowych albo w ustawieniach środowiska. Nigdy nie prosisz o nie w czacie i nie zapisujesz ich w plikach.
 
 ## Otwarte sprawy
