@@ -2,7 +2,7 @@
 
 **o przygotowanie wniosku i obsługę rozliczenia grantu w programie SPLOT 2.0**
 
-zawarta w dniu ...... listopada 2026 r. pomiędzy
+zawarta w dniu ...... grudnia 2026 r. pomiędzy
 
 {WYKONAWCA}, prowadzącym jednoosobową działalność gospodarczą wpisaną do CEIDG, NIP 7393982505, działającym pod marką Kapitałownia, e‑mail kontakt@kapitalownia.pl, zwanym dalej Wykonawcą,
 
@@ -24,9 +24,9 @@ a
 
 **§ 2. Obowiązki Zamawiającego**
 
-1. Zamawiający wypełni formularz informacyjny udostępniony przez Wykonawcę i przekaże prawdziwe i kompletne informacje o organizacji i planowanych działaniach. Zamawiający odpowiada za prawdziwość tych informacji.
+1. Zamawiający odpowie na pytania Wykonawcy i przekaże prawdziwe i kompletne informacje o organizacji i planowanych działaniach. Zamawiający odpowiada za prawdziwość tych informacji.
 
-2. Zamawiający samodzielnie złoży wniosek w generatorze wniosków Naboru i podpisze wymagane oświadczenia, przy czym Wykonawca przekaże instrukcję złożenia wniosku.
+2. Zamawiający założy konto w generatorze wniosków Naboru i przekaże Wykonawcy e‑mailem dane logowania. Wykonawca wprowadzi wniosek do generatora i złoży go w imieniu Zamawiającego po zaakceptowaniu przez Zamawiającego ostatecznej wersji wniosku w wiadomości e‑mail. Treść oświadczeń składanych we wniosku Zamawiający potwierdza samodzielnie. Wykonawca używa danych logowania wyłącznie do realizacji umowy i po złożeniu wniosku przypomina o zmianie hasła.
 
 3. Zamawiający poinformuje Wykonawcę e‑mailem o wyniku Naboru, o zawarciu umowy o powierzenie grantu oraz o otrzymaniu każdej transzy grantu w terminie 7 dni od tych zdarzeń.
 
@@ -34,21 +34,21 @@ a
 
 **§ 3. Terminy**
 
-1. Wykonawca przekaże Zamawiającemu projekt wniosku do akceptacji w terminie 7 dni roboczych od otrzymania wypełnionego formularza i płatności, o której mowa w § 4 ust. 2 pkt 1.
+1. Wykonawca przekaże Zamawiającemu projekt wniosku do akceptacji w terminie 5 dni roboczych od otrzymania odpowiedzi na pytania Wykonawcy i płatności, o której mowa w § 4 ust. 2 pkt 1, nie później jednak niż 23 grudnia 2026 r., jeżeli odpowiedzi i płatność wpłyną do 18 grudnia 2026 r.
 
-2. Aby zachować termin Naboru (28 grudnia 2026 r., godz. 12.00), Zamawiający przekaże formularz najpóźniej do 14 grudnia 2026 r. Za opóźnienie wynikające z późniejszego przekazania formularza Wykonawca nie odpowiada.
+2. Aby zachować termin Naboru (28 grudnia 2026 r., godz. 12.00), Zamawiający przekaże odpowiedzi na pytania Wykonawcy najpóźniej do 18 grudnia 2026 r., a uwagi do projektu wniosku w ciągu 2 dni roboczych od jego otrzymania. Za opóźnienie wynikające z późniejszego przekazania informacji Wykonawca nie odpowiada.
 
 3. Dokumenty są przekazywane e‑mailem.
 
 **§ 4. Wynagrodzenie**
 
-1. Za wykonanie umowy Zamawiający zapłaci Wykonawcy wynagrodzenie w łącznej kwocie 1900 zł (słownie tysiąc dziewięćset złotych). Wszystkie kwoty w umowie są kwotami brutto.
+1. Za wykonanie umowy Zamawiający zapłaci Wykonawcy wynagrodzenie w łącznej kwocie 2450 zł (słownie dwa tysiące czterysta pięćdziesiąt złotych). Wszystkie kwoty w umowie są kwotami brutto.
 
 2. Wynagrodzenie jest płatne w dwóch częściach
 
-   1) 850 zł za przygotowanie wniosku, płatne przy zawarciu umowy przez stronę płatności Stripe, na podstawie faktury,
+   1) 1100 zł za przygotowanie wniosku, płatne przy zawarciu umowy przelewem na rachunek bankowy Wykonawcy, na podstawie faktury,
 
-   2) 1050 zł za obsługę rozliczenia i koordynację w okresie realizacji projektu, płatne wyłącznie w przypadku przyznania grantu, w terminie 14 dni od otrzymania przez Zamawiającego I transzy grantu, na podstawie faktury.
+   2) 1350 zł za obsługę rozliczenia i koordynację w okresie realizacji projektu, płatne wyłącznie w przypadku przyznania grantu, w terminie 14 dni od otrzymania przez Zamawiającego I transzy grantu, na podstawie faktury.
 
 3. Jeżeli grant nie zostanie przyznany, druga część wynagrodzenia nie jest należna, a Zamawiający nie ponosi żadnych dalszych kosztów. Pierwsza część wynagrodzenia nie podlega zwrotowi, ponieważ dotyczy wykonanej pracy.
 
@@ -74,7 +74,7 @@ Z chwilą zapłaty pierwszej części wynagrodzenia Zamawiający może bez ogran
 
 **§ 8. Odpowiedzialność**
 
-1. Wykonawca nie odpowiada za skutki podania przez Zamawiającego nieprawdziwych lub niepełnych informacji, niezłożenia wniosku w terminie przez Zamawiającego ani za decyzje Grantodawcy.
+1. Wykonawca nie odpowiada za skutki podania przez Zamawiającego nieprawdziwych lub niepełnych informacji, nieprzekazania informacji, danych logowania albo akceptacji wniosku w terminach z § 3 ani za decyzje Grantodawcy.
 
 2. Odpowiedzialność Wykonawcy z tytułu umowy jest ograniczona do wysokości otrzymanego wynagrodzenia.
 

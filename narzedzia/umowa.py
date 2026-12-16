@@ -83,6 +83,8 @@ def main():
               "{ZAL_GRY}": ", a w przypadku zadania polegającego na tworzeniu prototypu gry także załącznik „Analiza marketingowa” według szablonu Programu" if prog.lower() == "gry wideo" else "",
               "{REPREZENTACJA}": ", zwanym dalej Zamawiającym." if a.jdg else ", reprezentowaną przez ................................................................, zwaną dalej Zamawiającym."}
     szablon = (SZABLONY / f"umowa_{a.program}.md").read_text()
+    if zam.startswith("Stowarzyszeniem"):
+        szablon = szablon.replace(", reprezentowaną przez", ", reprezentowanym przez").replace("zwaną dalej Zamawiającym", "zwanym dalej Zamawiającym")
     for k, v in mk.items():
         szablon = szablon.replace(k, v)
     md = szablon.replace("{WYKONAWCA}", wyk).replace("{ZAMAWIAJACY}", zam).replace("{START}", a.start).replace("{SCIEZKA}", a.sciezka).replace("{PRZEDMIOT}", a.przedmiot).replace("{WYNAGRODZENIE}", a.wynagrodzenie)

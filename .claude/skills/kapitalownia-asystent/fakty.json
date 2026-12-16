@@ -1721,6 +1721,25 @@
    ],
    "sprawdzono": "2026-12-16T08:14",
    "waznosc_dni": 365
+  },
+  {
+   "tekst": "MKiDN Infrastruktura kultury 2027: dofinansowanie od 50 000 do 700 000 zł rocznie, wnioskodawcy NGO (firmy nie)",
+   "wartosci": [
+    "700 tys zł",
+    "700 tys. zł",
+    "50 000 zł",
+    "700 000 zł"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/regulaminy/mkidn_2027_infrastruktura_kultury_regulamin.txt:179",
+   "tagi": [
+    "warunek"
+   ],
+   "slowa": [
+    "Infrastruktura kultury",
+    "sprzętu"
+   ],
+   "sprawdzono": "2026-12-16T08:35",
+   "waznosc_dni": 365
   }
  ]
 }
