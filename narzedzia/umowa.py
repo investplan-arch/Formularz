@@ -53,6 +53,8 @@ def main():
     ap.add_argument("--nazwa-programu", default="", help="mkidn: nazwa programu, np. \"Gry wideo\"")
     ap.add_argument("--operator", default="", help="mkidn: instytucja zarządzająca programem; dla Gry wideo, Moda, Design, Nowe media domyślnie IPK")
     ap.add_argument("--kwoty", choices=["netto", "brutto"], help="mkidn: domyślnie netto (właściciel 16.12.2026)")
+    ap.add_argument("--procent", help="mkidn: nadpisuje część procentową, np. \"3% netto\" (gdy start jest brutto, a procent netto)")
+    ap.add_argument("--zdanie-kwoty", dest="zdanie_kwoty", help="mkidn: nadpisuje zdanie o netto/brutto w umowie")
     ap.add_argument("--jdg", action="store_true", help="mkidn: zamawiający to osoba prowadząca jednoosobową działalność (bez reprezentacji)")
     a = ap.parse_args()
     wyk = os.environ.get("WYKONAWCA")
@@ -76,8 +78,10 @@ def main():
         else:
             a.kwoty = a.kwoty or "netto"
             start, procent, kwoty = a.start if a.start != "2250 zł" else f"1500 zł {a.kwoty}", f"2,5% {a.kwoty}", a.kwoty
+        if a.procent: procent = a.procent
         zdanie = ("Wszystkie kwoty w umowie są kwotami netto, do których Wykonawca doliczy podatek VAT według obowiązującej stawki."
                   if kwoty == "netto" else "Wszystkie kwoty w umowie są kwotami brutto.")
+        if a.zdanie_kwoty: zdanie = a.zdanie_kwoty
         mk = {"{PROGRAM}": kreatywne.get(prog.lower().rstrip("."), prog), "{OPERATOR}": operator, "{PROCENT}": procent, "{KWOTY}": zdanie,
               "{START}": start,
               "{ZAL_GRY}": ", a w przypadku zadania polegającego na tworzeniu prototypu gry także załącznik „Analiza marketingowa” według szablonu Programu" if prog.lower() == "gry wideo" else "",
