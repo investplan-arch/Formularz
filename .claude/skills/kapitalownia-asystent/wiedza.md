@@ -5,7 +5,7 @@ Stan na październik 2026. Gdy właściciel zmieni cenę, link albo zakres, aktu
 ## Spis treści
 - Firma
 - Kanały i linki
-- Cennik (jak podajesz cenę, duże projekty, pozostałe usługi)
+- Cennik (jak podajesz cenę, Programy Ministra Kultury 2027, duże projekty, pozostałe usługi)
 - Etapy sprawy
 - Programy, które prowadzimy najczęściej
 - Realia rynku
@@ -126,6 +126,93 @@ Konkurs 2/2026: nabór 2–30.11.2026, grant 150–850 tys. zł, do 50% kosztów
 
 Stawki zatwierdził właściciel 25.10.2026. Pożyczka rozwojowa z funduszu regionalnego (np. pożyczki z programów regionalnych FE 2021–2027 dla działających firm) kosztuje 990 zł netto na start i 2% netto kwoty pożyczki po podpisaniu umowy pożyczki. Wniosek pracodawcy o środki KFS na szkolenia pracowników kosztuje 690 zł netto jednorazowo. Link Stripe na 990 zł (wniosek o pożyczkę rozwojową, utworzony 25.10.2026, po płatności przekierowuje do formularza): https://buy.stripe.com/14AbJ3gCcdKefNl3MF6Zy0d. Linku na 690 zł jeszcze nie ma. Cenę pożyczki podajesz w tej formie.
 > Na start 990 zł netto za przygotowanie wniosku i biznesplanu. Resztę, czyli 2% kwoty pożyczki, płacą Państwo dopiero po podpisaniu umowy pożyczki. Jeśli pożyczka nie zostanie przyznana, nic więcej nie płacą Państwo.
+
+### Programy Ministra Kultury 2027 (MKiDN)
+
+Stawki zatwierdził właściciel 16.12.2026. Fakty o programach są w `kompendium_mkidn_kreatywne_2027.md` (z numerami sekcji regulaminu), rozmowa w `scenariusze.md` część E, maile w `mkidn_maile.md`, pytania do klienta po wpłacie w `mkidn_brief_klienta.md`, szkielet wniosku w `mkidn_szablon_wniosku.md`, umowa z `narzedzia/umowa.py --program mkidn`. Przed każdą liczbą dla klienta sprawdzasz w pliku regulaminu z `regulaminy/mkidn_2027_*.txt`, czy ministerstwo nie podmieniło dokumentu.
+
+**Dwa warianty ceny.**
+
+Wariant FIRMA: firmy (JDG, spółki) w programach Gry wideo, Moda, Design, Nowe media. Na start 3500 zł netto, po sukcesie 3% netto przyznanej dotacji, płatne po podpisaniu umowy z operatorem (Instytut Przemysłów Kreatywnych). Cenę podajesz w tej formie.
+> Na start 3500 zł netto za przygotowanie całego wniosku z budżetem. Resztę, czyli 3% netto przyznanej dotacji, płacą Państwo dopiero po podpisaniu umowy z operatorem. Jeśli dotacja nie zostanie przyznana, nic więcej Państwo nie płacą. Płatność przelewem na podstawie faktury.
+
+Wariant NGO: fundacje i stowarzyszenia w pozostałych programach Ministra Kultury 2027 (np. Muzyka, Taniec, Edukacja kulturalna, Kultura ludowa i tradycyjna). Na start 1500 zł, po sukcesie 2,5% przyznanej dotacji, płatne po podpisaniu umowy z operatorem programu. Cenę podajesz w tej formie.
+> Na start 1500 zł za przygotowanie całego wniosku z budżetem. Resztę, czyli 2,5% przyznanej dotacji, płacą Państwo dopiero po podpisaniu umowy z operatorem. Jeśli dotacja nie zostanie przyznana, nic więcej Państwo nie płacą. Płatność przelewem na podstawie faktury.
+
+Krótka wersja na Messengera (hook liczy 2 zdania, bo kwoty 3500 zł nie ma w jego wzorcu cen).
+> Na start 3500 zł netto, a 3% netto przyznanej dotacji dopiero po podpisaniu umowy z operatorem. Jeśli dotacja nie zostanie przyznana, tej drugiej części nie ma.
+
+> Na start 1500 zł, a 2,5% przyznanej dotacji dopiero po podpisaniu umowy z operatorem. Jeśli dotacja nie zostanie przyznana, tej drugiej części nie ma.
+
+Zasady ceny.
+- Podstawą procentu jest kwota dotacji z umowy klienta z operatorem, nie kwota wnioskowana. Minister może przyznać mniej, niż klient wnioskował (kompendium 2.4).
+- Opłata startowa nie wraca, gdy dotacja nie zostanie przyznana, bo pokrywa wykonaną pracę. Zwracamy ją tylko wtedy, gdy z naszej winy wniosek nie zostanie przygotowany na czas (umowa § 4).
+- Koszt przygotowania wniosku nie jest kosztem kwalifikowanym dotacji. Nie ma go w wykazie kosztów (sekcje D.1), a wniosek powstaje przed okresem realizacji zadania. Klient płaci obie części z własnych środków. Nigdy nie piszesz, że „wliczy naszą usługę w dotację” (kompendium 9, „Dla nas” pkt 1 i 2).
+- Płatność przelewem na podstawie faktury, którą wystawia właściciel. Numer rachunku jest tylko na fakturze, nie podajesz go w rozmowie i nie zapisujesz w repozytorium.
+- Rabatów, rat i wariantu „0 zł na start” nie ma. Wariant NGO dotyczy wyłącznie fundacji i stowarzyszeń w pozostałych programach. Fundacja albo stowarzyszenie w jednym z czterech programów kreatywnych, firma w innym programie Ministra, samorządowa instytucja kultury: ceny nie ma, pytasz właściciela w notatce „Dla Ciebie”.
+- Jeden wniosek to jedna opłata startowa. Klient z dwoma różnymi zadaniami w dwóch programach płaci za każdy wniosek osobno i dostaje każdą cenę osobno (review 9.12.2026, pkt 2).
+
+**Zakres usługi (to mówisz klientowi).**
+1. Bezpłatna kwalifikacja przed ceną: czy podmiot i projekt mieszczą się w programie i czy jest na co wydać dotację.
+2. Dobór programu i jednego rodzaju zadania, koncepcja pod kryteria oceny (ocena podstawowa 0–60 pkt, rekomendacja eksperta 0–40 pkt).
+3. Komplet treści wniosku: cel, opis działań, harmonogram na 2027 r., budżet w układzie kosztów kwalifikowanych z limitami, źródła finansowania, doświadczenie zespołu, partnerzy, dostępność.
+4. W Grach wideo przy prototypie także „Analiza marketingowa” według szablonu ministerstwa (obowiązkowy załącznik).
+5. Przejście przez SOP: instrukcja założenia konta, treści ułożone pod pola formularza, wspólne wprowadzenie i sprawdzenie przed wysyłką.
+6. Poprawki formalne wskazane przez operatora (uchybienia poprawia się w 7 dni od maila operatora).
+
+**Jak składamy (SOP).** Wniosek musi wyjść z konta SOP wnioskodawcy. Złożenie z konta należącego do innego podmiotu to błąd formalny bez możliwości poprawy ([ZARZ] Wytyczne § 6 ust. 1 pkt 3). Regulamin nie zna konta pełnomocnika i nie zakazuje pomocy przy wypełnianiu (kompendium 2.9). Nasz model: klient zakłada konto na swój NIP i swój adres e-mail (link aktywacyjny trzeba wykorzystać w 1 godzinę, inaczej blokada rejestracji na 24 godziny), my dostarczamy komplet treści i budżet oraz prowadzimy przez wprowadzenie, klient sam klika „Wyślij wniosek do MKiDN”. Potwierdzeniem jest status „Wysłany” i mail z numerem wniosku. Nie składamy z naszego konta i nie przechowujemy loginów klientów.
+Opcja „wprowadzamy treści na koncie klienta jego danymi logowania” nie jest dziś dostępna: zgoda właściciela z 15.12.2026 dotyczy tylko generatora NIW i generatora SPLOT (CLAUDE.md, „Narzędzia”), a regulamin MKiDN tej sytuacji nie opisuje. Gdy klient o to prosi, pytasz właściciela. Jeśli właściciel się zgodzi, obowiązują te same zasady co w NIW: dane logowania tylko z maila klienta, nigdzie niezapisywane, nigdy nie klikasz wysyłki, po pracy przypominasz o zmianie hasła.
+
+**Czego nie obiecujemy.**
+- Przyznania dotacji ani jej wysokości. To konkurs: w poprzedniej edycji programów IPK dotację dostał mniej więcej 1 wniosek na 16, w modzie 1 na 26 (kompendium 8, dane 2025/2026, nie 2027).
+- Żadnej szansy w procentach na 2027 r. Liczby wniosków w 2027 r. nikt nie zna. Liczb „211 wniosków” i „86%” przy tych programach nie używasz jako argumentu o szansach, bo to pierwsza edycja i inny rodzaj konkursu. Możesz napisać, że przygotowujemy wnioski od 4 lat.
+- Terminu wyników, zasad wypłaty, terminu raportu, zasad promocji: wzoru umowy 2027 nie ma (kompendium 2.10 i 10).
+- Tego, że wydatki od 1.01.2027 do dnia umowy z operatorem będą uznane (niepotwierdzone, kompendium 9 pkt 8).
+- Tego, że operator zgodzi się na udział dotacji wyższy niż 80%.
+- Rozliczenia dotacji ani aktualizacji wniosku po przyznaniu: ceny i zakresu nie ustalono, pytasz właściciela.
+
+**Fakty do rozmowy** (wszystkie z kompendium, w nawiasie sekcja).
+1. Cztery programy: Gry wideo 15 mln zł, Moda 10 mln zł, Design 5 mln zł, Nowe media 3 mln zł, łącznie 33 mln zł. Operator: Instytut Przemysłów Kreatywnych (1).
+2. Dotacja od 25 000 do 400 000 zł, bez możliwości wnioskowania o więcej (2.4).
+3. Standardowo dotacja pokrywa do 80% budżetu, czyli co najmniej 20% to wkład własny, wyłącznie finansowy. Sprzęt, lokal, własna praca i wolontariat się nie liczą. Przy dotacji 400 000 zł to 100 000 zł własnych środków w budżecie 500 000 zł (2.4, 9).
+4. Kto może: JDG i spółki z CEIDG albo KRS z niezawieszoną działalnością w dniu złożenia, organizacje pozarządowe, samorządowe instytucje kultury. Osoba prywatna bez firmy nie może. Regulamin nie wymaga stażu firmy, PKD ani obrotów (2.2).
+5. Jeden wniosek na wnioskodawcę w programie i jeden rodzaj zadania we wniosku. To samo zadanie tylko do jednego programu (2.4, 7).
+6. Zadanie w całości w 2027 r., od 1.01.2027 do 31.12.2027 (2.6).
+7. Wnioski są przyjmowane w systemie SOP do 18 stycznia 2027 r., system wyłącza składanie 19 stycznia o 00.00. Bez podpisu i bez papieru. 15.12.2026 formularze w SOP jeszcze nie działały, stan sprawdzasz na stronie programu przed każdą rozmową (2.6, 2.9).
+8. Kto złoży wniosek do 4 stycznia 2027 r., dostaje od operatora mailem informację o błędach i uchybieniach formalnych i może poprawić wniosek w trakcie naboru (2.6).
+9. Z dotacji nie wolno kupić środków trwałych ani wartości niematerialnych i prawnych, bez progu wartości. Wynajem sprzętu i licencje bieżące są dopuszczone. Właściciel JDG nie wypłaci sobie z dotacji wynagrodzenia (2.5, 9).
+10. Koszty obsługi biurowej, prawnej, PR i finansowej łącznie do 10% dotacji i nie więcej niż 30 000 zł. Ponad 10% dotacji na koszty spoza wykazu to błąd formalny (2.5).
+11. Firmy dostają dotację jako pomoc de minimis, limit 300 000 euro na 3 lata, liczony ze wszystkimi innymi pomocami (2.3).
+12. Ocena do 100 pkt: ocena podstawowa 0–60, rekomendacja eksperta 0–40 tylko od 45 pkt w ocenie podstawowej, operator może odjąć do 10 pkt za nieścisłości. Minimum do rekomendacji to 60 pkt, ale w edycji IPK 2025/2026 najniższa ocena z dotacją wynosiła ok. 79–80 pkt. Trybu odwoławczego nie ma. Wyniki do 3 miesięcy od zamknięcia naboru (2.7, 2.6, 8).
+
+Dla wariantu NGO w pozostałych programach kwoty, operator i limit wniosków są inne w każdym programie (tabela w kompendium 11). Tam jest tylko rozpoznanie: przed ofertą czytasz pełną specyfikację danego programu ze strony programu i zapisujesz fakty przez `narzedzia/fakt.py`.
+
+**5 pytań kwalifikujących** (kompendium 11; na Messengerze po jednym, w mailu razem).
+1. Na kogo będzie wniosek: firma z CEIDG, spółka z KRS, fundacja albo stowarzyszenie? Czy działalność jest aktywna, niezawieszona?
+2. Co dokładnie ma powstać albo się wydarzyć w 2027 r. i czy da się to skończyć do 31.12.2027?
+3. Ile to będzie kosztować i czy 20% tej kwoty jest w pieniądzu (własne środki, sponsor)?
+4. Na co pójdą pieniądze: ludzie i podwykonawcy, materiały, wynajem, targi, czy zakup sprzętu albo wynagrodzenie właściciela firmy?
+5. Jaką pomoc publiczną firma dostała w ostatnich 3 latach i jakim dorobkiem albo partnerami można się wykazać we wniosku?
+
+**Kiedy odmawiamy** (odmowa po kwalifikacji jest poprawnym wynikiem, wzory w `scenariusze.md` E5 i `mkidn_maile.md` D).
+1. Osoba prywatna bez firmy i bez organizacji albo działalność zawieszona w dniu złożenia.
+2. Cel to zakup sprzętu, oprogramowania na własność, remont, bieżące koszty firmy.
+3. Pełna produkcja na sprzedaż: cała gra, DLC, port, regularna kolekcja, zwykły film, serial, podcast, kanał w internecie, sklep, kampania reklamowa (wyłączenia w kompendium 3–6).
+4. JDG, w której jedynym kosztem byłaby praca właściciela.
+5. Brak 20% wkładu w pieniądzu albo budżet, przy którym dotacja wychodzi poniżej 25 000 zł.
+6. Zadanie nie mieści się w 2027 r.
+7. To samo zadanie ma już dofinansowanie z innego programu ministra albo klient złożył już wniosek w tym programie (także wycofany).
+8. Brak dorobku i partnerów, którymi można się wykazać, przy jednoczesnym oczekiwaniu „pewnej” dotacji. Mówisz uczciwie, że doświadczenie zespołu jest oceniane, i odradzasz.
+9. Klient chce, żeby nasze wynagrodzenie było w budżecie zadania.
+Przy niejasnościach regulaminu (definicja „kulturowej gry wideo”, „2 lub 3 sety po 35 sztuk” w modzie, spółka cywilna, koło gospodyń albo NGO spoza KRS) nie odmawiasz i nie obiecujesz. Najpierw pytanie do IPK na adres programu z kompendium, wysyła je właściciel.
+
+**Terminy wewnętrzne i moc przerobowa** (właściciel 16.12.2026).
+- Klientów przyjmujemy do 8.01.2027 (wpłata i komplet danych z briefu do tego dnia).
+- Wersja 1 wniosku w 5 dni roboczych od kompletu danych i wpłaty.
+- Cel dla klientów przyjętych do 23.12.2026: złożenie w SOP do 4.01.2027, żeby dostać od operatora listę błędów formalnych i poprawić ją przed 18.01. Przy przyjęciu 23.12 piąty dzień roboczy wypada 4.01, więc dla tej grupy wewnętrznie celujemy w wersję 1 do 31.12, a 2–4.01 zostaje na wprowadzenie do SOP. Klientowi nie obiecujesz złożenia do 4.01, dopóki formularze w SOP nie działają.
+- Ostatni dzień naboru to ryzyko (system, załączniki do 1 MB). Klient zakłada konto SOP od razu po wpłacie, najpóźniej 36 godzin przed końcem naboru.
+- Limit 10–12 wniosków łącznie w obu wariantach. Stan licznika prowadzisz w `sprawy.md`. Przy 10 przyjętych zgłaszasz właścicielowi, przy 12 nowym klientom odmawiasz albo pytasz właściciela.
+- Pierwszeństwo mają projekty z największą szansą: gry z prototypem i dorobkiem studia, marki i pracownie z portfolio, organizacje z historią rozliczonych dotacji.
 
 ### Termin realizacji
 
