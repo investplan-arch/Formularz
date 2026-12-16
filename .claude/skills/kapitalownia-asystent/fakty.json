@@ -1664,6 +1664,63 @@
    ],
    "sprawdzono": "2026-12-16T01:21",
    "waznosc_dni": 365
+  },
+  {
+   "tekst": "Programy MKiDN 2027 Gry wideo, Moda, Design, Nowe media: dotacja od 25 000 do 400 000 zł",
+   "wartosci": [
+    "400 tys zł",
+    "400 tys. zł",
+    "25 000 zł",
+    "400 000 zł"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/kompendium_mkidn_kreatywne_2027.md:38",
+   "tagi": [
+    "warunek"
+   ],
+   "slowa": [
+    "Nowe media",
+    "Ministra Kultury",
+    "ministerstwa"
+   ],
+   "sprawdzono": "2026-12-16T08:14",
+   "waznosc_dni": 365
+  },
+  {
+   "tekst": "Programy IPK dla sektorów kreatywnych 2025/2026: 110 dotacji na 1735 wniosków, ok. 6%",
+   "wartosci": [
+    "6 %",
+    "6%",
+    "1735",
+    "110"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/kompendium_mkidn_kreatywne_2027.md:299",
+   "tagi": [
+    "statystyka"
+   ],
+   "slowa": [
+    "koneksj",
+    "branż kreatywnych",
+    "poprzedniej edycji"
+   ],
+   "sprawdzono": "2026-12-16T08:14",
+   "waznosc_dni": 365
+  },
+  {
+   "tekst": "Cena SPLOT 2.0 dla nowych organizacji od 15.12.2026: 1100 zł na start i 1350 zł po przyznaniu grantu",
+   "wartosci": [
+    "1100 zł",
+    "1350 zł",
+    "2450 zł"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md:69",
+   "tagi": [
+    "cena"
+   ],
+   "slowa": [
+    "SPLOT"
+   ],
+   "sprawdzono": "2026-12-16T08:14",
+   "waznosc_dni": 365
   }
  ]
 }
