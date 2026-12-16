@@ -60,6 +60,7 @@ Dokumentację piszemy na podstawie formularza klienta pod adresem https://formul
 | Wniosek do Lokalnej Grupy Działania | 850 zł | 1050 zł | 1900 zł |
 | Wniosek o refundację wyposażenia stanowiska pracy z urzędu pracy (cena ustalona przez właściciela 26.10.2026) | 850 zł | 1050 zł | 1900 zł |
 | Wniosek do LGD na rozwój działającej firmy (cena ustalona przez właściciela 26.10.2026) | 850 zł | 1050 zł | 1900 zł |
+| Wniosek do LGD na rozwój firmy przy dużej inwestycji (dotacja do 500 tys. zł, biznesplan z prognozą; właściciel 16.12.2026 dla sprawy Sklebic) | 3900 zł netto (1500 zł za plan finansowania teraz, 2400 zł przy rozpoczęciu pisania wniosku) | 4% netto przyznanej dotacji, po podpisaniu umowy | 3900 zł netto plus 4% dotacji |
 | Biznesplan | wycena indywidualna | nie dotyczy | nie dotyczy |
 | Sprawdzenie gotowego wniosku klienta | 249 zł | nie dotyczy | nie dotyczy |
 | Konsultacja 30 minut | 149 zł | nie dotyczy | nie dotyczy |
