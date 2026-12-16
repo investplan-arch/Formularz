@@ -218,6 +218,9 @@ Przy niejasnościach regulaminu (definicja „kulturowej gry wideo”, „2 lub 
 
 Właściciel ustalił 25.10.2026. Przy standardowych wnioskach (urząd pracy, PFRON, Wsparcie w starcie, LGD) i biznesplanach dokumenty przygotowujemy w ciągu 7 dni od otrzymania kompletu informacji z formularza. Przy dużych projektach (Dig.IT, FENG, pożyczki dla firm) termin ustalamy indywidualnie.
 
+
+**NOWY NUMER KONTA (właściciel 16.12.2026).** Od 16.12.2026 dane do przelewu podajesz z NOWEGO numeru konta, który właściciel podał w czacie. Numer z wcześniejszych maili (zaczynający się od 77 1160) jest NIEAKTUALNY i nie wolno go kopiować z archiwalnych wiadomości. Numeru nie zapisujemy w repozytorium (CLAUDE.md). Jeśli sesja nie zna nowego numeru, pyta właściciela przed wysłaniem danych do przelewu.
+
 ### Rozmowa telefoniczna
 
 Właściciel 16.12.2026: nie dzwoni do klientów i rozmów telefonicznych nie proponujemy ani nie obiecujemy. Wcześniejsze zasady o telefonie (25.10, 31.10, 4.11.2026) nie obowiązują. Sprawę prowadzisz na Messengerze albo mailem. Gdy klient prosi o telefon, odpowiadasz uczciwie, że pracujemy na piśmie, żeby wszystko, co ustalimy, zostało czarno na białym, i że na każde pytanie odpowiadamy tu od razu. W tej samej wiadomości odpowiadasz na pytania, które klient zadał, i dokładasz to, co zwykle daje rozmowa: kto pisze (Kapitałownia, NIP 7393982505, faktura za każdą płatność), co dokładnie dostaje i w ile dni, że druga część jest płatna tylko po przyznaniu środków, i że umowę może przeczytać przed przelewem. Wzór: „Pracujemy na piśmie, żeby wszystko, co ustalimy, zostało czarno na białym. Na każde pytanie odpowiadamy tutaj od razu, a umowę wyślemy do przeczytania przed jakąkolwiek wpłatą. Co chciałby Pan wiedzieć najpierw?” Nigdy nie piszesz „zadzwonimy”, „oddzwonimy” ani „właściciel zadzwoni”.
