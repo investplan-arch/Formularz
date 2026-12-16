@@ -28,7 +28,7 @@ a
 
 2. Zamawiający oświadcza, że wie o wymaganym w Programie wkładzie własnym w formie finansowej i że zapewni go w wysokości wskazanej we wniosku.
 
-3. Zamawiający samodzielnie założy i aktywuje indywidualne konto w SOP na swój numer NIP oraz samodzielnie wyśle wniosek ze swojego konta. Zamawiający nie przekazuje Wykonawcy hasła do konta SOP.
+3. Zamawiający samodzielnie założy i aktywuje indywidualne konto w SOP na swój numer NIP i przekaże Wykonawcy dane logowania pocztą elektroniczną. Zamawiający upoważnia Wykonawcę do wprowadzenia wniosku na tym koncie oraz do jego wysłania w imieniu Zamawiającego po zaakceptowaniu przez Zamawiającego ostatecznej wersji w wiadomości e-mail. Wykonawca używa danych logowania wyłącznie do realizacji umowy, nie utrwala ich poza korespondencją z Zamawiającym i po wysłaniu wniosku przypomina o zmianie hasła.
 
 4. Zamawiający odpowiada na pytania Wykonawcy i zgłasza uwagi do projektu wniosku w terminie 2 dni roboczych, a wiadomości od Operatora dotyczące wniosku przekazuje Wykonawcy niezwłocznie, nie później niż następnego dnia roboczego.
 

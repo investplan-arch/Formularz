@@ -34,8 +34,8 @@ Przy dotacji [kwota] zł potrzebny wkład to [kwota] zł
 Trzy rzeczy, które trzeba wiedzieć przed decyzją. Z dotacji nie wolno kupować sprzętu ani oprogramowania na własność. [Tylko JDG] Właściciel jednoosobowej firmy nie może wypłacić sobie z dotacji wynagrodzenia. To konkurs z oceną ekspertów, w poprzedniej edycji programów Instytutu Przemysłów Kreatywnych dotację dostał mniej więcej 1 wniosek na 16, dlatego nie obiecujemy przyznania środków i bierzemy tylko projekty, które pasują do kryteriów.
 
 KTO CO ROBI
-My piszemy komplet treści wniosku, harmonogram i budżet w układzie kosztów kwalifikowanych[, a przy prototypie gry także analizę marketingową według szablonu ministerstwa]. Prowadzimy przez wprowadzenie wniosku do SOP i przygotowujemy poprawki formalne, jeśli operator je wskaże.
-Po Państwa stronie są odpowiedzi na nasze pytania, założenie konta w SOP na NIP firmy i kliknięcie wysyłki. Wniosek musi wyjść z konta wnioskodawcy.
+My piszemy komplet treści wniosku, harmonogram i budżet w układzie kosztów kwalifikowanych[, a przy prototypie gry także analizę marketingową według szablonu ministerstwa]. Wprowadzamy wniosek do SOP na Państwa koncie, po Państwa akceptacji go składamy i przygotowujemy poprawki formalne, jeśli operator je wskaże.
+Po Państwa stronie są odpowiedzi na nasze pytania, założenie konta w SOP na NIP firmy i akceptacja ostatecznej wersji. Wniosek musi wyjść z konta wnioskodawcy, dlatego składamy go z Państwa konta.
 
 KOSZT
 Na start 3500 zł netto za przygotowanie całego wniosku z budżetem. Resztę, czyli 3% netto przyznanej dotacji, płacą Państwo dopiero po podpisaniu umowy z operatorem. Jeśli dotacja nie zostanie przyznana, nic więcej Państwo nie płacą. Płatność przelewem na podstawie faktury. Koszt przygotowania wniosku nie jest kosztem kwalifikowanym dotacji, więc pokrywa się go z własnych środków.
@@ -72,11 +72,11 @@ Przy dotacji [kwota] zł potrzebny wkład to [kwota] zł
 Wkładem nie może być praca wolontariuszy ani wkład rzeczowy. Liczą się pieniądze, które przejdą przez konto i księgi organizacji, na przykład środki własne, dotacja samorządu albo wpłata sponsora. To konkurs z oceną ekspertów, dlatego nie obiecujemy przyznania środków.
 
 KTO CO ROBI
-My piszemy komplet treści wniosku, harmonogram i budżet w układzie kosztów kwalifikowanych. Prowadzimy przez wprowadzenie wniosku do SOP i przygotowujemy poprawki formalne, jeśli operator je wskaże.
-Po Państwa stronie są odpowiedzi na nasze pytania, założenie konta w SOP na NIP organizacji i kliknięcie wysyłki. Wniosek musi wyjść z konta wnioskodawcy.
+My piszemy komplet treści wniosku, harmonogram i budżet w układzie kosztów kwalifikowanych. Wprowadzamy wniosek do SOP na Państwa koncie, po Państwa akceptacji go składamy i przygotowujemy poprawki formalne, jeśli operator je wskaże.
+Po Państwa stronie są odpowiedzi na nasze pytania, założenie konta w SOP na NIP organizacji i akceptacja ostatecznej wersji. Wniosek musi wyjść z konta wnioskodawcy, dlatego składamy go z Państwa konta.
 
 KOSZT
-Na start 1500 zł za przygotowanie całego wniosku z budżetem. Resztę, czyli 2,5% przyznanej dotacji, płacą Państwo dopiero po podpisaniu umowy z operatorem. Jeśli dotacja nie zostanie przyznana, nic więcej Państwo nie płacą. Płatność przelewem na podstawie faktury. Koszt przygotowania wniosku nie jest kosztem kwalifikowanym dotacji, więc pokrywa się go z własnych środków.
+Na start 1500 zł netto za przygotowanie całego wniosku z budżetem. Resztę, czyli 2,5% netto przyznanej dotacji, płacą Państwo dopiero po podpisaniu umowy z operatorem. Jeśli dotacja nie zostanie przyznana, nic więcej Państwo nie płacą. Płatność przelewem na podstawie faktury. Koszt przygotowania wniosku nie jest kosztem kwalifikowanym dotacji, więc pokrywa się go z własnych środków.
 
 NASTĘPNY KROK
 Pierwszą wersję wniosku oddajemy w 5 dni roboczych od wpłaty i kompletu danych. Po odpowiedzi „zaczynamy” wyślemy umowę, fakturę i listę pytań do wniosku.
@@ -149,7 +149,7 @@ Dziękujemy za decyzję. W załącznikach są umowa, faktura na część startow
 Co teraz, w tej kolejności.
 1. Podpisana umowa wraca do nas mailem jako skan albo z podpisem elektronicznym.
 2. Przelew części startowej według danych z faktury.
-3. Konto w SOP na NIP [firmy / organizacji]. Link aktywacyjny działa tylko godzinę, więc rejestrację warto zrobić wtedy, gdy skrzynka jest pod ręką. Hasła prosimy nam nie wysyłać, wystarczy potwierdzenie, że konto jest aktywne.
+3. Konto w SOP na NIP [firmy / organizacji]. Link aktywacyjny działa tylko godzinę, więc rejestrację warto zrobić wtedy, gdy skrzynka jest pod ręką. Po aktywacji prosimy o login i hasło w odpowiedzi na tego maila. Wprowadzimy wniosek i złożymy go z Państwa konta po Państwa akceptacji, a po złożeniu hasło warto zmienić.
 4. Odpowiedzi na pytania poniżej. Można pisać roboczo, w punktach, i dołączać to, co już istnieje (prezentacje, wyceny, poprzedni wniosek).
 
 Pierwszą wersję wniosku oddajemy w 5 dni roboczych od wpłaty i kompletu odpowiedzi. [Jeśli przed 23.12] Komplet do [data] pozwala celować w złożenie do 4 stycznia 2027 r., czyli w termin, po którym operator odsyła informację o błędach formalnych.
@@ -205,11 +205,11 @@ PYTANIA
 
 JAK WPROWADZIĆ WNIOSEK DO SOP
 1. Logowanie na konto [firmy / organizacji] w systemie SOP, wybór programu [Gry wideo] i nowego wniosku.
-2. Treści z załącznika wkleja się pole po polu. Układ załącznika odpowiada kolejności pól. [Jeśli formularz ma limity] Przy polach z limitem podaliśmy liczbę znaków.
-3. Budżet przepisuje się z tabeli pozycja po pozycji. Sumy w SOP muszą się zgadzać z naszą tabelą co do złotówki.
-4. Załączniki dodaje się w plikach do 1 MB.
-5. Przed wysyłką prosimy o zapis wersji roboczej i wiadomość do nas. Sprawdzimy wspólnie całość, najprościej na podstawie podglądu albo zrzutów ekranu.
-6. Wysyłkę klika wnioskodawca. Potwierdzeniem jest status „Wysłany” i mail z numerem wniosku, prosimy o przesłanie go do nas.
+2. Treść, budżet i załączniki wprowadzamy do SOP na Państwa koncie, dokładnie w wersji z załącznika.
+3. Po wprowadzeniu wyślemy podgląd całego wniosku z SOP.
+4. Prosimy o odpowiedź z akceptacją albo uwagami. Bez Państwa akceptacji niczego nie wysyłamy.
+5. Po akceptacji składamy wniosek z Państwa konta i przesyłamy potwierdzenie ze statusem „Wysłany” oraz numerem wniosku.
+6. Po złożeniu prosimy o zmianę hasła do konta.
 
 [Jeśli realne] Wysyłka do 4 stycznia 2027 r. oznacza, że operator odeśle informację o błędach formalnych i będzie czas na poprawki. Ostateczny termin to 18 stycznia 2027 r., a system wyłącza składanie o północy.
 
@@ -234,13 +234,13 @@ Koszt to 2450 zł, płatne w dwóch częściach. 1100 zł na start, a 1350 zł d
 
 PROGRAM MINISTRA KULTURY [NAZWA]
 Dotacja na [zadanie kulturalne organizacji]. Wnioski są przyjmowane w systemie SOP do 18 stycznia 2027 r. Wniosek przygotowujemy w całości i prowadzimy przez wprowadzenie do SOP, a wysyła go organizacja ze swojego konta.
-Na start 1500 zł za przygotowanie całego wniosku z budżetem. Resztę, czyli 2,5% przyznanej dotacji, płacą Państwo dopiero po podpisaniu umowy z operatorem. Jeśli dotacja nie zostanie przyznana, nic więcej Państwo nie płacą.
+Na start 1500 zł netto za przygotowanie całego wniosku z budżetem. Resztę, czyli 2,5% netto przyznanej dotacji, płacą Państwo dopiero po podpisaniu umowy z operatorem. Jeśli dotacja nie zostanie przyznana, nic więcej Państwo nie płacą.
 
 DWA ZASTRZEŻENIA
 Po pierwsze, ten sam wydatek nie może być sfinansowany z obu źródeł. Dlatego każdy wniosek obejmie inne działania i inny budżet, a podział zaproponujemy sami.
 Po drugie, program Ministra wymaga wkładu własnego. Standardowo dotacja pokrywa do 80% budżetu, więc 20% trzeba mieć w pieniądzu. Przy dotacji [kwota] zł to [kwota] zł. Praca wolontariuszy i wkład rzeczowy się nie liczą. SPLOT 2.0 wkładu nie wymaga.
 
-Jeśli zostaną przyznane oba wsparcia, razem to 2450 zł i 1500 zł oraz 2,5% dotacji ministra. Jeśli żadne, 1100 zł i 1500 zł. Koszt przygotowania wniosku do programu Ministra pokrywa się z własnych środków, bo nie jest kosztem kwalifikowanym dotacji.
+Jeśli zostaną przyznane oba wsparcia, razem to 2450 zł za SPLOT oraz 1500 zł netto i 2,5% netto dotacji ministra. Jeśli żadne, 1100 zł i 1500 zł netto. Koszt przygotowania wniosku do programu Ministra pokrywa się z własnych środków, bo nie jest kosztem kwalifikowanym dotacji.
 
 Proszę o odpowiedź, czy przygotować oba wnioski, jeden z nich, czy na razie żaden.
 

@@ -1568,11 +1568,13 @@
    "waznosc_dni": 365
   },
   {
-   "tekst": "Cena Kapitałowni (właściciel 16.12.2026): wniosek do pozostałych programów Ministra Kultury 2027 dla fundacji i stowarzyszeń: 1500 zł na start i 2,5% przyznanej dotacji po podpisaniu umowy z operatorem; bez dotacji część procentowa nie jest pobierana",
+   "tekst": "Cena Kapitałowni (właściciel 16.12.2026): wniosek do pozostałych programów Ministra Kultury 2027 dla fundacji i stowarzyszeń: 1500 zł netto na start i 2,5% netto przyznanej dotacji po podpisaniu umowy z operatorem; bez dotacji część procentowa nie jest pobierana",
    "wartosci": [
     "1500 zł",
     "2,5%",
-    "2,5 %"
+    "2,5 %",
+    "1500 zł netto",
+    "2,5% netto"
    ],
    "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md:130",
    "tagi": [

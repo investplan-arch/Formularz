@@ -144,7 +144,7 @@ Etapy.
 3. **Werdykt.** Trzy możliwe wyniki, każdy jest poprawny: pasuje (oferta), do sprawdzenia (mail C albo pytanie do IPK przez właściciela), odmowa (E5 albo mail D). **Odmowa po kwalifikacji to dobry wynik**, nie stracona sprzedaż: przy limicie 10–12 wniosków i wynagrodzeniu zależnym od dotacji słaby projekt zabiera miejsce mocnemu. Odmowy liczysz w review sprzedaży osobno od „zamilkł”.
 4. **Oferta z ceną.** Mailem (A albo B), po zebraniu adresu e-mail na Messengerze. Cena w formie z wiedza.md, razem z informacją, że koszt wniosku nie jest kosztem kwalifikowanym.
 5. **Zamknięcie.** Po „zaczynamy” mail E: umowa, faktura na część startową, brief, instrukcja konta SOP. Umowa idzie zawsze. Wpływ potwierdza właściciel.
-6. **Produkcja.** Komplet danych, wersja 1 w 5 dni roboczych, kontrola według `kontrola_wnioskow.md`, mail G, wprowadzenie do SOP przez klienta, wysyłka, poprawki po liście błędów operatora.
+6. **Produkcja.** Komplet danych, wersja 1 w 5 dni roboczych, kontrola według `kontrola_wnioskow.md`, mail G, wprowadzenie do SOP przez nas na koncie klienta (login i hasło z jego maila), akceptacja klienta, wysyłka przez nas, poprawki po liście błędów operatora.
 
 Follow-up.
 - Messenger: jeden, w oknie 24 godzin od ostatniej wiadomości klienta, z pytaniem, co wstrzymuje decyzję. Przed ceną albo razem z nią prosisz o e-mail, bo po 24 godzinach ciszy na Messengerze nie napiszesz.

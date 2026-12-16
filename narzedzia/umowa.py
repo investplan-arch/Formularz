@@ -3,7 +3,7 @@
 
 Programy Ministra Kultury 2027 (właściciel 16.12.2026, umowa idzie zawsze po zgodzie na cenę):
     WYKONAWCA="Imię Nazwisko" python3 narzedzia/umowa.py --program mkidn --wariant firma --nazwa-programu "Gry wideo" --krs 0000000000 --out ~/umowa.docx
-    WYKONAWCA="Imię Nazwisko" python3 narzedzia/umowa.py --program mkidn --wariant ngo --kwoty brutto --nazwa-programu "Edukacja kulturalna" --operator "Narodowe Centrum Kultury" --krs ... --out ...
+    WYKONAWCA="Imię Nazwisko" python3 narzedzia/umowa.py --program mkidn --wariant ngo --nazwa-programu "Edukacja kulturalna" --operator "Narodowe Centrum Kultury" --krs ... --out ...
     (JDG: --jdg --zamawiajacy "Janem Kowalskim prowadzącym działalność gospodarczą pod firmą ..., NIP ...")
 
     WYKONAWCA="Imię Nazwisko" python3 narzedzia/umowa.py --krs 0001259532 --out ~/umowa.docx
@@ -49,10 +49,10 @@ def main():
     ap.add_argument("--przedmiot", default="", help="niw: lista wniosków (markdown)")
     ap.add_argument("--wynagrodzenie", default="", help="niw: kwoty (markdown)")
     ap.add_argument("--sciezka", default="ścieżka 2", help="proo: ścieżka, np. \"ścieżka 2\"")
-    ap.add_argument("--wariant", choices=["firma", "ngo"], default="firma", help="mkidn: firma (3500 zł netto + 3% netto) albo ngo (1500 zł + 2,5%), właściciel 16.12.2026")
+    ap.add_argument("--wariant", choices=["firma", "ngo"], default="firma", help="mkidn: firma (3500 zł netto + 3% netto) albo ngo (1500 zł netto + 2,5% netto), właściciel 16.12.2026")
     ap.add_argument("--nazwa-programu", default="", help="mkidn: nazwa programu, np. \"Gry wideo\"")
     ap.add_argument("--operator", default="", help="mkidn: instytucja zarządzająca programem; dla Gry wideo, Moda, Design, Nowe media domyślnie IPK")
-    ap.add_argument("--kwoty", choices=["netto", "brutto"], help="mkidn ngo: czy kwoty w umowie są netto czy brutto (decyzja właściciela)")
+    ap.add_argument("--kwoty", choices=["netto", "brutto"], help="mkidn: domyślnie netto (właściciel 16.12.2026)")
     ap.add_argument("--jdg", action="store_true", help="mkidn: zamawiający to osoba prowadząca jednoosobową działalność (bez reprezentacji)")
     a = ap.parse_args()
     wyk = os.environ.get("WYKONAWCA")
@@ -74,8 +74,7 @@ def main():
         if a.wariant == "firma":
             start, procent, kwoty = a.start if a.start != "2250 zł" else "3500 zł netto", "3% netto", a.kwoty or "netto"
         else:
-            if not a.kwoty:
-                print("Wariant ngo: podaj --kwoty netto albo --kwoty brutto (do decyzji właściciela).", file=sys.stderr); return 1
+            a.kwoty = a.kwoty or "netto"
             start, procent, kwoty = a.start if a.start != "2250 zł" else f"1500 zł {a.kwoty}", f"2,5% {a.kwoty}", a.kwoty
         zdanie = ("Wszystkie kwoty w umowie są kwotami netto, do których Wykonawca doliczy podatek VAT według obowiązującej stawki."
                   if kwoty == "netto" else "Wszystkie kwoty w umowie są kwotami brutto.")

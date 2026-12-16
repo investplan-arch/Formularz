@@ -51,7 +51,7 @@ Jak używać.
 **Konto SOP**
 25. * Prosimy założyć konto w Systemie Obsługi Programów ministerstwa na NIP wnioskodawcy i firmowy adres e-mail (instrukcja w załączniku). Link aktywacyjny działa tylko godzinę, więc rejestrację warto zrobić wtedy, gdy skrzynka jest pod ręką.
 26. Jeśli konto już istniało, po przerwie w działaniu systemu trzeba ustawić nowe hasło przez opcję odzyskiwania hasła.
-27. Prosimy o potwierdzenie mailem, że konto jest aktywne. Hasła prosimy nam nie wysyłać.
+27. Po aktywacji prosimy o login i hasło mailem. Wprowadzimy wniosek na tym koncie i złożymy go po Państwa akceptacji ostatecznej wersji. Po złożeniu hasło warto zmienić.
 
 Podstawa: kompendium 2.2 (podmiot), 2.3 (de minimis), 2.4 (wkład, VAT), 2.5 (koszty), 2.6 (terminy), 2.9 (SOP, partnerzy), 2.10 (ewidencja).
 

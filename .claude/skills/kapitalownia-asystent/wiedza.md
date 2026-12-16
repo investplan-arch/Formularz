@@ -80,7 +80,7 @@ SPLOT 2.0 (sprawdzone w regulaminie 4/SPLOT/GD/2026, 2.11.2026): 850 zł na star
 | Wniosek o pożyczkę rozwojową z funduszu regionalnego | 990 zł netto | 2% netto kwoty pożyczki, płatne po podpisaniu umowy pożyczki | 990 zł plus 2% pożyczki |
 | Wniosek pracodawcy o środki z Krajowego Funduszu Szkoleniowego (KFS) | 690 zł netto | nie dotyczy | 690 zł |
 | Wniosek do Programów Ministra Kultury 2027 dla sektorów kreatywnych: Gry wideo, Moda, Design, Nowe media, dla firm (właściciel 16.12.2026) | 3500 zł netto | 3% netto przyznanej dotacji, po podpisaniu umowy z operatorem | 3500 zł netto plus 3% dotacji |
-| Wniosek do pozostałych Programów Ministra Kultury 2027 dla fundacji i stowarzyszeń, np. Muzyka, Taniec, Edukacja kulturalna (właściciel 16.12.2026) | 1500 zł | 2,5% przyznanej dotacji, po podpisaniu umowy z operatorem | 1500 zł plus 2,5% dotacji |
+| Wniosek do pozostałych Programów Ministra Kultury 2027 dla fundacji i stowarzyszeń, np. Muzyka, Taniec, Edukacja kulturalna (właściciel 16.12.2026, kwoty netto) | 1500 zł netto | 2,5% netto przyznanej dotacji, po podpisaniu umowy z operatorem | 1500 zł netto plus 2,5% netto dotacji |
 | Wniosek NIW PROO 1a ścieżka 1, 30 do 50 tys. zł (właściciel 6.11.2026, kwoty brutto) | 650 zł | 850 zł po przyznaniu dotacji | 1500 zł |
 | Wniosek NIW PROO 1a ścieżka 2 lub 3, 150 do 500 tys. zł (właściciel 6.11.2026, kwoty brutto) | 2250 zł | 1,5% przyznanej dotacji | 2250 zł plus 1,5% dotacji |
 | Wniosek NIW NOWEFIO 2027, 100 do 300 tys. zł (właściciel 6.11.2026, kwoty brutto) | 1500 zł | 1,5% przyznanej dotacji | 1500 zł plus 1,5% dotacji |
@@ -136,13 +136,13 @@ Stawki zatwierdził właściciel 16.12.2026. Fakty o programach są w `kompendiu
 Wariant FIRMA: firmy (JDG, spółki) w programach Gry wideo, Moda, Design, Nowe media. Na start 3500 zł netto, po sukcesie 3% netto przyznanej dotacji, płatne po podpisaniu umowy z operatorem (Instytut Przemysłów Kreatywnych). Cenę podajesz w tej formie.
 > Na start 3500 zł netto za przygotowanie całego wniosku z budżetem. Resztę, czyli 3% netto przyznanej dotacji, płacą Państwo dopiero po podpisaniu umowy z operatorem. Jeśli dotacja nie zostanie przyznana, nic więcej Państwo nie płacą. Płatność przelewem na podstawie faktury.
 
-Wariant NGO: fundacje i stowarzyszenia w pozostałych programach Ministra Kultury 2027 (np. Muzyka, Taniec, Edukacja kulturalna, Kultura ludowa i tradycyjna). Na start 1500 zł, po sukcesie 2,5% przyznanej dotacji, płatne po podpisaniu umowy z operatorem programu. Cenę podajesz w tej formie.
-> Na start 1500 zł za przygotowanie całego wniosku z budżetem. Resztę, czyli 2,5% przyznanej dotacji, płacą Państwo dopiero po podpisaniu umowy z operatorem. Jeśli dotacja nie zostanie przyznana, nic więcej Państwo nie płacą. Płatność przelewem na podstawie faktury.
+Wariant NGO: fundacje i stowarzyszenia w pozostałych programach Ministra Kultury 2027 (np. Muzyka, Taniec, Edukacja kulturalna, Kultura ludowa i tradycyjna). Na start 1500 zł netto, po sukcesie 2,5% netto przyznanej dotacji (właściciel 16.12.2026: kwoty netto), płatne po podpisaniu umowy z operatorem programu. Cenę podajesz w tej formie.
+> Na start 1500 zł netto za przygotowanie całego wniosku z budżetem. Resztę, czyli 2,5% netto przyznanej dotacji, płacą Państwo dopiero po podpisaniu umowy z operatorem. Jeśli dotacja nie zostanie przyznana, nic więcej Państwo nie płacą. Płatność przelewem na podstawie faktury.
 
 Krótka wersja na Messengera (hook liczy 2 zdania, bo kwoty 3500 zł nie ma w jego wzorcu cen).
 > Na start 3500 zł netto, a 3% netto przyznanej dotacji dopiero po podpisaniu umowy z operatorem. Jeśli dotacja nie zostanie przyznana, tej drugiej części nie ma.
 
-> Na start 1500 zł, a 2,5% przyznanej dotacji dopiero po podpisaniu umowy z operatorem. Jeśli dotacja nie zostanie przyznana, tej drugiej części nie ma.
+> Na start 1500 zł netto, a 2,5% netto przyznanej dotacji dopiero po podpisaniu umowy z operatorem. Jeśli dotacja nie zostanie przyznana, tej drugiej części nie ma.
 
 Zasady ceny.
 - Podstawą procentu jest kwota dotacji z umowy klienta z operatorem, nie kwota wnioskowana. Minister może przyznać mniej, niż klient wnioskował (kompendium 2.4).
@@ -160,8 +160,8 @@ Zasady ceny.
 5. Przejście przez SOP: instrukcja założenia konta, treści ułożone pod pola formularza, wspólne wprowadzenie i sprawdzenie przed wysyłką.
 6. Poprawki formalne wskazane przez operatora (uchybienia poprawia się w 7 dni od maila operatora).
 
-**Jak składamy (SOP).** Wniosek musi wyjść z konta SOP wnioskodawcy. Złożenie z konta należącego do innego podmiotu to błąd formalny bez możliwości poprawy ([ZARZ] Wytyczne § 6 ust. 1 pkt 3). Regulamin nie zna konta pełnomocnika i nie zakazuje pomocy przy wypełnianiu (kompendium 2.9). Nasz model: klient zakłada konto na swój NIP i swój adres e-mail (link aktywacyjny trzeba wykorzystać w 1 godzinę, inaczej blokada rejestracji na 24 godziny), my dostarczamy komplet treści i budżet oraz prowadzimy przez wprowadzenie, klient sam klika „Wyślij wniosek do MKiDN”. Potwierdzeniem jest status „Wysłany” i mail z numerem wniosku. Nie składamy z naszego konta i nie przechowujemy loginów klientów.
-Opcja „wprowadzamy treści na koncie klienta jego danymi logowania” nie jest dziś dostępna: zgoda właściciela z 15.12.2026 dotyczy tylko generatora NIW i generatora SPLOT (CLAUDE.md, „Narzędzia”), a regulamin MKiDN tej sytuacji nie opisuje. Gdy klient o to prosi, pytasz właściciela. Jeśli właściciel się zgodzi, obowiązują te same zasady co w NIW: dane logowania tylko z maila klienta, nigdzie niezapisywane, nigdy nie klikasz wysyłki, po pracy przypominasz o zmianie hasła.
+**Jak składamy (SOP).** Decyzja właściciela z 16.12.2026: klient zakłada konto, my składamy. Wniosek musi wyjść z konta SOP wnioskodawcy. Złożenie z konta należącego do innego podmiotu to błąd formalny bez możliwości poprawy ([ZARZ] Wytyczne § 6 ust. 1 pkt 3). Regulamin nie zna konta pełnomocnika i nie zakazuje pomocy przy wypełnianiu (kompendium 2.9). Nasz model: klient zakłada konto na swój NIP i swój adres e-mail (link aktywacyjny trzeba wykorzystać w 1 godzinę, inaczej blokada rejestracji na 24 godziny) i przysyła nam mailem login i hasło. My wprowadzamy całą treść, budżet i załączniki na jego koncie, wysyłamy mu podgląd do akceptacji i po jego mailowej akceptacji ostatecznej wersji wysyłamy wniosek z jego konta („Wyślij wniosek do MKiDN”). Potwierdzeniem jest status „Wysłany” i mail z numerem wniosku. Nigdy nie składamy z naszego konta.
+Zasady pracy na koncie klienta są takie same jak w NIW (CLAUDE.md, „Narzędzia”): dane logowania tylko z maila klienta, nigdzie niezapisywane (ani w repo, ani w sprawach, ani w raportach), oświadczeń za klienta nie zaznaczamy bez jego wyraźnego potwierdzenia w mailu, wysyłka dopiero po jego mailowej akceptacji ostatecznej wersji, po pracy przypominamy o zmianie hasła.
 
 **Czego nie obiecujemy.**
 - Przyznania dotacji ani jej wysokości. To konkurs: w poprzedniej edycji programów IPK dotację dostał mniej więcej 1 wniosek na 16, w modzie 1 na 26 (kompendium 8, dane 2025/2026, nie 2027).

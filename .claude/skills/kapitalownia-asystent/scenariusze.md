@@ -295,7 +295,7 @@ Potem mail A (firma) albo B (NGO) z `mkidn_maile.md`. Gdy klient pyta o cenę na
 
 > Na start 3500 zł netto, a 3% netto przyznanej dotacji dopiero po podpisaniu umowy z operatorem. Jeśli dotacja nie zostanie przyznana, tej drugiej części nie ma.
 
-> Na start 1500 zł za przygotowanie całego wniosku z budżetem. Resztę, czyli 2,5% przyznanej dotacji, płacą Państwo dopiero po podpisaniu umowy z operatorem. Jeśli dotacja nie zostanie przyznana, nic więcej Państwo nie płacą.
+> Na start 1500 zł netto za przygotowanie całego wniosku z budżetem. Resztę, czyli 2,5% netto przyznanej dotacji, płacą Państwo dopiero po podpisaniu umowy z operatorem. Jeśli dotacja nie zostanie przyznana, nic więcej Państwo nie płacą.
 
 Nie mówisz, że koszt da się pokryć z dotacji. Gdy klient o to pyta, odpowiadasz wprost, że przygotowanie wniosku nie jest kosztem kwalifikowanym i płaci się je z własnych środków.
 
@@ -313,10 +313,10 @@ Jedna obiekcja na wiadomość, potem jeden krok naprzód w następnej.
 > Tak, w programach MKiDN 20% budżetu musi być w pieniądzu, a sprzęt i własna praca się nie liczą. Przy dotacji 100 000 zł to 25 000 zł, które mogą pochodzić z własnych środków albo od sponsora.
 
 „Nie mam czasu, to miesiąc ze świętami.”
-> Dlatego treść i budżet piszemy my, a po Państwa stronie zostają odpowiedzi na pytania i konto w SOP. Pierwszą wersję wniosku do MKiDN oddajemy w 5 dni roboczych od kompletu danych i wpłaty.
+> Dlatego treść i budżet piszemy my, wprowadzamy wniosek do SOP i składamy go z Państwa konta, a po Państwa stronie zostają odpowiedzi na pytania i założenie konta. Pierwszą wersję wniosku do MKiDN oddajemy w 5 dni roboczych od kompletu danych i wpłaty.
 
 „Zapłacę i zostanę z PDF-em.”
-> Dostają Państwo treść ułożoną pod pola wniosku i razem przechodzimy przez wprowadzenie do SOP, aż do statusu Wysłany. Poprawki formalne wskazane przez operatora też robimy my, a na całość jest umowa i faktura.
+> Zakładają Państwo konto w SOP, a my wprowadzamy tam cały wniosek i po Państwa akceptacji go składamy. Poprawki formalne wskazane przez operatora też robimy my, a na całość jest umowa i faktura.
 
 „Za drogo.” Nie negocjujesz, rabatów i rat nie ma. Gdy klient dalej się waha, nie naciskasz.
 > Na start jest 3500 zł netto, a 3% płaci się tylko wtedy, gdy dotacja zostanie przyznana. Ceny nie negocjujemy, za to przed zleceniem mówimy wprost, czy projekt ma sens w tym konkursie MKiDN.
