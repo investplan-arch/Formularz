@@ -1,0 +1,705 @@
+Źródło: https://www.gov.pl/attachment/fe615d14-847f-4f22-91ca-79affb501e21 (strona https://www.gov.pl/web/kultura/edukacja-kulturalna-2027), pobrano 16.12.2026 ok. 00:15 UTC; pdftotext -layout; TYLKO część „Specyfikacja” (zał. 5); część wspólna ogłoszenia jest w mkidn_2027_gry_wideo_regulamin.txt
+
+
+Programy KiDN 2027                                                                                           program EDUKACJA KULTURALNA
+
+
+
+5.14. Program rządowy Edukacja kulturalna. Specyfikacja.
+5.14.A. PODSTAWOWE INFORMACJE O PROGRAMIE
+
+
+                                     Narodowe Centrum Kultury (NCK)
+ Instytucja zarządzająca:            ul. Płocka 13, 01-231 Warszawa
+
+
+
+
+                                     z sektora finansów publicznych:
+                                     • samorządowe instytucje kultury, których organizatorzy nie zawarli umowy o
+                                        współprowadzeniu z Ministrem KiDN;
+
+                                     spoza sektora finansów publicznych:
+                                     • osoby fizyczne prowadzące działalność gospodarczą i podmioty prowadzące działalność
+ Podmioty uprawnione do
+                                        gospodarczą – wpisane do Centralnej Ewidencji i Informacji o Działalności Gospodarczej
+ składania wniosków:                    lub do Krajowego Rejestru Sądowego;
+                                     • organizacje pozarządowe;
+                                     • kościoły i związki wyznaniowe oraz ich osoby prawne.
+
+                                     Wszystkich beneficjentów dotyczy obowiązek prowadzenia wyodrębnionej ewidencji
+                                     księgowej środków finansowych ministra oraz wydatków dokonywanych z tych środków.
+
+
+
+
+ Wiodące zakresy                      •   edukacja kulturowa;
+ merytoryczne:                        •   twórczość amatorska/nieprofesjonalna.
+
+
+ Zakres terytorialny
+                                     realizacja zadania odbywa się na terytorium Rzeczypospolitej Polskiej
+ realizowanych zadań:
+
+                                     jeden wnioskodawca może złożyć maksymalnie 1 wniosek w programie,
+ Limit składanych wniosków           do limitu są wliczane wnioski, które uzyskały środki finansowe ministra
+                                     w trybie wieloletnim w roku 2025 i 2026.
+
+
+
+                                     •    zadania 1-roczne (01.01.2027 - 31.12.2027)
+ Terminy realizacji zadań            •    zadania 2-letnie (01.01.2027 - 31.12.2028)
+                                     •    zadania 3-letnie (01.01.2027 - 31.12.2029)
+
+
+
+                                     •    program dopuszcza uzyskiwanie przychodów z tytułu realizacji zadania lub
+                                          z wykorzystaniem efektów realizacji zadania;
+                                     •    dofinansowanie ze środków ministra może zostać udzielone w reżimie pomocy
+                                          publicznej, zgodnie art. 53 rozporządzenia Komisji (UE) nr 651/2014 z dnia 17 czerwca
+ Pomoc publiczna:                         2014 r. 13;
+                                     •    dofinansowanie ze środków ministra może zostać udzielone w reżimie pomocy de
+                                          minimis, zgodnie z rozporządzeniem Komisji (UE) 2023/2831 z dnia 13 grudnia 2023 r.
+                                          w sprawie stosowania art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej do
+                                          pomocy de minimis.
+
+
+
+                                     na etapie naboru wymagane jest:
+                                     • złożenie wniosku elektronicznego w systemie SOP.
+
+                                     na etapie naboru można złożyć:
+                                     • dodatkowe załączniki na temat zadania, o których mowa w §5 ust.2 Regulaminu
+ Formularze/załączniki                  naboru.
+
+                                     na etapie sporządzania umowy wymagane jest:
+                                     • złożenie aktualizacji wniosku w systemie SOP
+                                     • złożenie załączników do aktualizacji.
+                                                                                                                                           27
+                                                                                                                                           Strona
+
+
+
+
+13 Patrz §6 Ogłoszenia.
+Programy KiDN 2027                                                                                                program EDUKACJA KULTURALNA
+
+
+
+
+5.14.B1. CELE STRATEGICZNE PROGRAMU
+1. Zadania finansowane w ramach programu powinny realizować jeden z poniższych celów strategicznych.
+    1) Upowszechnianie wiedzy i rozwój kompetencji z zakresu kultury i dziedzictwa kulturowego – cel powinien być
+       realizowany poprzez:
+               a) Rozwój kompetencji kulturowych –w formie zadań edukacyjnych skoncentrowanych przede wszystkim na:
+                   rozszerzaniu wiedzy o kulturze uczestników zadań,
+                   promowaniu podmiotowego uczestnictwa dzieci i młodzieży w kulturze,
+                   promowaniu postawy uczenia się przez całe życie poprzez uczestnictwo dorosłych w działaniach kulturalnych
+                     (animacyjnych i edukacyjnych).
+               b) Rozwój kreatywności –w formie zadań skoncentrowanych na wspieraniu i promowaniu twórczości
+                  amatorskiej/nieprofesjonalnej.
+    2) Rozwój kadr kultury – w formie zadań skoncentrowanych na podnoszeniu kompetencji osób odpowiedzialnych za realizację
+       działań animacyjnych i edukacyjnych z zakresu kultury.
+
+2. Realizacja powyższych celów strategicznych może odbywać się w oparciu o jeden ze wskazanych niżej rodzajów zadań.
+           Cel strategiczny                          Rodzaj zadania                                 Charakterystyka
+                                                                                        Zadanie obejmujące działania realizowane
+                                                                                        metodami edukacji kulturowej,
+ Upowszechnianie wiedzy i rozwój                                                        wykorzystujące różne formy ekspresji,
+ kompetencji z zakresu kultury            Projekt edukacyjno-animacyjny                 rozwijające kreatywność i umiejętności
+ i dziedzictwa kulturowego                                                              twórcze uczestników.
+                                                                                        Może obejmować prezentację twórczości
+                                                                                        amatorskiej i nieprofesjonalnej.
+
+                                                                                        Zadanie obejmujące działania podnoszące
+                                                                                        kwalifikacje kadr kultury i nauczycieli,
+                                                                                        rozwijające kompetencje w zakresie
+                                                                                        realizacji przedsięwzięć animacyjnych i
+                                                                                        edukacyjnych, zawierające komponent
+                                          Projekt szkoleniowy rozwijający               praktycznego wykorzystania nabytych
+ Rozwój kadr kultury                                                                    umiejętności.
+                                          kompetencje kadr kultury
+                                                                                        Realizacja komponentu praktycznego
+                                                                                        wykorzystania umiejętności nabytych przez
+                                                                                        kadrę kultury musi nastąpić w ramach
+                                                                                        realizacji zadania z udziałem docelowych
+                                                                                        odbiorców.
+
+3. Wszystkie zadania określone w pkt. 2 muszą być:
+   a) zgodnie z zakresem programu określonym w sekcji 5.14.B2;
+   b) realizowane zgodnie z zaleceniami i wymogami określonymi w sekcjach 5.14.C.
+5.14.B2. ZAKRES PROGRAMU
+
+1. W ramach programu można realizować zadania z zakresu edukacji kulturowej, ważne dla rozwoju kapitału społecznego.
+   Dofinansowane zadania służyć mają podnoszeniu kompetencji kulturowych ich uczestników, promując postawę partycypacyjnego
+   uczestnictwa w kulturze i kształtując poczucie, że kultura jest nieodzownym elementem rozwoju osobistego i społecznego. Istotna
+   jest zatem forma realizacji przedsięwzięć oparta na interakcji, wykorzystująca odpowiednie metody i narzędzia edukacyjne.
+   Zakres programu obejmuje również wspieranie twórczości amatorskiej/nieprofesjonalnej.
+2. Wsparcie finansowe kierowane będzie do projektów obejmujących działania edukacyjno-animacyjne stymulujące kreatywność i
+   aktywizujące twórczo uczestników reprezentujących wszystkie grupy wiekowe i społeczne, także osoby ze szczególnymi
+   potrzebami, w tym osoby z niepełnosprawnościami.
+3. Dla realizacji zasadniczego celu programu niezbędne jest wspieranie kadr kultury i nauczycieli w zdobywaniu i stałym podnoszeniu
+   kompetencji z zakresu edukacji kulturowej oraz zachęcenie ich do korzystania z nieszablonowych rozwiązań edukacyjnych i
+   twórczych.
+4. Program został sprofilowany pod kątem wspierania zadań o charakterze niekomercyjnym. Program umożliwia też wsparcie zadań,
+   które wysoką wartość merytoryczną łączą z potencjałem komercyjnym – pod warunkiem, że wsparcie mieści się w dopuszczalnych
+   limitach pomocy publicznej.
+5. W ramach programu można realizować zadania z zakresu edukacji kulturowej oraz/lub twórczości amatorskiej/nieprofesjonalnej,
+   uwzględniając realizację oferty kulturalnej/edukacji kulturalnej w sposób angażujący odbiorców i obejmujące:
+      a) działania wykorzystujące różne formy ekspresji, rozwijające kreatywność i umiejętności twórcze uczestników;
+      b) działania podnoszące kwalifikacje kadr kultury i nauczycieli, rozwijające kompetencje w zakresie realizacji przedsięwzięć
+          animacyjnych i edukacyjnych, zawierające komponent praktycznego wykorzystania nabytych umiejętności (zgodnie z
+          charakterystyką zadania w pkt B1.2.
+6. Z zakresu programu wyłączone są:
+      a) zadania dofinansowane w ramach innych programów ogłoszonych przez ministra oraz programów objętych finansowaniem
+          ze środków budżetu państwa realizowanych przez państwowe instytucje kultury jako zadanie własne;
+      b) zadania realizowane poza terytorium RP;
+      c) zadania z zakresu rozwoju infrastruktury kultury;
+                                                                                                                                                28
+
+
+
+
+      d) zadania dotyczące digitalizacji oraz prezentacji/realizacji oferty wyłącznie on-line;
+      e) zadania dotyczące tworzenia, redagowania, produkcji, dystrybucji, digitalizacji i publikacji utworów muzycznych i
+                                                                                                                                                Strona
+
+
+
+
+          literackich, w tym przekładów;
+Programy KiDN 2027                                                                                                        program EDUKACJA KULTURALNA
+
+
+       f) zadania dotyczące opracowania scenariuszy, rozwijania projektów, produkcji, dystrybucji i promocji utworów
+          audiowizualnych;
+       g) wydawanie czasopism;
+       h) działania artystyczne związane z prezentacją i promocją profesjonalnej twórczość artystycznej;
+       i) imprezy rekreacyjne z elementami artystycznymi / imprezy sportowe;
+       j) zadania związane z problematyką kultury ludowej i tradycyjnej;
+       k) zadania, których wyłącznymi adresatami są uczniowie, studenci lub absolwenci szkół artystycznych;
+       l) działania z zakresu edukacji historycznej;
+       m) organizacja kampanii społecznych, edukacyjnych i promocyjnych.
+7. Priorytetowo traktowane będą projekty o wysokiej wartości edukacyjnej i artystycznej, wykraczające poza rutynową działalność
+   wnioskodawców. Zadania powinny wyróżniać się oryginalną, spójną koncepcją, uwzględniającą potrzeby docelowych grup
+   odbiorców. Ważne jest, aby działania prowadzone były w sposób umożliwiający uczestnikom rozwijanie zdolności, umiejętności i
+   wiedzy.
+8. Program nie dopuszcza realizacji działań spoza zakresu określonego w pkt. 5, nawet w oparciu o inne niż środki finansowe ministra
+   źródła finansowania zadania.
+9. Program został sprofilowany pod kątem finansowania zadań o charakterze niekomercyjnym. Program umożliwia też wsparcie dla
+   zadań, które wysoką wartość merytoryczną łączą z potencjałem komercyjnym – pod warunkiem, że wsparcie mieści się
+   w dopuszczalnych limitach pomocy publicznej.
+
+5.14C.1. PODSTAWOWE WYMOGI FORMALNE DLA REALIZOWANYCH ZADAŃ
+1. Limity finansowe i inne warunki realizacji zadania
+         preferowany maksymalny % środków MKiDN w budżecie
+   A
+         zadania                                                  80% (dotyczy osobno każdego roku realizacji zadania)
+         podstawowe limity dla wnioskowanej kwoty ze środków
+   B
+         MKIDN (minimalny/maksymalny)
+                                                                  50 000 - 300 000 zł
+         możliwość wnioskowania o kwotę wyższą od limitu
+   C
+         podstawowego                                             NIE
+   D     warunkowy limit wnioskowanej kwoty ze środków MKiDN
+                                                                  nie dotyczy
+   E     możliwość realizacji całości zadania w formule on-line
+                                                                  NIE
+
+   F     możliwość finansowania zadań wieloletnich                TAK – budżet wieloletni, z uwzględnieniem zobowiązań wieloletnich, nie może
+                                                                  przekroczyć 40% budżetu konkursowego
+   G     test pomocy publicznej                                   1 wariant
+2. Szczegółowe wymagania dotyczące maksymalnego poziomu środków finansowych ministra w budżecie zadania (patrz pkt.1.A)
+   określa §10 Regulaminu naboru.
+3. Zasady stosowania wariantu testu pomocy publicznej (patrz pkt. 1.G) zostały określone w załączniku nr 4 do ogłoszenia pn.
+   „Zasady udzielania środków finansowych ministra na warunkach określonych przepisami dotyczącymi pomocy publicznej i pomocy
+   de minimis”.
+
+
+5.14.C.2. – ZALECENIA OGÓLNE DLA ZADAŃ REALIZOWANYCH W RAMACH PROGRAMU
+1. Ze względu na specyfikę programu wnioskodawca posiada znaczącą swobodę co do doboru działań realizowanych w ramach
+   zadania, pod warunkiem zgodności działań finansowanych ze środków ministra z zakresem programu określonym w sekcji
+   5.14.B2.
+2. Biorąc pod uwagę zróżnicowaną strukturę projektów artystycznych, w sekcji 5.14.C.3. określono szczegółowy zakres każdego
+   rodzaju zadania w tym:
+         a) główny zakres zadania – który powinien zawierać działania główne, kluczowe dla realizacji celów programu określonych
+            w sekcji 5.14.B.1., przy czym liczba i rodzaje działań głównych zależą od przyjętej przez wnioskodawcę koncepcji
+            zadania, a wysokie oceny mogą uzyskać zarówno zadania złożenie z wielu działań głównych, jak i zadania
+            skoncentrowane wokół realizacji pojedynczego działania (np. warsztat animacji poklatkowej, teatralny, plastyczny);
+            b) dodatkowy zakres zadania – który może zawierać działania dodatkowe, uzupełniające główny zakres zadania.
+3. W ramach głównego zakresu zadania można też realizować inne niż preferowane działania główne, pod warunkiem stosowania
+   zaleceń odnośnie do zachowania hierarchii działań w strukturze zadania i właściwego doboru działań kluczowych dla realizacji
+   danego celu strategicznego.
+4. W zakresie objętym dofinansowaniem ze środków finansowych ministra, koszty realizacji działań głównych oraz koszty osobowe
+   powiązane z realizacją działań głównych nie powinny być niższe od kosztów realizacji działań dodatkowych. Ostateczny podział
+   kosztów realizowanych ze środków finansowych ministra jest zatwierdzany przez instytucję zarządzającą na etapie aktualizacji
+   wniosków – zgodnie z zasadami określonymi w sekcji 5.14.D.2A.
+5. W przypadku rażących odstępstw od powyższych zaleceń instytucja zarządzająca może:
+         a) odrzucić wniosek na etapie oceny formalnej;
+         b) obniżyć ocenę wartości organizacyjnej zadania;
+         c) zażądać zmian w zakresie merytorycznym i/lub finansowym na etapie aktualizacji zadania, które uzyskało środki
+            finansowe ministra;
+         d) wystąpić do Ministra o obniżenie albo anulowanie środków finansowych ministra.
+                                                                                                                                                        29
+                                                                                                                                                        Strona
+Programy KiDN 2027                                                                                                 program EDUKACJA KULTURALNA
+
+
+5.14.C.3. – SZCZEGÓŁOWY ZAKRES REALIZOWANYCH ZADAŃ
+
+C.3. 1. Główny zakres zadania
+    1. Wszystkie działania wskazane w sekcjach C.3.1. i C.3.2.mogą być finansowane ze środków finansowych Ministra – pod
+       warunkiem ich zgodności z zakresem programu określonym w sekcji 5.14.B2.
+    2. Oznaczenie TAK wskazuje, że dany typ działania jest optymalny dla realizacji danego rodzaju zadania, w kontekście zgodności
+       zadania z celami strategicznymi programu określonymi w sekcji 5.14.B1.
+    3. Opis szczegółowego zakresu zadania realizowanego w programie powinien zostać sporządzony we wniosku (formularzu
+       składanym w SOP) – w oparciu o właściwy dobór działań z poniższego zestawienia.
+    4. Jeśli jakiś rodzaj działania nie został wymieniony w poniższym zestawieniu działań głównych lub dodatkowych, oznacza to, że
+       jego finansowanie ze środków finansowych ministra nie jest zgodne z programem.
+
+
+                                      RODZAJE ZADAŃ (preferencje dla realizacji działań)
+                                                Projekt edukacyjno-animacyjny          Projekt szkoleniowy rozwijający kompetencje kadr
+                                                                                       kultury
+DZIAŁANIA GŁÓWNE
+warsztat edukacyjny
+                                                                 TAK
+
+lekcja tematyczna/muzealna/biblioteczna
+                                                                 TAK
+konkurs artystyczny/twórczy
+                                                                 TAK
+warsztat/kurs/plener
+                                                                 TAK
+prezentacja twórczości
+amatorskiej/nieprofesjonalnej                                    TAK
+seminarium/konferencja
+                                                                                                             TAK
+szkolenie/kurs – branżowy/specjalistyczny
+                                                                                                             TAK
+test praktyczny
+
+                                                                                                             TAK
+
+
+
+C.3.2. Dodatkowy zakres zadania
+
+DZIAŁANIA DODATKOWE
+projekcja filmowa
+
+transmisja/retransmisja
+
+edukacyjna projekcja/prezentacja
+multimedialna                                    •   Wskazane działania mogą być realizowane tylko jako działania dodatkowe –
+strona/portal internetowy                            towarzyszące działaniom głównym.
+
+webinarium/warsztat on-line/kurs e-              •   W zakresie objętym dofinansowaniem ze środków finansowych ministra, koszty
+learningowy                                          realizacji działań dodatkowych oraz koszty osobowe powiązane z realizacją
+wyjazd/wycieczka tematyczna                          działań dodatkowych nie powinny być wyższe od kosztów realizacji działań
+                                                     głównych.
+wizyta studyjna
+                                                 •   Ostateczny podział kosztów realizowanych ze środków ministra jest zatwierdzany
+organizacja wystawy czasowej                         przez instytucję zarządzającą na etapie aktualizacji wniosków.
+
+wykład/panel dyskusyjny/spotkanie autorskie
+
+publikacja uzupełniająca do zadania
+                                                                                                                                                 30
+                                                                                                                                                 Strona
+Programy KiDN 2027                                                                                                       program EDUKACJA KULTURALNA
+
+
+
+
+5.14.C.4.WYMAGANIA DOTYCZĄCE REALIZOWANYCH DZIAŁAŃ
+C.4.1. Wymagania dotyczące działań realizowanych w ramach głównego zakresu zadania
+
+           rodzaj działania                             charakterystyka                           wymagania dotyczące realizacji działania
+  lekcja tematyczna/muzealna/
+                                      Dotyczy wszystkich działań edukacyjnych i animacyjnych służących wymianie doświadczeń
+           biblioteczna
+                                      i przekazywaniu wiedzy, skierowanych do uczestników zadania.
+       warsztat edukacyjny
+                                                                                           Wymogiem koniecznym włączenia konkursu jako
+                                      Dotyczy działań dających możliwość wyboru przez      działania finansowanego ze środków finansowych
+                                      eliminację najlepszych prezentacji twórczości        ministra jest prawidłowe przeprowadzenie
+                                      amatorskiej/nieprofesjonalnej, realizowanych         konkursu w ramach zadania, w szczególności
+                                      zgodnie z art. 919-921 „Kodeksu cywilnego”.          przekazanie nagród laureatom konkursu.
+                                      Można realizować większą liczbę konkursów            Finansowanie konkursu ze środków finansowych
+  konkurs artystyczny/twórczy
+                                      w ramach jednego zadania (np. przeglądu).            ministra nie jest jednoznaczne z powiązaniem
+                                      Przy określaniu liczby działań jako wskaźników       przyznawanych nagród z ministrem. Ewentualny
+                                      realizacji zadania liczba konkursów może być         wniosek o patronat ministra dotyczący konkursu
+                                      określana niezależnie od liczby działań, których     lub nagród przyznawanych w konkursie powinien
+                                      konkurs dotyczy - np. 1 konkurs, 10 prezentacji.     być procedowany niezależnie od wniosku
+                                                                                           złożonego w programie.
+
+
+       warsztat/kurs/plener           Dotyczy warsztatów kreatywnych dla osób zajmujących się twórczością amatorską/nieprofesjonalną.
+
+
+    prezentacja twórczości            Dotyczy wszelkiego typu prezentacji artystycznej twórczości amatorskiej/nieprofesjonalnej – koncertów,
+  amatorskiej/nieprofesjonalnej       spektakli, innych form performatywnych oraz prezentacji prac plastycznych.
+
+     seminarium/konferencja           Dotyczy działań edukacyjnych i specjalistycznych, skierowanych do kadr kultury i nauczycieli, służących
+                                      wymianie doświadczeń i przekazywaniu wiedzy oraz rozwijających kompetencje w zakresie realizacji
+        szkolenie/kurs -              przedsięwzięć animacyjnych i edukacyjnych. Warsztaty podnoszące kompetencje kadr kultury i
+    branżowy/specjalistyczny          nauczycieli.
+
+                                      Dotyczy działań skierowanych do kadr kultury i nauczycieli zawierających komponent praktyczny
+          test praktyczny
+                                      wykorzystujący umiejętności nabyte przez kadrę kultury z udziałem docelowych odbiorców.
+
+
+C.4.2. Wymagania dotyczące działań realizowanych w ramach dodatkowego zakresu zadania
+            rodzaj działania                                           wymagania dotyczące realizacji działania
+                                       •   W ramach zadania można dokonywać rejestracji audio-video o funkcjach technicznych,
+                                           dokumentacyjnych, związanych z prezentacją zadania w formule on-line lub z innymi działaniami
+      transmisja/retransmisja              dotyczącymi realizacji zadania, pod warunkiem, że nie są one przeznaczone na cele związane
+                                           z tworzeniem, redagowaniem, produkcją, dystrybucją, digitalizacją i publikacją dzieł muzycznych
+                                           i literackich, w tym przekładów, a także opracowaniem scenariuszy, rozwijaniem projektów,
+                                           produkcją, dystrybucją i promocją utworów audiowizualnych. Ewentualne udostępnianie
+                                           materiałów audiowizualnych, powstałych w ramach zadania i zgodnych z określonymi wyżej
+                                           wymogami, musi być całkowicie bezpłatne – zarówno w trakcie realizacji, jak i po zakończeniu
+edukacyjna projekcja/prezentacja           realizacji zadania. Przez utwór audiowizualny rozumie się utwór złożony z serii następujących
+         multimedialna                     po sobie obrazów z dźwiękiem lub bez dźwięku, utrwalonych na nośniku umożliwiającym
+                                           wielokrotne odtwarzanie, wywołujących wrażenie ruchu i składających się na oryginalną całość,
+                                           wyrażającą akcję i treść w indywidualnej formie, zrealizowany w szczególności w formie filmu
+                                           fabularnego, dokumentalnego, animowanego lub serialu.
+                                       •   Przy określaniu liczby działań jako wskaźników realizacji zadania liczba transmisji może być
+                                           określana niezależnie od liczby działań, których dotyczy - np. osobno 1 transmisja, 1 prezentacja
+          projekcja filmowa                gotowego spektaklu.
+
+                                       Z wyłączeniem tworzenia nowych i działalności już istniejących stron internetowych instytucji kultury,
+     strona/portal internetowy
+                                       funkcjonujących jako wizytówka lub centrum informacji o danym podmiocie.
+
+
+ webinarium/warsztat on-line/kurs
+          e-learningowy
+
+wykład/panel dyskusyjny/spotkanie
+                                       Dotyczy wszystkich działań edukacyjnych i animacyjnych służących wymianie doświadczeń
+            autorskie
+                                       i przekazywaniu wiedzy, skierowanych do uczestników zadania.
+  organizacja wystawy czasowej
+
+  wyjazd/wycieczka tematyczna
+
+                                       Dotyczy działań edukacyjnych i specjalistycznych, skierowanych do kadr kultury i nauczycieli,
+           wizyta studyjna             służących wymianie doświadczeń i przekazywaniu wiedzy oraz rozwijających kompetencje w zakresie
+                                       realizacji przedsięwzięć animacyjnych i edukacyjnych.
+
+                                       Tylko wydawnictwa towarzyszące, nieobjęte dystrybucją na rynku księgarskim. Publikacje nie mogą
+publikacja uzupełniająca do zadania    być związane z działaniami dotyczącymi tworzenia, redagowania, produkcji, dystrybucji, digitalizacji
+                                       i publikacji utworów muzycznych i literackich, w tym przekładów.
+                                                                                                                                                       31
+                                                                                                                                                       Strona
+Programy KiDN 2027                                                                                             program EDUKACJA KULTURALNA
+
+
+
+
+C.4.3. Działania on-line
+
+
+
+   Ogólne zasady realizacji działań on-line
+1. W ramach programu nie jest możliwe finansowanie działań on-line obejmujących część prac nad realizacją zadania – bez
+   publikacji/prezentacji efektów realizacji zadania.
+2. Beneficjent, przez okres 6 miesięcy od dnia zakończenia zadania jest zobowiązany do bezpłatnego udostępnienia utworów
+   powstałych podczas realizacji zadania w zakresie realizowanym on-line w taki sposób, aby każdy mógł mieć do niego dostęp
+   w miejscu i czasie przez siebie wybranym, tj. umieszczenia na stronach internetowych i/lub portalach społecznościowych.
+   Okres 6 miesięcy nie dotyczy:
+          treści powstałych poza zadaniem w szczególności wydarzeń zrealizowanych niezależnie od zadania
+             i transmitowanych/retransmitowanych on-line,
+          działań on-line, realizowanych na żywo, opartych na bezpośredniej interakcji z uczestnikami lub odbiorcami.
+
+
+
+
+                                                                                                                                             32
+                                                                                                                                             Strona
+Programy KiDN 2027                                                                                                program EDUKACJA KULTURALNA
+
+
+5.14.D. WYMAGANIA ODNOŚNIE MONTAŻU FINANSOWEGO ZADANIA
+D1. Wykaz kosztów kwalifikowanych
+Informacje wstępne
+   1. Wykaz dotyczy wyłącznie kosztów realizowanych w ramach środków finansowych ministra. Przed wyborem konkretnych kosztów,
+      które będą finansowane w ramach środków ministra, należy też zapoznać się z sekcją D.2.
+   2. Wnioski, w przypadku których ponad 10% wnioskowanej kwoty ze środków finansowych ministra będzie przeznaczone na koszty
+      niezgodne z wykazem kosztów kwalifikowanych, będą odrzucane jako błędne formalnie.
+   3. UWAGA! Wszystkie koszty ponoszone ze środków finansowych ministra muszą zostać zaakceptowane przez instytucję
+      zarządzającą (IZ) na etapie aktualizacji wniosku zgodnie z zasadami określonymi w sekcji D.2A;
+   4. Koszty będą finansowane w oparciu o umowy zlecenia/o dzieło wraz z rachunkiem, umowy o pracę wraz z niezbędnym
+      oddelegowaniem lub dodatkowym aneksem zwiększającym wymiar/zakres etatu, faktury, rachunki, polisy, rozliczenia oraz
+      protokoły jury z potwierdzeniami otrzymania nagród lub potwierdzeniami przelewów nagród.
+Koszty działań merytorycznych możliwe do finansowania ze środków finansowym ministra.
+    I.   Wszystkie koszty, z zastrzeżeniem określonym w sekcji D.2A pkt. III, niezbędne do merytorycznej realizacji i koordynacji
+         działań z zakresu programu wskazanych w sekcji 5.14.C.3., realizowanych przez beneficjenta zgodnie z opisem przedstawionym
+         we wniosku.
+   II.   Koszty honorariów/wynagrodzeń wszystkich osób realizujących działania wskazane w pkt. I, z zastrzeżeniem pkt. VII.2.
+  III.   W zakresie określonym w pkt. I-II zgodne z programem są w również:
+      1) koszty zakupu materiałów oraz wykonania i zakupu elementów niezbędnych do merytorycznej realizacji działań z zakresu
+         programu wskazanych w sekcji 5.14.C.3, pod warunkiem że wydatki te są prawidłowo kwalifikowane jako koszty bieżące,
+         zgodnie z zastrzeżeniem określonymi w sekcji D.2A pkt. III.
+      2) koszty dokumentacji zadań;
+      3) koszty licencji oraz opłat za korzystanie z praw autorskich i praw pokrewnych, w zakresie niezbędnym do realizacji zadania, pod
+         warunkiem że wydatki te mają charakter kosztów bieżących i nie stanowią nabycia wartości niematerialnych i prawnych
+         kwalifikowanych jako wydatki majątkowe, zgodnie z zastrzeżeniem określonymi w sekcji D.2A pkt. III.
+      4) koszty wykonania/zakupu nagród honorowych (dyplomy, statuetki);
+      5) koszty nagród rzeczowych i finansowych;
+      6) inne koszty zgodne z definicją określoną w pkt. I i II, zaakceptowane przez IZ w trybie określonym w sekcji D.2A.
+Koszty działań technicznych i organizacyjnych możliwe do finansowania ze środków finansowych ministra.
+   IV.   Wszystkie koszty organizacyjne i techniczne, z zastrzeżeniem określonym w sekcji D.2A pkt. III., niezbędne do realizacji i
+         koordynacji działań z zakresu programu wskazanych w sekcji 5.14.C.3., realizowanych przez beneficjenta zgodnie z opisem
+         przedstawionym we wniosku, w szczególności:
+      1) wynajem pomieszczeń/innych nieruchomości,
+      2) wynajem wyposażenia technicznego,
+      3) wynajem innego wyposażenia - niezbędnego do działań merytorycznych,
+      4) transport wyposażenia,
+      5) akomodacja uczestników/osób zaangażowanych w realizację zadania,
+      6) transport/zwrot kosztów podróży uczestników/osób zaangażowanych w realizację zadania,
+      7) ubezpieczenia,
+      8) diety wolontariuszy,
+      9) zakup usług reklamowych/promocyjnych,
+      10) usługi informatyczne,
+      11) koszty związane z dostosowaniem formy przekazu w celu zapewnienia dostępności osobom ze szczególnymi potrzebami,
+         o których mowa w art. 2 pkt 3 ustawy z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom ze szczególnymi potrzebami
+         (Dz.U. z 2024 r. poz. 1411), w tym osobom z niepełnosprawnościami,
+      12) koszty przygotowania i druku plakatu informacyjnego wynikającego rozporządzenia Rady Ministrów z dnia 7 maja 2021 r.
+         w sprawie określenia działań informacyjnych podejmowanych przez podmioty realizujące zadania finansowane lub
+         dofinansowane z budżetu państwa lub z państwowych funduszy celowych (Dz.U. z 2021 r. poz. 953 z późn. zm.),
+      13) inne koszty zgodne z definicją określoną w pkt. IV, zaakceptowane przez IZ w trybie określonym w sekcji D.2A,
+      14) koszty honorariów/wynagrodzeń wszystkich osób realizujących lub koordynujących działania organizacyjne i techniczne
+         określone w pkt. IV, z zastrzeżeniem pkt. VII.2.
+
+Koszty dodatkowe możliwe do finansowania ze środków finansowych ministra.
+    V.   Koszty, z zastrzeżeniem określonym w sekcji D.2A pkt. III., do których wnioskodawca sporządzi uzasadnienie we wniosku
+         wykazując potrzebę ich ponoszenia, w związku z realizacją lub koordynacją działań z zakresu programu wskazanych w sekcji
+         5.14.C3, realizowanych przez beneficjenta zgodnie z opisem przedstawionym we wniosku, w szczególności:
+         1) koszty obsługi biurowej;
+         2) koszty obsługi porządkowej/medycznej/ochrony;
+         3) koszty obsługi prawnej/PR/finansowej - z zastrzeżeniem pkt. VII.3;
+         4) inne koszty zgodne z definicją określoną w pkt. V, zaakceptowane przez IZ w trybie określonym w sekcji D.2A.
+   VI.   Koszty, o których mowa w pkt. V:
+      1) ogółem nie mogą przekroczyć ani 10% środków MKIDN ani kwoty 30 000. zł;
+      2) do limitu wskazanego w pkt. 1 wlicza się również, z zastrzeżeniem pkt. VII.2, honoraria i wynagrodzenia, w przypadku, gdy
+         ich wypłata jest dokonywana w ramach kosztów określonych w pkt. V.
+   VII.      Niezgodne z wykazem kosztów kwalifikowanych są:
+          1) koszty określone w sekcji D.2A pkt. III.;
+          2) wynagrodzenia/honoraria dla osoby fizycznej prowadzącej działalność gospodarczą, która jest beneficjentem środków
+             finansowych ministra;
+          3) koszty prowadzenia konta i przelewów bankowych;
+          4) wszystkie inne rodzaje kosztów niezgodne z pkt. I-VI.
+                                                                                                                                                33
+                                                                                                                                                Strona
+Programy KiDN 2027                                                                                                                                     program EDUKACJA KULTURALNA
+
+
+5.14.D2. WYMAGANIA DODATKOWE DOTYCZĄCE MONTAŻU FINANSOWEGO ZADANIA
+D.2A. – Informacje dodatkowe odnośnie kosztów ponoszonych ze środków finansowych MKiDN
+
+           I.   Na etapie aktualizacji wniosku instytucja zarządzająca dokonuje ostatecznej weryfikacji kosztów ponoszonych
+                w ramach przyznanych środków finansowych ministra pod kątem ich zgodności z zakresem programu.
+          II.   W związku z pkt. I instytucja zarządzająca może zażądać zmiany wysokości danego kosztu lub jego całkowitego usunięcia z
+                zakresu finansowanego ze środków MKiDN, w przypadku, gdy w ocenie instytucji zarządzającej wysokość danego kosztu
+                będzie nieproporcjonalna do pozostałych kosztów realizacji zadania, dany koszt będzie niezgodny z zakresem
+                merytorycznym zadania lub z zasadami o których mowa w pkt. III. Może to dotyczyć wszystkich kosztów wskazanych w
+                sekcji D1– a w szczególności:
+             1) kosztów wynagrodzeń/honorariów;
+             2) kosztów promocji;
+             3) kosztów organizacyjnych i technicznych.
+         III.      W ramach programu nie mogą być finansowane wydatki majątkowe, w tym wydatki inwestycyjne, a także wydatki związane
+                   z zakupem środków trwałych oraz wartości niematerialnych i prawnych, niezależnie od ich wartości jednostkowej, w tym
+                   również środków trwałych i wartości niematerialnych i prawnych podlegających jednorazowej amortyzacji. 14
+         IV.       Obowiązek prawidłowego zakwalifikowania ponoszonych wydatków spoczywa na beneficjencie.
+
+D.2B. – Informacje dodatkowe odnośnie do kosztów finansowanych bez udziału środków MKiDN
+
+           I.      Jako inne źródła finansowania zadania mogą być kwalifikowane – umowy barterowe ujęte w ewidencji księgowej
+                   wnioskodawcy/beneficjenta.
+          II.      Jako inne źródła finansowania zadanie nie mogą być kwalifikowane:
+                1) wycena pracy wolontariuszy,
+                2) wycena wkładu rzeczowego,
+                3) środki finansowe przyznawane przez ministra w formie indywidualnych lub zbiorowych nagród dla twórców i artystów na
+                   podstawie § 11 ust. 1-2 rozporządzenia FPK,
+                4) wkład finansowy współorganizatorów zadania i inne środki finansowe, które na etapie realizacji zadania nie zostaną ujęte w
+                   ewidencji księgowej wnioskodawcy/ beneficjenta.
+
+
+5.14.E. KRYTERIA OCENY WARTOŚCI MERYTORYCZNEJ WNIOSKÓW
+     Ocena podstawowa
+     •    W przypadku kryterium o złożonej charakterystyce na wysokość punktacji wpłynąć może zarówno spełnianie wielu elementów ujętych
+          w charakterystyce, jak i koncentracja na wybranych spośród nich.
+
+                                                              kryteria oceny                                                                          punktacja
+
+          a) Spójność koncepcji zadania oraz sposób realizacji poprzez dobór działań do co najmniej jednego
+             celu strategicznego spośród wskazanych w programie. Komplementarność działań służących
+             realizacji koncepcji zadania.
+          b) Adekwatność zastosowanych form pracy z uczestnikami zadania do jego specyfiki, ze szczególnym
+             uwzględnieniem wykorzystania w procesie edukacji angażujących form pracy z uczestnikami.
+                                                                                                                                                      0-60 pkt.
+          c) Profesjonalizm i doświadczenie osób zaangażowanych w merytoryczną realizację zadania.
+          d) Popularyzowanie modelu uczestnictwa w kulturze wykorzystującego nowoczesne technologie.
+          e) Promowanie podmiotowego uczestnictwa w kulturze.
+          f) Wykorzystanie metod pracy inspirujących zachowania twórcze, zachęcających do aktywnego
+             uczestnictwa w działaniach i ich współtworzenia, umożliwiających zdobywanie umiejętności.
+
+     Rekomendacja eksperta
+     •    Ocenę w kategorii „Rekomendacja eksperta” uzyskują wyłącznie wnioski, które uzyskają ocenę co najmniej 45 pkt. w kategorii „Ocena
+          podstawowa”.
+     •    W przypadku kryterium o złożonej charakterystyce na wysokość punktacji wpłynąć może zarówno spełnianie wielu elementów ujętych
+          w charakterystyce, jak i koncentracja na wybranych spośród nich.
+                                                              kryteria oceny                                                                          punktacja
+
+
+         a) Trwałość efektów zadania, w tym dalsze życie projektu. Popularyzacja dobrych praktyk.
+            Popularyzacja efektów działań oraz dokumentacji zadania w formie np. publikacji – multimedialnej
+            wraz z prawem do ich dalszego wykorzystania (np. na jednej z wolnych licencji).
+         b) Utrwalanie tożsamości kulturowej i narodowej, w szczególności poprzez twórcze odwołanie się
+            do rocznic, jubileuszy i wydarzeń historycznych. Zadanie skutecznie propaguje postawy oparte
+            na świadomości własnej tożsamości kulturowej, szacunku i akceptacji dla innych nacji oraz
+            odmiennych poglądów.                                                                                                                      0-40 pkt.
+         c) Zadanie wykracza poza standardową działalność podmiotu lub znacząco podnosi poziom tejże
+            działalności.
+         d) Projekt zadania zakłada uczestnictwo w działaniach grup społecznych o utrudnionym dostępie do
+            usług kulturalnych (m.in. seniorów, osób ze środowisk zagrożonych patologiami i ubóstwem, osób
+            zamieszkujących tereny zdegradowane i rewitalizowane), w szczególności uwzględnia dostępność
+            dla osób ze szczególnymi potrzebami, o których mowa w ustawie z dnia 19 lipca 2019 r.
+                                                                                                                                                                                        34
+
+
+
+
+14
+  Należy zwrócić uwagę na zmianę obowiązujących przepisów wynikających z rozporządzenia Ministra Finansów i Gospodarki z dnia 20 kwietnia 2026 r. w sprawie szczegółowej klasyfikacji
+dochodów, wydatków, przychodów i rozchodów oraz środków pochodzących ze źródeł zagranicznych (Dz.U. poz.582), w szczególności na odstąpienie od stosowania progu określonego w art.
+                                                                                                                                                                                        Strona
+
+
+
+
+16f ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz.U. z 2026 r. poz. 554) jako kryterium kwalifikowania wydatków do kategorii wydatków majątkowych.
+Programy KiDN 2027                                                                                                       program EDUKACJA KULTURALNA
+
+
+        o zapewnianiu dostępności osobom ze szczególnymi potrzebami, w tym osób
+        z niepełnosprawnościami. Dodatkowo niweluje bariery ekonomiczne w dostępie do kultury.
+
+
+
+
+                                                                                           punktacja ogółem:           0-100 pkt.
+5.14.F. WYMAGANIA DOTYCZĄCE AKTUALIZACJI WNIOSKÓW
+5.14.F1. Instrukcja sporządzenia aktualizacji wniosku
+
+                wymogi dla beneficjenta                                                    opis
+Złożenie aktualizacji wniosku w SOP i przesłanie wydruku    Należy wygenerować PDF dokumentu w SOP i przesłać go w wersji
+Potwierdzenia złożenia aktualizacji wniosku wraz z          papierowej lub przez e-Doręczenia. Instytucja zarządzająca
+podpisami osób upoważnionych.                               akceptuje też pełny wydruk wniosku.
+Przesłanie obowiązkowych załączników.                       Patrz sekcja 5.14.F.2.
+
+
+
+Składając aktualizację wniosku w SOP beneficjent zobowiązany jest do:
+   • niezwiększania procentowego udziału dofinansowania ze środków ministra w stosunku do całkowitego budżetu zadania;
+   • zachowania całkowitej zgodności kosztów realizowanych w ramach dofinansowania ze środków ministra z wykazem
+      kosztów kwalifikowanych
+
+Termin złożenia aktualizacji w SOP.
+W przypadku zadań, które uzyskały środki finansowe ministra w trybie konkursowym:
+   • jeśli realizacja zadania rozpoczyna się w terminie krótszym niż miesiąc od dnia rozstrzygnięcia naboru aktualizację należy
+      przesyłać niezwłocznie po uzyskaniu informacji o przyznaniu środków;
+   • w przypadku pozostałych zadań, aktualizację należy przesłać na minimum 1 miesiąc przed terminem rozpoczęcia realizacji
+      zadania, ale nie później niż do 30 września 2027 r.
+W przypadku zadań, na realizację których środki finansowe ministra przyznano w trybie rezerwy ministra po rozstrzygnięciu
+naboru instytucja zarządzająca określa datę przesłania aktualizacji w SOP.
+
+
+
+5.14.F2. Wykaz załączników składanych przez beneficjenta na etapie aktualizacji wniosku
+                     załącznik                                 wymagania                                sposób przesłania załącznika
+
+                                               Należy dostarczyć tylko wówczas, gdy
+                                               podmiot posiada statut/akt założycielski
+Kopia statutu/aktu założycielskiego/umowy      lub umowę spółki. Dotyczy w szczególności
+spółki                                         organizacji pozarządowych i instytucji
+                                               kultury. Konieczność przesłania załącznika     Należy przesłać kopię załącznika w wersji
+                                               wskazuje instytucja zarządzająca.              papierowej, kopia powinna mieć poświadczenie
+                                                                                              zgodności z oryginałem przez osoby uprawnione;
+                                                                                              lub
+                                                                                              w wersji elektronicznej za pośrednictwem e-
+                                               Dotyczy w szczególności organizacji            doręczeń, załącznik powinien być podpisany
+Kopia odpisu z właściwego rejestru, dekretu
+                                               pozarządowych, instytucji kultury, spółek      kwalifikowanym podpisem elektronicznym przez
+o powołaniu podmiotu lub innego dokumentu                                                     osoby uprawnione.
+                                               (odpis z rejestru) oraz kościołów i
+potwierdzającego osobowość prawną              związków wyznaniowych (dekret).
+
+                                                                                              UWAGA! Zamiast wersji papierowej lub wysłanej
+                                                                                              przez e-Doręczenia, Instytucja Zarządzająca może
+                                                                                              zażądać wysłanie kopii dokumentu tylko jako
+                                               Należy dostarczyć jedynie wówczas, gdy
+                                                                                              załącznika do formularza elektronicznego w SOP.
+                                               podmiot reprezentuje osoba nieuprawniona
+Pełnomocnictwo dla osób upoważnionych
+                                               przez statut lub zapis w odpowiednim
+do reprezentacji podmiotu                      rejestrze.
+
+
+
+
+                                               Załącznik nieobowiązkowy.
+                                               Oświadczenia należy dostarczyć w SOP i przez e-Doręczenia wyłącznie w przypadku jeśli
+                                               beneficjent posiada kwalifikowany podpis elektroniczny zgodny przepisami ROZPORZĄDZENIA
+Oświadczenie o elektronicznym procedowaniu     PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 910/2014 z dnia 23 lipca 2014 r. w sprawie
+sprawy                                         identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku
+                                               wewnętrznym oraz uchylające dyrektywę 1999/93/WE i Ustawy z dnia 5 września 2016 r. o
+                                               usługach zaufania oraz identyfikacji elektronicznej (Dz.U. z 2024 r. poz. 1725) i jest
+                                               zainteresowany elektronicznym procedowaniem sprawy.
+                                                                                                                                                       35
+                                                                                                                                                       Strona
+Programy KiDN 2027                                                                                                      program EDUKACJA KULTURALNA
+
+
+
+                                                O konieczności przesłania załącznika w SOP i wersji papierowej (lub przez e-Doręczenia)
+                                                decyduje instytucja zarządzająca – w zależności od wyniku I etapu testu pomocy publicznej.
+                                                Formularz należy wypełnić wyłącznie w wersji elektronicznej i przesłać na adres poczty
+ Szczegółowa informacja dotycząca pomocy        elektronicznej wskazany przez instytucje zarządzającą. UWAGA! W przypadku konieczności
+ publicznej                                     przedstawienia szczegółowych informacji na potrzeby sporządzenia testu pomocy publicznej
+                                                instytucja zarządzająca może wystąpić do beneficjenta o przedstawienie informacji w osobnym
+                                                piśmie. Formularz załącznika jest dostępny na stronie internetowej ministerstwa w zakładce
+                                                programu.
+
+ Formularz informacji przedstawianych
+ przy ubieganiu się o pomoc inną niż pomoc      Należy dostarczyć w SOP i wersji papierowej (lub przez e-Doręczenia) wyłącznie w
+                                                przypadku, jeśli beneficjent występuje jako przedsiębiorstwo w rozumieniu art. 1 załącznika I do
+ w rolnictwie lub rybołówstwie, pomoc
+                                                rozporządzenia Komisji (UE) nr 651/2014 15 i otrzymuje dofinansowanie ze środków MKiDN jako
+ de minimis lub pomoc de minimis w rolnictwie   pomoc publiczną.
+ lub rybołówstwie
+
+
+                                                Należy dostarczyć w SOP i wersji papierowej (lub przez e-Doręczenia)wyłącznie w
+ Formularz informacji przedstawianych           przypadku, jeśli beneficjent występuje jako przedsiębiorstwo w rozumieniu art. 1 załącznika I do
+ przy ubieganiu się o pomoc de minimis          rozporządzenia Komisji (UE) nr 651/2014 i otrzymuje dofinansowanie ze środków MKiDN jako
+                                                pomoc de minimis.
+
+
+
+
+                                                                                                                                                      36
+                                                                                                                                                      Strona
+
+
+
+
+15
+     Patrz §6 Ogłoszenia.
+

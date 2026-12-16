@@ -1,0 +1,602 @@
+Źródło: https://www.gov.pl/attachment/83d267d0-cb15-412b-b9fd-4926e3288094 (strona https://www.gov.pl/web/kultura/bliska-kultura-2027), pobrano 16.12.2026 ok. 00:15 UTC; pdftotext -layout; TYLKO część „Specyfikacja” (zał. 5); część wspólna ogłoszenia jest w mkidn_2027_gry_wideo_regulamin.txt
+
+
+                                                                                                   Strona
+ Programy KiDN 2027                                                                                           program BLISKA KULTURA
+
+
+
+
+5.18. Program rządowy Bliska kultura. Specyfikacja.
+5.18.A.1. PODSTAWOWE INFORMACJE O PROGRAMIE
+
+
+                                     Departament Strategii Kultury i Mediów (DSKM)
+Instytucja zarządzająca:             Ministerstwo Kultury i Dziedzictwa Narodowego
+                                     ul. Krakowskie Przedmieście 15, 00-071 Warszawa
+
+
+
+                                     patrz sekcja 5.18.A.2.
+
+Podmioty uprawnione do
+składania wniosków:                  Wszystkich beneficjentów dotyczy obowiązek prowadzenia wyodrębnionej
+                                     ewidencji księgowej środków finansowych ministra oraz wydatków
+                                     dokonywanych z tych środków.
+
+
+
+Zakres merytoryczny:                 patrz sekcja 5.18.B.1., 5.18.B.2. i C.2.1.
+
+
+
+Zakres terytorialny
+                                     realizacja zadania odbywa się na terytorium Rzeczypospolitej Polskiej.
+realizowanych zadań:
+
+
+
+Limit składanych wniosków:           jeden wnioskodawca może złożyć maksymalnie jeden wniosek w programie.
+
+
+
+
+Terminy realizacji zadań:            •   zadania 1-roczne (01.01.2027. - 31.12.2027.)
+
+
+
+                                     •   dofinansowanie ze środków ministra może zostać udzielone w reżimie
+                                         pomocy de minimis, zgodnie z rozporządzeniem Komisji (UE) 2023/2831 z
+Pomoc publiczna:                         dnia 13 grudnia 2023 r. w sprawie stosowania art. 107 i 108 Traktatu o
+                                         funkcjonowaniu Unii Europejskiej do pomocy de minimis.
+
+
+                                     na etapie naboru wymagane jest:
+                                     • złożenie wniosku elektronicznego w systemie SOP, wraz z obowiązkowymi
+                                        załącznikami, o których mowa w sekcji C.2.2.
+
+                                     na etapie naboru można złożyć:
+                                     • dodatkowe załączniki dotyczące zadania, o których mowa w §5 ust. 2
+Formularze/załączniki:                  Regulaminu naboru;
+                                     • aktualizację wniosku w systemie SOP;
+                                     • załączniki do aktualizacji w systemie SOP.
+
+                                     na etapie sporządzania umowy wymagane jest:
+                                     • złożenie aktualizacji wniosku w systemie SOP;
+                                     • złożenie załączników do aktualizacji, o których mowa w sekcji 5.18.F.2.
+                                                                                                                                       27
+                                                                                                                                       Strona
+ Programy KiDN 2027                                                                                                          program BLISKA KULTURA
+
+
+5.18.A.2. UPRAWNIENI WNIOSKODAWCY
+    1. O dofinansowanie w ramach programu ubiegać mogą się wskazane niżej rodzaje podmiotów, spełniające wymogi określone w
+       pkt. 2-4:
+       a) organizacje pozarządowe;
+       b) kościoły i związki wyznaniowe oraz ich osoby prawne;
+       c) spółdzielnie;
+       d) osoby fizyczne prowadzące działalność gospodarczą oraz podmioty prowadzące działalność gospodarczą wpisane do Centralnej
+           Ewidencji i Informacji o Działalności Gospodarczej lub do Krajowego Rejestru Sądowego.
+    2. Podmioty określone w pkt. 1 muszą spełniać jeden z poniższych warunków:
+       a) być nadawcami (koncesjonariuszami) programów radiowych lub telewizyjnych, prowadzącymi działalność w oparciu o
+          obowiązującą koncesję wydaną przez Przewodniczącego KRRiT (nadawcy radiowi i telewizyjni),
+       b) być wydawcami czasopisma wydawanego w formie drukowanej i wpisanego do rejestru prasy prowadzonego przez właściwy
+          miejscowo Sąd Okręgowy.
+    3. W przypadku podmiotów określonych w pkt. 2a warunkiem udziału w programie będzie:
+       a) prowadzenie działalności nadawczej przez okres co najmniej 5 lat przed złożeniem wniosku; informacja ta powinna wynikać z
+           koncesji i/lub innych dokumentów przedstawianych w postępowaniu koncesyjnym;
+       b) posiadanie ważnej koncesji wydanej przez Przewodniczącego Krajowej Rady Radiofonii i Telewizji na rozpowszechnianie
+           programu radiowego lub programu telewizyjnego która:
+           • określa charakter programu jako uniwersalnego, bądź wyspecjalizowanego informacyjno-publicystycznego z tematyką
+               lokalną.
+               W przypadku nadawców telewizyjnych i radiowych warunkiem otrzymania dotacji będzie konieczne spełnienie warunku aby
+               z koncesji wynikało, iż dany nadawca jest nadawcą lokalnym tj. realizuje tematykę lokalną skierowaną do szczególnego
+               obszaru terytorium szczegółowego określonego w koncesji.
+    4. W przypadku podmiotów określonych w pkt. 2b warunkiem udziału w programie będzie:
+       a) wydawanie czasopisma w wersji drukowanej,
+       b) wpis do rejestru prasy prowadzonego przez Sąd Okręgowy właściwy dla siedziby wydawcy,
+       c) wydawanie czasopisma na obszarze nie przekraczającym ośmiu powiatów (wymagane będzie złożenie oświadczenia),
+       d) ukazywanie się tytułu przez okres co najmniej 5 lat przed złożeniem wniosku, informacja ta powinna wynikać z wpisu do rejestru
+       prasy.
+       e) charakter informacyjno-publicystyczny pisma, którego istotna część poświęcona jest tematyce lokalnej.
+    5. Z programu Bliska Kultura całkowicie wyłączone są:
+       a) podmioty prowadzące działalność nadawczą lub wydawniczą wyłącznie w Internecie (tj. portale internetowe, radia i telewizje
+           internetowe),
+       b) podmioty, w których jednostki samorządu terytorialnego, podmioty utworzone przez jednostki samorządu terytorialnego, spółki
+           komunalne, Skarb Państwa, podmioty utworzone przez Skarb Państwa, spółki z udziałem Skarbu Państwa mają akcje, udziały
+           lub są ich beneficjentami rzeczywistymi, podmioty prowadzące działalność medialną na terenie całego kraju poprzez wiele
+           połączonych ze sobą kapitałowo i osobowo spółek, których działalność obejmuje różne segmenty rynku medialnego (internet,
+           prasę, sieciowe radia i telewizję).
+
+5.18.B.1. CELE STRATEGICZNE PROGRAMU
+1. Zadania finansowane w ramach programu powinny realizować cel strategiczny pn. Upowszechnianie wiedzy i rozwój kompetencji
+   z zakresu kultury i dziedzictwa kulturowego, w szczególności:
+   a) zadania realizujące ten cel powinny koncentrować się na tworzeniu wysokiej jakości materiałów prasowych, radiowych i
+      telewizyjnych, które będą dla odbiorców istotnym źródłem wiedzy na temat zagadnień z zakresów określonych w sekcji 5.18.B.2.
+      W szczególności zadanie polega na tworzeniu oryginalnych, autorskich publikacji tematycznych, które wnoszą znaczący wkład
+      polegający na zwiększeniu dostępu do rzetelnych treści kulturalnych na obszarze określonego regionu, dokumentują jego materialne
+      i niematerialne dziedzictwo kulturowe, a także przyczyniają się do upowszechniania twórczości lokalnych twórców.
+   b) zadanie związane z realizacją cykli materiałów prasowych, reportaży czy też serii audycji ma ograniczać się do tematów związanych
+      z kulturą i dziedzictwem lokalnym danego regionu, jego historią, unikalnością i tożsamością.
+   c) zadanie ma na celu zwiększenie dostępu do rzetelnych treści kulturalnych; budowania wiedzy o kulturze i tożsamości regionu;
+      dokumentowania materialnego i niematerialnego dziedzictwa kulturowego regionu; upowszechniania twórczości lokalnych twórców,
+      a przez to służyć wzmacnianiu pluralizmu i niezależności mediów lokalnych i ich wkładu w rozwój demokracji lokalnych.
+2. Realizacja powyższego celu strategicznego może odbywać się w oparciu o jeden ze wskazanych niżej rodzajów zadań.
+ Rodzaj zadania                       Charakterystyka
+                                      Zadania realizujące ten cel powinny koncentrować się na tworzeniu wysokiej jakości materiałów
+ Seria audycji radiowych              prasowych, radiowych i telewizyjnych, które będą dla odbiorców istotnym źródłem wiedzy na temat
+                                      zagadnień z zakresów określonych w sekcji 5.18.B.2. W szczególności zadanie polega na tworzeniu
+                                      oryginalnych, autorskich publikacji tematycznych, które wnoszą znaczący wkład polegający na
+                                      zwiększeniu dostępu do rzetelnych treści kulturalnych na obszarze określonego regionu, dokumentują
+ Seria audycji telewizyjnych          jego materialne i niematerialne dziedzictwo kulturowe, a także przyczyniają się do upowszechniania
+                                      twórczości lokalnych twórców. Upowszechnianie treści za pośrednictwem mediów lokalnych wpływa
+                                      na wzmacnianie pluralizmu i niezależności mediów lokalnych co sprzyja procesowi rozwoju demokracji
+                                      lokalnych. Należy przy tym wskazać, iż program został sprofilowany pod kątem udziału w nim
+                                      koncesjonowanych nadawców lokalnych i wydawców prasy lokalnej, których dalsza obecność i
+                                      działalność w regionie, w kontekście gwałtownych zmian technologicznych- wymaga wsparcia.
+                                      Obecność mediów lokalnych w danym regionie pozwala na informowanie jego mieszkańców o
+ Cykl artykułów prasowych             najbliższych dla nich sprawach, sprzyja również integracji lokalnych społeczności, wpływa na kształt
+                                      debaty publicznej na szczeblu lokalnym. Lokalne media są fundamentem budowania tożsamości
+                                      regionalnej, dając poczucie przynależności i ciągłości, stanowią przy tym element niematerialnego
+                                      dziedzictwa kulturowego, dokumentując tradycje, historię i codzienne życie wspólnot. Przekazując
+                                      lokalne informacje, gwarę i zwyczaje, kształtują tożsamość społeczności, budują więzi oraz
+                                      zapewniają ciągłość kulturową, stanowiąc ważny nośnik kultury regionalnej.
+
+
+3. Zadanie realizowane w ramach programu musi być:
+   a) zgodnie z zakresem programu określonym w sekcji 5.18.B.2;
+                                                                                                                                                      28
+
+
+
+
+   b) realizowane zgodnie z zaleceniami i wymogami określonymi w sekcji 5.18.C. i 5.18.D.
+                                                                                                                                                      Strona
+ Programy KiDN 2027                                                                                                      program BLISKA KULTURA
+
+
+5.18.B.2. ZAKRES PROGRAMU
+1. Program ma na celu wsparcie niezależnych mediów lokalnych (wydawców prasy, koncesjonowanych nadawców radiowych i
+   telewizyjnych), którzy odgrywają istotną rolę w dokumentowaniu, upowszechnianiu i promowaniu kultury oraz dziedzictwa
+   kulturowego regionu. Zasadniczym celem programu Bliska Kultura ma być wspieranie autorskich produkcji wysokiej jakości i
+   profesjonalnych materiałów prasowych, radiowych i telewizyjnych poświęconych lokalnej kulturze i lokalnemu dziedzictwu,
+   realizowanych przez niezależnych i lokalnych wydawców prasy, nadawców radiowych i telewizyjnych.
+2. Program został sprofilowany pod kątem udziału w nim koncesjonowanych nadawców lokalnych i wydawców prasy lokalnej, których
+   dalsza obecność i działalność w regionie, w kontekście gwałtownych zmian technologicznych- wymaga wsparcia. Obecność mediów
+   lokalnych w danym regionie pozwala na informowanie jego mieszkańców o najbliższych dla nich sprawach, sprzyja również integracji
+   lokalnych społeczności, wpływa na kształt debaty publicznej na szczeblu lokalnym. Lokalne media są fundamentem budowania
+   tożsamości regionalnej, dając poczucie przynależności i ciągłości, stanowią przy tym element niematerialnego dziedzictwa
+   kulturowego, dokumentując tradycje, historię i codzienne życie wspólnot. Przekazując lokalne informacje, gwarę i zwyczaje,
+   kształtują tożsamość społeczności, budują więzi oraz zapewniają ciągłość kulturową, stanowiąc ważny nośnik kultury regionalnej.
+3. Program ma na celu wsparcie:
+   a) zwiększenia dostępu do rzetelnych treści kulturalnych;
+   b) budowania wiedzy o kulturze i tożsamości regionu;
+   c) dokumentowania materialnego i niematerialnego dziedzictwa kulturowego regionu;
+   d) upowszechniania twórczości lokalnych twórców;
+   e) wzmacnianiu pluralizmu i niezależności mediów lokalnych, a przez to ich wkładu w rozwój demokracji lokalnych.
+4. W ramach programu Bliska Kultura finansowane będą zadania, których przedmiotem będzie tworzenie i upowszechnianie cykli
+   autorskich artykułów prasowych, reportaży lub serii audycji o charakterze informacyjnym, dokumentalnym lub publicystycznym o
+   tematyce związanej z kulturą i dziedzictwem lokalnym danego regionu, w szczególności:
+   a) związanymi z historią, tradycjami, obrzędami i zwyczajami lokalnymi, lokalnym dziedzictwem architektonicznym i krajobrazowym,
+   b) dyscyplinami artystycznymi, w szczególności filmem, sztukami wizualnymi, muzyką, teatrem, tańcem i innymi dziedzinami
+      kreatywnymi z zakresu tzw. przemysłów kultury,
+   c) dziedzictwem kulturowym, w szczególności ochroną zabytków, muzealnictwem, archeologią, pamięcią historyczną i innymi
+      dziedzinami związanymi utrwalaniem dziedzictwa i tożsamości kulturowej i narodowej, w tym kultura i tożsamością mniejszości
+      narodowych i etnicznych.
+5. Pod pojęciem cyklu/ serii należy rozumieć zbiór powiązanych ze sobą tematycznie i formalnie utworów dziennikarskich (prasowych,
+   radiowych, telewizyjnych), które cechuje powtarzalność, tzn. ukazują się w określonych odcinkach czasu, nie rzadziej niż 4 razy,
+   przez cały okres trwania zadania, tworząc łącznie tworzą spójną całość. Całość charakteryzować ma się przy tym profesjonalizmem,
+   unikalnością i konsekwencją w zakresie realizacji profilu programowego.
+6. Z zakresu programu całkowicie wyłączone są:
+   a) zadania dofinansowane w ramach innych programów ogłoszonych przez ministra oraz programów objętych finansowaniem ze
+      środków budżetu państwa realizowanych przez państwowe instytucje kultury jako zadanie własne;
+   b) utwory o charakterze reklamowym lub promocyjnym, będące grami hazardowymi w rozumieniu art. 1 ust. 2 ustawy z dnia 19
+      listopada 2009 r. o grach hazardowych (Dz.U. z 2025 r. poz. 595) oraz utwory reklamujące lub promujące środki odurzające,
+      substancje psychotropowe, nowe substancje psychoaktywne lub słomę makową oraz alkohol;
+   c) utwory zawierające treści pornograficzne oraz niezgodne z przepisami ustawy z dnia 29 grudnia 1992 r. o radiofonii i telewizji (Dz.U.
+      z 2022 r. poz. 1722);
+   d) utwory, których twórcy nie planują ich dalszego rozwoju lub przeznaczenia do dystrybucji publicznej;
+   e) utwory zawierające elementy przemocy, niemającej uzasadnienia narracyjnego czy artystycznego.
+7. Program zakłada możliwość finasowania zadań dotyczących tylko jednego zakresu merytorycznego określonego w pkt. 1-5.
+8. Program został sprofilowany pod kątem wspierania audycji i tytułów prasowych, których wsparcie mieści się w dopuszczalnych limitach
+   pomocy de minimis.
+5.18.C.1. PODSTAWOWE WYMOGI FORMALNE DLA REALIZOWANYCH ZADAŃ
+1. Limity finansowe i inne warunki realizacji zadania
+        preferowany maksymalny % środków MKiDN w budżecie
+   A
+        zadania                                                  80%
+        podstawowe limity dla wnioskowanej kwoty ze środków
+   B
+        MKIDN (minimalny/maksymalny)
+                                                                 25 000 - 200 000 zł (patrz pkt. 2-4)
+        możliwość wnioskowania o kwotę wyższą od limitu
+   C
+        podstawowego                                             NIE
+   D    warunkowy limit wnioskowanej kwoty ze środków MKiDN
+                                                                 nie dotyczy
+   E    możliwość realizacji całości zadania w formule on-line
+                                                                 NIE
+
+   F    możliwość finansowania zadań wieloletnich
+                                                                 NIE
+   G    test pomocy publicznej                                   2 wariant
+2. Szczegółowe wymagania dotyczące maksymalnego poziomu środków finansowych ministra w budżecie zadania (patrz pkt. 1.A)
+   określa §10 Regulaminu naboru.
+3. Zalecana maksymalna kwota wnioskowana jest uzależniona od rodzaju zadania i wynosi:
+      a) Seria audycji radiowych – 200 000 zł
+      b) Seria audycji telewizyjnych – 200 000 zł
+      c) Cykl artykułów prasowych – 100 000 zł
+4. Złożenie wniosku na kwotę powyżej 100 000 zł wymaga stosowanego uzasadnienia we wskazanym miejscu formularza SOP.
+5. Kwoty wnioskowane powyżej 100 000 zł powinny dotyczyć jedynie zadań wskazanych w pkt. 3a i 3b. Niezastosowanie się do
+   zaleceń może skutkować konsekwencjami określonymi w sekcji C.2.1.
+6. Zasady stosowania wariantu testu pomocy publicznej (patrz pkt. 1.G) zostały określone w załączniku nr 4 do ogłoszenia pn.
+   „Zasady udzielania środków finansowych ministra na warunkach określonych przepisami dotyczącymi pomocy publicznej i pomocy
+   de minimis”.
+                                                                                                                                                  29
+                                                                                                                                                  Strona
+ Programy KiDN 2027                                                                                                   program BLISKA KULTURA
+
+
+
+
+5.18.C.2. – SZCZEGÓŁOWY ZAKRES REALIZOWANYCH ZADAŃ
+C.2.1. Główny zakres zadania
+    1. W ramach zadania można zrealizować tylko jedno spośród działań wskazanych w tabeli niżej.
+    2. Dobór działania musi być zgodny z profilem działalności wnioskodawcy określonym w sekcji 5.18.A.2. pkt.2.
+    3. Działania realizowane w ramach zadania powinny:
+       a) być zgodne z zakresem programu określonym w sekcji 5.18.B.1-2.
+       b) spełniać wymagania i zalecenia określone w niniejszej sekcji oraz w sekcjach 5.18.C.1. i 5.18.D.
+    4. W przypadku niespełnienia wymagań oraz zaleceń, o których mowa w pkt. 3, instytucja zarządzająca może:
+       a) odrzucić wniosek na etapie oceny formalnej
+       b) obniżyć ocenę wartości organizacyjnej zadania;
+       c) zażądać zmian w zakresie merytorycznym i/lub finansowym na etapie aktualizacji zadania, które uzyskało środki finansowe
+          ministra;
+       d) wystąpić do Ministra o obniżenie albo anulowanie przyznanych środków finansowych ministra.
+
+
+
+
+                                            możliwość
+                      profil działalności   publikacji on-
+Rodzaj zadania        wnioskodawcy          line             Wymagania dotyczące realizowanych działań
+seria audycji         nadawcy programów     NIE              •   W ramach programu można finansować wyłącznie tworzenie i
+radiowych             radiowych lub                              upowszechnianie serii audycji radiowych i telewizyjnych o
+                      telewizyjnych,                             charakterze informacyjnym, dokumentalnym lub publicystycznym o
+                      określeni w sekcji                         tematyce związanej z kulturą i dziedzictwem lokalnym danego
+                      5.18.A.2. pkt. 2a i                        regionu przez lokalnych nadawców radiowych i telewizyjnych, którzy
+                      pkt. 3                                     posiadają ważną koncesje KRRiT określającą charakter programu
+                                                                 jako uniwersalnego, bądź wyspecjalizowanego informacyjno-
+seria audycji                                                    publicystycznego z tematyką lokalną dotyczącą obszaru objętego
+telewizyjnych                                                    zasięgiem nadawania szczegółowo określonego w koncesji,.
+                                                                 Warunkiem uzyskania wsparcia jest także prowadzenie działalności
+                                                                 nadawczej przez okres co najmniej 5 lat przed złożeniem wniosku.
+                                                             •   Pod pojęciem serii należy rozumieć zbiór powiązanych ze sobą
+                                                                 tematycznie i formalnie utworów dziennikarskich (radiowych lub
+                                                                 telewizyjnych), które cechuje powtarzalność, tzn. ukazują się w
+                                                                 określonych odcinkach czasu, nie rzadziej niż 4 razy, przez cały okres
+                                                                 trwania zadania, tworząc łącznie spójną całość. Całość
+                                                                 charakteryzować ma się przy tym profesjonalizmem, unikalnością i
+                                                                 konsekwencją w zakresie realizacji profilu programowego.
+                                                             •   udostępnianie materiałów audiowizualnych, powstałych w ramach
+                                                                 zadania i zgodnych z określonymi wyżej wymogami, musi być
+                                                                 całkowicie bezpłatne – zarówno w trakcie realizacji, jak i po
+                                                                 zakończeniu realizacji zadania.
+
+cykl artykułów        wydawcy czasopisma,   NIE              •   W ramach programu można finansować wyłącznie tworzenie i
+prasowych             określeni w sekcji                         upowszechnianie cykli artykułów prasowych, reportaży o charakterze
+                      5.18.A.2. pkt. 2b i                        informacyjnym, dokumentalnym lub publicystycznym o tematyce
+                      pkt. 4                                     związanej z kulturą i dziedzictwem lokalnym danego regionu w
+                                                                 czasopismach funkcjonujących na rynku wydawniczym w formie
+                                                                 drukowanej. Warunkiem uzyskania wsparcia jest także ukazywanie
+                                                                 się tytułu objętego wsparciem przez okres co najmniej 5 lat przed
+                                                                 złożeniem wniosku.
+                                                             •   Pod pojęciem cyklu należy rozumieć zbiór powiązanych ze sobą
+                                                                 tematycznie i formalnie prasowych utworów dziennikarskich, które
+                                                                 cechuje powtarzalność, tzn. ukazują się w określonych odcinkach
+                                                                 czasu, nie rzadziej niż 4 razy, przez cały okres trwania zadania,
+                                                                 tworząc łącznie spójną całość. Całość charakteryzować ma się przy
+                                                                 tym profesjonalizmem, unikalnością i konsekwencję w zakresie
+                                                                 realizacji profilu programowego.
+                                                                 UWAGA! W ramach Programu Bliska Kultura nie jest możliwe
+                                                                 wydanie całego egzemplarza (numeru) czasopisma. Zadanie nie
+                                                                 powinno przekraczać więcej niż 50% objętości wydania, a na
+                                                                 stronach czasopisma, na których publikowane są artykuły
+                                                                 realizowane w ramach zadania nie można zamieszczać reklam,
+                                                                 ogłoszeń i innych materiałów o charakterze promocyjnym.
+                                                                                                                                               30
+                                                                                                                                               Strona
+Programy KiDN 2027                                                                                             program BLISKA KULTURA
+C.2.2. Załączniki obowiązkowe na etapie naboru
+
+                      profil działalności
+                                                                                             *
+działanie             wnioskodawcy                 Obowiązkowe załączniki na etapie naboru
+
+seria audycji                                         1) odpis decyzji Przewodniczącego KRRIT przyznającej koncesję wraz z
+radiowych                                                uzasadnieniem dotyczącym zawartości tematyki lokalnej (w przypadków
+                                                         nadawców radiowych i telewizyjnych), a także wskazującej na
+                      nadawcy programów                  prowadzenie działalności nadawczej przez okres co najmniej 5 lat przed
+                      radiowych lub                      złożeniem wniosku,
+                      telewizyjnych, określeni w      2) oświadczenie o braku udziału jednostek samorządu terytorialnego,
+seria audycji         sekcji 5.18.A.2. pkt. 2a i         podmiotów utworzonych przez jednostki samorządu terytorialnego,
+telewizyjnych         pkt. 3                             spółek komunalnych, a także Skarbu Państwa, podmiotów utworzonych
+                                                         przez Skarb Państwa w strukturze właścicielskiej podmiotu.
+                                                         3) Oświadczenie, że osoby zarządzające nie należą do partii politycznej
+                                                         (składa osoba uprawniona do reprezentacji).
+
+                                                      1) elektroniczna    wersja    (skan)    2     ostatnich    egzemplarzy
+                                                         czasopisma, w którym będą publikowane artykuły będące
+                                                         przedmiotem wniosku.
+                                                      2) oświadczenie o prowadzeniu działalności na terytorium nie
+                                                         przekraczającym 8 powiatów,
+                                                      3) odpis z rejestru prasy prowadzonego przez właściwy miejscowo sąd
+                      Wydawcy czasopisma,
+cykl artykułów                                           okręgowy,
+                      określeni w sekcji
+prasowych                                             4) oświadczenie o braku udziału jednostek samorządu terytorialnego,
+                      5.18.A.2. pkt. 2b i pkt. 4
+                                                         podmiotów utworzonych przez jednostki samorządu terytorialnego,
+                                                         spółek komunalnych, a także Skarbu Państwa, podmiotów utworzonych
+                                                         przez Skarb Państwa w strukturze właścicielskiej podmiotu
+                                                      5) Oświadczenie, że osoby zarządzające nie należą do partii politycznej
+                                                         (składa osoba uprawniona do reprezentacji).
+
+*Załączniki należy przesłać wraz z wnioskiem w SOP. Objętość każdego załącznika nie powinna przekraczać 5
+
+
+
+
+                                                                                                                                        31
+MB (10 MB na dwa egzemplarze czasopisma).
+
+
+
+
+                                                                                                                                        Strona
+Programy KiDN 2027                                                                                                     program BLISKA KULTURA
+5.18.D. WYMAGANIA ODNOŚNIE DO MONTAŻU FINANSOWEGO ZADANIA
+5.18.D.1. – Wykaz kosztów kwalifikowanych
+Informacje wstępne
+   1) Wykaz dotyczy wyłącznie kosztów realizowanych w ramach środków finansowych ministra. Przed wyborem konkretnych kosztów, które
+      będą finansowane w ramach środków ministra, należy też zapoznać się z sekcją 5.18.D.2.
+   2) Wnioski, w przypadku których ponad 10% wnioskowanej kwoty ze środków finansowych ministra będzie przeznaczone na koszty
+      niezgodne z wykazem kosztów kwalifikowanych, będą odrzucane jako błędne formalnie.
+   3) UWAGA! Wszystkie koszty ponoszone ze środków finansowych ministra muszą zostać zaakceptowane przez instytucję
+      zarządzającą (IZ) na etapie aktualizacji wniosku zgodnie z zasadami określonymi w sekcji D.2.A;
+   4) Koszty będą finansowane w oparciu o umowy zlecenia/o dzieło wraz z rachunkiem, umowy o pracę wraz z niezbędnym oddelegowaniem
+      lub dodatkowym aneksem zwiększającym wymiar/zakres etatu, faktury, rachunki, polisy, rozliczenia.
+Koszty działań merytorycznych możliwe do finansowania ze środków finansowych ministra
+
+
+   I.    Wszystkie koszty, z zastrzeżeniem określonym w sekcji D.2.A. pkt. III, niezbędne do merytorycznej realizacji i koordynacji działań z
+         zakresu programu wskazanych w sekcji C.2.1., realizowanych przez beneficjenta zgodnie z opisem przedstawionym we wniosku.
+  II.    Seria audycji telewizyjnych i radiowych
+         Wszystkie koszty, z zastrzeżeniem określonym w sekcji D.2.A. pkt. III, niezbędne do realizacji działań z zakresu programu wskazanych
+         w sekcji C.2.1., realizowanych przez beneficjenta zgodnie z opisem przedstawionym we wniosku, w szczególności:
+         1) koszty rejestracji audio-video, montażu i post-produkcji,
+         2) wynajem wyposażenia technicznego i innego wyposażenia - niezbędnego do działań merytorycznych, pod warunkiem że wydatki te
+            są prawidłowo kwalifikowane jako koszty bieżące, zgodnie z zastrzeżeniem określonym w sekcji D.2.A. pkt. III,
+         3) koszty związane z dostosowaniem formy przekazu w celu zapewnienia dostępności osobom ze szczególnymi potrzebami, w tym
+            osobom z niepełnosprawnościami.
+ III.    Cykl artykułów prasowych .
+         Wszystkie koszty wydawnicze, z zastrzeżeniem pkt. IX niezbędne do realizacji działań z zakresu programu wskazanych w sekcji
+         C.2.1., realizowanych przez beneficjenta zgodnie z opisem przedstawionym we wniosku, w szczególności:
+         1) projekt stron zadania,
+         2) skład stron zadania,
+         3) druk stron zadania,
+         4) korekta stron zadania,
+ IV.     Koszty honorariów/wynagrodzeń wszystkich osób realizujących lub koordynujących działania określone w pkt. II-III, z zastrzeżeniem
+         pkt. IX.1, w szczególności związane z realizacją zadania przez dziennikarzy, redaktorów, grafików, kompozytorów muzyki, ekspertów,
+         realizatorów, badaczy, autorów, artystów, tłumaczy, twórców, specjalizujących się w obszarach związanych z reportażem oraz kulturą,
+         tradycją, dziedzictwem kulturowym danego obszaru; koszty wywiadów, prac terenowych, poszukiwania i pozyskiwania materiałów
+         archiwalnych; koszty zgodne z definicją określoną w pkt. II-III, zaakceptowane przez IZ w trybie określonym w sekcji D.2.A.
+  V.     Transport na potrzeby realizacji zadania- dokonania kwerendy, fotografii, nagrania lub realizacji wywiadów (rozliczany na podstawie
+         faktury za usługę transportu lub – w przypadku przewozu prywatnym samochodem – na podstawie umowy użyczenia samochodu
+         prywatnego do celów służbowych i ewidencji przebiegu załączonej do umowy). Koszty te nie moga być rozliczane na podstawie
+         faktur za paliwo.
+ VI.     W zakresie określonym w pkt. II-III zgodne z programem są w również koszty licencji oraz opłat za korzystanie z praw autorskich i
+         praw pokrewnych, w zakresie niezbędnym do realizacji zadania, pod warunkiem że wydatki te mają charakter kosztów bieżących i
+         nie stanowią nabycia wartości niematerialnych i prawnych kwalifikowanych jako wydatki majątkowe, zgodnie z zastrzeżeniem
+         określonymi w sekcji D.2.A. pkt. III. oraz z wyłączeniem kosztów licencji w zakresie wykraczającym poza ramy harmonogramu
+         zadania.
+
+        Koszty dodatkowe możliwe do finansowania ze środków finansowych ministra
+VII. Koszty, z zastrzeżeniem określonym w sekcji D.2.A. pkt. III., do których wnioskodawca sporządzi uzasadnienie we wniosku, wykazując
+potrzebę ich ponoszenia, w związku z realizacją lub koordynacją działań z zakresu programu wskazanych w sekcji C.2.1., realizowanych
+przez beneficjenta zgodnie z opisem przedstawionym we wniosku, w szczególności:
+  1) koszty obsługi biurowej;
+  2) koszty obsługi prawnej/finansowej - z zastrzeżeniem pkt. IX.3;
+  3) koszty promocji (niezgodne z programem są: działania dotyczące zakupu i przygotowania gadżetów promocyjnych oraz nagród
+  rzeczowych; koszty cateringu, zakup artykułów spożywczych, opłat konferencyjnych, noclegów, oraz materiałów plastycznych na zajęcia
+  edukacyjne; wynajem billboardów).
+  4) inne koszty zgodne z definicją określoną w pkt. VII, zaakceptowane przez IZ w trybie określonym w sekcji D.2.A.
+VIII. Koszty, o których mowa w pkt. VII:
+  1) ogółem nie mogą przekroczyć ani 20% środków MKIDN ani kwoty 30 000. zł.
+  2) do limitu wskazanego w pkt. 1 wlicza się również, z zastrzeżeniem pkt. IX.1, honoraria i wynagrodzenia, w przypadku,
+  gdy ich wypłata jest dokonywana w ramach kosztów określonych w pkt. VII.
+
+
+
+
+IX. Niezgodne z wykazem kosztów kwalifikowanych są:
+      1) wynagrodzenia/honoraria dla osoby fizycznej prowadzącej działalność gospodarczą, która jest beneficjentem środków finansowych
+         ministra;
+      2) koszty określone w sekcji D.2.A. pkt. III.;
+      3) koszty prowadzenia konta i przelewów bankowych,
+      4) koszty emisji/rozpowszechniania programu radiowego lub telewizyjnego,
+      5) koszt kolportażu (nie może zostać uznany również jako koszt transportu),
+      6) wynajem pomieszczeń/innych nieruchomości.
+                                                                                                                                                32
+
+
+
+
+      7) wszystkie inne rodzaje kosztów niezgodne z pkt. I-VIII.
+                                                                                                                                                Strona
+Programy KiDN 2027                                                                                                                                          program BLISKA KULTURA
+5.18.D.2.- WYMAGANIA DODATKOWE DOTYCZĄCE MONTAŻU FINANSOWEGO ZADANIA
+D.2.A. – Informacje dodatkowe odnośnie kosztów ponoszonych ze środków finansowych MKiDN
+
+      I.   Na etapie aktualizacji wniosku instytucja zarządzająca lub Departament Finansowy dokonują ostatecznej weryfikacji kosztów
+           ponoszonych w ramach przyznanych środków finansowych ministra pod kątem ich zgodności z zakresem programu.
+     II.   W związku z pkt. I instytucja zarządzająca może zażądać zmiany wysokości danego kosztu lub jego całkowitego usunięcia z
+           zakresu finansowanego ze środków MKiDN w przypadku, gdy w ocenie instytucji zarządzającej wysokość danego kosztu będzie
+           nieproporcjonalna do pozostałych kosztów realizacji zadania, dany koszt będzie niezgodny z zakresem merytorycznym zadania lub
+           z zasadami, o których mowa w pkt. III. Może to dotyczyć wszystkich kosztów wskazanych w sekcji 5.18.D.1.
+
+    III.   W ramach programu nie mogą być finansowane wydatki majątkowe, w tym wydatki inwestycyjne, a także wydatki związane z
+           zakupem środków trwałych oraz wartości niematerialnych i prawnych, niezależnie od ich wartości jednostkowej, w tym również
+           środków trwałych i wartości niematerialnych i prawnych podlegających jednorazowej amortyzacji.13
+    IV.    Obowiązek prawidłowego zakwalifikowania ponoszonych wydatków spoczywa na beneficjencie.
+
+
+
+D.2.B. – Informacje dodatkowe odnośnie do kosztów finansowanych bez udziału środków MKiDN
+
+           Jako inne źródła finansowania zadanie nie mogą być kwalifikowane:
+           1) wycena pracy wolontariuszy,
+           2) wycena wkładu rzeczowego,
+           3) wkład finansowy współorganizatorów zadania i inne środki finansowe, które na etapie realizacji zadania nie zostaną ujęte w
+              ewidencji księgowej wnioskodawcy/ beneficjenta,
+           4) druk całości czasopisma (części nie objętej zadaniem),
+           5) koszty bieżącej eksploatacji budynków oraz prowadzonej działalności (abonament za internet, telefon, koszty oprogramowania
+              i narzędzi cyfrowych, rachunki za prąd),
+           6) wynajem pomieszczeń/innych nieruchomości.
+
+
+
+
+5.18.E. KRYTERIA OCENY WARTOŚCI MERYTORYCZNEJ WNIOSKÓW
+
+Ocena podstawowa
+•     W przypadku kryterium o złożonej charakterystyce na wysokość punktacji wpłynąć może zarówno spełnianie wielu elementów ujętych w
+      charakterystyce, jak i koncentracja na wybranych spośród nich.
+
+
+
+
+kryteria oceny                                                                                                                     punktacja
+
+
+      Zgodność zadania z zakresem programu, w tym ocena adekwatności zaplanowanych
+      działań i kosztów w stosunku do przewidywanych efektów ilościowych i jakościowych                                            0-60 pkt.
+      projektu;
+
+
+
+Rekomendacja eksperta
+•     Ocenę w kategorii „Rekomendacja eksperta” uzyskują wyłącznie wnioski, które uzyskają ocenę co najmniej 45 pkt. w kategorii „Ocena podstawowa”.
+•     W przypadku kryterium o złożonej charakterystyce na wysokość punktacji wpłynąć może zarówno spełnianie wielu elementów ujętych w
+      charakterystyce, jak i koncentracja na wybranych spośród nich.
+
+
+kryteria oceny                                                                                                                     punktacja
+a)     Tematyka lub forma zadania jest unikalna w kontekście innych pozytywnie ocenionych przez
+eksperta zadań. Zadanie jest oryginalne, spójne, generuje nowe wartości, a treści są atrakcyjne
+dla odbiorców. Zadanie wyróżnia się w kontekście innych pozytywnie ocenionych przez eksperta
+zadań z tego samego obszaru (regionu/województwa/miasta)
+b)     Wartości społeczne: otwarcie na osoby z niepełnosprawnościami, środowiska
+defaworyzowane i mniejszości, zapewnienie równości płci, rozwiązania antydyskryminacyjne,
+transparentność i równość wynagrodzeń.
+c)     Wkład redakcji w rozwój demokracji lokalnej, istotny wkład w zwiększenie dostępu do                                         0-40 pkt.
+rzetelnych treści kulturalnych i budowania wiedzy o kulturze i tożsamości regionu, np. poprzez
+upowszechnianie twórczości lokalnych twórczych, rozbudowany zespół redakcyjny.
+d)     Potencjał kontynuowania zadania, i inne wskazane przez eksperta walory uzasadniające
+rekomendację (opis eksperta).
+
+
+                                                                                                   punktacja ogółem:                           0-100             pkt.
+                                                                                                                                                                                        33
+                                                                                                                                                                                        Strona
+
+
+
+
+13
+  Należy zwrócić uwagę na zmianę obowiązujących przepisów wynikających z rozporządzenia Ministra Finansów i Gospodarki z dnia 20 kwietnia 2026 r. w sprawie szczegółowej klasyfikacji
+dochodów, wydatków, przychodów i rozchodów oraz środków pochodzących ze źródeł zagranicznych (Dz.U. poz.582), w szczególności na odstąpienie od stosowania progu określonego w art.
+16f ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz.U. z 2026 r. poz. 554) jako kryterium kwalifikowania wydatków do kategorii wydatków majątkowych.
+Programy KiDN 2027                                                                                                        program BLISKA KULTURA
+5.18.F. WYMAGANIA DOTYCZĄCE AKTUALIZACJI WNIOSKÓW
+5.18.F.1. Instrukcja sporządzenia aktualizacji wniosku
+
+                wymogi dla beneficjenta                                                      opis
+Złożenie aktualizacji wniosku w SOP i przesłanie wydruku    Należy wygenerować PDF dokumentu w SOP i przesłać go w wersji
+Potwierdzenia złożenia aktualizacji wniosku wraz z          papierowej lub przez e-Doręczenia. Instytucja zarządzająca akceptuje też
+podpisami osób upoważnionych.                               pełny wydruk wniosku.
+Przesłanie obowiązkowych załączników.                       Patrz sekcja 5.18.F.2.
+
+
+
+Składając aktualizację wniosku w SOP beneficjent zobowiązany jest do:
+   • niezwiększania procentowego udziału dofinansowania ze środków ministra w stosunku do całkowitego budżetu zadania;
+   • zachowania całkowitej zgodności kosztów realizowanych w ramach dofinansowania ze środków ministra z wykazem kosztów
+      kwalifikowanych
+
+Termin złożenia aktualizacji w SOP.
+W przypadku zadań, które uzyskały środki finansowe ministra w trybie konkursowym:
+    • jeśli realizacja zadania rozpoczyna się w terminie krótszym niż miesiąc od dnia rozstrzygnięcia naboru aktualizację należy
+       przesyłać niezwłocznie po uzyskaniu informacji o przyznaniu środków;
+    • w przypadku pozostałych zadań, aktualizację należy przesłać na minimum 1 miesiąc przed terminem rozpoczęcia realizacji
+       zadania, ale nie później niż do 30 września 2027 r.
+W przypadku zadań, na realizację których środki finansowe ministra przyznano w trybie rezerwy ministra po rozstrzygnięciu naboru
+instytucja zarządzająca określa datę przesłania aktualizacji w SOP.
+
+
+
+5.18.F.2. Wykaz załączników składanych przez beneficjenta na etapie aktualizacji wniosku
+
+                     załącznik                                 wymagania                             sposób przesłania załącznika
+
+                                                Należy dostarczyć tylko wówczas, gdy
+                                                podmiot posiada statut/akt założycielski
+Kopia statutu/aktu założycielskiego/umowy       lub umowę spółki. Dotyczy w szczególności    Należy przesłać kopię załącznika w wersji
+                                                                                             papierowej, kopia powinna mieć poświadczenie
+spółki                                          organizacji pozarządowych i instytucji
+                                                kultury. Konieczność przesłania załącznika   zgodności z oryginałem przez osoby uprawnione;
+                                                wskazuje instytucja zarządzająca.            lub
+                                                                                             w wersji elektronicznej za pośrednictwem e-
+                                                                                             doręczeń, załącznik powinien być podpisany
+                                                                                             kwalifikowanym podpisem elektronicznym przez
+Kopia odpisu z właściwego rejestru,             Dotyczy w szczególności organizacji          osoby uprawnione.
+dekretu o powołaniu podmiotu lub innego         pozarządowych, instytucji kultury, spółek
+dokumentu potwierdzającego osobowość            (odpis z rejestru) oraz kościołów i
+prawną                                          związków wyznaniowych (dekret).              UWAGA! Zamiast wersji papierowej lub wysłanej
+                                                                                             przez e-Doręczenia, Instytucja Zarządzająca może
+                                                Należy dostarczyć jedynie wówczas, gdy       zażądać wysłania kopii dokumentu tylko jako
+                                                podmiot reprezentuje osoba nieuprawniona     załącznika do formularza elektronicznego w SOP.
+Pełnomocnictwo dla osób upoważnionych
+                                                przez statut lub zapis w odpowiednim
+do reprezentacji podmiotu                       rejestrze.
+
+                                                Załącznik nieobowiązkowy.
+                                                Oświadczenia należy dostarczyć w SOP i przez e-Doręczenia wyłącznie w przypadku
+                                                jeśli beneficjent posiada kwalifikowany podpis elektroniczny zgodny przepisami
+                                                ROZPORZĄDZENIA PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 910/2014 z dnia 23
+Oświadczenie o elektronicznym
+                                                lipca 2014 r. w sprawie identyfikacji elektronicznej i usług zaufania w odniesieniu do
+procedowaniu sprawy                             transakcji elektronicznych na rynku wewnętrznym oraz uchylające dyrektywę
+                                                1999/93/WE i Ustawy z dnia 5 września 2016 r. o usługach zaufania oraz identyfikacji
+                                                elektronicznej (Dz.U. z 2024 r. poz. 1725) i jest zainteresowany elektronicznym
+                                                procedowaniem sprawy.
+
+
+                                                O konieczności przesłania załącznika w SOP i wersji papierowej (lub przez e-
+                                                Doręczenia) decyduje instytucja zarządzająca – w zależności od wyniku I etapu testu
+                                                pomocy publicznej. Formularz należy wypełnić wyłącznie w wersji elektronicznej i
+Szczegółowa informacja dotycząca pomocy         przesłać na adres poczty elektronicznej wskazany przez instytucje zarządzającą.
+publicznej                                      UWAGA! W przypadku konieczności przedstawienia szczegółowych informacji na
+                                                potrzeby sporządzenia testu pomocy publicznej instytucja zarządzająca może wystąpić
+                                                do beneficjenta o przedstawienie informacji w osobnym piśmie. Formularz załącznika
+                                                jest dostępny na stronie internetowej ministerstwa w zakładce programu.
+
+
+
+
+                                                Należy dostarczyć w SOP i wersji papierowej (lub przez e-Doręczenia) wyłącznie
+Formularz informacji przedstawianych przy       w przypadku, jeśli beneficjent występuje jako przedsiębiorstwo w rozumieniu art. 1
+ubieganiu się o pomoc de minimis                załącznika I do rozporządzenia Komisji (UE) nr 651/2014 i otrzymuje dofinansowanie
+                                                ze środków MKiDN jako pomoc de minimis.
+                                                                                                                                                   34
+                                                                                                                                                   Strona
+

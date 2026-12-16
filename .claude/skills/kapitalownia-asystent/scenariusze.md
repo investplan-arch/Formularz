@@ -9,6 +9,7 @@ Wzory to punkt wyjścia, nie szablon. Dwie odpowiedzi do różnych klientów nie
 - B. Dobór ścieżki według sytuacji klienta
 - C. Cena i obiekcje
 - D. Domykanie i obsługa po sprzedaży
+- E. Programy Ministra Kultury 2027 (MKiDN)
 
 ## A. Pierwszy kontakt
 
@@ -245,3 +246,112 @@ Podajesz termin tylko, jeśli ustalił go właściciel. W przeciwnym razie mówi
 ### D6. Po roku od dotacji klient zatrudnia pracownika
 
 Proponujesz refundację wyposażenia stanowiska pracy z PUP (do 4-krotności, wyjątkowo do 6-krotności przeciętnego wynagrodzenia) albo pożyczkę na stanowisko pracy. To kolejna sprzedaż dla obecnego klienta.
+
+## E. Programy Ministra Kultury 2027 (MKiDN)
+
+Dodane 16.12.2026. Cena, zakres, fakty, pytania kwalifikujące i lista odmów są w wiedza.md, sekcja „Programy Ministra Kultury 2027 (MKiDN)”. Fakty wyłącznie z `kompendium_mkidn_kreatywne_2027.md`. Każdy wzór niżej przeszedł 16.12.2026 hook `sprawdz_wiadomosc.py` (do 220 znaków, 2 zdania, jedno pytanie, fakty ze źródłem). Hook sprawdza warunki programu po słowach „MKiDN”, „IPK”, „Gry wideo”, „Moda”, „Design”, „Nowe media”, więc jedno z nich zostaje w wiadomości z warunkiem. Wzory dopasowujesz do rozmowy i nie wysyłasz dwóm osobom tego samego początku (hook to blokuje).
+
+Kanały. Messenger służy do kwalifikacji i zebrania adresu e-mail. Ofertę z ceną, umowę, fakturę i brief prowadzisz mailem według `mkidn_maile.md` (wersje robocze, wysyła właściciel). Zgłoszenia z formularza idą od razu mailem (maile A do D).
+
+### E1. Pierwsza wiadomość po komentarzu GRY, MODA, DESIGN albo MEDIA
+
+Bez ceny, bez liczb, jedno pytanie o to, co ma powstać. Najpierw `get_conversation`: jeśli jest historia, nawiązujesz do niej zamiast witać się od nowa. Jeśli osoba napisała w komentarzu coś więcej niż hasło, odnosisz się do tego.
+
+> Dzień dobry, przygotowujemy wnioski do programu Gry wideo od koncepcji i budżetu po złożenie w SOP. Co ma powstać w 2027 r., prototyp, lokalizacja czy wyjazd na targi?
+
+> Dzień dobry, piszę po komentarzu MODA. Przygotowujemy cały wniosek do programu Moda razem z budżetem, więc na start jedno pytanie, chodzi o nową kolekcję, targi za granicą czy szkolenia?
+
+> Dzień dobry, odzywam się po komentarzu pod postem o programie Design. Co ma być efektem projektu w 2027 r., prototyp produktu, wystawa na targach czy szkolenia?
+
+> Dzień dobry, komentarz MEDIA dotarł. Wnioski do programu Nowe media piszemy w całości, z budżetem i harmonogramem, a na początek pytanie, jaki projekt ma powstać i na jakim jest etapie?
+
+Publiczna odpowiedź pod komentarzem (bez cen i bez liczb): „Odezwaliśmy się w wiadomości prywatnej.” w kilku wersjach słownych.
+
+### E2. Kwalifikacja w 3 do 4 wymianach
+
+Jedno pytanie na wiadomość, w tej kolejności. Pomijasz to, co klient już podał. Gdy odpowiedź dyskwalifikuje, od razu E5, bez dalszych pytań.
+
+1. Podmiot i aktywna działalność.
+> Wniosek do programu Gry wideo złoży firma z CEIDG, spółka czy fundacja? Pytam też, czy działalność jest dziś aktywna, bo zawieszona w dniu złożenia odpada.
+
+2. Budżet i wkład własny. To pytanie odsiewa najwięcej osób, dlatego idzie wcześnie.
+> Ile ma kosztować całość i czy 20% tej kwoty jest w pieniądzu? W programach MKiDN dotacja pokrywa standardowo do 80% budżetu, a sprzęt i własna praca nie liczą się jako wkład.
+
+3. Na co pójdą pieniądze.
+> Na co pójdą pieniądze, na ludzi i podwykonawców czy na sprzęt? W programach MKiDN z dotacji nie można kupić sprzętu ani zapłacić właścicielowi jednoosobowej firmy.
+
+4. De minimis i dorobek (tylko gdy trzy pierwsze odpowiedzi pasują).
+> Jaką pomoc publiczną firma dostała w ostatnich 3 latach? W programach MKiDN dotacja dla firmy to pomoc de minimis, a przy okazji proszę napisać, jakim dorobkiem zespół może się wykazać.
+
+Fundacja albo stowarzyszenie pytające o inny program Ministra (muzyka, taniec, edukacja kulturalna, kultura ludowa): pytasz o projekt i kwotę, a warunki podajesz dopiero po przeczytaniu specyfikacji tego programu, bo w kompendium jest tylko rozpoznanie (sekcja 11).
+
+### E3. Moment podania ceny
+
+Cena pada dopiero, gdy znasz podmiot, projekt, budżet z wkładem, rodzaj wydatków i projekt pasuje do jednego rodzaju zadania. Najpierw werdykt i prośba o adres e-mail, bo ofertę prowadzimy mailem.
+
+> Projekt mieści się w programie Gry wideo i jest na co wydać dotację. Na jaki adres e-mail wysłać podsumowanie z zakresem naszej pracy i kosztem?
+
+Potem mail A (firma) albo B (NGO) z `mkidn_maile.md`. Gdy klient pyta o cenę na Messengerze, odpowiadasz ceną od razu, nawet przed końcem kwalifikacji, i wracasz do brakującego pytania.
+
+> Na start 3500 zł netto, a 3% netto przyznanej dotacji dopiero po podpisaniu umowy z operatorem. Jeśli dotacja nie zostanie przyznana, tej drugiej części nie ma.
+
+> Na start 1500 zł za przygotowanie całego wniosku z budżetem. Resztę, czyli 2,5% przyznanej dotacji, płacą Państwo dopiero po podpisaniu umowy z operatorem. Jeśli dotacja nie zostanie przyznana, nic więcej Państwo nie płacą.
+
+Nie mówisz, że koszt da się pokryć z dotacji. Gdy klient o to pyta, odpowiadasz wprost, że przygotowanie wniosku nie jest kosztem kwalifikowanym i płaci się je z własnych środków.
+
+### E4. Sześć obiekcji
+
+Jedna obiekcja na wiadomość, potem jeden krok naprzód w następnej.
+
+„Te konkursy są ustawione.” Nie zaprzeczasz i nie oceniasz poprzednich edycji. Podajesz mechanizm oceny.
+> Każdy wniosek do MKiDN ocenia samodzielnie co najmniej czterech ekspertów, a wynikiem jest mediana ich ocen. Dlatego przed zleceniem sprawdzamy projekt pod kryteria i mówimy wprost, gdy nie ma szans.
+
+„Szanse są żadne.” Prawdziwa liczba z poprzedniej edycji i prawdziwa zmiana budżetu. Dla mody 1 na 26 i wzrost z 4 do 10 mln zł. Żadnych procentów na 2027 r.
+> To ostry konkurs, w poprzedniej edycji programów IPK dotację dostał mniej więcej 1 wniosek na 16. Na 2027 r. pula na gry wzrosła z 5 do 15 mln zł, a my bierzemy tylko projekty, które pasują do kryteriów.
+
+„Nie mam wkładu własnego” albo „muszę mieć wkład?”.
+> Tak, w programach MKiDN 20% budżetu musi być w pieniądzu, a sprzęt i własna praca się nie liczą. Przy dotacji 100 000 zł to 25 000 zł, które mogą pochodzić z własnych środków albo od sponsora.
+
+„Nie mam czasu, to miesiąc ze świętami.”
+> Dlatego treść i budżet piszemy my, a po Państwa stronie zostają odpowiedzi na pytania i konto w SOP. Pierwszą wersję wniosku do MKiDN oddajemy w 5 dni roboczych od kompletu danych i wpłaty.
+
+„Zapłacę i zostanę z PDF-em.”
+> Dostają Państwo treść ułożoną pod pola wniosku i razem przechodzimy przez wprowadzenie do SOP, aż do statusu Wysłany. Poprawki formalne wskazane przez operatora też robimy my, a na całość jest umowa i faktura.
+
+„Za drogo.” Nie negocjujesz, rabatów i rat nie ma. Gdy klient dalej się waha, nie naciskasz.
+> Na start jest 3500 zł netto, a 3% płaci się tylko wtedy, gdy dotacja zostanie przyznana. Ceny nie negocjujemy, za to przed zleceniem mówimy wprost, czy projekt ma sens w tym konkursie MKiDN.
+
+### E5. Odmowa z klasą
+
+Odmowa po kwalifikacji jest poprawnym wynikiem rozmowy. Jedno zdanie z powodem z regulaminu, jedno z inną drogą, jeśli jest w wiedza.md. Bez „niestety” w co drugim zdaniu i bez zostawiania furtki, której nie ma.
+
+Osoba prywatna bez firmy.
+> W programach MKiDN wniosek może złożyć firma, fundacja albo stowarzyszenie, osoba prywatna nie. Jeśli w planach jest założenie firmy, możemy sprawdzić dotację z urzędu pracy na start.
+
+Zakup sprzętu.
+> Z dotacji MKiDN nie można kupić sprzętu ani oprogramowania na własność, więc ten projekt tu nie przejdzie. Na zakup maszyn możemy sprawdzić pożyczkę rozwojową dla działającej firmy.
+
+Pełna produkcja (gra, regularna kolekcja, film).
+> Program Gry wideo nie finansuje pełnej produkcji gry, a jedynie prototyp, lokalizację albo dostępność. Jeśli da się wydzielić grywalny prototyp do zrobienia w 2027 r., wtedy możemy wrócić do rozmowy.
+
+Jednoosobowa firma, w której jedynym kosztem jest praca właściciela.
+> W jednoosobowej firmie właściciel nie wypłaci sobie wynagrodzenia z dotacji MKiDN. Jeśli w projekcie nie ma podwykonawców, materiałów ani wyjazdów, nie byłoby na co wydać pieniędzy i uczciwie odradzamy.
+
+Brak wkładu w pieniądzu.
+> W programach MKiDN dotacja pokrywa standardowo do 80% budżetu, a o wyższy udział trzeba wnioskować z uzasadnieniem. Bez wkładu w pieniądzu nie bierzemy wniosku, bo ryzyko odrzucenia jest zbyt duże.
+
+Podcast, kanał w internecie, zwykły film w Nowych mediach.
+> Podcasty i regularne treści na kanały w internecie są w programie Nowe media wyłączone. Uczciwie odradzamy składanie wniosku, a gdyby pojawił się projekt XR albo instalacja interaktywna, wtedy pasuje.
+
+Inne drogi z wiedza.md, które wolno zaproponować po odmowie: dotacja z urzędu pracy albo Wsparcie w starcie dla osoby, która dopiero zakłada firmę, pożyczka rozwojowa albo LGD dla działającej firmy z zakupami, SPLOT 2.0 albo konkursy NIW dla fundacji i stowarzyszeń, założenie fundacji. Stan naboru sprawdzasz w `nabory.md`, zanim o nim napiszesz. Odmowę wpisujesz do `sprawy.md` z powodem, bo to dane do review sprzedaży.
+
+### E6. Zamknięcie
+
+Po zgodzie na cenę klient dostaje mail E z `mkidn_maile.md`: umowa z `narzedzia/umowa.py --program mkidn`, faktura na część startową (wystawia właściciel, numer rachunku tylko na fakturze) i brief z `mkidn_brief_klienta.md`. Inaczej niż w pozostałych usługach, umowa idzie tu zawsze, bez czekania na prośbę klienta. Formularza ze strony po wpłacie nie ma, zastępuje go brief w mailu.
+
+> Na podany adres przyjdzie mail z umową, fakturą na część startową i listą pytań do wniosku. Pierwszą wersję wniosku do MKiDN oddajemy w 5 dni roboczych od wpłaty i kompletu odpowiedzi.
+
+Follow-up na Messengerze w oknie 24 godzin, jeden, z prawdziwym powodem pośpiechu.
+> Wracam w sprawie wniosku do programu Gry wideo, bo wnioski złożone do 4 stycznia dostają od operatora listę błędów formalnych do poprawy. Co wstrzymuje decyzję?
+
+Po wpłacie potwierdzonej przez właściciela wpisujesz klienta do `sprawy.md` (program, rodzaj zadania, data kompletu danych, termin wersji 1, numer na liczniku 10–12 wniosków) i prosisz o założenie konta SOP od razu.

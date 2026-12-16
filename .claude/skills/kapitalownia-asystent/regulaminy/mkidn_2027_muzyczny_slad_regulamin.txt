@@ -1,0 +1,632 @@
+Źródło: https://www.gov.pl/attachment/c55b8c04-e0b3-46ab-bd5f-5665996a9cd7 (strona https://www.gov.pl/web/kultura/muzyczny-slad-2027), pobrano 16.12.2026 ok. 00:15 UTC; pdftotext -layout; TYLKO część „Specyfikacja” (zał. 5); część wspólna ogłoszenia jest w mkidn_2027_gry_wideo_regulamin.txt
+
+
+Programy KiDN 2027                                                                                                         program MUZYCZNY ŚLAD
+
+
+5.19. Program rządowy Muzyczny ślad. Specyfikacja.
+5.19.A. PODSTAWOWE INFORMACJE O PROGRAMIE
+
+                                                Narodowy Instytut Muzyki (NIMuz) 13
+ Instytucja zarządzająca:                       ul. Tamka 3, 00-349 Warszawa
+
+
+
+
+                                                z sektora finansów publicznych:
+                                                • wyłącznie samorządowe instytucje kultury, których organizatorzy nie zawarli
+                                                   umowy o współprowadzeniu z Ministrem KiDN;
+                                                • uczelnie artystyczne
+                                                • publiczne szkoły artystyczne
+                                                spoza sektora finansów publicznych:
+                                                • osoby fizyczne prowadzące działalność gospodarczą i podmioty prowadzące
+ Podmioty uprawnione do                            działalność gospodarczą - wpisane do Centralnej Ewidencji i Informacji
+                                                   o Działalności Gospodarczej lub do Krajowego Rejestru Sądowego;
+ składania wniosków:                            • organizacje pozarządowe;
+                                                • kościoły i związki wyznaniowe oraz ich osoby prawne;
+                                                • niepubliczne szkoły artystyczne.
+
+                                                Wszystkich beneficjentów dotyczy obowiązek prowadzenia wyodrębnionej ewidencji
+                                                księgowej środków finansowych ministra oraz wydatków dokonywanych z tych
+                                                środków.
+
+
+
+                                                muzyka,
+ Wiodący zakres merytoryczny:                   taniec
+
+ Zakres terytorialny
+                                                realizacja zadania odbywa się na terytorium Rzeczypospolitej Polskiej.
+ realizowanych zadań:
+
+                                                jeden wnioskodawca może złożyć maksymalnie 4 wnioski w programie; do limitu są
+ Limit składanych wniosków                      wliczane wnioski, które uzyskały środki finansowe ministra w trybie wieloletnim w
+                                                roku 2026.
+
+
+                                                •   zadania 1-roczne (01.01.2027 - 31.12.2027)
+ Terminy realizacji zadań                       •   zadania 2-letnie (01.01.2027 - 31.12.2028)
+
+
+
+                                                •   program dopuszcza uzyskiwanie przychodów z tytułu realizacji zadania lub
+                                                    z wykorzystaniem efektów realizacji zadania;
+                                                •   dofinansowanie ze środków ministra może zostać udzielone w reżimie pomocy
+                                                    publicznej, zgodnie art. 53 rozporządzenia Komisji (UE) nr 651/2014 z dnia 17
+ Pomoc publiczna:                                   czerwca 2014 r. 14;
+                                                •   dofinansowanie ze środków ministra może zostać udzielone w reżimie pomocy de
+                                                    minimis, zgodnie z rozporządzeniem Komisji (UE) 2023/2831 z dnia 13 grudnia
+                                                    2023 r. w sprawie stosowania art. 107 i 108 Traktatu o funkcjonowaniu Unii
+                                                    Europejskiej do pomocy de minimis.
+
+
+
+
+                                                na etapie naboru wymagane jest:
+                                                • złożenie wniosku elektronicznego w systemie SOP
+
+                                                na etapie naboru można złożyć:
+ Formularze/załączniki                          • dodatkowe załączniki na temat zadania, o których mowa w §5 ust.2 Regulaminu
+                                                   naboru.
+                                                na etapie sporządzania umowy wymagane jest:
+                                                • złożenie aktualizacji wniosku w systemie SOP
+                                                • złożenie załączników do aktualizacji.
+                                                                                                                                                   27
+                                                                                                                                                   Strona
+
+
+
+
+13
+     Nazwa obowiązująca od 1 stycznia 2027 r.
+14 Patrz §6 Ogłoszenia.
+Programy KiDN 2027                                                                                                     program MUZYCZNY ŚLAD
+5.19.B1. CELE STRATEGICZNE PROGRAMU
+1. Zadania finansowane w ramach programu powinny realizować jeden z poniższych celów strategicznych:
+      a) Rozwój i promocja twórczości - zadania realizujące ten cel powinny wpływać na promowanie twórczości kompozytorów
+         polskich oraz dzieł powstałych na terenach polskich przed 1945 r. Publikacje wydane w ramach programu powinny ułatwiać
+         i poszerzać odbiorcom kontakt z muzyką również poza dużymi centrami kulturalnymi, a także sprzyjać prezentacji polskich
+         dzieł za granicą przez wykonawców polskich i zagranicznych. Istotnym celem realizowanych zadań powinno być
+         wykorzystanie nowych nagrań i publikacji dzieł muzycznych jako narzędzia edukacji kulturalnej i artystycznej,
+         popularyzacja muzyki w kręgach odbiorców niezawodowych, w tym wśród dzieci i młodzieży;
+        b) Upowszechnianie wiedzy i rozwój kompetencji z zakresu kultury i dziedzictwa kulturowego - zadania realizujące
+           ten cel powinny koncentrować się na tworzeniu rzetelnych, dostosowanych do różnych odbiorców form udostępniania
+           wiedzy na temat twórczości i zjawisk kultury, w odniesieniu do muzyki i tańca, w szczególności poprzez rozwój oferty
+           wydawniczej zorientowanej na wprowadzanie nowych publikacji, zawierających unikalny repertuar lub treści, profesjonalnie
+           przygotowanych zarówno pod względem merytorycznym jak i edytorskim;
+      c) Rozwój działalności specjalistycznej z zakresu kultury i dziedzictwa kulturowego - zadania powinny wpływać na
+          utrwalanie tożsamości kulturowej i narodowej oraz na zachowanie polskiego dorobku kulturowego poprzez sięganie do
+          źródeł oraz kolekcji związanych z muzyką lub tańcem (rękopisy, zbiory poszczególnych ośrodków). Wprowadzanie do
+          obiegu niedostępnych wcześniej dzieł ma umożliwiać rozwój badań oraz dostarczać muzykom materiał wykonawczy.
+2. Realizacja powyższych celów strategicznych może odbywać się w ramach zadania pn. Realizacja działań wydawniczych z
+   zakresu programu.
+3. Zadanie realizowane w ramach programu musi być:
+   a) zgodnie z zakresem programu określonym w sekcji 5.19.B2;
+   b) realizowane zgodnie z zaleceniami i wymogami określonymi w sekcji 5.19.C.
+5.19.B2. – ZAKRES PROGRAMU
+1. Program służy dofinansowaniu zadań skoncentrowanych na podnoszeniu poziomu kultury muzycznej poprzez utrwalanie i
+   wprowadzanie do obiegu wartościowych, niekomercyjnych nagrań utworów muzycznych, publikacji nutowych oraz naukowych i
+   popularno-naukowych dotyczących muzyki i tańca, ze szczególnym uwzględnieniem ochrony dziedzictwa kulturowego.
+2. Zasadniczym zadaniem programu jest zwiększenie stałej dostępności w przestrzeni publicznej twórczości polskich kompozytorów i
+   wykonawców, zarówno w postaci nagrań, jak i wydawnictw nutowych, a także publikacji naukowych i popularyzatorskich, odnoszących
+   się do wielowiekowego dziedzictwa polskiej i światowej kultury muzycznej.
+3. Elementem istotnym dla realizacji celów programu jest propagowanie utworów o wybitnych walorach artystycznych.
+4. W ramach programu można realizować zadania dotyczące działalności wydawniczej w następujących obszarach:
+   a) nagrania audio utworów polskich kompozytorów przez wykonawców polskich lub zagranicznych; preferowane będą utwory powstałe
+       przed rokiem 1945 dotychczas nienagrane lub nierozpowszechnione w formie zwielokrotnienia lub innej formie publikacji;
+   b) nagrania audio-video utworów polskich kompozytorów przez wykonawców polskich lub zagranicznych; preferowane będą utwory
+       powstałe przed rokiem 1945 dotychczas nienagrane lub nierozpowszechnione w formie video lub innej formie publikacji;
+   c) nagrania utworów zagranicznych kompozytorów przez polskich wykonawców, w połączeniu z nagraniem utworów polskich
+       kompozytorów pod warunkiem, że utwory polskich kompozytorów (lub powstałe pod auspicjami polskich mecenasów, na użytek
+       polskich instytucji, bądź w inny sposób dokumentujące tradycję muzyczną Rzeczpospolitej lub jej terytoriów w czasach zaborów,
+       lub środowisk polskiej emigracji) stanowią ponad 50% czasu nagrania;
+   d) publikacje nutowe zawierające kompozycje polskich twórców lub innych kompozytorów działających twórczo na terenach polskich,
+       skomponowane przed 1945 rokiem i niepublikowane w Polsce po 1945 r.;
+   e) publikacje naukowe i słownikowo-encyklopedyczne dotyczące muzyki i tańca, dotychczas niepublikowane;
+   f) publikacje skupione na pogłębionej refleksji nad zjawiskami współczesnej kultury, w odniesieniu do muzyki i tańca;
+   g) publikacje popularyzatorskie i edukacyjne dotyczące muzyki i tańca, szczególnie przeznaczone dla dzieci i młodzieży;
+       Wyżej wymienione dzieła mogą reprezentować różnorodne gatunki i estetyki.
+5. Z programu wyłączone są:
+   a) ponowne wydania/reedycje publikacji i nagrań publikowanych po roku 1945;
+   b) publikacje nut dostępnych na rynku wydawnictw nutowych;
+   c) publikacje nut wydanych po 1945 roku lub publikacje nut utworów skomponowanych po 1945 r.;
+   d) zadania dotyczące digitalizacji;
+   e) wydawnictwa albumowe (książkowe);
+   f) zamówienia kompozytorskie;
+   g) realizacja teledysków/wideoklipów;
+   h) produkcja audycji muzycznych.
+6. Ponadto z zakresu programu całkowicie wyłączone są:
+   a) zadania dofinansowane w ramach innych programów ogłoszonych przez ministra oraz programów objętych finansowaniem ze
+       środków budżetu państwa realizowanych przez państwowe instytucje kultury jako zadanie własne;
+   b) zadania dotyczące opracowania scenariuszy, rozwijania projektów, produkcji, dystrybucji i promocji utworów audiowizualnych.
+7. Wsparcie finansowe będzie kierowane przede wszystkim do podmiotów, które gwarantować będą wysoki poziom nagrań lub publikacji.
+   Przy ocenie projektów będzie brane pod uwagę doświadczenie w działalności nagraniowej lub wydawniczej, umiejętność efektywnej
+   promocji i dystrybucji wydawanych nagrań lub publikacji, a także zwiększenie ich dostępności przy wykorzystaniu nowoczesnych
+   technologii (np. udostępnianie publikacji w postaci elektronicznej).
+8. Program zakłada możliwość finasowania zadań dotyczących tylko jednego zakresu merytorycznego określonego w pkt. 1-4. Program
+   nie dopuszcza realizacji działań spoza zakresu określonego w pkt. 1-4 nawet w oparciu o inne niż środki finansowe ministra źródła
+   finansowania zadania.
+9. Program został sprofilowany pod kątem finansowania zadań o charakterze niekomercyjnym. Program umożliwia też wsparcie dla zadań,
+   które wysoką wartość merytoryczną łączą z potencjałem komercyjnym – pod warunkiem, że wsparcie mieści się w dopuszczalnych
+   limitach pomocy publicznej.
+                                                                                                                                               28
+                                                                                                                                               Strona
+Programy KiDN 2027                                                                                                                       program MUZYCZNY ŚLAD
+
+
+5.19.C.1. PODSTAWOWE WYMOGI FORMALNE DLA REALIZOWANYCH ZADAŃ
+ 1. Limity finansowe i inne warunki realizacji zadania
+         preferowany maksymalny % środków MKiDN w budżecie
+    A
+         zadania                                                        80% (dotyczy osobno każdego roku realizacji zadania)
+         podstawowe limity dla wnioskowanej kwoty ze środków
+    B
+         MKIDN (minimalny/maksymalny)
+                                                                        10 000 - 75 000 zł (dotyczy osobno każdego roku realizacji zadania) – patrz pkt. 3
+         możliwość wnioskowania o kwotę wyższą od limitu
+    C
+         podstawowego                                                   NIE
+    D    warunkowy limit wnioskowanej kwoty ze środków MKiDN
+                                                                        nie dotyczy
+    E    możliwość realizacji całości zadania w formie elektronicznej
+                                                                        TAK
+
+    F    możliwość finansowania zadań wieloletnich                      TAK – budżet wieloletni, z uwzględnieniem zobowiązań wieloletnich, nie może
+                                                                        przekroczyć 40% budżetu konkursowego
+    G    test pomocy publicznej                                         2 wariant
+ 2. Szczegółowe wymagania dotyczące maksymalnego poziomu środków finansowych ministra w budżecie zadania (patrz pkt.1.A)
+    określa §10 Regulaminu naboru.
+ 3. Zasady stosowania wariantu testu pomocy publicznej (patrz pkt. 1.G) zostały określone w załączniku nr 4 do ogłoszenia pn.
+    „Zasady udzielania środków finansowych ministra na warunkach określonych przepisami dotyczącymi pomocy publicznej i pomocy
+    de minimis”.
+ 4. Przed określeniem kwoty wnioskowanej należy zapoznać się z zaleceniami określonymi w sekcji C.2.3..
+
+
+
+5.19.C.2 SZCZEGÓŁOWY ZAKRES REALIZOWANYCH ZADAŃ
+
+C.2.1. Główny zakres zadania
+ Wymagania
+    1. Przedmiotem głównego zakresu zadania może być realizacja tylko jednego działania, tożsamego z wydaniem jednego z
+       rodzajów publikacji, określonych w tabeli poniżej.
+    2. Rodzaje działań głównych mogą być uzupełnione przez realizację zadań dodatkowych, przy czym koszt realizacji działań
+       dodatkowych nie może przekraczać 30% kwoty przyznanej ze środków finansowych ministra.
+ Zalecenia
+    3. W zależności od przyjętej przez wnioskodawcę koncepcji zadania, w gestii wnioskodawcy pozostaje przypisanie publikacji
+       realizowanej w ramach zadania do jednego ze strategicznych celów programu, z uwzględnieniem zaleceń wskazanych w pkt.
+       2
+    4. Oznaczenie TAK wskazuje, że dany typ publikacji jest optymalny dla realizacji danego celu strategicznego programu,
+       określonego w sekcji 5.19.B1.
+    5. Jeśli jakiś rodzaj działania nie został wymieniony w poniższym zestawieniu działań głównych lub dodatkowych oznacza to, że
+       jego finansowanie ze środków finansowych ministra nie jest zgodne z programem.
+    6. W przypadku niespełnienia wymagań określonych w pkt. 1-2 instytucja zarządzająca może odrzucić wniosek na etapie oceny
+       formalnej.
+    7. W przypadku rażących odstępstw od zaleceń określonych w pkt. 3-4 instytucja zarządzająca może:
+       a. obniżyć ocenę wartości organizacyjnej zadania;
+       b. zażądać zmian w zakresie merytorycznym i/lub finansowym na etapie aktualizacji zadania, które uzyskało środki finansowe
+          ministra;
+       c. wystąpić do ministra o obniżenie albo anulowanie środków finansowych ministra.
+
+
+                                                                   CELE STRATEGICZNE
+                                                  (w ramach 1 zadania można zrealizować tylko 1 działanie)
+                                                                                  Upowszechnianie wiedzy i
+                                                                                                                         Rozwój działalności
+                                                                                    rozwój kompetencji z
+                                                                                 zakresu kultury i dziedzictwa   specjalistycznej z zakresu kultury i
+DZIAŁANIA GŁÓWNE                                Rozwój i promocja twórczości             kulturowego                  dziedzictwa kulturowego
+
+
+wydanie publikacji z nagraniami audio-video                 TAK                                                                    TAK
+
+
+wydanie publikacji z nagraniami audio                       TAK                              TAK                                   TAK
+
+
+wydanie publikacji nutowej (z numerem ISMN)                 TAK                                                                    TAK
+
+wydanie publikacji książkowej/e-
+book/audiobook/ książka dla niewidomych i                   TAK                              TAK
+słabowidzących (z numerem ISBN)
+                                                                                                                                                                 29
+                                                                                                                                                                 Strona
+Programy KiDN 2027                                                                                                    program MUZYCZNY ŚLAD
+C.2.2. Dodatkowy zakres zadania
+                                                                         dotyczy wyłącznie działania głównego:
+Do kosztów finansowanych ze środków MKiDN można wliczać sesje
+nagraniowe do wydania publikacji audio lub audio-wideo realizowane w
+trakcie niebiletowanych koncertów. Koszty organizacji takich koncertów              wydanie publikacji z nagraniami audio
+nie mogą przekraczać ogółem 30% środków finansowych MKiDN.
+
+Koncerty promujące wydanie publikacji mogą być pokryte tylko
+ze środków własnych.                                                            wydanie publikacji z nagraniami audio-video
+
+
+
+
+C.2.3. Zalecany poziom kwoty wnioskowanej ze środków MKiDN dla danego działania
+
+                                                       wymagana minimalna kwota
+                     rodzaj działania                       wnioskowana                    zalecana maksymalna kwota wnioskowana
+
+  wydanie publikacji z nagraniami audio-video
+                                                                10 000 zł                     do 75 000 zł - dla zadań 1-rocznych
+                                                     (na każdy rok realizacji zadania)    do 150 000 zł - maksymalnie do 75 000 zł
+      wydanie publikacji z nagraniami audio                                                  rocznie w przypadku zadań 2-letnich*
+
+
+
+ wydanie publikacji nutowej (z numerem ISMN)
+                                                                                                         do 75 000 zł
+                                                                10 000 zł
+       wydanie publikacji książkowej/e-                                                      (dotyczy sumarycznej kwoty dotacji dla
+                                                     (na każdy rok realizacji zadania)
+   book/audiobook/ książka dla niewidomych i                                                  zadań 1-rocznych i zadań 2-letnich)*
+      słabowidzących (z numerem ISBN)
+
+   * Złożenie wniosku na zadanie 2-letnie wymaga dodatkowego uzasadnienia we wniosku.
+
+
+
+
+                                                                                                                                              30
+                                                                                                                                              Strona
+Programy KiDN 2027                                                                                                        program MUZYCZNY ŚLAD
+
+
+C.2.4. Warunki realizacji zadania.
+
+    •   Zleceniobiorca jest zobowiązany do wydania (samodzielnie w roli wydawcy lub w formie koprodukcji z innym podmiotem
+        wydawniczym) publikacji, która jest dofinansowana ze środków finansowych ministra. Wskazane jest, aby publikacja
+        rozpowszechniana była zarówno w formie fizycznej, jak i elektronicznej.
+    •   Przedmiotem wniosku może być wydanie tylko jednej publikacji (jeden album lub jeden box, lub jedna książka, lub jedno
+        wydawnictwo nutowe).
+    •   Obowiązkowym elementem zadań jest wydanie publikacji (na nośnikach fizycznych i/lub w formie plików/publikacji
+        elektronicznych dostępnych w Internecie) oraz zapewnienie jej odpłatnej i/lub bezpłatnej dystrybucji.
+    •   Przedmiotem wniosku nie mogą być:
+        a) publikacje, które w trakcie lub po zakończeniu zadania będą zbywane wraz z pełnią praw producenckich/wydawniczych na
+        rzecz podmiotów trzecich w celu publikacji i dystrybucji;
+        b) reedycje/ponowne wydania nagrań wcześniej publikowanych;
+        c) realizacje teledysków/wideoklipów.
+    •   Ponad 50% czasu nagrania/nagrań, będących przedmiotem wniosku, musi zawierać utwory polskich kompozytorów (dotyczy
+        również zadań, których przedmiotem są wyłącznie nagrania publikowane w formie plików elektronicznych).
+    •   Publikacja nutowa może dotyczyć tylko wydania nut dzieł polskich kompozytorów i innych kompozytorów działających twórczo na
+        terenach polskich, skomponowanych przed 1945 r.
+    •   Do realizacji zadania wnioskodawca może angażować autorów i wykonawców niebędących obywatelami Rzeczypospolitej Polskiej.
+    •   W przypadku nagrań audio i audio-video wnioskodawca jest zobowiązany do przedstawienia we wniosku:
+        a) charakterystyki poszczególnych dzieł, których nagranie i publikacja będą przedmiotem wniosku;
+        b) przewidywanego czasu trwania poszczególnych dzieł, których nagranie i publikacja będą przedmiotem wniosku;
+        c) informacji o wcześniejszych wydaniach nagrań utworów;
+        d) biogramów solistów i realizatorów biorących udział w nagraniu dzieła (z datami urodzenia) i opisu ich dorobku artystycznego
+        oraz informacji na temat pozostałych wykonawców biorących udział w nagraniu dzieła (w przypadku zespołów można podać
+        średnią wiekową członków zespołu);
+        e) opisu wszystkich działań związanych z nagraniem dzieła, jego promocją i dystrybucją (w tym dodatkową formą promocyjną
+        popularyzującą nagranie, np. konferencja prasowa, spotkanie wykonawców z publicznością, wywiady i artykuły w mediach
+        informujące o wykonaniach, koncert promocyjny) oraz organizacją koncertu lub spektaklu będącego elementem sesji
+        nagraniowej;
+        f) wyszczególnienia w kosztorysie kwot honorariów dla wykonawcy/wykonawców i realizatorów biorących udział w nagraniu.
+    •   W przypadku publikacji książkowych i nutowych wnioskodawca jest zobowiązany do przedstawienia we wniosku:
+        a) charakterystyki dzieła/utworu/pracy naukowej będącej przedmiotem publikacji;
+        b) biogramów autorów/redaktorów publikacji oraz opisu ich dorobku twórczego i/lub naukowego;
+        c) informacji o wcześniejszych wydaniach publikacji nutowej/książkowej;
+        d) opisu wszystkich działań związanych z publikacją oraz jej promocją;
+        e) wyszczególnienia w kosztorysie kwot honorariów dla autorów, redaktorów i pracowników naukowych biorących udział w
+        przygotowaniu publikacji.
+    •   Realizacja zadań w trybie dwuletnim wymaga w pierwszym roku zrealizowania nagrań/przygotowania tekstu publikacji
+        książkowej/przygotowania materiału do wydawnictwa nutowego. Drugi rok realizacji zadania powinien zostać przeznaczony na
+        opracowanie przygotowanego materiału, przygotowanie publikacji do wydania oraz samo wydanie, promocję i dystrybucję
+        publikacji.
+
+    •   Uwaga: działania związane z promocją zadania, takie jak konferencje, spotkania z twórcami, wykonawcami, wystawy oraz
+        koncerty promujące mogą być realizowane w ramach zadania pod warunkiem, że w całości będą one finansowane z innych niż
+        środki ministra źródeł finansowania.
+    •   W trakcie aktualizacji wniosku oraz realizacji zadania zmiany obejmujące głównych wykonawców, realizatorów, program, miejsca,
+        daty i okoliczności nagrania oraz autorów i redaktorów publikacji nutowych i książkowych wymagają akceptacji instytucji
+        zarządzającej.
+    •   Beneficjent podejmie w miarę możliwości działania na rzecz udzielenia instytucji zarządzającej bezpłatnej i niewyłącznej licencji
+        na rozpowszechnienie wytworzonych publikacji (lub jej fragmentów) w wersji elektronicznej na stronie internetowej instytucji
+        zarządzającej po 3 miesiącach od daty oryginalnej publikacji oraz materiału nutowego opracowanego na potrzeby realizacji
+        nagrania.
+    •   Wnioskodawca udzieli zgody na publiczne udostępnienie publikacji wydanej ze środków finansowych w celach informacyjno-
+        promocyjnych w czytelni Narodowego Instytutu Muzyki i Tańca.
+Preferowane zakresy zadania:
+    a) publikacja nagrań w całości poświęconych dziełom kompozytorów polskich;
+    b) publikacja prawykonań i dzieł niedostępnych na rynku nagrań muzycznych, w szczególności dzieł związanych z polską historią i
+       kulturą muzyczną (np. dzieła muzyki dawnej powstałe na terenach polskich);
+    c) publikacja nagrań dzieł muzyki polskiej z udziałem zagranicznych wykonawców;
+    d) publikacja nagrań dzieł z udziałem młodych polskich wykonawców – do 35 roku życia.
+    e) publikacja pozycji książkowych niedostępnych na rynku księgarskim, dotyczących kompozytorów polskich;
+    f) publikacja pozycji książkowych dotyczących muzyki polskiej i polskiej kultury muzycznej;
+    g) publikacja pozycji książkowych dotyczących tańca polskiego i polskiej kultury tanecznej;
+    h) publikacja pozycji słownikowo-encyklopedycznych, naukowych, biograficznych, popularyzatorskich lub edukacyjnych, dotyczących
+       muzyki oraz tańca;
+    i) publikacja pozycji książkowych skupionych na pogłębionej refleksji nad zjawiskami współczesnej kultury, w odniesieniu do muzyki
+       i tańca.
+Zadania dotyczące publikacji nagrań utworów ogólnie dostępnych na rynku nagrań muzycznych mogą otrzymywać niskie oceny wartości
+merytorycznej.
+                                                                                                                                                  31
+                                                                                                                                                  Strona
+Programy KiDN 2027                                                                                                     program MUZYCZNY ŚLAD
+
+
+5.19.D. WYMAGANIA ODNOŚNIE MONTAŻU FINANSOWEGO ZADANIA
+D.1. – Wykaz kosztów kwalifikowanych
+Informacje wstępne
+   1) Wykaz dotyczy wyłącznie kosztów realizowanych w ramach środków finansowych ministra. Przed wyborem konkretnych kosztów,
+      które będą finansowane w ramach środków ministra, należy też zapoznać się z sekcją D.2.
+   2) Wnioski, w przypadku których ponad 10% wnioskowanej kwoty ze środków finansowych ministra będzie przeznaczone na koszty
+      niezgodne z wykazem kosztów kwalifikowanych, będą odrzucane jako błędne formalnie.
+   3) UWAGA! Wszystkie koszty ponoszone ze środków finansowych ministra muszą zostać zaakceptowane przez instytucję
+      zarządzającą (IZ) na etapie aktualizacji wniosku zgodnie z zasadami określonymi w sekcji D.2A;
+   4) Koszty będą finansowane w oparciu o umowy zlecenia/o dzieło wraz z rachunkiem, umowy o pracę wraz z niezbędnym
+      oddelegowaniem lub dodatkowym aneksem zwiększającym wymiar/zakres etatu, faktury, rachunki, polisy, rozliczenia.
+
+   Koszty działań merytorycznych możliwe do finansowania ze środków finansowych ministra.
+    I.  Wszystkie koszty, z zastrzeżeniem określonym w sekcji D.2A pkt. III, niezbędne do merytorycznej realizacji i koordynacji działań
+        z zakresu programu wskazanych w sekcji 5.19.C.2.3., realizowanych przez beneficjenta zgodnie z opisem przedstawionym we
+        wniosku.
+    II. Koszty honorariów/wynagrodzeń wszystkich osób realizujących działania wskazane w pkt. I, z zastrzeżeniem pkt. VII.1.
+   III. W zakresie określonym w pkt. I-II zgodne z programem są również:
+         1) koszty licencji oraz opłat za korzystanie z praw autorskich i praw pokrewnych, w zakresie niezbędnym do realizacji zadania,
+            pod warunkiem że wydatki te mają charakter kosztów bieżących i nie stanowią nabycia wartości niematerialnych i prawnych
+            kwalifikowanych jako wydatki majątkowe, zgodnie z zastrzeżeniem określonymi w sekcji D.2A pkt. III.;
+         2) inne koszty zgodne z definicją określoną w pkt. I i II, zaakceptowane przez IZ w trybie określonym w sekcji D.2A.
+
+          Koszty działań technicznych i organizacyjnych możliwe do finansowania ze środków finansowych ministra.
+    IV.      Wszystkie koszty organizacyjne i techniczne, z zastrzeżeniem pkt. VII.3 i sekcja D.2A pkt. III, niezbędne do realizacji i
+             koordynacji działań z zakresu programu wskazanych w sekcji 5.19.C.2.3, realizowanych przez beneficjenta zgodnie z opisem
+             przedstawionym we wniosku, w szczególności:
+           1) wynajem pomieszczeń/innych nieruchomości,
+           2) wynajem wyposażenia technicznego,
+           3) wynajem innego wyposażenia - niezbędnego do działań merytorycznych,
+           4) transport wyposażenia,
+           5) transport/zwrot kosztów podróży uczestników/osób zaangażowanych w realizację zadania,
+           6) ubezpieczenia,
+           7) diety wolontariuszy,
+           8) zakup usług reklamowych/promocyjnych,
+           9) usługi informatyczne,
+           10) projekty graficzne
+           11) koszty nagrań i postprodukcji
+           12) druk i konfekcjonowanie,
+           13) techniczne przygotowanie publikacji,
+           14) dystrybucja,
+           15) koszty przygotowania i druku plakatu informacyjnego wynikającego rozporządzenia Rady Ministrów z dnia 7 maja 2021 r. w
+             sprawie określenia działań informacyjnych podejmowanych przez podmioty realizujące zadania finansowane lub
+             dofinansowane z budżetu państwa lub z państwowych funduszy celowych (Dz.U. z 2021 r. poz. 953 z późn. zm.).
+           16) inne koszty zgodne z definicją określoną w pkt. IV, zaakceptowane przez IZ w trybie określonym w sekcji D.2A.
+           17) Koszty honorariów/wynagrodzeń wszystkich osób realizujących lub koordynujących działania organizacyjne i techniczne
+              określone w pkt. IV, z zastrzeżeniem pkt. VII.2.
+
+       Koszty dodatkowe możliwe do finansowania ze środków finansowych ministra.
+     V. Koszty, z zastrzeżeniem określonym w sekcji D.2A pkt. III., do których wnioskodawca sporządzi uzasadnienie we wniosku
+          wykazując potrzebę ich ponoszenia, w związku z realizacją lub koordynacją działań z zakresu programu wskazanych w sekcji
+          5.19.C.2.3., realizowanych przez beneficjenta zgodnie z opisem przedstawionym we wniosku, w szczególności:
+       1) koszty obsługi biurowej;
+        2) koszty obsługi prawnej/PR/finansowej - z zastrzeżeniem pkt. VII.3;
+        3) inne koszty zgodne z definicją określoną w pkt. V, zaakceptowane przez IZ w trybie określonym w sekcji D.2A.
+    VI. Koszty, o których mowa w pkt. V:
+        1) ogółem nie mogą przekroczyć 10% środków MKIDN.
+        2) do limitu wskazanego w pkt. 1 wlicza się również, z zastrzeżeniem pkt. VII.2, honoraria i wynagrodzenia, w przypadku, gdy
+           ich wypłata jest dokonywana w ramach kosztów określonych w pkt. V.
+ VII.       Niezgodne z wykazem kosztów kwalifikowanych są:
+          1) koszty określone w sekcji D.2A pkt. III.;
+          2) wynagrodzenia/honoraria dla osoby fizycznej prowadzącej działalność gospodarczą, która jest beneficjentem środków
+             finansowych ministra;
+          3) koszty prowadzenia konta i przelewów bankowych;
+          4) wszystkie inne rodzaje kosztów niezgodne z pkt. I-VI.
+                                                                                                                                               32
+                                                                                                                                               Strona
+Programy KiDN 2027                                                                                                                                           program MUZYCZNY ŚLAD
+5.19.D.2. – WYMAGANIA DODATKOWE DOTYCZĄCE MONTAŻU FINANSOWEGO ZADANIA
+D.2A. – Informacje dodatkowe odnośnie kosztów ponoszonych ze środków finansowych MKiDN
+       I.   Na etapie aktualizacji wniosku instytucja zarządzająca dokonuje ostatecznej weryfikacji kosztów ponoszonych
+            w ramach przyznanych środków finansowych ministra pod kątem ich zgodności z zakresem programu.
+      II.   W związku z pkt. I instytucja zarządzająca może zażądać zmiany wysokości danego kosztu lub jego całkowitego usunięcia z
+            zakresu finansowanego ze środków MKiDN, w przypadku, gdy w ocenie instytucji zarządzającej wysokość danego kosztu
+            będzie nieproporcjonalna do pozostałych kosztów realizacji zadania, dany koszt będzie niezgodny z zakresem
+            merytorycznym zadania lub z zasadami o których mowa w pkt. III. Może to dotyczyć wszystkich kosztów wskazanych w
+            sekcji D.1– a w szczególności:
+         1) kosztów wynagrodzeń/honorariów;
+         2) kosztów promocji;
+         3) kosztów organizacyjnych i technicznych.
+
+
+     III.      W ramach programu nie mogą być finansowane wydatki majątkowe, w tym wydatki inwestycyjne, a także wydatki związane
+               z zakupem środków trwałych oraz wartości niematerialnych i prawnych, niezależnie od ich wartości jednostkowej, w tym
+               również środków trwałych i wartości niematerialnych i prawnych podlegających jednorazowej amortyzacji. 15
+     IV.       Obowiązek prawidłowego zakwalifikowania ponoszonych wydatków spoczywa na beneficjencie.
+D.2B. – Informacje dodatkowe odnośnie do kosztów finansowanych bez udziału środków MKiDN
+       I.      Jako inne źródła finansowania zadania mogą być kwalifikowane – umowy barterowe ujęte w ewidencji księgowej
+               wnioskodawcy/beneficjenta.
+
+      II.      Jako inne źródła finansowania zadania nie mogą być kwalifikowane:
+            1) wycena pracy wolontariuszy,
+            2) wycena wkładu rzeczowego,
+            3) środki finansowe przyznawane przez ministra w formie indywidualnych lub zbiorowych nagród dla twórców i artystów na
+               podstawie § 11 ust. 1-2 rozporządzenia FPK,
+            4) wkład finansowy współorganizatorów zadania i inne środki finansowe, które na etapie realizacji zadania nie zostaną ujęte w
+               ewidencji księgowej wnioskodawcy/ beneficjenta.
+
+
+
+
+                                                                                                                                                                                        33
+15
+  Należy zwrócić uwagę na zmianę obowiązujących przepisów wynikających z rozporządzenia Ministra Finansów i Gospodarki z dnia 20 kwietnia 2026 r. w sprawie szczegółowej klasyfikacji
+dochodów, wydatków, przychodów i rozchodów oraz środków pochodzących ze źródeł zagranicznych (Dz.U. poz.582), w szczególności na odstąpienie od stosowania progu określonego w art.
+
+
+
+
+                                                                                                                                                                                        Strona
+16f ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz.U. z 2026 r. poz. 554) jako kryterium kwalifikowania wydatków do kategorii wydatków majątkowych.
+Programy KiDN 2027                                                                                                       program MUZYCZNY ŚLAD
+5.19.E. KRYTERIA OCENY WARTOŚCI MERYTORYCZNEJ WNIOSKÓW
+
+   Ocena podstawowa
+
+   •   W przypadku kryterium o złożonej charakterystyce na wysokość punktacji wpłynąć może zarówno spełnianie wielu elementów ujętych w
+       charakterystyce, jak i koncentracja na wybranych spośród nich.
+
+
+
+                                           kryteria oceny                                                       punktacja
+
+
+
+
+       a) Szczegółowość i przejrzystość opisów merytorycznych, adekwatność budżetu zadania
+          do zakresu projektu oraz spójność wniosku.
+       b) Znaczenie nagrania lub publikacji dla rozwoju kultury muzycznej lub tanecznej i/lub dla
+          poszerzenia wiedzy z zakresu programu.
+       c) Unikalność repertuaru i koncepcji nagrania.
+       d) Profesjonalizm i wysoka jakość nagrań/wydawanej publikacji (w realizację zadania
+          będą zaangażowane podmioty, które gwarantować będą wysoki poziom realizacji).
+       e) Profesjonalizm wykonawców/autorów (warianty: wykonawca debiutujący, w fazie
+                                                                                                                 0-60 pkt.
+          artystycznego rozwoju, doświadczony, klasy mistrzowskiej).
+       f) Zadanie promuje twórczość kompozytorów polskich oraz dzieł powstałych na terenach
+          polskich przed 1945 r.
+       g) Wartość publikacji dla rozwoju zasobów kultury narodowej.
+       h) Wartość dzieła dla rozwoju polskiej sztuki wykonawczej.
+       i) Udział procentowy polskiego repertuaru w czasie nagrania.
+       j) Zadanie wpływa na utrwalanie tożsamości kulturowej i narodowej oraz na zachowanie
+          polskiego dorobku kulturowego.
+
+
+
+
+   Rekomendacja eksperta
+   •   Ocenę w kategorii „Rekomendacja eksperta” uzyskują wyłącznie wnioski, które uzyskają ocenę co najmniej 45 pkt. w kategorii „Ocena
+       podstawowa”.
+   •   W przypadku kryterium o złożonej charakterystyce na wysokość punktacji wpłynąć może zarówno spełnianie wielu elementów ujętych w
+       charakterystyce, jak i koncentracja na wybranych spośród nich.
+
+                                           kryteria oceny                                                       punktacja
+
+
+
+
+       a) Wartość publikacji/nagrania dla edukacji kulturalnej/muzycznej.
+       b) Tematyka publikacji odnosząca się do muzyki polskiej / tańca polskiego.
+       c) Udział polskich wykonawców/autorów w realizacji nagrania/publikacji.
+       d) Dotarcie poprzez nagranie/wydanie dzieła do nowych kręgów polskich odbiorców.
+       e) Udostępnienie publikacji w wersji elektronicznej.
+       f) Rzeczowy i spójny plan promocji i dystrybucji zadania.
+       g) Zadanie utrwala tożsamość kulturową i narodową, m.in. w twórczy sposób odwołuje
+          się do rocznic, jubileuszy i wydarzeń historycznych.                                                   0-40 pkt.
+       h) Udział procentowy twórczości polskiego kompozytora w wydawnictwie nutowym.
+       i) Zadanie wprowadza do obiegu publikacje dostosowane do różnych grup odbiorców, w
+          tym do osób z niepełnosprawnościami.
+       j) Zadanie posiada cechy sprzyjające poszerzaniu liczby odbiorców muzyki również poza
+          dużymi centrami kulturalnymi.
+       k) Zadanie sprzyja prezentacji polskich dzieł za granicą przez wykonawców polskich i
+          zagranicznych.
+
+
+
+
+                                                                            punktacja ogółem:                  0-100 pkt.
+                                                                                                                                                 34
+                                                                                                                                                 Strona
+Programy KiDN 2027                                                                                                              program MUZYCZNY ŚLAD
+5.19.F. WYMAGANIA DOTYCZĄCE AKTUALIZACJI WNIOSKÓW
+5.19.F.1 Instrukcja sporządzenia aktualizacji wniosku
+                 wymogi dla beneficjenta                                                        opis
+ Złożenie aktualizacji wniosku w SOP i przesłanie wydruku     Należy wygenerować PDF dokumentu w SOP i przesłać go w wersji
+ Potwierdzenia złożenia aktualizacji wniosku wraz z           papierowej lub przez e-Doręczenia. Instytucja zarządzająca akceptuje też
+ podpisami osób upoważnionych.                                pełny wydruk wniosku.
+ Przesłanie obowiązkowych załączników.                        Patrz sekcja 5.19.F.2.
+
+
+
+ Składając aktualizację wniosku w SOP beneficjent zobowiązany jest do:
+    • niezwiększania procentowego udziału dofinansowania ze środków ministra w stosunku do całkowitego budżetu zadania;
+    • zachowania całkowitej zgodności kosztów realizowanych w ramach dofinansowania ze środków ministra z wykazem kosztów
+       kwalifikowanych
+
+ Termin złożenia aktualizacji w SOP.
+ W przypadku zadań, które uzyskały środki finansowe ministra w trybie konkursowym:
+     • jeśli realizacja zadania rozpoczyna się w terminie krótszym niż miesiąc od dnia rozstrzygnięcia naboru aktualizację należy
+        przesyłać niezwłocznie po uzyskaniu informacji o przyznaniu środków;
+     • w przypadku pozostałych zadań, aktualizację należy przesłać na minimum 1 miesiąc przed terminem rozpoczęcia realizacji
+        zadania, ale nie później niż do 30 września 2027 r.
+ W przypadku zadań, na realizację których środki finansowe ministra przyznano w trybie rezerwy ministra po rozstrzygnięciu naboru
+ instytucja zarządzająca określa datę przesłania aktualizacji w SOP.
+
+5.19.F.2 Wykaz załączników składanych przez beneficjenta na etapie aktualizacji wniosku
+
+                            załącznik                             wymagania                                sposób przesłania załącznika
+
+ Pisemna deklaracja wykonawcy/wykonawców
+ (zespołów, solistów, autorów, współautorów                             Deklaracje należy dołączyć do wniosku w SOP.
+ tekstów) / podmiotu uprawnionego autorsko
+ do fonogramu/wideogramu ws. udziału w
+ realizacji zadania
+
+                                                 Należy dostarczyć tylko wówczas, gdy
+                                                                                                   Należy przesłać kopię załącznika w wersji
+                                                 podmiot posiada statut/akt założycielski lub
+                                                                                                   papierowej, kopia powinna mieć poświadczenie
+ Kopia statutu/aktu założycielskiego/umowy       umowę spółki. Dotyczy w szczególności
+                                                                                                   zgodności z oryginałem przez osoby uprawnione;
+ spółki                                          organizacji pozarządowych i instytucji kultury.
+                                                                                                   lub
+                                                 Konieczność przesłania załącznika wskazuje
+                                                                                                   w wersji elektronicznej za pośrednictwem e-
+                                                 instytucja zarządzająca.
+                                                                                                   doręczeń, załącznik powinien być podpisany
+                                                                                                   kwalifikowanym podpisem elektronicznym przez
+                                                 Dotyczy     w     szczególności   organizacji     osoby uprawnione.
+ Kopia odpisu z właściwego rejestru, dekretu o
+                                                 pozarządowych, instytucji kultury, spółek
+ powołaniu podmiotu lub innego dokumentu
+                                                 (odpis z rejestru) oraz kościołów i związków
+ potwierdzającego osobowość prawną               wyznaniowych (dekret).                            UWAGA! Zamiast wersji papierowej lub wysłanej
+                                                                                                   przez e-Doręczenia, Instytucja Zarządzająca
+                                                 Należy dostarczyć jedynie wówczas, gdy
+                                                                                                   może zażądać wysłanie kopii dokumentu tylko
+ Pełnomocnictwo dla osób upoważnionych do        podmiot reprezentuje osoba nieuprawniona          jako załącznika do formularza elektronicznego w
+ reprezentacji podmiotu                          przez statut lub zapis w odpowiednim              SOP.
+                                                 rejestrze.
+
+                                                 Załącznik nieobowiązkowy.
+                                                 Oświadczenia należy dostarczyć w SOP i przez e-Doręczenia wyłącznie w przypadku jeśli
+                                                 beneficjent posiada kwalifikowany podpis elektroniczny zgodny przepisami ROZPORZĄDZENIA
+ Oświadczenie o elektronicznym procedowaniu      PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 910/2014 z dnia 23 lipca 2014 r. w sprawie
+ sprawy                                          identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku
+                                                 wewnętrznym oraz uchylające dyrektywę 1999/93/WE i Ustawy z dnia 5 września 2016 r. o
+                                                 usługach zaufania oraz identyfikacji elektronicznej (Dz.U. z 2024 r. poz. 1725) i jest
+                                                 zainteresowany elektronicznym procedowaniem sprawy.
+
+
+                                                 O konieczności przesłania załącznika w SOP i wersji papierowej (lub przez e-Doręczenia)
+                                                 decyduje instytucja zarządzająca – w zależności od wyniku I etapu testu pomocy publicznej.
+                                                 Formularz należy wypełnić wyłącznie w wersji elektronicznej i przesłać na adres poczty
+ Szczegółowa informacja dotycząca pomocy         elektronicznej wskazany przez instytucje zarządzającą. UWAGA! W przypadku konieczności
+ publicznej                                      przedstawienia szczegółowych informacji na potrzeby sporządzenia testu pomocy publicznej
+                                                 instytucja zarządzająca może wystąpić do beneficjenta o przedstawienie informacji w osobnym
+                                                 piśmie. Formularz załącznika jest dostępny na stronie internetowej ministerstwa w zakładce
+                                                 programu.
+
+ Formularz informacji przedstawianych przy
+ ubieganiu się o pomoc inną niż pomoc w          Należy dostarczyć w SOP i wersji papierowej (lub przez e-Doręczenia) wyłącznie w
+                                                 przypadku, jeśli beneficjent występuje jako przedsiębiorstwo w rozumieniu art. 1 załącznika I do
+ rolnictwie lub rybołówstwie, pomoc de
+                                                 rozporządzenia Komisji (UE) nr 651/2014 16 i otrzymuje dofinansowanie ze środków MKiDN jako
+ minimis lub pomoc de minimis w rolnictwie       pomoc publiczną.
+ lub rybołówstwie
+
+                                                 Należy dostarczyć w SOP i wersji papierowej (lub przez e-Doręczenia)wyłącznie w
+ Formularz informacji przedstawianych przy       przypadku, jeśli beneficjent występuje jako przedsiębiorstwo w rozumieniu art. 1 załącznika I do
+ ubieganiu się o pomoc de minimis                rozporządzenia Komisji (UE) nr 651/2014 i otrzymuje dofinansowanie ze środków MKiDN jako
+                                                 pomoc de minimis.
+                                                                                                                                                        35
+                                                                                                                                                        Strona
+
+
+
+
+16
+     Patrz §6 Ogłoszenia.
+

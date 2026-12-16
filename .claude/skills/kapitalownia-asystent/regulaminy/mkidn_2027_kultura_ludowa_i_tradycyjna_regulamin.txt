@@ -1,0 +1,966 @@
+Źródło: https://www.gov.pl/attachment/7a0d3407-9660-42aa-9a7d-34c8ef7ed2ba (strona https://www.gov.pl/web/kultura/kultura-ludowa-i-tradycyjna-2027), pobrano 16.12.2026 ok. 00:15 UTC; pdftotext -layout; TYLKO część „Specyfikacja” (zał. 5); część wspólna ogłoszenia jest w mkidn_2027_gry_wideo_regulamin.txt
+
+
+ Programy KiDN 2027                                                                                    program KULTURA LUDOWA I TRADYCYJNA
+
+
+
+5.26. Program rządowy Kultura ludowa i tradycyjna. Specyfikacja
+5.26.A.1. PODSTAWOWE INFORMACJE O PROGRAMIE
+
+                                           Departament Narodowych Instytucji Kultury (DIK)
+ Instytucja zarządzająca:                  Ministerstwo Kultury i Dziedzictwa Narodowego
+                                           ul. Krakowskie Przedmieście 15, 00-071 Warszawa
+
+
+
+                                           z sektora finansów publicznych:
+                                           • wyłącznie samorządowe instytucje kultury, których organizatorzy nie zawarli umowy
+                                              o współprowadzeniu z Ministrem KiDN;
+                                           spoza sektora finansów publicznych:
+                                           • osoby fizyczne prowadzące działalność gospodarczą i podmioty prowadzące
+                                              działalność gospodarczą - wpisane do Centralnej Ewidencji i Informacji o Działalności
+ Podmioty uprawnione do składania
+                                              Gospodarczej lub do Krajowego Rejestru Sądowego;
+ wniosków:                                 • organizacje pozarządowe;
+                                           • kościoły i związki wyznaniowe oraz ich osoby prawne.
+
+                                           Wszystkich beneficjentów dotyczy obowiązek prowadzenia wyodrębnionej ewidencji
+                                           księgowej środków finansowych ministra oraz wydatków dokonywanych z tych środków.
+
+
+
+
+ Wiodący zakres merytoryczny:              kultura ludowa i tradycyjna.
+
+
+
+ Zakres terytorialny realizowanych         realizacja zadania, w zakresie objętym dofinansowaniem ze środków finansowych
+ zadań:                                    ministra, odbywa się na terytorium Rzeczypospolitej Polskiej.
+
+
+
+
+                                           •   zadania 1-roczne (01.01.2027 - 31.12.2027)
+ Terminy realizacji zadań:                 •   zadania 2-letnie (01.01.2027 - 31.12.2028)
+                                           •   zadania 3-letnie (01.01.2027 - 31.12.2029)
+
+
+
+
+                                           •   program dopuszcza uzyskiwanie przychodów z tytułu realizacji zadania lub z
+                                               wykorzystaniem efektów realizacji zadania;
+                                           •   dofinansowanie ze środków ministra może zostać udzielone w reżimie pomocy
+                                               publicznej, zgodnie art. 53 rozporządzenia Komisji (UE) nr 651/2014 z dnia 17
+ Pomoc publiczna:                              czerwca 2014 r. 13;
+                                           •   dofinansowanie ze środków ministra może zostać udzielone w reżimie pomocy de
+                                               minimis, zgodnie z rozporządzeniem Komisji (UE) 2023/2831 z dnia 13 grudnia
+                                               2023 r. w sprawie stosowania art. 107 i 108 Traktatu o funkcjonowaniu Unii
+                                               Europejskiej do pomocy de minimis.
+
+
+
+
+                                           na etapie naboru wymagane jest:
+                                           • złożenie wniosku elektronicznego w systemie SOP;
+                                           • złożenie załączników określonych w sekcji 5.26.C.3.1c. (dotyczy tylko publikacji o
+                                              charakterze naukowym i specjalistycznym.);
+                                           na etapie naboru można złożyć:
+ Formularze/załączniki:                    • dodatkowe załączniki na temat zadania, o których mowa w §5 ust.2 Regulaminu
+                                              naboru;
+                                           na etapie sporządzania umowy wymagane jest:
+                                           • złożenie aktualizacji wniosku w systemie SOP;
+                                           • złożenie załączników do aktualizacji w systemie SOP.
+                                                                                                                                             27
+                                                                                                                                             Strona
+
+
+
+
+13 Patrz §6 Ogłoszenia.
+Programy KiDN 2027                                                                                         program KULTURA LUDOWA I TRADYCYJNA
+
+
+5.26.A.2. NABORY DO PROGRAMU
+
+W ramach programu w tym samym terminie zostaną przeprowadzone 2 równoległe nabory.
+
+Nazwy naborów:                              „Kultura ludowa i tradycyjna 2027”                       „Mistrz tradycji 2027”
+
+Limit wydatków na etapie
+                                                         9 962 300 zł                                      1 200 000 zł
+konkursowym:
+
+                                                               2                                                 1
+Limit składanych wniosków:
+                                                   (patrz zastrzeżenie niżej)                        (patrz zastrzeżenie niżej)
+                                         limit ogólny - jeden wnioskodawca może złożyć maksymalnie 2 wnioski w programie, do limitu
+                                         są wliczane wnioski, które uzyskały środki finansowe ministra w trybie wieloletnim w roku 2025
+                                         i 2026;
+
+                                         w ramach naboru „Mistrz tradycji 2027” - jeden wnioskodawca może złożyć maksymalnie
+                                         1 wniosek w programie (złożona aplikacja wlicza się do limitu ogólnego obowiązującego w
+                                         programie);
+5.26.B.1. CELE STRATEGICZNE PROGRAMU
+
+1. Zadania finansowane w ramach programu powinny realizować jeden z poniższych celów strategicznych.
+   W naborze „Kultura ludowa i tradycyjna 2027”
+   a) Ochrona dziedzictwa kulturowego i historycznego – zadania realizujące wskazany cel strategiczny powinny koncentrować się
+   na zabezpieczaniu i dokumentowaniu unikalnych zjawisk i elementów kultur tradycyjnych o szczególnym znaczeniu dla ochrony
+   niematerialnego dziedzictwa kulturowego.
+   b) Upowszechnianie wiedzy i rozwój kompetencji z zakresu kultury i dziedzictwa kulturowego – zadania realizujące
+   wskazany cel powinny dotyczyć tworzenia ciekawych projektów edukacyjnych i animacyjnych, służących budowaniu świadomości
+   regionalnej i tożsamości kulturowej oraz zachowaniu ciągłości tradycyjnej kultury.
+   c) Rozwój i promocja twórczości – zadania realizujące wskazany cel strategiczny powinny koncentrować się na tworzeniu
+   atrakcyjnych form popularyzacji dorobku kultur tradycyjnych m.in: obrzędowości, gwary, architektury, muzyki tradycyjnej, rzemiosła
+   artystycznego i twórczości ludowej oraz wiedzy na temat niematerialnego dziedzictwa kulturowego.
+
+   W naborze „Mistrz tradycji 2027”
+
+   d) Ochrona dziedzictwa kulturowego i historycznego – zadanie specjalne pn. „Mistrz tradycji” polegające na prowadzeniu nauki
+   – szkolenia przez konkretnego „mistrza” (przekaz bezpośredni wiedzy i umiejętności osobom szczególnie zainteresowanym praktyczną
+   kontynuacją danej profesji) w zakresie różnych dziedzin niematerialnego dziedzictwa kulturowego: literatura, muzyka, śpiew, taniec,
+   sztuka, rękodzieło, rzemiosło ludowe, rzemiosło artystyczne, praktyka obrzędowa, tradycyjna uprawa i hodowla, w tym potrawy
+   obrzędowe oraz inne przejawy kultury spełniające kryteria niematerialnego dziedzictwa kulturowego.
+ 2. Realizacja powyższych celów strategicznych może odbywać się w oparciu o jeden ze wskazanych niżej rodzajów zadań.
+          Cel strategiczny                        Rodzaj zadania                                 Charakterystyka
+                                                                                  Zadania powinny dotyczyć działań związanych z
+                                                                                  zachowaniem, utrwalaniem
+                                         Projekt badawczy                         a także szerokim udostępnianiem dokumentacji,
+ Ochrona dziedzictwa
+                                         i dokumentacyjny z zakresu               wyników badań w zakresie kultur tradycyjnych i
+ kulturowego i historycznego
+                                         kultury ludowej i tradycyjnej            współczesnych kontekstów ich funkcjonowania, w
+                                                                                  tym także publikacji o charakterze
+                                                                                  dokumentacyjnym.
+
+ Upowszechnianie wiedzy i                                                         Zadania związane z: budowaniem świadomości
+                                         Projekt edukacyjny/animacyjny z
+ rozwój kompetencji z zakresu                                                     regionalnej, przekazem i kontynuacją tradycji, a
+                                         zakresu kultury ludowej i
+ kultury i dziedzictwa                                                            także aktywizacją społeczności do poznawania,
+                                         tradycyjnej                              kultywowania i rozwijania tradycji regionalnych.
+ kulturowego
+                                         Kompleksowy projekt z zakresu
+                                         rozwoju twórczości i/lub promocji        Zadania skoncentrowane na popularyzacji
+                                         kultury (festiwal, przegląd,             unikalnych i żywych elementów kultur
+                                         konkurs - dotyczące kultury              tradycyjnych.
+ Rozwój i promocja twórczości
+                                         ludowej i tradycyjnej)
+                                                                                  Zadania artystyczne dotyczące twórczości ludowej
+                                         Projekt artystyczny z zakresu
+                                                                                  lub o charakterze użytkowym, inspirowane
+                                         kultury ludowej
+                                                                                  tradycyjną twórczością ludową.
+
+                                                                                  Zadanie dotyczy prowadzenia nauki, szkolenia
+                                                                                  przez konkretnego mistrza (przekaz bezpośredni
+                                         Rozwój transmisji
+ Ochrona dziedzictwa                                                              wiedzy i umiejętności osobom szczególnie
+                                         międzypokoleniowej – utrwalanie
+ kulturowego i historycznego                                                      zainteresowanym praktyczną kontynuacją danej
+                                         lokalnej i regionalnej tradycji          profesji) w zakresie różnych dziedzin
+                                                                                  niematerialnego dziedzictwa kulturowego.
+
+   3. Wszystkie zadania określone w pkt.2 muszą być:
+        a) zgodnie z zakresem programu określonym w sekcji 5.26.B.2;
+        b) realizowane zgodnie z zaleceniami i wymogami określonymi w sekcji 5.26.C.1.
+                                                                                                                                                 28
+                                                                                                                                                 Strona
+Programy KiDN 2027                                                                                        program KULTURA LUDOWA I TRADYCYJNA
+
+
+5.26.B.2. ZAKRES PROGRAMU
+1. Zasadniczym celem programu jest wspieranie najwartościowszych zjawisk związanych z kulturami tradycyjnymi funkcjonującymi na
+   poziomie lokalnym, regionalnym i ogólnopolskim, które występują zarówno na obszarach wiejskich, jak i miejskich. Do zadań programu
+   należy wspieranie przedsięwzięć związanych ze spuścizną kultur tradycyjnych, transformacjami (przekształceniami i przemianami)
+   poszczególnych elementów oraz współczesnymi kontekstami ich występowania, w tym odnoszących się także do kultur mniejszości
+   narodowych i etnicznych oraz tradycji środowiskowych. Inicjatywy te mają przyczyniać się do integracji członków społeczności, wśród
+   których dane zjawiska funkcjonują i w ramach których są przekazywane (transmitowane).
+2. Zadaniem programu jest wspieranie działań związanych z materialnym i niematerialnym wymiarem dziedzictwa kulturowego, co
+   wpisuje się w założenia ratyfikowanej w 2011 roku przez Rzeczpospolitą Polską Konwencji UNESCO z 2003 roku w sprawie ochrony
+   niematerialnego dziedzictwa kulturowego. Szczególny nacisk w programie zostanie położony na projekty kompleksowe, integrujące
+   zarówno naukowców, twórców, depozytariuszy, nosicieli treści kultury wywodzących się ze społeczności lokalnych i regionalnych oraz
+   profesjonalistów i znawców w swoich dziedzinach, jak i odbiorców (indywidualnych i zbiorowych). Istotne jest rejestrowanie,
+   dokumentowanie i archiwizowanie materialnych i niematerialnych przejawów kultur tradycyjnych; tworzenie odpowiednich metod i
+   narzędzi służących ich ochronie i upowszechnianiu; wypracowywanie i dzielenie się dobrymi praktykami zwłaszcza w zakresie
+   kontynuacji tradycji oraz nawiązywanie interdyscyplinarnych i międzyśrodowiskowych kontaktów; wykorzystywanie wszelkich form i
+   sposobów promocji podejmowanych działań.
+3. Zakres programu obejmuje także zadanie związane w sposób bezpośredni z międzypokoleniowym przekazem unikatowej wiedzy i
+   umiejętności kulturowych, adresowane do „mistrzów tradycji”, będących depozytariuszami wiedzy lokalnej i regionalnej. Zakres
+   podejmowanych działań jest zgodny z założeniami Konwencji UNESCO z 2003 roku. Głównym celem tego zadania jest wspieranie
+   procesu transmisji w obrębie danej wspólnoty kulturowej, przejawiającego się w bezpośrednim przekazie wiedzy, umiejętności, funkcji
+   – ze szczególnym naciskiem na ich unikatowość bądź zagrożenie zanikiem. Istotnym jest przy tym czynnik in situ – przekaz winien
+   odbywać się pomiędzy osobami wywodzącymi się z tej samej wspólnoty i kultury lokalnej, bądź możliwie najbliższej. Sposób
+   przekazywania powinien odbywać się w jak najbardziej naturalny sposób, z uwzględnieniem lokalnie rozwijających się technik i
+   sposobów transmisji, będących integralną częścią tradycji.
+4. W ramach programu można realizować zadania, dotyczące różnych przejawów niematerialnego dziedzictwa kulturowego w tym w
+   szczególności: tradycyjnej muzyki, śpiewu i tańca, muzyki folkowej, obrzędowości, zwyczajów, sztuki i rękodzieła ludowego, rzemiosła
+   artystycznego, architektury regionalnej, gwary z wyłączeniem:
+   a) zadań dotyczących muzyki, tańca i baletu klasycznego;
+   b) zadań dotyczących muzyki biesiadnej i disco polo;
+   c) zadań dotyczących współczesnych sztuk wizualnych;
+   d) zadań archeologicznych oraz zadań o tematyce historycznej, w tym również rekonstrukcje wydarzeń historycznych i turnieje
+      rycerskie;
+   e) zadań dotyczących organizacji festynów, zlotów i zawodów regionalnych;
+   f) zadań dotyczących zakupu strojów ludowych;
+   g) zadań dotyczących innych wydarzeń artystycznych spoza zakresu programu;
+   h) działań realizowanych poza granicami RP.
+5. Z zakresu finansowanego ze środków ministra wyłączona jest:
+   a) organizacja wyjazdów/wycieczek tematycznych mających na celu skorzystanie z oferty kulturalnej, w tym oferty instytucji kultury
+      (takich jak teatry, muzea, kina, biblioteki, filharmonie, miejsca ważne dla kultury narodowej) lub innych podmiotów posiadających
+      stałą ofertę kulturalną
+6. Ponadto z zakresu programu całkowicie wyłączone są:
+   a) zadania dofinansowane w ramach innych programów ogłoszonych przez ministra oraz programów objętych finansowaniem ze
+      środków budżetu państwa realizowanych przez państwowe instytucje kultury jako zadanie własne;
+   b) zadania dotyczące tworzenia, redagowania, produkcji, dystrybucji, digitalizacji i publikacji utworów literackich;
+   c) zadania dotyczące opracowania scenariuszy, rozwijania projektów, produkcji, dystrybucji i promocji utworów audiowizualnych.
+7. Program zakłada możliwość finasowania zadań dotyczących tylko jednego zakresu merytorycznego określonego w pkt. 1-6. Program
+   dopuszcza też realizacje zadań interdyscyplinarnych, z zastrzeżeniem, że działania związane z innymi zakresami powinny być
+   realizowane w oparciu o inne niż środki finansowe ministra źródła finansowania zadania.
+8. Program został sprofilowany pod kątem finansowania zadań o charakterze niekomercyjnym. Program umożliwia też wsparcie dla zadań,
+   które wysoką wartość merytoryczną łączą z potencjałem komercyjnym – pod warunkiem, że wsparcie mieści się w dopuszczalnych
+   limitach pomocy publicznej.
+
+
+                                                                                                                                                29
+                                                                                                                                                Strona
+Programy KiDN 2027                                                                                          program KULTURA LUDOWA I TRADYCYJNA
+
+
+5.26.C.1. PODSTAWOWE WYMOGI FORMALNE DLA REALIZOWANYCH ZADAŃ
+   Limity finansowe i inne warunki realizacji zadania
+
+   C.1.1. Nabór „Kultura ludowa i tradycyjna 2027
+        preferowany maksymalny % środków MKiDN w
+   A                                                             80% (dotyczy osobno każdego roku realizacji zadania)
+        budżecie zadania
+
+        podstawowe limity dla wnioskowanej kwoty ze              25 000 - 300 000 zł (dotyczy osobno każdego roku realizacji zadania)
+   B
+        środków MKIDN (minimalny/maksymalny)                     – patrz pkt. 2-4.
+
+        możliwość wnioskowania o kwotę wyższą od limitu
+   C                                                             TAK
+        podstawowego
+
+        warunkowy limit wnioskowanej kwoty ze środków
+   D                                                             1 000 000 zł
+        MKiDN
+
+   E    możliwość realizacji całości zadania w formule on-line   TAK
+
+                                                                 TAK – budżet wieloletni, z uwzględnieniem zobowiązań wieloletnich, nie
+   F    możliwość finansowania zadań wieloletnich
+                                                                 może przekroczyć 40% budżetu konkursowego
+
+   G    test pomocy publicznej                                   1 wariant
+
+1. Szczegółowe wymagania dotyczące maksymalnego poziomu środków finansowych ministra w budżecie zadania (patrz pkt.1.A)
+   określa §10 Regulaminu naboru.
+2. Podstawowy limit wnioskowanej kwoty ze środków finansowych ministra (patrz pkt. 1.B.) określa zakres kwot, które mogą być
+   rekomendowane w trybie konkursowym.
+3. Formularz elektroniczny umożliwia złożenie wniosku o przyznanie środków finansowych ministra powyżej maksymalnej kwoty
+   wnioskowanej (patrz pkt. 1.D.) ale kwota powyżej limitu podstawowego może być przyznana wyłącznie w trybie rezerwy Ministra.
+4. Złożenie wniosku na kwotę powyżej limitu wskazanego w pkt. 1.B. wymaga dodatkowego uzasadnienia.
+5. UWAGA! Instytucja zarządzająca zastrzega sobie możliwość:
+      a) odrzucenia wniosku z kwotą wnioskowaną powyżej kwoty podstawowej – w przypadku braku (czytelnego) uzasadnienia
+          we wniosku dotyczącego kwoty powyżej limitu podstawowego;
+       b) obniżenia oceny wniosku z kwotą wnioskowaną powyżej kwoty podstawowej – w przypadku rażących braków
+          w zakresie szczegółowości i rzetelności w opisie merytorycznego i finansowego zakresu zadania.
+6. Zasady stosowania wariantu testu pomocy publicznej (patrz pkt. 1.G) zostały określone w załączniku nr 4 do ogłoszenia pn.
+   „Zasady udzielania środków finansowych ministra na warunkach określonych przepisami dotyczącymi pomocy publicznej i pomocy
+   de minimis”.
+
+
+
+
+   C.1.2. Nabór „Mistrz tradycji 2027”
+        preferowany maksymalny % środków MKiDN w
+   A                                                             100%
+        budżecie zadania
+
+        podstawowe limity dla wnioskowanej kwoty ze              20 000 - 30 000 zł (dotyczy osobno każdego roku realizacji zadania) –
+   B
+        środków MKIDN (minimalny/maksymalny)                     patrz pkt. 2
+
+        możliwość wnioskowania o kwotę wyższą od limitu
+   C                                                             NIE
+        podstawowego
+
+        warunkowy limit wnioskowanej kwoty ze środków
+   D                                                             nie dotyczy
+        MKiDN
+
+   E    możliwość realizacji całości zadania w formule on-line   NIE
+
+
+                                                                 TAK – budżet wieloletni, z uwzględnieniem zobowiązań wieloletnich, nie
+   F    możliwość finansowania zadań wieloletnich
+                                                                 może przekroczyć 40% budżetu konkursowego
+
+
+   G    test pomocy publicznej                                   nie dotyczy
+                                                                                                                                                  30
+                                                                                                                                                  Strona
+Programy KiDN 2027                                                                                     program KULTURA LUDOWA I TRADYCYJNA
+
+
+5.26.C.2. – ZALECENIA OGÓLNE DLA ZADAŃ REALIZOWANYCH W RAMACH PROGRAMU
+   Nabór „Kultura ludowa i tradycyjna 2027
+1. Ze względu na specyfikę programu wnioskodawca posiada znaczącą swobodę co do doboru działań realizowanych w ramach
+   zadania, pod warunkiem zgodności działań finansowanych ze środków ministra z zakresem programu określonym w sekcji
+   5.26.B.2.
+2. Biorąc pod uwagę zróżnicowaną strukturę projektów artystycznych, w sekcji 5.26.C.3. określono szczegółowy zakres każdego
+   rodzaju zadania w tym:
+    a) główny zakres zadania – który powinien zawierać działania główne, kluczowe dla realizacji celów programu określonych w
+        sekcji 5.26.B.1., przy czym liczba i rodzaje działań głównych zależą od przyjętej przez wnioskodawcę koncepcji zadania,
+        a wysokie oceny mogą uzyskać zarówno zadania złożenie z wielu działań głównych, jak i zadania skoncentrowane wokół
+        realizacji pojedynczego działania (np. produkcji spektaklu, stworzenia portalu on-line itd.);
+    b) dodatkowy zakres zadania – który może zawierać działania dodatkowe, mogące uzupełniać główny zakres zadania oraz – w
+        przypadku zadań interdyscyplinarnych – działania spoza zakresu programu. Powinny one być jednak finansowane z środków
+        innych niż środki finansowe ministra.
+3. W ramach głównego zakresu zadania można też realizować inne niż preferowane działania główne (wskazane w sekcji
+   5.26.C.3.1a), pod warunkiem zachowania hierarchii działań w strukturze zadania i właściwego doboru działań kluczowych dla
+   realizacji danego celu strategicznego.
+4. W zakresie objętym dofinansowaniem ze środków finansowych ministra, koszty realizacji działań głównych oraz koszty osobowe
+   powiązane z realizacją działań głównych nie powinny być niższe od kosztów realizacji działań dodatkowych. Ostateczny podział
+   kosztów realizowanych ze środków finansowych ministra jest zatwierdzany przez instytucję zarządzającą na etapie aktualizacji
+   wniosków – zgodnie z zasadami określonymi w sekcji 5.26.D.2.A.
+5. W przypadku rażących odstępstw od powyższych zaleceń instytucja zarządzająca może:
+    a) odrzucić wniosek na etapie oceny formalnej;
+    b) obniżyć ocenę wartości organizacyjnej zadania;
+    c) zażądać zmian w zakresie merytorycznym i/lub finansowym na etapie aktualizacji zadania, które uzyskało środki finansowe
+        ministra;
+    d) wystąpić do Ministra o obniżenie albo anulowanie środków finansowych ministra.
+   Nabór „Mistrz tradycji 2027”
+6. W ramach zadania wnioskodawca może wykonać tylko 1 rodzaj działania: szkolenie/kurs z zakresu kultury
+   ludowej/rzemiosła artystycznego. Szczegółowe wymogi dotyczące realizacji zadania w ramach naboru określa sekcja 5.26.
+   C.3.2.
+
+
+
+
+                                                                                                                                             31
+                                                                                                                                             Strona
+ Programy KiDN 2027                                                                                                         program KULTURA LUDOWA I TRADYCYJNA
+
+
+
+
+5.26.C.3. SZCZEGÓŁOWY ZAKRES REALIZOWANYCH ZADAŃ
+5.26.C.3.1. NABÓR „KULTURA LUDOWA I TRADYCYJNA 2027
+
+C.3.1a. Główny zakres zadania
+    1. Wszystkie działania wskazane w sekcjach C.3.1a. i C.3.1b. mogą być finansowane ze środków finansowych Ministra – pod
+       warunkiem ich zgodności z zakresem programu określonym w sekcji 5.26.B2.
+    2. Oznaczenie TAK wskazuje, że dany typ działania jest optymalny dla realizacji danego rodzaju zadania, w kontekście
+       zgodności zadania z celami strategicznymi programu określonymi w sekcji 5.26.B1.
+    3. Opis szczegółowego zakresu zadania realizowanego w programie powinien zostać sporządzony we wniosku (formularzu
+       składanym w SOP) – w oparciu o właściwy dobór działań z poniższego zestawienia.
+    4. Jeśli jakiś rodzaj działania nie został wymieniony w poniższym zestawieniu działań głównych lub dodatkowych, oznacza to,
+       że jego finansowanie ze środków finansowych ministra nie jest zgodne z programem.
+
+
+
+                                          RODZAJE ZADAŃ (preferencje dla realizacji działań)
+
+
+
+                                            Projekt badawczy                 Projekt             Kompleksowy projekt z
+                                                                                                                              Projekt artystyczny z
+                                       i dokumentacyjny z zakresu   edukacyjny/animacyjny z         zakresu rozwoju
+                                             kultury ludowej i      zakresu kultury ludowej i   twórczości i/lub promocji        zakresu kultury
+DZIAŁANIA GŁÓWNE                                tradycyjnej               tradycyjnej                   kultury                      ludowej
+
+kwerenda naukowa/badania naukowe                 TAK                                                     TAK                           TAK
+archiwizacja zasobów dziedzictwa
+kulturowego                                      TAK                         TAK                         TAK
+działanie specjalistyczne/badawcze w
+terenie                                          TAK                         TAK                                                       TAK
+
+publikacja naukowa/specjalistyczna               TAK
+strona/portal internetowy                        TAK                         TAK                         TAK
+warsztat/kurs/plener                                                         TAK                         TAK                           TAK
+warsztat edukacyjny                                                          TAK
+szkolenie/kurs -
+branżowy/specjalistyczny                                                     TAK
+seminarium/konferencja                           TAK                         TAK                         TAK
+organizacja wystawy czasowej                                                 TAK                         TAK                           TAK
+konkurs edukacyjny                                                           TAK                         TAK
+konkurs artystyczny/twórczy                                                                              TAK                           TAK
+prezentacja twórczości ludowej                                               TAK                         TAK                           TAK
+publikacja uzupełniająca do
+wydarzenia                                       TAK                         TAK                         TAK                           TAK
+koncert                                                                                                  TAK                           TAK
+
+C.3.1b. Dodatkowy zakres zadania
+DZIAŁANIA DODATKOWE
+edukacyjna projekcja/prezentacja
+multimedialna                                   •   Wskazane działania mogą być realizowane tylko jako działania dodatkowe –
+                                                    towarzyszące działaniom głównym.
+                                                •   W zakresie objętym dofinansowaniem ze środków finansowych ministra, koszty
+transmisja/retransmisja                             realizacji działań dodatkowych oraz koszty osobowe powiązane z realizacją
+                                                    działań dodatkowych nie powinny być wyższe od kosztów realizacji działań
+projekcja filmowa                                   głównych.
+                                                •   Ostateczny podział kosztów realizowanych ze środków ministra jest zatwierdzany
+                                                    przez instytucję zarządzającą na etapie aktualizacji wniosków.
+podcast/wideoblog
+                                                                                                                                                                  32
+                                                                                                                                                                  Strona
+Programy KiDN 2027                                                                                             program KULTURA LUDOWA I TRADYCYJNA
+
+
+C.3.1c. Wymagania dotyczące działań realizowanych w ramach zadania
+
+              rodzaj działania                                charakterystyka i wymagania dotyczące realizacji działania
+
+
+ kwerenda naukowa/badania naukowe
+
+
+   archiwizacja zasobów dziedzictwa      •   Dotyczy działań specjalistycznych służących gromadzeniu            wiedzy,    zabezpieczaniu      i
+             kulturowego                     dokumentowaniu zjawisk kulturowych z zakresu programu.
+
+
+ działanie specjalistyczne/badawcze w
+                terenie
+
+                                         •   Zakres działania obejmuje wyłącznie książki naukowe i specjalistyczne, publikacje nie mogą
+                                             być związane z działaniami dotyczącymi tworzenia, redagowania, produkcji, dystrybucji,
+                                             digitalizacji i publikacji utworów muzycznych i literackich, w tym przekładów.
+  publikacja naukowa/specjalistyczna
+                                         •   Wnioskodawca zobowiązany jest dołączyć do wniosku załączniki zawierające treść
+                                             dwóch recenzji wydawniczych dotyczących planowanej publikacji, wraz z imionami i
+                                             nazwiskami autorów tych recenzji.
+
+
+                                         •   Tylko wydawnictwa towarzyszące, nieobjęte dystrybucją na rynku księgarskim. Publikacje nie
+publikacja uzupełniająca do wydarzenia       mogą być związane z działaniami dotyczącymi tworzenia, redagowania, produkcji, dystrybucji,
+                                             digitalizacji i publikacji utworów muzycznych i literackich, w tym przekładów.
+
+                                         •   Dotyczy działań dających możliwość wyboru na drodze konkursowej najlepszych prezentacji
+                                             twórczości ludowej, realizowanych zgodnie z art. 919-921 „Kodeksu cywilnego”. Można
+                                             realizować większą liczbę konkursów w ramach jednego zadania (np. festiwalu). Przy określaniu
+                                             liczby działań jako wskaźników realizacji zadania liczba konkursów może być określana
+                                             niezależnie od liczby działań, których konkurs dotyczy - np. 1 konkurs, 10 prezentacji.
+      konkurs artystyczny/twórczy        •   Wymogiem koniecznym włączenia konkursu jako działania finansowanego ze środków
+                                             finansowych ministra jest prawidłowe przeprowadzenie konkursu w ramach zadania, w
+                                             szczególności przekazanie nagród laureatom konkursu. Finansowanie konkursu ze środków
+                                             finansowych ministra nie jest jednoznaczne z powiązaniem przyznawanych nagród z ministrem.
+                                             Ewentualny wniosek o patronat ministra dotyczący konkursu lub nagród przyznawanych w
+                                             konkursie powinien być procedowany niezależnie od wniosku złożonego w programie.
+
+
+           konkurs edukacyjny            Dotyczy:
+
+                                             •   konkursów edukacyjnych promujących wiedzę i umiejętności praktyczne z zakresu
+                                                 programu, skierowanych do odbiorców/widzów zadania;
+          warsztat/kurs/plener
+                                             •   warsztatów kreatywnych dla osób zajmujących się twórczością ludową;
+                                             •   warsztatów służących kontynuacji tradycji, w tym przekazywaniu wiedzy i umiejętności z
+                                                 zakresu kultury ludowej, skierowanych do odbiorców/widzów zadania;
+          warsztat edukacyjny
+
+                                         •   Dotyczy wszelkiego typu prezentacji twórczości ludowej – spotkań śpiewaczych, potańcówek,
+    prezentacja twórczości ludowej           form performatywnych a także prezentacji prac z zakresu sztuki, rękodzieła ludowego i
+                                             artystycznego itd.
+                                         •   Dotyczy wszelkich działań artystycznych wykonywanych na żywo przy udziale publiczności, dla
+                     koncert                 których muzyka jest podstawowym środkiem wyrazu artystycznego (pozbawionych cech
+                                             spektaklu lub performansu muzycznego).
+
+                                         •   Dotyczy wystaw edukacyjnych i artystycznych, służących przekazywaniu wiedzy z zakresu
+                                             programu, skierowanych do odbiorców/widzów zadania, w tym wystaw o charakterze
+                                             etnograficznym i antropologicznym a także wystaw prezentujących twórczość artystów
+                                             ludowych i artystów rzemieślników. W przypadku jeśli zadanie przewiduje finansowanie
+                                             produkcji wystaw, które będą powtórnie wielokrotnie prezentowane/oferowane odpłatnie po
+                                             dacie premiery, wnioskodawca jest zobowiązany do przedstawienia w ramach preliminarza i
+     organizacja wystawy czasowej            harmonogramu zadania również kosztów i szacowanych przychodów powstałych z tytułu
+                                             udostępniania działania w okresie co najmniej 3 miesięcy od dnia premiery/rozpoczęcia
+                                             udostępniania lub, w przypadku działań realizowanych w ostatnim kwartale roku realizacji
+                                             zadania, kosztów i szacowanych przychodów powstałych w okresie do końca roku realizacji
+                                             zadania. W trakcie trwania i po zakończeniu realizacji zadania beneficjent nie może przekazywać
+                                             podmiotom trzecim, w tym współorganizatorom zadania, praw do stałej odpłatnej prezentacji
+                                             wydarzeń powstałych w ramach zadania.
+
+
+        seminarium/konferencja           •   Dotyczy działań edukacyjnych i specjalistycznych, skierowanych do osób zawodowo
+                                             zajmujących się kulturą ludową i tradycyjną, służących wymianie doświadczeń i przekazywaniu
+                                             wiedzy oraz rozwijających kompetencje w zakresie realizacji przedsięwzięć animacyjnych i
+            szkolenie/kurs -                 edukacyjnych.
+        branżowy/specjalistyczny
+                                                                                                                                                     33
+                                                                                                                                                     Strona
+ Programy KiDN 2027                                                                                          program KULTURA LUDOWA I TRADYCYJNA
+
+
+
+
+    edukacyjna projekcja/prezentacja
+             multimedialna                W ramach zadania można dokonywać rejestracji audio-video o funkcjach technicznych,
+                                          dokumentacyjnych, związanych z prezentacją zadania w formule on-line lub z innymi działaniami
+                                          dotyczącymi realizacji zadania, pod warunkiem, że nie są one przeznaczone na cele związane z
+                                          tworzeniem, redagowaniem, produkcją, dystrybucją, digitalizacją i publikacją dzieł muzycznych i
+             podcast/wideoblog            literackich, w tym przekładów, a także opracowaniem scenariuszy, rozwijaniem projektów,
+                                          produkcją, dystrybucją i promocją utworów audiowizualnych. Ewentualne udostępnianie
+                                          materiałów audiowizualnych, powstałych w ramach zadania i zgodnych z określonymi wyżej
+                                          wymogami, musi być całkowicie bezpłatne – zarówno w trakcie realizacji, jak i po zakończeniu
+                                          realizacji zadania. Przez utwór audiowizualny rozumie się utwór złożony z serii następujących po
+         transmisja/retransmisja          sobie obrazów z dźwiękiem lub bez dźwięku, utrwalonych na nośniku umożliwiającym wielokrotne
+                                          odtwarzanie, wywołujących wrażenie ruchu i składających się na oryginalną całość, wyrażającą
+                                          akcję i treść w indywidualnej formie, zrealizowany w szczególności w formie filmu fabularnego,
+                                          dokumentalnego, animowanego lub serialu.
+             projekcja filmowa
+
+
+
+                                          Z wyłączeniem tworzenia nowych i działalności już istniejących stron internetowych instytucji
+        strona/portal internetowy
+                                          kultury, funkcjonujących jako wizytówka lub centrum informacji o danym podmiocie.
+
+
+
+
+5.26.C.3.2. NABÓR „MISTRZ TRADYCJI 2027”
+Główny zakres zadania
+    1. W ramach zadania wnioskodawca może wykonać tylko 1 rodzaj działania: szkolenie/kurs z zakresu kultury
+       ludowej/rzemiosła artystycznego.
+    2. Zadanie może realizować tylko jeden cel strategiczny: Ochrona dziedzictwa kulturowego i historycznego
+    3. Zadanie musi spełniać następujące wymagania:
+       a) nie może generować przychodów – udział uczniów w zadaniu musi być całkowicie bezpłatny;
+       b) każdy wniosek musi dotyczyć jednego, konkretnego mistrza (osoba mistrza nie może być zmieniana w trakcie realizacji
+          zadania);
+       c) mistrz może być zaangażowany wyłącznie w realizację jednego projektu zgłoszonego w danym roku do programu;
+       d) wniosek musi zawierać następujące deklaracje:
+              uczestnictwa mistrza wyłącznie w jednym projekcie z zakresu zadania „Mistrz tradycji” w danym roku;
+              braku zgłoszenia wniosku przez mistrza do innych programów stypendialnych ministra KiDN w roku, w którym
+                 zaplanowana jest realizacja zadania „mistrz tradycji”;
+       e) zaleca się przeprowadzenie rekrutacji uczniów – wyboru osób szczególnie zainteresowanych daną dziedziną niematerialnego
+          dziedzictwa kulturowego (z uwzględnieniem konkretnych umiejętności i predyspozycji ucznia);
+       f) w szkoleniu może uczestniczyć maksymalnie kilkuosobowa grupa uczniów w celu zachowania relacji mistrz-uczeń, zgodnie z
+          ideą zadania „mistrz tradycji”;
+       g) szkolenie nie dotyczy warsztatów adresowanych do licznej grupy uczestników, których celem jest wyłącznie popularyzacja
+          czy też zainteresowanie daną dziedziną niematerialnego dziedzictwa kulturowego;
+       h) szkolenie musi być realizowane przez okres min. 7 miesięcy;
+       i) minimalna liczba godzin szkolenia realizowanego w danym miesiącu wynosi 20;
+       j) wymagane jest prowadzenie listy obecności osób uczestniczących w szkoleniu;
+       k) wymagane jest przygotowanie dokumentacji filmowej prezentującej poszczególne etapy szkolenia;
+       l) wniosek dotyczący zadania „Mistrz tradycji 2027” musi zawierać następujące dane:
+           imię i nazwisko „mistrza tradycji” oraz opis jego dokonań, działalności artystycznej i edukacyjnej. Decydujące znaczenie
+             dla oceny wniosku ma osoba „mistrza”),
+           program szkolenia z uwzględnieniem ilości godzin i częstotliwości spotkań,
+           informację o prowadzeniu dokumentacji filmowej prezentującej poszczególne etapy szkolenia oraz prowadzeniu listy
+             obecności uczestników.
+
+5.26.C.4. – DZIAŁANIA ON-LINE
+   Ogólne zasady realizacji działań on-line
+1. W ramach programu nie jest możliwe finansowanie działań on-line obejmujących część prac nad realizacją zadania – bez
+   publikacji/prezentacji efektów realizacji zadania.
+2. Beneficjent, przez okres 6 miesięcy od dnia zakończenia zadania jest zobowiązany do bezpłatnego udostępnienia utworów
+   powstałych podczas realizacji zadania w zakresie realizowanym on-line w taki sposób, aby każdy mógł mieć do niego dostęp w
+   miejscu i czasie przez siebie wybranym, tj. umieszczenia na stronach internetowych i/lub portalach społecznościowych. Okres 6
+   miesięcy nie dotyczy:
+          treści powstałych poza zadaniem w szczególności wydarzeń zrealizowanych niezależnie od zadania
+             i transmitowanych/retransmitowanych on-line,
+          działań on-line, realizowanych na żywo, opartych na bezpośredniej interakcji z uczestnikami lub odbiorcami.
+                                                                                                                                                   34
+                                                                                                                                                   Strona
+Programy KiDN 2027                                                                                          program KULTURA LUDOWA I TRADYCYJNA
+
+
+5.26.D.1. WYMAGANIA ODNOŚNIE MONTAŻU FINANSOWEGO ZADANIA
+D.1. – Wykaz kosztów kwalifikowanych
+Informacje wstępne
+   1) Wykaz dotyczy wyłącznie kosztów realizowanych w ramach środków finansowych ministra. Przed wyborem konkretnych kosztów,
+      które będą finansowane w ramach środków ministra, należy też zapoznać się z sekcją D.2.
+   2) Wnioski, w przypadku których ponad 10% wnioskowanej kwoty ze środków finansowych ministra będzie przeznaczone na koszty
+      niezgodne z wykazem kosztów kwalifikowanych, będą odrzucane jako błędne formalnie.
+   3) UWAGA! Wszystkie koszty ponoszone ze środków finansowych ministra muszą zostać zaakceptowane przez instytucję
+      zarządzającą (IZ) na etapie aktualizacji wniosku zgodnie z zasadami określonymi w sekcji D.2A;
+   4) Koszty będą finansowane w oparciu o umowy zlecenia/o dzieło wraz z rachunkiem, umowy o pracę wraz z niezbędnym
+      oddelegowaniem lub dodatkowym aneksem zwiększającym wymiar/zakres etatu, faktury, rachunki, polisy, rozliczenia oraz
+      protokoły jury z potwierdzeniami otrzymania nagród lub potwierdzeniami przelewów nagród.
+  Koszty działań merytorycznych możliwe do finansowania ze środków finansowym ministra.
+    I.   Wszystkie koszty, z zastrzeżeniem określonym w sekcji D.2A pkt. III, niezbędne do merytorycznej realizacji i koordynacji działań
+         z zakresu programu wskazanych w sekcji 5.26.C.3., realizowanych przez beneficjenta zgodnie z opisem przedstawionym we
+         wniosku.
+   II.   Koszty honorariów/wynagrodzeń wszystkich osób realizujących działania wskazane w pkt. I, z zastrzeżeniem pkt. VII.2.
+  III.   W zakresie określonym w pkt. I-II zgodne z programem są w również:
+      1) koszty zakupu materiałów oraz wykonania i zakupu elementów niezbędnych do merytorycznej realizacji działań z zakresu
+         programu wskazanych w sekcji 5.26.C.3, pod warunkiem że wydatki te są prawidłowo kwalifikowane jako koszty bieżące,
+         zgodnie z zastrzeżeniem określonymi w sekcji D.2A pkt. III.
+      2) koszty dokumentacji zadań;
+      3) koszty licencji oraz opłat za korzystanie z praw autorskich i praw pokrewnych, w zakresie niezbędnym do realizacji zadania, pod
+         warunkiem że wydatki te mają charakter kosztów bieżących i nie stanowią nabycia wartości niematerialnych i prawnych
+         kwalifikowanych jako wydatki majątkowe, zgodnie z zastrzeżeniem określonymi w sekcji D.2A pkt. III.
+      4) koszty wykonania/zakupu nagród honorowych (dyplomy, statuetki);
+      5) koszty nagród finansowych;
+      6) inne koszty zgodne z definicją określoną w pkt. I i II, zaakceptowane przez IZ w trybie określonym w sekcji D.2A.
+
+       Koszty działań technicznych i organizacyjnych możliwe do finansowania ze środków finansowych ministra.
+    IV.   Wszystkie koszty organizacyjne i techniczne, z zastrzeżeniem określonym w sekcji D.2A pkt. III., niezbędne do realizacji i
+          koordynacji działań z zakresu programu wskazanych w sekcji 5.26.C.3., realizowanych przez beneficjenta zgodnie z opisem
+          przedstawionym we wniosku, w szczególności:
+       1) wynajem pomieszczeń/innych nieruchomości,
+       2) wynajem wyposażenia technicznego,
+       3) wynajem innego wyposażenia - niezbędnego do działań merytorycznych, transport wyposażenia,
+       4) noclegi i wyżywienie uczestników/osób zaangażowanych w realizację zadania,
+       5) transport/zwrot kosztów podróży uczestników/osób zaangażowanych w realizację zadania,
+       6) ubezpieczenia,
+       7) diety wolontariuszy,
+       8) zakup usług reklamowych/promocyjnych,
+       9) usługi informatyczne,
+       10) koszty związane z dostosowaniem formy przekazu w celu zapewnienia dostępności osobom ze szczególnymi potrzebami, o
+          których mowa w art. 2 pkt 3 ustawy z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom ze szczególnymi potrzebami
+          (Dz.U. z 2024 r. poz. 1411), w tym osobom z niepełnosprawnościami;
+       11) koszty przygotowania i druku plakatu informacyjnego wynikającego rozporządzenia Rady Ministrów z dnia 7 maja 2021 r. w
+          sprawie określenia działań informacyjnych podejmowanych przez podmioty realizujące zadania finansowane lub
+          dofinansowane z budżetu państwa lub z państwowych funduszy celowych (Dz.U. z 2021 r. poz. 953 z późn. zm.).
+       12) inne koszty zgodne z definicją określoną w pkt. IV, zaakceptowane przez IZ w trybie określonym w sekcji D.2A.
+       13) koszty honorariów/wynagrodzeń wszystkich osób realizujących lub koordynujących działania organizacyjne i techniczne
+          określone w pkt. IV, z zastrzeżeniem pkt. VII.2.
+
+
+       Koszty dodatkowe możliwe do finansowania ze środków finansowych ministra.
+     V.   Koszty, z zastrzeżeniem określonym w sekcji D.2A pkt. III., do których wnioskodawca sporządzi uzasadnienie we wniosku
+          wykazując potrzebę ich ponoszenia, w związku z realizacją lub koordynacją działań z zakresu programu wskazanych w sekcji
+          5.26.C.3., realizowanych przez beneficjenta zgodnie z opisem przedstawionym we wniosku, w szczególności:
+       1) koszty obsługi biurowej;
+       2) koszty obsługi porządkowej/medycznej/ochrony;
+       3) koszty obsługi prawnej/PR/finansowej - z zastrzeżeniem pkt. VII.3;
+       4) inne koszty zgodne z definicją określoną w pkt. V, zaakceptowane przez IZ w trybie określonym w sekcji D.2A.
+    VI.   Koszty, o których mowa w pkt. V:
+       1) ogółem nie mogą przekroczyć ani 10% środków MKiDN ani kwoty 30 000. zł
+       2) do limitu wskazanego w pkt. 1 wlicza się również, z zastrzeżeniem pkt. VII.2, honoraria i wynagrodzenia, w przypadku,
+          gdy ich wyplata jest dokonywana w ramach kosztów określonych w pkt. V.
+
+
+
+   VII.      Niezgodne z wykazem kosztów kwalifikowanych są:
+          1) koszty określone w sekcji D.2A pkt. III.;
+          2) wynagrodzenia/honoraria dla osoby fizycznej prowadzącej działalność gospodarczą, która jest beneficjentem środków
+             finansowych ministra;
+          3) koszty prowadzenia konta i przelewów bankowych;
+          4) wszystkie inne rodzaje kosztów niezgodne z pkt. I-VI.
+                                                                                                                                                  35
+                                                                                                                                                  Strona
+ Programy KiDN 2027                                                                                                                           program KULTURA LUDOWA I TRADYCYJNA
+
+
+D.1.2. – Wykaz kosztów kwalifikowanych – nabór „Mistrz tradycji 2027”
+Informacje wstępne
+   1) Wykaz dotyczy wyłącznie kosztów realizowanych w ramach środków finansowych ministra. Przed wyborem konkretnych kosztów,
+      które będą finansowane w ramach środków ministra, należy też zapoznać się z sekcją D.2.
+   2) Wnioski, w przypadku których ponad 10% wnioskowanej kwoty ze środków finansowych ministra będzie przeznaczone na koszty
+      niezgodne z wykazem kosztów kwalifikowanych, będą odrzucane jako błędne formalnie.
+   3) UWAGA! Wszystkie koszty ponoszone ze środków finansowych ministra muszą zostać zaakceptowane przez instytucję
+      zarządzającą (IZ) na etapie aktualizacji wniosku zgodnie z zasadami określonymi w sekcji D.2A;
+   4) Koszty będą finansowane w oparciu o umowy zlecenia/o dzieło wraz z rachunkiem, umowy o pracę wraz z niezbędnym
+      oddelegowaniem lub dodatkowym aneksem zwiększającym wymiar/zakres etatu, faktury, rachunki, polisy, rozliczenia.
+
+                                          Opis                                                                                  Zastrzeżenia
+                                                                                         •   Z wyłączeniem wynagrodzeń/honorariów dla osoby fizycznej
+                                                                                             prowadzącej działalność gospodarczą, która jest beneficjentem
+                                                                                             środków finansowych ministra.
+                                                                                         •   Preliminarz całkowitych kosztów zadania musi uwzględniać
+                                                                                             honorarium dla mistrzów w wysokości 2000 zł miesięcznie na
+Honoraria/wynagrodzenia:                                                                     okres minimum 7 miesięcy.
+• mistrzów tradycji prowadzących warsztaty w wysokości 2000 zł
+                                                                                         •   Koordynatorem zadania nie może być mistrz prowadzący
+  miesięcznie
+                                                                                             szkolenie.
+• koordynacja zadania
+                                                                                         •   Honorarium koordynatora nie może przekroczyć 10% środków
+                                                                                             finansowych ministra.
+                                                                                         •   Dofinansowanie przyznawane jest na szkolenie prowadzone przez
+                                                                                             konkretnego mistrza. W trakcie realizacji zadania nie ma
+                                                                                             możliwości zmiany mistrza prowadzącego szkolenie.
+
+Dokumentacja/rejestracja realizacji zadania:
+• filmowa, zdjęciowa, dźwiękowa
+
+Promocja:
+• wydanie materiałów promocyjnych stanowiących część zadania
+
+Zakup niezbędnych materiałów do prowadzenia szkoleń
+przez „mistrzów tradycji”:
+• dotyczy również środków do dezynfekcji i ochrony osobistej
+
+Wypożyczenie (wynajem) instrumentów muzycznych
+niezbędnych do prowadzenia szkoleń.
+5.26.D.2.- WYMAGANIA DODATKOWE DOTYCZĄCE MONTAŻU FINANSOWEGO ZADANIA
+5.26.D.2A – Informacje dodatkowe odnośnie kosztów ponoszonych ze środków finansowych MKiDN
+
+       I.   Na etapie aktualizacji wniosku instytucja zarządzająca (IZ) lub Departament Finansowy dokonują ostatecznej
+            weryfikacji kosztów ponoszonych w ramach przyznanych środków finansowych ministra pod kątem ich
+            zgodności z zakresem programu.
+      II.   W związku z pkt. I instytucja zarządzająca (IZ) może zażądać zmiany wysokości danego kosztu lub jego całkowitego
+            usunięcia z zakresu finansowanego ze środków MKiDN, w przypadku, gdy w ocenie instytucji zarządzającej wysokość
+            danego kosztu będzie nieproporcjonalna do pozostałych kosztów realizacji zadania, dany koszt będzie niezgodny z
+            zakresem merytorycznym zadania lub z zasadami o których mowa w pkt. III. Może to dotyczyć wszystkich kosztów
+            wskazanych w sekcji 5.26.D.1. – a w szczególności:
+         1) kosztów wynagrodzeń/honorariów;
+         2) kosztów promocji;
+         3) kosztów organizacyjnych i technicznych.
+
+     III.      W ramach programu nie mogą być finansowane wydatki majątkowe, w tym wydatki inwestycyjne, a także wydatki związane
+               z zakupem środków trwałych oraz wartości niematerialnych i prawnych, niezależnie od ich wartości jednostkowej, w tym
+               również środków trwałych i wartości niematerialnych oraz prawnych podlegających jednorazowej amortyzacji. 14
+     IV.       Obowiązek prawidłowego zakwalifikowania ponoszonych wydatków spoczywa na beneficjencie.
+5.26.D.2B – Informacje dodatkowe odnośnie do kosztów finansowanych bez udziału środków MKiDN
+
+       I.      Jako inne źródła finansowania zadania mogą być kwalifikowane – umowy barterowe ujęte w ewidencji księgowej
+               wnioskodawcy/beneficjenta.
+
+      II.      Jako inne źródła finansowania zadania nie mogą być kwalifikowane:
+            1) wycena pracy wolontariuszy,
+            2) wycena wkładu rzeczowego,
+            3) środki finansowe przyznawane przez ministra w formie indywidualnych lub zbiorowych nagród dla twórców i artystów na
+               podstawie § 11 ust. 1-2 rozporządzenia FPK,
+            4) wkład finansowy współorganizatorów zadania i inne środki finansowe, które na etapie realizacji zadania nie zostaną ujęte w
+               ewidencji księgowej wnioskodawcy/ beneficjenta.
+                                                                                                                                                                                        36
+
+
+
+
+14
+  Należy zwrócić uwagę na zmianę obowiązujących przepisów wynikających z rozporządzenia Ministra Finansów i Gospodarki z dnia 20 kwietnia 2026 r. w sprawie szczegółowej klasyfikacji
+dochodów, wydatków, przychodów i rozchodów oraz środków pochodzących ze źródeł zagranicznych (Dz.U. poz.582), w szczególności na odstąpienie od stosowania progu określonego w art.
+                                                                                                                                                                                        Strona
+
+
+
+
+16f ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz.U. z 2026 r. poz. 554) jako kryterium kwalifikowania wydatków do kategorii wydatków majątkowych.
+Programy KiDN 2027                                                                                               program KULTURA LUDOWA I TRADYCYJNA
+
+
+
+
+5.26.E.1. KRYTERIA OCENY WARTOŚCI MERYTORYCZNEJ WNIOSKÓW, NABÓR „KULTURA LUDOWA I TRADYCYJNA 2027”
+ Ocena podstawowa
+ •   W przypadku kryterium o złożonej charakterystyce na wysokość punktacji wpłynąć może zarówno spełnianie wielu elementów ujętych w
+     charakterystyce, jak i koncentracja na wybranych spośród nich.
+
+                                                kryteria oceny                                                              punktacja
+
+
+
+
+     a) Znaczenie dla ochrony, kontynuacji i popularyzacji niematerialnego dziedzictwa kulturowego danego
+        miejsca (regionu) i grupy.
+     b) Wpływ na kształtowanie świadomości społecznej w zakresie zasobu i wartości niematerialnego
+        dziedzictwa kulturowego oraz na budowanie i zachowanie tożsamości danego miejsca i grupy.
+     c) Dynamiczne i twórcze ujęcie tradycji (kreatywność, własna inwencja, interakcja społeczna,
+        nowatorstwo).
+     d) Pozyskanie i edukacja nowych grup odbiorców kultury ludowej i tradycyjnej.
+                                                                                                                            0-60 pkt.
+     e) Adekwatność doboru metod służących osiągnięciu założonych celów, w tym racjonalność
+        planowanych elementów składowych zdania oraz planowanych efektów rzeczowych.
+     f) Profesjonalizm i doświadczenie osób zaangażowanych w merytoryczną realizację zadania. Udział w
+        projekcie twórców ludowych i kontynuatorów tradycji (depozytariuszy oraz praktyków) oraz
+        specjalistów z zakresu etnologii, etnografii, antropologii kulturowej, folklorystyki, etnomuzykologii,
+        etnochoreologii, dialektologii i sztuki ludowej, rzemiosła artystycznego - w tym przedstawicieli
+        młodego pokolenia.
+
+
+
+
+ Rekomendacja eksperta
+ •   Ocenę w kategorii „Rekomendacja eksperta” uzyskują wyłącznie wnioski, które otrzymają ocenę co najmniej 45 pkt. w kategorii „Ocena
+     podstawowa”.
+ •   W przypadku kryterium o złożonej charakterystyce na wysokość punktacji wpłynąć może zarówno spełnianie wielu elementów ujętych w
+     charakterystyce, jak i koncentracja na wybranych spośród nich.
+
+                                                kryteria oceny                                                              punktacja
+
+
+
+     a) Walory merytoryczne wyróżniają zadanie w kontekście innych pozytywnie ocenionych przez
+        eksperta zadań o podobnym profilu tematycznym.
+     b) Walory merytoryczne wyróżniają zadanie w kontekście innych pozytywnie ocenionych przez
+        eksperta zadań z tego samego regionu/województwa/miasta.
+     c) Walory merytoryczne wyróżniają zadanie w kontekście innych pozytywnie ocenionych przez
+        eksperta zadań z tej samej dziedziny kultury tradycyjnej.
+     d) Tematyka lub forma zadania jest unikalna w kontekście innych pozytywnie ocenionych przez
+        eksperta zadań.
+     e) Zadanie skutecznie propaguje postawy oparte na świadomości własnej tożsamości kulturowej i/lub                      0-40 pkt.
+        szacunku i tolerancji dla innych nacji oraz odmiennych poglądów religijnych, politycznych i
+        obyczajowych.
+     f) Zadanie utrwala tożsamość kulturową i narodową, w szczególności w twórczy sposób odwołuje się
+        do rocznic, jubileuszy i wydarzeń historycznych.
+     g) Zadanie wpisuje się w cele i założenia Konwencji UNESCO z 2003 roku w sprawie ochrony
+        niematerialnego dziedzictwa kulturowego; zadanie wpisane jest na Krajową listę niematerialnego
+        dziedzictwa kulturowego.
+
+
+
+
+                                                                                        punktacja ogółem:                  0-100 pkt.
+                                                                                                                                                       37
+                                                                                                                                                       Strona
+Programy KiDN 2027                                                                                           program KULTURA LUDOWA I TRADYCYJNA
+
+
+
+
+5.26.E.2. KRYTERIA OCENY WARTOŚCI MERYTORYCZNEJ WNIOSKÓW, NABÓR „MISTRZ TRADYCJI 2027”
+ Ocena podstawowa
+ •   W przypadku kryterium o złożonej charakterystyce na wysokość punktacji wpłynąć może zarówno spełnianie wielu elementów ujętych
+     w charakterystyce, jak i koncentracja na wybranych spośród nich.
+
+                                               kryteria oceny                                                         punktacja
+
+
+
+
+     a) Mistrzem jest osoba będąca twórcą ludowym lub depozytariuszem wiedzy lokalnej, posiadająca
+        unikalną wiedzę, umiejętności oraz dorobek i osiągniecia w zakresie wykonywanej profesji;
+
+     b) Znaczenie dla międzypokoleniowego (międzygeneracyjnego) przekazu tradycyjnej wiedzy i
+        umiejętności ze szczególnym naciskiem na ich unikalność albo zagrożenie zanikiem.
+
+     c) Przekaz wiedzy i umiejętności odbywa się pomiędzy osobami wywodzącymi się z tej samej
+        wspólnoty i kultury lokalnej lub regionalnej.
+                                                                                                                      0-60 pkt.
+     d) Udział w projekcie osób – uczniów „mistrza tradycji”, których predyspozycje i zainteresowania daną
+        dziedziną niematerialnego dziedzictwa kulturowego gwarantują kontynuowanie (po zakończeniu
+        szkolenia) przekazanych umiejętności.
+
+     e) Popularyzacja efektów działania oraz dokumentacja zadania np. w formie internetowej oraz stopień
+        dostępności do dokumentacji projektu po jego zakończeniu.
+
+
+
+
+ Rekomendacja eksperta
+ •   Ocenę w kategorii „Rekomendacja eksperta” uzyskują wyłącznie wnioski, które uzyskają ocenę co najmniej 45 pkt. w kategorii „Ocena
+     podstawowa”.
+ •   W przypadku kryterium o złożonej charakterystyce na wysokość punktacji wpłynąć może zarówno spełnianie wielu elementów ujętych w
+     charakterystyce, jak i koncentracja na wybranych spośród nich.
+                                               kryteria oceny                                                         punktacja
+
+
+
+
+     a) Tematyka (dziedzina niematerialnego dziedzictwa kulturowego) zadania jest unikalna w kontekście
+        innych pozytywnie ocenionych przez eksperta zadań.
+
+     b) Walory merytoryczne wyróżniają zadanie w kontekście innych pozytywnie ocenionych przez
+        eksperta zadań o podobnym profilu tematycznym.
+
+     c) Walory merytoryczne wyróżniają zadanie w kontekście innych pozytywnie ocenionych przez
+        eksperta zadań z tego samego regionu/województwa/miasta.
+
+     d) Projekt związany z utrwaleniem kultur lokalnych lub regionalnych, skierowany do konkretnej                    0-40 pkt.
+        społeczności lokalnej (depozytariuszy).
+
+     e) Zadanie skutecznie propaguje postawy oparte na świadomości własnej tożsamości kulturowej i
+        tożsamości narodowej i/lub szacunku i tolerancji dla kultury i tradycji różnych grup etnicznych i
+        narodowych.
+
+     f) Zadanie realizowane na terenach o utrudnionym dostępie do kultury.
+
+
+
+
+                                                                                      punktacja ogółem:              0-100 pkt.
+                                                                                                                                                   38
+                                                                                                                                                   Strona
+   Programy KiDN 2027                                                                                               program KULTURA LUDOWA I TRADYCYJNA
+
+
+  5.26.F. WYMAGANIA DOTYCZĄCE AKTUALIZACJI WNIOSKÓW
+  5.26.F.1. Instrukcja sporządzenia aktualizacji wniosku
+                  wymogi dla beneficjenta                                                           opis
+Złożenie aktualizacji wniosku w SOP i przesłanie wydruku         Należy wygenerować PDF dokumentu w SOP i przesłać go w wersji
+Potwierdzenia złożenia aktualizacji wniosku wraz z podpisami     papierowej lub przez e-Doręczenia. Instytucja zarządzająca akceptuje też
+osób upoważnionych.                                              pełny wydruk wniosku.
+Przesłanie obowiązkowych załączników.                            Patrz sekcja 5.26.F.2.
+
+
+
+Składając aktualizację wniosku w SOP beneficjent zobowiązany jest do:
+   • niezwiększania procentowego udziału dofinansowania ze środków ministra w stosunku do całkowitego budżetu zadania;
+   • zachowania całkowitej zgodności kosztów realizowanych w ramach dofinansowania ze środków ministra z wykazem kosztów
+      kwalifikowanych
+
+Termin złożenia aktualizacji w SOP.
+W przypadku zadań, które uzyskały środki finansowe ministra w trybie konkursowym:
+    • jeśli realizacja zadania rozpoczyna się w terminie krótszym niż miesiąc od dnia rozstrzygnięcia naboru, aktualizację należy przesyłać
+       niezwłocznie po uzyskaniu informacji o przyznaniu środków;
+    • w przypadku pozostałych zadań, aktualizację należy przesłać na minimum 1 miesiąc przed terminem rozpoczęcia realizacji zadania,
+       ale nie później niż do 30 września 2027 r.
+W przypadku zadań, na realizację których środki finansowe ministra przyznano w trybie rezerwy ministra po rozstrzygnięciu naboru,
+instytucja zarządzająca określa datę przesłania aktualizacji w SOP.
+
+  5.26.F.2 Wykaz załączników składanych przez beneficjenta na etapie aktualizacji wniosku
+                         załącznik                          wymagania                          sposób przesłania załącznika
+                                               Należy dostarczyć tylko wówczas, gdy
+                                               podmiot posiada statut/akt
+                                               założycielski lub umowę spółki.          Należy przesłać kopię załącznika w wersji
+ Kopia statutu/aktu założycielskiego/umowy                                              papierowej, kopia powinna mieć
+                                               Dotyczy w szczególności organizacji
+ spółki                                        pozarządowych i instytucji kultury.      poświadczenie zgodności z oryginałem przez
+                                               Konieczność przesłania załącznika        osoby uprawnione;
+                                               wskazuje instytucja zarządzająca.        lub
+                                                                                        w wersji elektronicznej za pośrednictwem e-
+                                                                                        doręczeń, załącznik powinien być podpisany
+                                               Dotyczy w szczególności organizacji      kwalifikowanym podpisem elektronicznym
+ Kopia odpisu z właściwego rejestru, dekretu                                            przez osoby uprawnione.
+                                               pozarządowych, instytucji kultury,
+ o powołaniu podmiotu lub innego
+                                               spółek (odpis z rejestru) oraz
+ dokumentu potwierdzającego osobowość          kościołów i związków wyznaniowych
+ prawną                                        (dekret).                                UWAGA! Zamiast wersji papierowej lub
+                                                                                        wysłanej przez e-Doręczenia, instytucja
+                                                                                        zarządzająca może zażądać wysłanie kopii
+                                               Należy dostarczyć jedynie wówczas,       dokumentu tylko jako załącznika do
+ Pełnomocnictwo dla osób upoważnionych         gdy   podmiot   reprezentuje    osoba    formularza elektronicznego w SOP.
+ do reprezentacji podmiotu                     nieuprawniona przez statut lub zapis w
+                                               odpowiednim rejestrze.
+
+                                                                            Załącznik nieobowiązkowy
+                                               Oświadczenia należy dostarczyć w SOP i przez e-Doręczenia wyłącznie w przypadku
+                                               jeśli beneficjent posiada kwalifikowany podpis elektroniczny zgodny zapisami
+                                               ROZPORZĄDZENIA PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 910/2014 z dnia 23
+ Oświadczenie o elektronicznym
+                                               lipca 2014 r. w sprawie identyfikacji elektronicznej i usług zaufania w odniesieniu do
+ procedowaniu sprawy                           transakcji elektronicznych na rynku wewnętrznym oraz uchylające dyrektywę
+                                               1999/93/WE i Ustawy z dnia 5 września 2016 r. o usługach zaufania oraz identyfikacji
+                                               elektronicznej (Dz.U. z 2024 r. poz. 1725) i jest zainteresowany elektronicznym
+                                               procedowaniem sprawy.
+
+
+                                               O konieczności przesłania załącznika w SOP i wersji papierowej (lub przez e-
+                                               Doręczenia) decyduje instytucja zarządzająca – w zależności od wyniku I etapu testu
+                                               pomocy publicznej. Formularz należy wypełnić wyłącznie w wersji elektronicznej i
+ Szczegółowa informacja dotycząca pomocy       przesłać na adres poczty elektronicznej wskazany przez instytucje zarządzającą.
+ publicznej                                    UWAGA! W przypadku konieczności przedstawienia szczegółowych informacji na
+                                               potrzeby sporządzenia testu pomocy publicznej instytucja zarządzająca może wystąpić
+                                               do beneficjenta o przedstawienie informacji w osobnym piśmie. Formularz załącznika
+                                               jest dostępny na stronie internetowej ministerstwa w zakładce programu.
+
+ Formularz informacji przedstawianych
+ przy ubieganiu się o pomoc inną niż pomoc     Należy dostarczyć w SOP i wersji papierowej (lub przez e-Doręczenia) wyłącznie
+                                               w przypadku, jeśli beneficjent występuje jako przedsiębiorstwo w rozumieniu art. 1
+ w rolnictwie lub rybołówstwie, pomoc
+                                               załącznika I do rozporządzenia Komisji (UE) nr 651/2014 15 i otrzymuje dofinansowanie
+ de minimis lub pomoc de minimis               ze środków MKiDN jako pomoc publiczną.
+ w rolnictwie lub rybołówstwie
+
+
+                                               Należy dostarczyć w SOP i wersji papierowej (lub przez e-Doręczenia)wyłącznie
+ Formularz informacji przedstawianych          w przypadku, jeśli beneficjent występuje jako przedsiębiorstwo w rozumieniu art. 1
+ przy ubieganiu się o pomoc de minimis         załącznika I do rozporządzenia Komisji (UE) nr 651/2014 i otrzymuje dofinansowanie ze
+                                               środków MKiDN jako pomoc de minimis.
+                                                                                                                                                          39
+                                                                                                                                                          Strona
+
+
+
+
+  15
+       Patrz §6 Ogłoszenia.
+

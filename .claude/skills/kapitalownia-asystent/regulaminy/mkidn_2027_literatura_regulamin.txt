@@ -1,0 +1,461 @@
+Źródło: https://www.gov.pl/attachment/3bdb5110-7095-42ea-b58c-e6b2a9477081 (strona https://www.gov.pl/web/kultura/literatura-2027), pobrano 16.12.2026 ok. 00:15 UTC; pdftotext -layout; TYLKO część „Specyfikacja” (zał. 5); część wspólna ogłoszenia jest w mkidn_2027_gry_wideo_regulamin.txt
+
+
+                                                                                                   Strona
+ Programy KiDN 2027                                                                                                 program LITERATURA
+
+
+5.20. Program rządowy Literatura. Specyfikacja.
+5.20.A. PODSTAWOWE INFORMACJE O PROGRAMIE
+
+
+ Instytucja zarządzająca:           Instytut Książki (IK)
+                                    ul. Zygmunta Wróblewskiego 6, 31-148 Kraków
+
+
+
+
+                                    z sektora finansów publicznych:
+                                    • wyłącznie samorządowe instytucje kultury, których organizatorzy nie zawarli
+                                       umowy o współprowadzeniu z Ministrem KiDN;
+                                    spoza sektora finansów publicznych:
+                                    • osoby fizyczne prowadzące działalność gospodarczą i podmioty prowadzące
+ Podmioty uprawnione do
+                                       działalność gospodarczą - wpisane do Centralnej Ewidencji i Informacji o
+ składania wniosków:                   Działalności Gospodarczej lub do Krajowego Rejestru Sądowego;
+                                    • organizacje pozarządowe.
+
+                                    Wszystkich beneficjentów dotyczy obowiązek prowadzenia wyodrębnionej ewidencji
+                                    księgowej środków finansowych ministra oraz wydatków dokonywanych z tych
+                                    środków.
+
+
+
+ Wiodący zakres merytoryczny:       patrz sekcja 5.20.B.2.
+
+
+ Zakres terytorialny
+                                    realizacja zadania odbywa się na terytorium Rzeczypospolitej Polskiej.
+ realizowanych zadań:
+
+                                    jeden wnioskodawca może złożyć maksymalnie 4 wnioski w programie, do limitu są
+ Limit składanych wniosków:         wliczane wnioski, które uzyskały środki finansowe ministra w trybie wieloletnim w
+                                    roku 2026.
+
+
+                                    •   zadania 1-roczne (01.01.2027 - 31.12.2027)
+ Terminy realizacji zadań:
+                                    •   zadania 2-letnie (01.01.2027 - 31.12.2028)
+
+
+                                   •    program dopuszcza uzyskiwanie przychodów z tytułu realizacji zadania lub z
+                                        wykorzystaniem efektów realizacji zadania;
+                                   •    dofinansowanie ze środków ministra może zostać udzielone w reżimie pomocy
+                                        publicznej, zgodnie art. 53 rozporządzenia Komisji (UE) nr 651/2014 z dnia 17
+ Pomoc publiczna:                       czerwca 2014 r. 13;
+                                   •    dofinansowanie ze środków ministra może zostać udzielone w reżimie pomocy de
+                                        minimis, zgodnie z rozporządzeniem Komisji (UE) 2023/2831 z dnia 13 grudnia
+                                        2023 r. w sprawie stosowania art. 107 i 108 Traktatu o funkcjonowaniu Unii
+                                        Europejskiej do pomocy de minimis.
+
+
+
+                                    na etapie naboru wymagane jest:
+                                    • złożenie wniosku elektronicznego w systemie SOP;
+                                    • złożenie obowiązkowych załączników określonych w sekcji 5.20.C.2.
+
+                                    na etapie naboru można złożyć:
+ Formularze/załączniki:             • dodatkowe załączniki na temat zadania, o których mowa w §5 ust.2 Regulaminu
+                                       naboru.
+
+                                    na etapie sporządzania umowy wymagane jest:
+                                    • złożenie aktualizacji wniosku w systemie SOP;
+                                    • złożenie załączników do aktualizacji.
+                                                                                                                                         27
+                                                                                                                                         Strona
+
+
+
+
+13 Patrz §6 Ogłoszenia.
+ Programy KiDN 2027                                                                                                                            program LITERATURA
+5.20.B.1. CELE STRATEGICZNE PROGRAMU
+
+ 1. Zadania finansowane w ramach programu powinny realizować jeden z poniższych celów strategicznych.
+       a) Rozwój i promocja twórczości - zadania powinny polegać na publikacji, promocji i dystrybucji utworów literatury polskiej
+           i/lub literatury zagranicznej w tłumaczeniu na język polski, zgodnie z zakresem określonym w sekcji 5.20.B.2. pkt. 3.1.;
+       b) Upowszechnianie wiedzy i rozwój kompetencji z zakresu kultury i dziedzictwa kulturowego - zadania powinny
+           polegać na wydawaniu, promowaniu i dystrybuowaniu publikacji dotyczących wiedzy o kulturze, w zakresie określonym w
+           sekcji 5.20.B.1. pkt. 3.2.
+ 2. Realizacja powyższych celów strategicznych może odbywać się w ramach zadania pn. Realizacja działań wydawniczych z
+    zakresu programu.
+ 3. Zadanie realizowane w ramach programu musi być:
+    a) zgodnie z zakresem programu określonym w sekcji 5.20.B.2.;
+    b) realizowane zgodnie z zaleceniami i wymogami określonymi w sekcji 5.20.C.
+
+5.20.B.2. ZAKRES PROGRAMU
+
+
+ 1. Zasadniczym celem programu jest dofinansowanie wartościowych premier wydawniczych – ze szczególnym uwzględnieniem napisanej
+    po polsku oraz przetłumaczonej na język polski literatury współczesnej. Program ma pomagać zarówno w wydawaniu beletrystyki i
+    poezji, jak i publikacji eseistycznych, problemowych, reportażowych, dramaturgicznych, komiksowych, diarystycznych czy
+    epistolarnych. A także takich, które swobodnie poruszają się pomiędzy gatunkami czy rodzajami literackimi. Program nie określa
+    preferencji co do zastosowania czy charakteru książki (na przykład poprzez priorytet dla książek historycznych czy oczekiwanie walorów
+    edukacyjnych). Nie stawia również, z zastrzeżeniem pkt. 3.2.a-b, ograniczeń tematycznych. Program nie określa grupy odbiorczej;
+    mogą być w jego ramach dofinansowane książki przeznaczone dla czytelników w każdym wieku i o dowolnym poziomie kompetencji
+    czytelniczych. Szczególnie cenne dla programu są publikacje przygotowane z ponadprzeciętną dbałością o proces redakcyjny i
+    stawiające na wysoki poziom edytorski. Bardzo ważna dla programu jest także dostępność dofinansowanych publikacji, którą należy
+    wiążąco zadeklarować, opisując model dystrybucji (w tym dystrybucji online) i działania promocyjne, które planuje wydawca.
+ 2. Program został sprofilowany pod kątem wspierania zadań o charakterze niekomercyjnym. Program umożliwia też wsparcia dla zadań,
+    które wysoką wartość merytoryczną łączą z potencjałem komercyjnym – pod warunkiem, że wsparcie mieści się w dopuszczalnych
+    limitach pomocy publicznej.
+ 3. W ramach programu można realizować zadania:
+       1) dotyczące publikacji utworów literatury polskiej oraz utworów literatury zagranicznej w tłumaczeniu na język polski;
+       2) publikacji z zakresu wiedzy o kulturze, w szczególności filozofii, nauk społecznych oraz dyscyplin artystycznych takich jak film,
+           sztuki wizualne, teatr i inne dziedziny kreatywne z wyłączeniem:
+              a) publikacji z zakresu muzyki i kultury muzycznej oraz wydawnictw nutowych;
+              b) publikacji z zakresu tańca i kultury tanecznej 14.
+ 4. Ponadto z zakresu programu całkowicie wyłączone są:
+         1) zadania dotyczące digitalizacji;
+         2) zadania dotyczące wydawania czasopism;
+         3) wydawnictwa albumowe, katalogi do wystaw, poradniki;
+         4) materiały przygotowujących do egzaminów (repetytoria) oraz podręczniki szkolne i akademickie;
+         5) kolejne wydania lub dodruki publikacji dostępnych na rynku księgarskim;
+         6) zadania obejmujące wyreżyserowane adaptacje audio z wykorzystanie rozbudowanej ścieżki dźwiękowej i / lub wielu aktorów
+            (słuchowiska).
+         7) zadania dofinansowane w ramach innych programów ogłoszonych przez ministra oraz programów objętych finansowaniem ze
+            środków budżetu państwa realizowanych przez państwowe instytucje kultury jako zadanie własne.
+ 5. Program zakłada możliwość finansowania zadań dotyczących tylko jednego zakresu merytorycznego określonego w pkt. 1-3.
+
+
+5.20.C.1. PODSTAWOWE WYMOGI FORMALNE DLA REALIZOWANYCH ZADAŃ
+ 1. Limity finansowe i inne warunki realizacji zadania
+         preferowany maksymalny % środków MKiDN w budżecie
+     A
+         zadania                                                         80% (dotyczy osobno każdego roku realizacji zadania)
+         podstawowe limity dla wnioskowanej kwoty ze środków
+     B
+         MKiDN (minimalny/maksymalny)
+                                                                         10 000 - 40 000 zł (dotyczy osobno każdego roku realizacji zadania)
+         możliwość wnioskowania o kwotę wyższą od limitu
+     C
+         podstawowego                                                    NIE
+     D   warunkowy limit wnioskowanej kwoty ze środków MKiDN
+                                                                         nie dotyczy
+     E   możliwość realizacji całości zadania w formie elektronicznej
+                                                                         NIE
+
+     F   możliwość finansowania zadań wieloletnich                       TAK – budżet wieloletni, z uwzględnieniem zobowiązań wieloletnich, nie może
+                                                                         przekroczyć 40% budżetu konkursowego
+     G   test pomocy publicznej                                          2 wariant
+ 2. Szczegółowe wymagania dotyczące maksymalnego poziomu środków finansowych ministra w budżecie zadania (patrz pkt.1.A)
+    określa §10 Regulaminu naboru.
+ 3. Zasady stosowania wariantu testu pomocy publicznej (patrz pkt. 1.G) zostały określone w załączniku nr 4 do ogłoszenia pn.
+    „Zasady udzielania środków finansowych ministra na warunkach określonych przepisami dotyczącymi pomocy publicznej i pomocy
+    de minimis”.
+                                                                                                                                                                    28
+                                                                                                                                                                    Strona
+
+
+
+
+14
+  Ponieważ Minister Kultury i Dziedzictwa Narodowego prowadzi komplementarny program pod nazwą Muzyczny ślad, w programie Literatura nie będą dofinansowywane
+publikacje związane z muzyką i kulturą muzyczną, a także tańcem i kulturą taneczną, które mogą być finansowane w przywołanym programie.
+ Programy KiDN 2027                                                                                                             program LITERATURA
+
+
+5.20.C.2. – SZCZEGÓŁOWY ZAKRES REALIZOWANYCH ZADAŃ
+Główny zakres zadania
+Wymagania:
+1. Jeden wniosek może dotyczyć wyłącznie jednego działania, czyli jednej samodzielnej książki w formach takich jak: książka
+   drukowana, e-book, audiobook, książka dla niewidomych i słabowidzących (publikacja może być wydana w formie
+   wielotomowej). W zakresie nadawania ISBN różnym formom produktowym książki beneficjent powinien stosować się do
+   wytycznych Biblioteki Narodowej, przedstawionych w dokumencie pn. Międzynarodowy Znormalizowany Numer Książki ISBN.
+   Instrukcja.
+2. Na etapie naboru jako obowiązkowe załączniki należy załączyć dwie rekomendacje dotyczące planowanej publikacji wraz z
+      imionami, nazwiskami oraz biogramami autorów tych opinii. Rekomendacje powinny być przygotowane przez osoby
+      niezaangażowane bezpośrednio w proces wydawniczy wnioskowanej publikacji. Osoby rekomendujące powinny zostać
+      poinformowane o wykorzystaniu ich opinii w celu ubiegania się o dofinansowanie. Rekomendacje powinny odnosić się do
+      wartości literackiej i tematyki publikacji będącej przedmiotem zadania. Załączone rekomendacje powinny być o objętości od
+      jednej do dwóch stron znormalizowanego maszynopisu.
+3. W treści złożonego wniosku konieczne jest zamieszczenie danych autora / autorów publikacji będącej przedmiotem zadania. A w
+      przypadku przekładów z języków obcych wskazanie tłumacza.
+4. Obowiązkowym elementem zadania jest zapewnienie dystrybucji publikacji.
+5. Model dystrybucji powinien zostać opisany we wniosku.
+6. Przedmiotem zadania nie mogą być publikacje, które w trakcie lub po zakończeniu zadania będą zbywane wraz z pełnią praw
+      wydawniczych na rzecz podmiotów trzecich w celu odpłatnej dystrybucji.
+Zalecenia:
+7. W zależności od przyjętej przez wnioskodawcę koncepcji zadania w gestii wnioskodawcy pozostaje przypisanie publikacji
+    realizowanej w ramach zadania do jednego ze strategicznych celów programu, z uwzględnieniem zaleceń wskazanych w pkt.
+    8.
+8. Przy określaniu wiodącego celu zadania należy wziąć pod uwagę poniższe zalecenia.
+        a) Rozwój i promocja twórczości literackiej – cel realizują publikacje utworów literatury polskiej, polskich debiutów literackich
+           oraz utworów literatury zagranicznej w tłumaczeniu na język polski.
+        b) Upowszechnianie wiedzy i rozwój kompetencji z zakresu kultury i dziedzictwa kulturowego – cel realizują publikacje z
+           zakresu filozofii, nauk społecznych oraz dyscyplin artystycznych takich jak film, sztuki wizualne, teatr i inne dziedziny
+           kreatywne z wyłączeniem zakresów określonych w sekcji 5.20.B.2.pkt. 3.2.
+9. Wnioskodawca w koncepcji zadania powinien wykazać zasadność przedstawionej konstrukcji finansowej, ze szczególnym
+      uwzględnieniem wynagrodzeń / honorariów osób zaangażowanych w realizację projektu.
+10. W przypadku niespełnienia wymagań określonych w pkt. 1-4 instytucja zarządzająca może odrzucić wniosek na etapie oceny
+      formalnej.
+11. W przypadku rażących odstępstw od wymagań określonych w pkt. 5-6 instytucja zarządzająca może:
+      a) obniżyć ocenę wartości organizacyjnej zadania;
+      b) zażądać zmian w zakresie merytorycznym i/lub finansowym na etapie aktualizacji zadania, które uzyskało środki finansowe
+         ministra;
+      c) wystąpić do Ministra o obniżenie albo anulowanie środków finansowych ministra.
+12. Zalecane jest dołączenie do składanego wniosku konspektu, zarysu, szkicu lub fragmentu publikacji będącej przedmiotem
+    zadania.
+
+
+                                                                                        CELE STRATEGICZNE
+                                                                    (w ramach 1 zadania można zrealizować tylko 1 działanie)
+                                                                                                   Upowszechnianie wiedzy i rozwój
+                                                                                                    kompetencji z zakresu kultury i
+DZIAŁANIA GŁÓWNE                                                   Rozwój i promocja twórczości        dziedzictwa kulturowego
+
+wydanie publikacji książkowej/e-book/audiobook/ książka
+dla niewidomych i słabowidzących (z numerem ISBN)                              TAK                                     TAK                           29
+                                                                                                                                                     Strona
+Programy KiDN 2027                                                                                                        program LITERATURA
+
+
+5.20.D. WYMAGANIA ODNOŚNIE MONTAŻU FINANSOWEGO ZADANIA
+
+D.1. – Wykaz kosztów kwalifikowanych.
+Informacje wstępne:
+   1) Wykaz dotyczy wyłącznie kosztów realizowanych w ramach środków finansowych ministra. Przed wyborem konkretnych
+      kosztów, które będą finansowane w ramach środków ministra, należy też zapoznać się z sekcją D.2.
+   2) Wnioski, w przypadku których ponad 10% wnioskowanej kwoty ze środków finansowych ministra będzie przeznaczone
+      na koszty niezgodne z wykazem kosztów kwalifikowanych, będą odrzucane jako błędne formalnie.
+   3) UWAGA! Wszystkie koszty ponoszone ze środków finansowych ministra muszą zostać zaakceptowane przez
+      instytucję zarządzającą (IZ) na etapie aktualizacji wniosku zgodnie z zasadami określonymi w sekcji D.2.A.;
+   4) Koszty będą finansowane w oparciu o umowy zlecenia/o dzieło wraz z rachunkiem, umowy o pracę wraz z niezbędnym
+      oddelegowaniem lub dodatkowym aneksem zwiększającym wymiar/zakres etatu, faktury.
+
+  Koszty działań merytorycznych możliwe do finansowania ze środków finansowym ministra.
+   I.  Wszystkie koszty, z zastrzeżeniem określonym w sekcji D.2.A. pkt. III, niezbędne do merytorycznej realizacji i koordynacji działań
+       z zakresu programu wskazanych w sekcji 5.20.C.2., realizowanych przez beneficjenta zgodnie z opisem przedstawionym we
+       wniosku.
+  II.  Koszty honorariów/wynagrodzeń wszystkich osób realizujących działania wskazane w pkt. I., z zastrzeżeniem pkt. VIII.1. i VIII.2.
+ III.  W zakresie określonym w pkt. I.-II. zgodne z programem są w również koszty w zakresie korekty, redakcji i tworzenia treści do
+       publikacji, a także koszty licencji oraz opłat za korzystanie z praw autorskich i praw pokrewnych, w zakresie niezbędnym do
+       realizacji zadania, pod warunkiem, że wydatki te mają charakter kosztów bieżących i nie stanowią nabycia wartości
+       niematerialnych i prawnych kwalifikowanych jako wydatki majątkowe, zgodnie z zastrzeżeniem określonymi w sekcji D.2.A. pkt.
+       III.
+
+   Koszty wydawnicze możliwe do finansowania ze środków finansowych ministra.
+   IV. Wszystkie koszty wydawnicze, z zastrzeżeniem pkt. VIII.1 i w sekcji D.2.A. pkt. III., niezbędne do realizacji działań z zakresu
+       programu wskazanych w sekcji 5.20.C.2, realizowanych przez beneficjenta zgodnie z opisem przedstawionym we wniosku, w
+       szczególności:
+      1) w zakresie prac źródłowych, naukowych i technicznych niezbędnych do realizacji zadania, kwerendy archiwalne (z wyłączeniem
+         kosztów podróży, noclegów i diet);
+      2) w zakresie dostosowania formy przekazu do potrzeb osób z niepełnosprawnościami;
+      3) poligrafia / DTP (projekty graficzne, skład, druk, oprawa i konfekcjonowanie, dystrybucja);
+      4) techniczne przygotowanie e-booka, audiobooka lub publikacji internetowych;
+      5) inne koszty zgodne z definicją określoną w pkt. IV., zaakceptowane przez IZ w trybie określonym w sekcji D.2.A.
+    V. Koszty honorariów/wynagrodzeń wszystkich osób realizujących lub koordynujących działania określone w pkt. IV., z
+       zastrzeżeniem pkt. VIII.1. i VIII.2.
+
+
+  Koszty dodatkowe możliwe do finansowania ze środków finansowych ministra.
+   VI. Koszty, z zastrzeżeniem określonym w sekcji D.2.A. pkt. III., do których wnioskodawca sporządzi uzasadnienie we wniosku
+       wykazując potrzebę ich ponoszenia, w związku z realizacją lub koordynacją działań z zakresu programu wskazanych w sekcji
+       5.20.C.2., realizowanych przez beneficjenta zgodnie z opisem przedstawionym we wniosku, w szczególności:
+      1) koszty ogólne funkcjonowania wydawnictwa - w wyliczeniu na wnioskowaną pozycję książkową;
+      2) koszty promocji (z wyłączeniem kosztów podróży, noclegów i diet);
+      3) obsługa prawna/rachunkowo-księgowa, - z zastrzeżeniem pkt. VIII.3;
+      4) inne koszty zgodne z definicją określoną w pkt. VI., zaakceptowane przez IZ w trybie określonym w sekcji D.2.A.
+  VII. Koszty, o których mowa w pkt. VI.:
+      1) ogółem nie mogą przekroczyć 20 % środków MKIDN;
+      2) do limitu wskazanego w pkt. 1 wlicza się również, z zastrzeżeniem pkt. VIII.1., honoraria i wynagrodzenia, w przypadku, gdy ich
+         wypłata jest dokonywana w ramach kosztów określonych w pkt. VI.
+
+
+VIII.     Niezgodne z wykazem kosztów kwalifikowanych są:
+        1) wynagrodzenia/honoraria dla osoby fizycznej prowadzącej działalność gospodarczą, która jest beneficjentem środków
+           finansowych ministra;
+        2) koszty określone w sekcji D.2.A. pkt. III.;
+        3) koszty prowadzenia konta i przelewów bankowych;
+        4) wszystkie inne rodzaje kosztów niezgodne z pkt. I.-VII.
+                                                                                                                                               30
+                                                                                                                                               Strona
+ Programy KiDN 2027                                                                                                                                              program LITERATURA
+5.20.D.2. – WYMAGANIA DODATKOWE DOTYCZĄCE MONTAŻU FINANSOWEGO ZADANIA.
+D.2.A. – Informacje dodatkowe odnośnie kosztów ponoszonych ze środków finansowych MKiDN
+
+           I.      Na etapie aktualizacji wniosku instytucja zarządzająca dokonuje ostatecznej weryfikacji kosztów ponoszonych
+                   w ramach przyznanych środków finansowych ministra pod kątem ich zgodności z zakresem programu.
+     II.           W związku z pkt. I instytucja zarządzająca może zażądać zmiany wysokości danego kosztu lub jego całkowitego usunięcia z
+                   zakresu finansowanego ze środków MKiDN, w przypadku, gdy w ocenie instytucji zarządzającej wysokość danego kosztu
+                   będzie nieproporcjonalna do pozostałych kosztów realizacji zadania, dany koszt będzie niezgodny z zakresem
+                   merytorycznym zadania lub z zasadami o których mowa w pkt. III. Może to dotyczyć wszystkich kosztów wskazanych w
+                   sekcji D.1.
+
+       III.        W ramach programu nie mogą być finansowane wydatki majątkowe, w tym wydatki inwestycyjne, a także wydatki
+                   związane z zakupem środków trwałych oraz wartości niematerialnych i prawnych, niezależnie od ich wartości
+                   jednostkowej, w tym również środków trwałych i wartości niematerialnych i prawnych podlegających jednorazowej
+                   amortyzacji. 15
+       IV.         Obowiązek prawidłowego zakwalifikowania ponoszonych wydatków spoczywa na beneficjencie.
+
+
+D.2.B. – Informacje dodatkowe odnośnie do kosztów finansowanych bez udziału środków MKiDN
+
+                   Jako inne źródła finansowania zadanie nie mogą być kwalifikowane:
+                1) wycena pracy wolontariuszy,
+                2) wycena wkładu rzeczowego,
+                3) wkład finansowy współorganizatorów zadania i inne środki finansowe, które na etapie realizacji zadania nie zostaną ujęte w
+                   ewidencji księgowej wnioskodawcy/ beneficjenta.
+
+
+
+
+                                                                                                                                                                                        31
+15
+  Należy zwrócić uwagę na zmianę obowiązujących przepisów wynikających z rozporządzenia Ministra Finansów i Gospodarki z dnia 20 kwietnia 2026 r. w sprawie szczegółowej klasyfikacji
+dochodów, wydatków, przychodów i rozchodów oraz środków pochodzących ze źródeł zagranicznych (Dz.U. poz.582), w szczególności na odstąpienie od stosowania progu określonego w art.
+
+
+
+
+                                                                                                                                                                                        Strona
+16f ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz.U. z 2026 r. poz. 554) jako kryterium kwalifikowania wydatków do kategorii wydatków majątkowych.
+Programy KiDN 2027                                                                                                             program LITERATURA
+5.20.E. KRYTERIA OCENY WARTOŚCI MERYTORYCZNEJ WNIOSKÓW.
+ Ocena podstawowa.
+ •   W przypadku kryterium o złożonej charakterystyce na wysokość punktacji wpłynąć może zarówno spełnianie wielu elementów
+     ujętych w charakterystyce, jak i koncentracja na wybranych spośród nich.
+
+                                             kryteria oceny                                                       punktacja
+     a) Zgodność realizowanego zadania z celami programu.
+     b) Koncepcja publikacji oraz jej wartość literacka.
+     c) Spójność i szczegółowość opisu projektu wydawniczego.
+     d) Osoby zaangażowane w realizację celów i efektów zadania.
+     e) Potencjał organizacyjny i doświadczenie wydawcy.                                                           0-60 pkt.
+     f) Dostępność publikacji / sposób dystrybucji / zwiększenia dostępności poprzez wykorzystanie
+        nowoczesnych technologii.
+     g) Adekwatność działań realizowanych w ramach zadania oraz kosztów przeznaczonych na ich
+        realizację.
+
+ Rekomendacja eksperta.
+ •   Ocenę w kategorii „Rekomendacja eksperta” uzyskują wyłącznie wnioski, które uzyskają ocenę co najmniej 45 pkt. w kategorii „Ocena
+     podstawowa”.
+ •   W przypadku kryterium o złożonej charakterystyce na wysokość punktacji wpłynąć może zarówno spełnianie wielu elementów ujętych w
+     charakterystyce, jak i koncentracja na wybranych spośród nich.
+
+                                             kryteria oceny                                                       punktacja
+
+ a) Publikacja wyróżniająca się na tle innych pozytywnie ocenionych przez eksperta zadań o
+    podobnym profilu tematycznym.
+ b) Publikacja wyróżniająca się na tle innych pozytywnie ocenionych przez eksperta zadań z tej
+    samej kategorii.
+ c) Tematyka lub forma zadania jest unikalna w kontekście innych pozytywnie ocenionych przez                       0-40 pkt.
+    eksperta projektów,
+ d) Wartości społeczne (otwarcie na osoby z niepełnosprawnościami, środowiska defaworyzowane,
+    mniejszości itd.)
+ e) Inne, wskazane przez eksperta, walory zadania uzasadniające rekomendację (opis eksperta).
+
+
+
+
+                                                                                                                                                    32
+                                                                                  punktacja ogółem:              0-100 pkt.
+
+
+
+
+                                                                                                                                                    Strona
+ Programy KiDN 2027                                                                                                               program LITERATURA
+5.20.F. WYMAGANIA DOTYCZĄCE AKTUALIZACJI WNIOSKÓW
+5.20.F.1. Instrukcja sporządzenia aktualizacji wniosku.
+                 wymogi dla beneficjenta                                                       opis
+ Złożenie aktualizacji wniosku w SOP i przesłanie wydruku    Należy wygenerować PDF dokumentu w SOP i przesłać go w wersji
+ Potwierdzenia złożenia aktualizacji wniosku wraz z          papierowej lub przez e-Doręczenia. Instytucja zarządzająca akceptuje też
+ podpisami osób upoważnionych.                               pełny wydruk wniosku.
+ Przesłanie obowiązkowych załączników.                       Patrz sekcja 5.20.F.2.
+
+
+
+ Składając aktualizację wniosku w SOP beneficjent zobowiązany jest do:
+    • niezwiększania procentowego udziału dofinansowania ze środków ministra w stosunku do całkowitego budżetu zadania;
+    • zachowania całkowitej zgodności kosztów realizowanych w ramach dofinansowania ze środków ministra z wykazem kosztów
+       kwalifikowanych
+
+ Termin złożenia aktualizacji w SOP.
+ W przypadku zadań, które uzyskały środki finansowe ministra w trybie konkursowym:
+     • jeśli realizacja zadania rozpoczyna się w terminie krótszym niż miesiąc od dnia rozstrzygnięcia naboru aktualizację należy
+        przesyłać niezwłocznie po uzyskaniu informacji o przyznaniu środków;
+     • w przypadku pozostałych zadań, aktualizację należy przesłać na minimum 1 miesiąc przed terminem rozpoczęcia realizacji
+        zadania, ale nie później niż do 30 września 2027 r.
+ W przypadku zadań, na realizację których środki finansowe ministra przyznano w trybie rezerwy ministra po rozstrzygnięciu naboru
+ instytucja zarządzająca określa datę przesłania aktualizacji w SOP.
+
+
+5.20.F.2. Wykaz załączników składanych przez beneficjenta na etapie aktualizacji wniosku.
+                            załącznik                           wymagania                                sposób przesłania załącznika
+
+                                                Należy dostarczyć tylko wówczas, gdy
+                                                podmiot posiada statut/akt założycielski
+ Kopia statutu/aktu założycielskiego/umowy      lub umowę spółki. Dotyczy w szczególności     Należy przesłać kopię załącznika w wersji
+ spółki                                         organizacji pozarządowych i instytucji        papierowej, kopia powinna mieć poświadczenie
+                                                kultury. Konieczność przesłania załącznika    zgodności z oryginałem przez osoby uprawnione;
+                                                wskazuje instytucja zarządzająca.             lub
+                                                                                              w wersji elektronicznej za pośrednictwem e-
+                                                                                              doręczeń, załącznik powinien być podpisany
+                                                                                              kwalifikowanym podpisem elektronicznym przez
+                                                Dotyczy w szczególności organizacji
+ Kopia odpisu z właściwego rejestru, dekretu                                                  osoby uprawnione.
+                                                pozarządowych, instytucji kultury, spółek
+ o powołaniu podmiotu lub innego dokumentu
+                                                (odpis z rejestru) oraz kościołów i
+ potwierdzającego osobowość prawną              związków wyznaniowych (dekret).
+                                                                                              UWAGA! Zamiast wersji papierowej lub wysłanej
+                                                                                              przez e-Doręczenia, Instytucja Zarządzająca może
+                                                Należy dostarczyć jedynie wówczas, gdy        zażądać wysłanie kopii dokumentu tylko jako
+                                                podmiot reprezentuje osoba nieuprawniona      załącznika do formularza elektronicznego w SOP.
+ Pełnomocnictwo dla osób upoważnionych
+                                                przez statut lub zapis w odpowiednim
+ do reprezentacji podmiotu                      rejestrze.
+
+
+                                                Załącznik nieobowiązkowy.
+                                                Oświadczenia należy dostarczyć w SOP i przez e-Doręczenia wyłącznie w przypadku jeśli
+                                                beneficjent posiada kwalifikowany podpis elektroniczny zgodny przepisami ROZPORZĄDZENIA
+ Oświadczenie o elektronicznym procedowaniu     PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 910/2014 z dnia 23 lipca 2014 r. w sprawie
+ sprawy                                         identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku
+                                                wewnętrznym oraz uchylające dyrektywę 1999/93/WE i Ustawy z dnia 5 września 2016 r. o
+                                                usługach zaufania oraz identyfikacji elektronicznej (Dz.U. z 2024 r. poz. 1725) i jest
+                                                zainteresowany elektronicznym procedowaniem sprawy.
+
+
+                                                O konieczności przesłania załącznika w SOP i wersji papierowej (lub przez e-Doręczenia)
+                                                decyduje instytucja zarządzająca – w zależności od wyniku I etapu testu pomocy publicznej.
+                                                Formularz należy wypełnić wyłącznie w wersji elektronicznej i przesłać na adres poczty
+ Szczegółowa informacja dotycząca pomocy        elektronicznej wskazany przez instytucje zarządzającą. UWAGA! W przypadku konieczności
+ publicznej                                     przedstawienia szczegółowych informacji na potrzeby sporządzenia testu pomocy publicznej
+                                                instytucja zarządzająca może wystąpić do beneficjenta o przedstawienie informacji w osobnym
+                                                piśmie. Formularz załącznika jest dostępny na stronie internetowej ministerstwa w zakładce
+                                                programu.
+
+ Formularz informacji przedstawianych
+ przy ubieganiu się o pomoc inną niż pomoc      Należy dostarczyć w SOP i wersji papierowej (lub przez e-Doręczenia) wyłącznie w
+                                                przypadku, jeśli beneficjent występuje jako przedsiębiorstwo w rozumieniu art. 1 załącznika I do
+ w rolnictwie lub rybołówstwie, pomoc
+                                                rozporządzenia Komisji (UE) nr 651/2014 16 i otrzymuje dofinansowanie ze środków MKiDN jako
+ de minimis lub pomoc de minimis w rolnictwie   pomoc publiczną.
+ lub rybołówstwie
+
+
+                                                Należy dostarczyć w SOP i wersji papierowej (lub przez e-Doręczenia) wyłącznie w
+ Formularz informacji przedstawianych           przypadku, jeśli beneficjent występuje jako przedsiębiorstwo w rozumieniu art. 1 załącznika I do
+ przy ubieganiu się o pomoc de minimis          rozporządzenia Komisji (UE) nr 651/2014 i otrzymuje dofinansowanie ze środków MKiDN jako
+                                                pomoc de minimis.
+                                                                                                                                                       33
+                                                                                                                                                       Strona
+
+
+
+
+16
+     Patrz §6 Ogłoszenia.
+

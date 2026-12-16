@@ -1,0 +1,501 @@
+Źródło: https://www.gov.pl/attachment/22576292-7bc0-4383-b2d9-b442abfba7d6 (strona https://www.gov.pl/web/kultura/czasopisma-2027), pobrano 16.12.2026 ok. 00:15 UTC; pdftotext -layout; TYLKO część „Specyfikacja” (zał. 5); część wspólna ogłoszenia jest w mkidn_2027_gry_wideo_regulamin.txt
+
+
+                                                                                                   Strona
+Programy KiDN 2027                                                                                                   program CZASOPISMA
+
+
+5.21. Program rządowy Czasopisma. Specyfikacja.
+5.21.A. PODSTAWOWE INFORMACJE O PROGRAMIE
+
+                                    Instytut Książki (IK)
+Instytucja zarządzająca:            ul. Zygmunta Wróblewskiego 6,
+                                    31 – 148 Kraków
+
+
+
+                                    z sektora finansów publicznych:
+                                    • wyłącznie samorządowe instytucje kultury, których organizatorzy nie zawarli
+                                       umowy o współprowadzeniu z Ministrem KiDN;
+                                    spoza sektora finansów publicznych:
+                                    • osoby fizyczne prowadzące działalność gospodarczą i podmioty prowadzące
+                                       działalność gospodarczą - wpisane do Centralnej Ewidencji i Informacji o
+Podmioty uprawnione do
+                                       Działalności Gospodarczej lub do Krajowego Rejestru Sądowego;
+składania wniosków:                 • organizacje pozarządowe;
+
+                                    Wszystkich beneficjentów dotyczy obowiązek prowadzenia wyodrębnionej ewidencji
+                                    księgowej środków finansowych ministra oraz wydatków dokonywanych z tych
+                                    środków.
+
+
+
+
+Wiodący zakres merytoryczny:        patrz sekcja 5.21.B.2.
+
+
+
+Zakres terytorialny
+                                   •    realizacja zadania odbywa się na terytorium Rzeczypospolitej Polskiej.
+realizowanych zadań:
+
+
+                                   •    jeden wnioskodawca może złożyć maksymalnie 2 wnioski w programie, do limitu
+Limit składanych wniosków:              są wliczane wnioski, które uzyskały środki finansowe ministra w trybie wieloletnim
+                                        w roku 2025 i 2026.
+
+
+
+                                    •   zadania 1-roczne (01.01.2027 - 31.12.2027)
+Terminy realizacji zadań:           •   zadania 2-letnie (01.01.2027 - 31.12.2028)
+                                    •   zadania 3-letnie (01.01.2027 - 31.12.2029)
+
+
+
+
+                                   •    program dopuszcza uzyskiwanie przychodów z tytułu realizacji zadania lub z
+                                        wykorzystaniem efektów realizacji zadania;
+
+Pomoc publiczna:                   •    dofinansowanie ze środków ministra może zostać udzielone w reżimie pomocy de
+                                        minimis, zgodnie z rozporządzeniem Komisji (UE) 2023/2831 z dnia 13 grudnia
+                                        2023 r. w sprawie stosowania art. 107 i 108 Traktatu o funkcjonowaniu Unii
+                                        Europejskiej do pomocy de minimis.
+
+
+
+
+                                    na etapie naboru wymagane jest:
+                                    • złożenie wniosku elektronicznego w systemie SOP.
+                                    • złożenie obowiązkowych załączników określonych w sekcji 5.21.C.3.
+
+                                    na etapie naboru można złożyć:
+Formularze/załączniki:              • dodatkowe załączniki na temat zadania, o których mowa w §5 ust.2 Regulaminu
+                                       naboru.
+
+                                    na etapie sporządzania umowy wymagane jest:
+                                    • złożenie aktualizacji wniosku w systemie SOP;
+                                    • złożenie załączników do aktualizacji.
+                                                                                                                                          27
+                                                                                                                                          Strona
+Programy KiDN 2027                                                                                                       program CZASOPISMA
+5.21.B.1. CELE STRATEGICZNE PROGRAMU
+1. Zadania finansowane w ramach programu powinny realizować jeden z poniższych celów strategicznych.
+         a) Rozwój i promocja twórczości - zadania powinny wspierać wydawanie czasopism kulturalnych, umożliwiając
+            przygotowanie i upowszechnienie wartościowych publikacji. Wspierane będą projekty wyróżniające się spójnym
+            profilem programowym, wysoką jakością edytorską, podejmujące istotne zagadnienia społeczne oraz prezentujące
+            i analizujące wyraziste zjawiska artystyczne. Realizacja zadań powinna sprzyjać budowaniu i rozwijaniu relacji z
+            odbiorcami, z uwzględnieniem nowoczesnych, w tym cyfrowych, form udostępniania.
+         b) Rozwój działalności specjalistycznej z zakresu kultury i dziedzictwa kulturowego - zadania powinny
+            wspierać wydawanie czasopism poświęconych specjalistycznym zagadnieniom z zakresu kultury i dziedzictwa
+            kulturowego, zgodnie z zakresami określonymi w sekcji 5.21.B.2. pkt 4. Wspierane będą publikacje o wysokiej
+            wartości merytorycznej, przyczyniające się do rozwoju wiedzy specjalistycznej, wymiany doświadczeń oraz
+            pogłębiania dyskursu w poszczególnych dziedzinach kultury i dziedzictwa kulturowego.
+       c) Upowszechnianie wiedzy i rozwój kompetencji z zakresu kultury i dziedzictwa kulturowego – zadania
+           powinny wspierać wydawanie czasopism kulturalnych służących upowszechnianiu wiedzy oraz rozwijaniu
+           kompetencji z zakresu kultury i dziedzictwa kulturowego, zgodnie z zakresami określonymi w sekcji 5.21.B.2. pkt
+           4. Wspierane publikujące zawierające oryginalne materiały autorskie, analizy, eseje, wywiady, recenzje oraz inne
+           treści sprzyjające prowadzeniu rzetelnej i odpowiedzialnej debaty o kulturze.
+2. Realizacja powyższych celów strategicznych może odbywać się w ramach zadania pn. Realizacja działań wydawniczych
+   z zakresu programu.
+3. Zadanie realizowane w ramach programu musi być:
+   a) zgodnie z zakresem programu określonym w sekcji 5.21.B.2.;
+   b) realizowane zgodnie z zaleceniami i wymogami określonymi w sekcji 5.21.C.
+5.21.B.2. ZAKRES PROGRAMU
+1. Program służy dofinansowaniu czasopism kulturalnych o istotnym znaczeniu społecznym. Jego celem nadrzędnym jest
+    udostępnienie czytelnikom wartościowych publikacji autorskich, profesjonalnie opracowanych edytorsko, wpisanych w unikalny,
+    cyklicznie i konsekwentnie realizowany profil programowy. Program ma wspierać jakość pracy redakcyjnej – pozwolić na
+    budowanie partnerskich relacji pomiędzy autorami i zespołami redakcyjnymi, umożliwiać procesy wydawnicze wymagające
+    perspektywicznego planowania. Ma zachęcać do budowania relacji z czytelnikami oraz do poszukiwania nowych odbiorców.
+    Pamiętając, że aktywnie działające czasopismo pełni rolę kulturotwórczą, chcielibyśmy, aby dofinansowywane projekty
+    wyróżniały się odpowiedzialnością za jakość prowadzonej za ich pośrednictwem debaty. Program pozwala wzmocnić głos
+    środowisk, których pespektywę estetyczną czy społeczną dane czasopismo dostrzega/reprezentuje, ale jego zadaniem jest
+    równocześnie tworzenie warunków do społecznego dialogu, przeciwdziałanie gettoizacji oraz instrumentalizacji kultury. Zależy
+    nam także, by dofinansowane czasopisma dbały o środowisko pracy – zapewniały równość kobiet i mężczyzn, respektowały
+    wrażliwość i potrzeby grup defaworyzowanych.
+    2. Program służy dofinasowaniu wyłącznie czasopism, których profil opisano w pkt. 4, ze szczególnym uwzględnieniem
+       rozwijających dyskurs krytyczny tytułów o profilu artystycznym i literackim.
+    3. Program został sprofilowany pod kątem wspierania czasopism o charakterze niekomercyjnym lub czasopism, których
+       wsparcie mieści się w dopuszczalnych limitach pomocy de minimis.
+    4. W ramach programu można dofinansować jedno czasopismo skoncentrowane na zagadnieniach z zakresu kultury i
+       dziedzictwa kulturowego takich jak:
+       1) literatura i inne dyscypliny humanistyczne, w szczególności filozofia, historia oraz nauki społeczne;
+       2) dyscypliny artystyczne, w szczególności film, sztuki wizualne, muzyka, teatr, taniec oraz inne dziedziny kreatywne z
+           szeroko rozumianego zakresu przemysłów kultury;
+       3) dziedzictwo kulturowe, w szczególności ochrona zabytków, muzealnictwo, archeologia, pamięć historyczna oraz inne
+           dziedziny związane z utrwalaniem dziedzictwa i tożsamości kulturowej, w tym tożsamości mniejszości narodowych i
+           etnicznych; inne zagadnienia z zakresu kultury i dziedzictwa kulturowego, w szczególności dotyczące współczesnych
+           zjawisk artystycznych, społecznych i kulturowych Zgodne z zakresem programu jest również przygotowanie i publikacja
+           numerów specjalnych lub tematycznych, poświęconych zagadnieniom wymagającym szczegółowej analizy. Numery
+           specjalne mogą obejmować badania nad konkretną epoką literacką, omówienie określonego ruchu artystycznego,
+           szczegółowe studia nad dorobkiem wybitnych twórców lub analizy współczesnych problemów społecznych.
+    5. Z zakresu programu całkowicie wyłączone są:
+       a) czasopisma naukowe z zakresu nauk humanistycznych ujęte w wykazie czasopism naukowych i recenzowanych
+           materiałów z konferencji międzynarodowych prowadzonym przez Ministra Nauki i Szkolnictwa Wyższego;
+       b) zadania dotyczycące realizacji serwisów internetowych;
+       c) zadania dotyczycące realizacji dodatków redakcyjnych oraz wkładek specjalnych do czasopism;
+       d) zadania dofinansowane w ramach innych programów ogłoszonych przez ministra oraz programów objętych
+           finansowaniem ze środków budżetu państwa realizowanych przez państwowe instytucje kultury jako zadanie własne;
+       e) zadania dotyczące tworzenia, redagowania, produkcji, dystrybucji, digitalizacji i publikacji utworów muzycznych i
+           literackich, w tym przekładów;
+       f) zadania dotyczące opracowania scenariuszy, rozwijania projektów, produkcji, dystrybucji i promocji utworów
+           audiowizualnych.
+    6. Program zakłada możliwość finasowania zadań dotyczących tylko jednego zakresu merytorycznego określonego w pkt. 1-4.
+                                                                                                                                              28
+                                                                                                                                              Strona
+Programy KiDN 2027                                                                                                                        program CZASOPISMA
+
+
+5.21.C.1. PODSTAWOWE WYMOGI FORMALNE DLA REALIZOWANYCH ZADAŃ
+ 1. Limity finansowe i inne warunki realizacji zadania
+         preferowany maksymalny % środków MKiDN w budżecie
+   A
+         zadania                                                        80% (dotyczy osobno każdego roku realizacji zadania)
+         podstawowe limity dla wnioskowanej kwoty ze środków
+   B
+         MKIDN (minimalny/maksymalny)
+                                                                        25 000 - 200 000 zł (dotyczy osobno każdego roku realizacji zadania)
+         możliwość wnioskowania o kwotę wyższą od limitu
+   C
+         podstawowego                                                   NIE
+   D     warunkowy limit wnioskowanej kwoty ze środków MKiDN
+                                                                        nie dotyczy
+   E     możliwość realizacji całości zadania w formie elektronicznej
+                                                                        TAK
+
+    F    możliwość finansowania zadań wieloletnich                      TAK – budżet wieloletni, z uwzględnieniem zobowiązań wieloletnich, nie może
+                                                                        przekroczyć 60% budżetu konkursowego
+   G     test pomocy publicznej                                         2 wariant
+ 2. Szczegółowe wymagania dotyczące maksymalnego poziomu środków finansowych ministra w budżecie zadania (patrz pkt.1.A)
+    określa §10 Regulaminu naboru.
+ 3. Zasady stosowania wariantu testu pomocy publicznej (patrz pkt. 1.G) zostały określone w załączniku nr 4 do ogłoszenia pn.
+    „Zasady udzielania środków finansowych ministra na warunkach określonych przepisami dotyczącymi pomocy publicznej i pomocy
+    de minimis”.
+
+
+5.21.C.2. SZCZEGÓŁOWY ZAKRES REALIZOWANYCH ZADAŃ
+Główny zakres zadania
+ Wymagania
+    1. W ramach programu można finansować wyłącznie czasopisma funkcjonujące, czyli takie, które ukazały się już wcześniej w
+       formie co najmniej dwóch osobnych numerów.
+    2. Przedmiotem zadania może być wyłącznie wydawanie jednego czasopisma, obejmujące powstanie i opracowanie redakcyjne
+       oraz publikację jego zawartości, a następnie dystrybucję.
+ Zalecenia
+    3. W gestii wnioskodawcy pozostaje:
+       a. przypisanie czasopisma do określonego rodzaju/kategorii czasopisma określonego w tabeli poniżej;
+       b. przypisanie danego czasopisma do jednego z strategicznych celów zadania, z uwzględnieniem zaleceń wskazanych w pkt.
+          4-5;
+       c. określenie liczby numerów czasopisma wydawanych w danym roku realizacji zadania.
+    4. Oznaczenie TAK wskazuje, że dany typ czasopisma jest optymalny dla realizacji danego celu strategicznego programu
+       określonego w sekcji 5.21.B.1.
+    5. Jeśli jakiś rodzaj działania nie został wymieniony w poniższym zestawieniu działań głównych lub dodatkowych, oznacza to, że
+       jego finansowanie ze środków finansowych ministra nie jest zgodne z programem.
+    6. Wnioskodawca w koncepcji zadania powinien wykazać zasadność przedstawionej konstrukcji finansowej, ze szczególnym
+       uwzględnieniem wynagrodzeń / honorariów osób zaangażowanych w realizację projektu.
+    7. W przypadku niespełnienia wymagań określonych w pkt. 1-2 instytucja zarządzająca może odrzucić wniosek na etapie oceny
+       formalnej.
+    8. W przypadku rażących odstępstw od zaleceń określonych w pkt. 3-4 instytucja zarządzająca może:
+       a. obniżyć ocenę wartości organizacyjnej zadania;
+       b. zażądać zmian w zakresie merytorycznym i/lub finansowym na etapie aktualizacji zadania, które uzyskało środki finansowe
+          ministra;
+       c. wystąpić do Ministra o obniżenie albo anulowanie środków finansowych ministra.
+
+
+
+
+                                                                    CELE STRATEGICZNE
+                                                   (w ramach 1 zadania można zrealizować tylko 1 działanie)
+                                                                                 Upowszechnianie wiedzy i
+                                                                                                               Rozwój działalności specjalistycznej
+                                                                                   rozwój kompetencji z
+                                                       Rozwój i promocja             zakresu kultury i           z zakresu kultury i dziedzictwa
+DZIAŁANIA GŁÓWNE                                          twórczości             dziedzictwa kulturowego                  kulturowego
+
+
+czasopismo specjalistyczne/monotematyczne                    TAK                            TAK                                   TAK
+
+czasopismo społeczno-
+kulturalne/wielotematyczne                                   TAK                            TAK
+
+czasopismo z zakresu nauk humanistycznych                                                   TAK                                   TAK
+                                                                                                                                                               29
+                                                                                                                                                               Strona
+Programy KiDN 2027                                                                                               program CZASOPISMA
+
+
+
+
+5.21.C.3. WYMAGANIA DOTYCZĄCE DZIAŁAŃ REALIZOWANYCH W RAMACH GŁÓWNEGO ZAKRESU ZADANIA
+
+             rodzaj działania/typ czasopisma                                   obowiązkowe załączniki
+
+
+ czasopismo specjalistyczne/monotematyczne
+                                                •   Warunkiem rozpatrzenia wniosku jest przesłanie przez wnioskodawcę
+                                                    elektronicznej wersji 2 ostatnich numerów czasopisma będącego przedmiotem
+                                                    wniosku.
+              czasopismo społeczno-             •   Załączniki należy przesłać razem z wnioskiem w SOP.
+            kulturalne/wielotematyczne
+                                                •   Objętość każdego załącznika nie powinna przekraczać 5 MB. (10 MB na 2 numery
+                                                    czasopisma).
+                                                •   W uzasadnionych przypadkach, dopuszcza się przekazanie załącznika poza SOP w
+                                                    innej formie elektronicznej – uzgodnionej z instytucją zarządzającą.
+ czasopismo z zakresu nauk humanistycznych
+
+
+
+
+UWAGA! Z zakresu programu całkowicie wyłączone są czasopisma naukowe z zakresu nauk humanistycznych ujęte w wykazie
+czasopism naukowych i recenzowanych materiałów z konferencji międzynarodowych prowadzonym przez Ministra Nauki i Szkolnictwa
+Wyższego
+
+
+
+
+                                                                                                                                      30
+                                                                                                                                      Strona
+Programy KiDN 2027                                                                                                          program CZASOPISMA
+
+
+
+
+5.21.D. WYMAGANIA ODNOŚNIE MONTAŻU FINANSOWEGO ZADANIA
+
+D.1. – Wykaz kosztów kwalifikowanych
+ Informacje wstępne
+     1) Wykaz dotyczy wyłącznie kosztów realizowanych w ramach środków finansowych ministra. Przed wyborem
+        konkretnych kosztów, które będą finansowane w ramach środków ministra, należy też zapoznać się z sekcją D.2.
+     2) Wnioski, w przypadku których ponad 10% wnioskowanej kwoty ze środków finansowych ministra będzie
+        przeznaczone na koszty niezgodne z wykazem kosztów kwalifikowanych, będą odrzucane jako błędne formalnie.
+     3) UWAGA! Wszystkie koszty ponoszone ze środków finansowych ministra muszą zostać zaakceptowane
+        przez instytucję zarządzającą (IZ) na etapie aktualizacji wniosku zgodnie z zasadami określonymi w sekcji
+        D.2.A.
+     4) Koszty będą finansowane w oparciu o umowy zlecenia/o dzieło wraz z rachunkiem, umowy o pracę wraz z
+        niezbędnym oddelegowaniem lub dodatkowym aneksem zwiększającym wymiar/zakres etatu, faktury.
+
+    Koszty działań merytorycznych możliwe do finansowania ze środków finansowym ministra.
+     I.   Wszystkie koszty, z zastrzeżeniem określonym sekcji D.2.A. pkt. III., niezbędne do merytorycznej realizacji i koordynacji
+          działań z zakresu programu wskazanych w sekcji 5.21.C.2., realizowanych przez beneficjenta zgodnie z opisem
+          przedstawionym we wniosku.
+     II. Koszty honorariów/wynagrodzeń wszystkich osób realizujących działania wskazane w pkt. I., z zastrzeżeniem pkt. VIII.1.
+         i VIII.2.
+    III. W zakresie określonym w pkt. I.-II. zgodne z programem są również koszty licencji oraz opłat za korzystanie z praw
+         autorskich i praw pokrewnych, w zakresie niezbędnym do realizacji zadania, pod warunkiem, że wydatki te mają charakter
+         kosztów bieżących i nie stanowią nabycia wartości niematerialnych i prawnych kwalifikowanych jako wydatki majątkowe,
+         zgodnie z zastrzeżeniem określonymi sekcji D.2.A. pkt. III.
+
+
+
+         Koszty wydawnicze możliwe do finansowania ze środków finansowych ministra.
+    IV. Wszystkie koszty wydawnicze, z zastrzeżeniem określonym sekcji D.2.A. pkt. III., niezbędne do realizacji działań z
+         zakresu programu wskazanych w sekcji 5.21.C.2., realizowanych przez beneficjenta zgodnie z opisem przedstawionym
+         we wniosku, w szczególności:
+           1) projekt
+           2) skład
+           3) druk i konfekcjonowanie
+           4) techniczne przygotowanie publikacji internetowej
+           5) dystrybucja
+           6) promocja
+           7) inne koszty zgodne z definicją określoną w pkt. IV., zaakceptowane przez IZ w trybie określonym w sekcji D.2.A.
+      V. Koszty honorariów/wynagrodzeń wszystkich osób realizujących lub koordynujących działania określone w pkt. IV., z
+          zastrzeżeniem pkt. VIII.1. i VIII.2.
+
+
+
+
+       Koszty dodatkowe możliwe do finansowania ze środków finansowych ministra.
+    VI. Koszty, z zastrzeżeniem określonym sekcji D.2.A. pkt. III., do których wnioskodawca sporządzi uzasadnienie we wniosku
+          wykazując potrzebę ich ponoszenia, w związku z realizacją lub koordynacją działań z zakresu programu wskazanych w
+          sekcji 5.21.C.2., realizowanych przez beneficjenta zgodnie z opisem przedstawionym we wniosku, w szczególności:
+        1) koszty obsługi biurowej;
+        2) koszty obsługi prawnej/finansowej - z zastrzeżeniem pkt. VIII.3;
+        3) inne koszty zgodne z definicją określoną w pkt. VI, zaakceptowane przez IZ w trybie określonym w sekcji D.2.A.
+   VII. Koszty, o których mowa w pkt. VI.:
+        1) ogółem nie mogą przekroczyć ani 20% środków MKIDN ani kwoty 30 000. zł.
+        2) do limitu wskazanego w pkt. 1 wlicza się również, z zastrzeżeniem pkt. VIII.1, honoraria i wynagrodzenia, w przypadku,
+           gdy ich wyplata jest dokonywana w ramach kosztów określonych w pkt. VI.
+
+
+
+
+ VIII.     Niezgodne z wykazem kosztów kwalifikowanych są:
+         1) wynagrodzenia/honoraria dla osoby fizycznej prowadzącej działalność gospodarczą, która jest beneficjentem środków
+            finansowych ministra;
+         2) koszty określone sekcji D.2.A. pkt. III.;
+         3) koszty prowadzenia konta i przelewów bankowych;
+         4) wszystkie inne rodzaje kosztów niezgodne z pkt. I.-VII.
+                                                                                                                                                 31
+                                                                                                                                                 Strona
+          Programy KiDN 2027                                                                                                                                  program CZASOPISMA
+
+
+
+
+          5.21.D.2. WYMAGANIA DODATKOWE DOTYCZĄCE MONTAŻU FINANSOWEGO ZADANIA
+
+          D.2.A. – Informacje dodatkowe odnośnie kosztów ponoszonych ze środków finansowych MKiDN
+
+    I.     Na etapie aktualizacji wniosku instytucja zarządzająca dokonuje ostatecznej weryfikacji kosztów ponoszonych w
+           ramach przyznanych środków finansowych ministra pod kątem ich zgodności z zakresem programu.
+    II.    W związku z pkt. I instytucja zarządzająca może zażądać zmiany wysokości danego kosztu lub jego całkowitego usunięcia z
+           zakresu finansowanego ze środków MKiDN, w przypadku, gdy w ocenie instytucji zarządzającej wysokość danego kosztu będzie
+           nieproporcjonalna do pozostałych kosztów realizacji zadania, dany koszt będzie niezgodny z zakresem merytorycznym zadania
+           lub z zasadami, o których mowa w pkt. III. Może to dotyczyć wszystkich kosztów wskazanych w sekcji D.1.
+
+
+
+III.       W ramach programu nie mogą być finansowane wydatki majątkowe, w tym wydatki inwestycyjne, a także wydatki związane z
+           zakupem środków trwałych oraz wartości niematerialnych i prawnych, niezależnie od ich wartości jednostkowej, w tym również
+           środków trwałych i wartości niematerialnych i prawnych podlegających jednorazowej amortyzacji. 13
+IV.        Obowiązek prawidłowego zakwalifikowania ponoszonych wydatków spoczywa na beneficjencie.
+
+          D.2.B. – Informacje dodatkowe odnośnie do kosztów finansowanych bez udziału środków MKiDN
+           Jako inne źródła finansowania zadanie nie mogą być kwalifikowane:
+           1) wycena pracy wolontariuszy,
+           2) wycena wkładu rzeczowego,
+           3) wkład finansowy współorganizatorów zadania i inne środki finansowe, które na etapie realizacji zadania nie zostaną ujęte w
+              ewidencji księgowej wnioskodawcy/ beneficjenta.
+
+          5.21.E. KRYTERIA OCENY WARTOŚCI MERYTORYCZNEJ WNIOSKÓW
+Ocena podstawowa
+•     W przypadku kryterium o złożonej charakterystyce na wysokość punktacji wpłynąć może zarówno spełnianie wielu elementów ujętych w
+      charakterystyce, jak i koncentracja na wybranych spośród nich.
+
+
+                                                                kryteria oceny                                                                                 punktacja
+
+a) Zgodność z zakresem i celem programu: unikalność, wyrazistość i spójność koncepcji, dotychczasowy
+   dorobek i zasięg czasopisma, plan rozwoju, potencjał zespołu redakcyjnego.
+b) Dostępność: różnorodność kanałów dystrybucji, polityka cenowa, nakład i regularność publikacji,
+   obecność w mediach społecznościowych, kontakt z redakcją, jakość planu promocji.                                                                             0-60 pkt.
+c) Adekwatność działań realizowanych w ramach zadania oraz kosztów przeznaczonych na ich realizację.
+
+
+
+
+Rekomendacja eksperta
+•     Ocenę w kategorii „Rekomendacja eksperta” uzyskują wyłącznie wnioski, które uzyskają ocenę co najmniej 45 pkt. w kategorii „Ocena
+      podstawowa”.
+•     W przypadku kryterium o złożonej charakterystyce na wysokość punktacji wpłynąć może zarówno spełnianie wielu elementów ujętych w
+      charakterystyce, jak i koncentracja na wybranych spośród nich.
+
+                                                                kryteria oceny                                                                                 punktacja
+
+
+
+a) Czasopismo wyróżnia się w kontekście innych pozytywnie ocenionych przez eksperta zadań z tego
+   samego regionu/województwa/miasta.
+b) Czasopismo wyróżnia się w kontekście innych pozytywnie ocenionych przez eksperta o podobnym
+   profilu tematycznym.
+c) Czasopismo wyróżnia się w kontekście innych pozytywnie ocenionych przez eksperta zadań z tej samej
+   kategorii.
+                                                                                                                                                                0-40 pkt.
+d) Tematyka lub forma czasopisma jest unikalna w kontekście innych pozytywnie ocenionych przez
+   eksperta zadań.
+e) Wartości społeczne: otwarcie na osoby z niepełnosprawnościami, środowiska defaworyzowane i
+   mniejszości, zapewnienie równości płci, rozwiązania antydyskryminacyjne, transparentność i równość
+   wynagrodzeń, budowanie relacji z czytelnikami: premiery numerów, spotkania autorskie, ankiety
+   czytelnicze itp.
+f) Inne, wskazane przez eksperta, walory zadania uzasadniające rekomendację (opis eksperta).
+                                                                                                                                                                                      32
+                                                                                                                                                                                      Strona
+
+
+
+
+                                                                                                                     punktacja ogółem:                        0-100 pkt.
+
+
+          13
+             Należy zwrócić uwagę na zmianę obowiązujących przepisów wynikających z rozporządzenia Ministra Finansów i Gospodarki z dnia 20 kwietnia 2026 r. w sprawie
+          szczegółowej klasyfikacji dochodów, wydatków, przychodów i rozchodów oraz środków pochodzących ze źródeł zagranicznych (Dz.U. poz.582), w szczególności na odstąpienie
+          od stosowania progu określonego w art. 16f ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz.U. z 2026 r. poz. 554) jako kryterium kwalifikowania
+          wydatków do kategorii wydatków majątkowych.
+Programy KiDN 2027                                                                                                                program CZASOPISMA
+5.21.F. WYMAGANIA DOTYCZĄCE AKTUALIZACJI WNIOSKÓW
+5.21.F.1. Instrukcja sporządzenia aktualizacji wniosku
+                    wymogi dla beneficjenta                                                        opis
+ Złożenie aktualizacji wniosku w SOP i przesłanie wydruku           Należy wygenerować PDF dokumentu w SOP i przesłać go w wersji
+ Potwierdzenia złożenia aktualizacji wniosku wraz z podpisami       papierowej lub przez e-Doręczenia. Instytucja zarządzająca akceptuje
+ osób upoważnionych.                                                też pełny wydruk wniosku.
+ Przesłanie obowiązkowych załączników.                              Patrz sekcja 5.21.F.2.
+
+
+
+ Składając aktualizację wniosku w SOP beneficjent zobowiązany jest do:
+    • niezwiększania procentowego udziału dofinansowania ze środków ministra w stosunku do całkowitego budżetu zadania;
+    • zachowania całkowitej zgodności kosztów realizowanych w ramach dofinansowania ze środków ministra z wykazem kosztów
+       kwalifikowanych.
+
+ Termin złożenia aktualizacji w SOP.
+ W przypadku zadań, które uzyskały środki finansowe ministra w trybie konkursowym:
+     • jeśli realizacja zadania rozpoczyna się w terminie krótszym niż miesiąc od dnia rozstrzygnięcia naboru aktualizację należy
+        przesyłać niezwłocznie po uzyskaniu informacji o przyznaniu środków;
+     • w przypadku pozostałych zadań, aktualizację należy przesłać na minimum 1 miesiąc przed terminem rozpoczęcia realizacji
+        zadania, ale nie później niż do 30 września 2027 r.
+ W przypadku zadań, na realizację których środki finansowe ministra przyznano w trybie rezerwy ministra po rozstrzygnięciu naboru
+ instytucja zarządzająca określa datę przesłania aktualizacji w SOP.
+
+
+
+5.21.F.2. Wykaz załączników składanych przez beneficjenta na etapie aktualizacji wniosku
+
+                     załącznik                                  wymagania                                sposób przesłania załącznika
+
+                                                Należy dostarczyć tylko wówczas, gdy
+                                                podmiot posiada statut/akt założycielski
+ Kopia statutu/aktu założycielskiego/umowy      lub umowę spółki. Dotyczy w szczególności
+ spółki                                         organizacji pozarządowych i instytucji
+                                                kultury. Konieczność przesłania załącznika    Należy przesłać kopię załącznika w wersji
+                                                wskazuje instytucja zarządzająca.             papierowej, kopia powinna mieć poświadczenie
+                                                                                              zgodności z oryginałem przez osoby uprawnione;
+                                                                                              lub
+                                                                                              w wersji elektronicznej za pośrednictwem e-
+                                                Dotyczy w szczególności organizacji           doręczeń, załącznik powinien być podpisany
+ Kopia odpisu z właściwego rejestru, dekretu
+                                                pozarządowych, instytucji kultury, spółek     kwalifikowanym podpisem elektronicznym przez
+ o powołaniu podmiotu lub innego dokumentu                                                    osoby uprawnione.
+                                                (odpis z rejestru) oraz kościołów i
+ potwierdzającego osobowość prawną              związków wyznaniowych (dekret).
+
+                                                                                              UWAGA! Zamiast wersji papierowej lub wysłanej
+                                                                                              przez e-Doręczenia, Instytucja Zarządzająca może
+                                                                                              zażądać wysłanie kopii dokumentu tylko jako
+                                                Należy dostarczyć jedynie wówczas, gdy
+                                                                                              załącznika do formularza elektronicznego w SOP.
+                                                podmiot reprezentuje osoba nieuprawniona
+ Pełnomocnictwo dla osób upoważnionych
+                                                przez statut lub zapis w odpowiednim
+ do reprezentacji podmiotu                      rejestrze.
+
+
+
+
+                                                Załącznik nieobowiązkowy.
+                                                Oświadczenia należy dostarczyć w SOP i przez e-Doręczenia wyłącznie w przypadku jeśli
+                                                beneficjent posiada kwalifikowany podpis elektroniczny zgodny przepisami ROZPORZĄDZENIA
+ Oświadczenie o elektronicznym procedowaniu     PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 910/2014 z dnia 23 lipca 2014 r. w sprawie
+ sprawy                                         identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku
+                                                wewnętrznym oraz uchylające dyrektywę 1999/93/WE i Ustawy z dnia 5 września 2016 r. o
+                                                usługach zaufania oraz identyfikacji elektronicznej (Dz.U. z 2024 r. poz. 1725) i jest
+                                                zainteresowany elektronicznym procedowaniem sprawy.
+
+
+
+                                                O konieczności przesłania załącznika w SOP i wersji papierowej (lub przez e-Doręczenia)
+                                                decyduje instytucja zarządzająca – w zależności od wyniku I etapu testu pomocy publicznej.
+                                                Formularz należy wypełnić wyłącznie w wersji elektronicznej i przesłać na adres poczty
+ Szczegółowa informacja dotycząca pomocy        elektronicznej wskazany przez instytucje zarządzającą. UWAGA! W przypadku konieczności
+ publicznej                                     przedstawienia szczegółowych informacji na potrzeby sporządzenia testu pomocy publicznej
+                                                instytucja zarządzająca może wystąpić do beneficjenta o przedstawienie informacji w osobnym
+                                                piśmie. Formularz załącznika jest dostępny na stronie internetowej ministerstwa w zakładce
+                                                programu.
+
+
+
+                                                Należy dostarczyć w SOP i wersji papierowej (lub przez e-Doręczenia) wyłącznie w
+ Formularz informacji przedstawianych           przypadku, jeśli beneficjent występuje jako przedsiębiorstwo w rozumieniu art. 1 załącznika I do
+ przy ubieganiu się o pomoc de minimis          rozporządzenia Komisji (UE) nr 651/2014 i otrzymuje dofinansowanie ze środków MKiDN jako
+                                                pomoc de minimis.
+                                                                                                                                                       33
+                                                                                                                                                       Strona
+

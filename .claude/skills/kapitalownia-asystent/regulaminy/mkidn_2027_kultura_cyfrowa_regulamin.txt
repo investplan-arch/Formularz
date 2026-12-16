@@ -1,0 +1,708 @@
+Źródło: https://www.gov.pl/attachment/4ffa767c-959c-41bc-bf1e-22966263ef4d (strona https://www.gov.pl/web/kultura/kultura-cyfrowa-2027), pobrano 16.12.2026 ok. 00:15 UTC; pdftotext -layout; TYLKO część „Specyfikacja” (zał. 5); część wspólna ogłoszenia jest w mkidn_2027_gry_wideo_regulamin.txt
+
+
+                                                                                                   Strona
+ Programy KiDN 2027                                                                                            program KULTURA CYFROWA
+
+
+5.30. Program rządowy Kultura cyfrowa. Specyfikacja.
+5.30.A. PODSTAWOWE INFORMACJE O PROGRAMIE
+
+
+                                     Departament Strategii Kultury i Mediów (DSKiM)
+Instytucja zarządzająca:             Ministerstwo Kultury i Dziedzictwa Narodowego
+                                     ul. Krakowskie Przedmieście 15, 00-071 Warszawa
+
+
+
+                                     z sektora finansów publicznych:
+                                     • wyłącznie samorządowe instytucje kultury, których organizatorzy nie zawarli
+                                        umowy o współprowadzeniu z Ministrem KiDN;
+                                     spoza sektora finansów publicznych:
+                                     • organizacje pozarządowe;
+Podmioty uprawnione do
+                                     • kościoły i związki wyznaniowe oraz ich osoby prawne.
+składania wniosków:
+                                     Wszystkich beneficjentów dotyczy obowiązek prowadzenia wyodrębnionej ewidencji
+                                     księgowej środków finansowych ministra oraz wydatków dokonywanych z tych
+                                     środków.
+
+
+
+
+Zakres merytoryczny:                 digitalizacja i udostępnianie zasobów kultury
+
+
+
+Zakres terytorialny
+                                     realizacja zadania odbywa się na terytorium Rzeczypospolitej Polskiej.
+realizowanych zadań:
+
+
+                                     jeden wnioskodawca może złożyć maksymalnie 1 wniosek w programie, do limitu są
+Limit składanych wniosków            wliczane wnioski, które uzyskały środki finansowe ministra w trybie wieloletnim w
+                                     roku 2025 i 2026.
+
+
+
+                                     •   zadania 1-roczne (01.01.2027 - 31.12.2027)
+Terminy realizacji zadań             •   zadania 2-letnie (01.01.2027 - 31.12.2028)
+                                     •   zadania 3-letnie (01.01.2027 - 31.12.2029)
+
+
+
+
+                                     •   program nie dopuszcza uzyskiwania przychodów z tytułu realizacji zadania lub
+Pomoc publiczna:                         z wykorzystaniem efektów realizacji zadania – środki finansowe ministra są
+                                         udzielane wyłącznie poza reżimem pomocy publicznej
+
+
+
+
+                                     na etapie naboru wymagane jest:
+                                     • złożenie wniosku elektronicznego w systemie SOP.
+
+                                     na etapie naboru można złożyć:
+                                     • dodatkowe załączniki na temat zadania, o których mowa w §5 ust.2 Regulaminu
+Formularze/załączniki                   naboru,
+                                     • załącznik z wykazem obiektów planowanych do digitalizacji,
+                                     • aktualizację wniosku w systemie SOP,
+                                     • złożenie załączników do aktualizacji.
+                                                                                                                                         27
+                                                                                                                                         Strona
+ Programy KiDN 2027                                                                                                program KULTURA CYFROWA
+5.30.B1. CELE STRATEGICZNE PROGRAMU
+
+
+
+
+1. Zadania finansowane w ramach programu powinny realizować cel strategiczny Rozwój działalności specjalistycznej z
+   zakresu kultury i dziedzictwa kulturowego.
+2. Wskazany cel strategiczny powinien być realizowany w ramach zadania pn. Specjalistyczne zadanie z zakresu digitalizacji.
+   Głównym działaniem w ramach zadania jest digitalizacja istniejących zasobów analogowych. Opracowanie powstałej dokumentacji
+   cyfrowej, w tym przygotowanie metadanych oraz jej długoterminowe zabezpieczenie stanowią obowiązkowe etapy procesu
+   digitalizacji. Obowiązkowym rezultatem zadania jest bezpłatne udostępnienie online zdigitalizowanych zasobów.
+3. Wszystkie zadania określone w pkt. 2 muszą być:
+   a) zgodnie z zakresem programu określonym w sekcji 5.30.B2;
+   b) realizowane zgodnie z zaleceniami i wymogami określonymi w sekcji 5.30.C2.
+
+
+
+
+5.30.B2. ZAKRES PROGRAMU
+
+
+
+1. Program wspiera specjalistyczne działania z zakresu digitalizacji zasobów dziedzictwa kulturowego, prowadzące do wytworzenia
+    wysokiej   jakości    dokumentacji      cyfrowej    przeznaczonej      do    długoterminowego       zachowania,     udostępniania
+    i ponownego wykorzystania.
+2. Program obejmuje digitalizację analogowych zasobów dziedzictwa kulturowego, w szczególności zasobów muzealnych, bibliotecznych,
+   archiwalnych,      zabytkowych,       audiowizualnych    oraz    audialnych      utrwalonych      na     nośnikach     fizycznych,
+   z wyłączeniem stanowisk archeologicznych oraz grobów i cmentarzy.
+3. Na potrzeby Programu przez digitalizację rozumie się pozyskanie możliwie wiernego cyfrowego odwzorowania obiektu analogowego
+   lub fizycznego egzemplarza, odzwierciedlającego jego cechy i właściwości istotne z punktu widzenia zachowania dziedzictwa
+   kulturowego, z zastosowaniem technologii właściwych dla danego rodzaju zasobu. Z kolei przez proces digitalizacji rozumie się
+   zespół powiązanych działań prowadzących do wytworzenia kompletnej i trwałej dokumentacji cyfrowej zasobów dziedzictwa
+   kulturowego. Proces digitalizacji obejmuje w szczególności: wykonanie cyfrowych odwzorowań, kontrolę jakości, opracowanie
+   powstałych danych i metadanych oraz przygotowanie kopii wzorcowych do długoterminowego zabezpieczenia.
+4. Zasadniczym przedmiotem zadania musi być digitalizacja zasobów dziedzictwa kulturowego. Pozostałe działania mogą być realizowane
+   wyłącznie w zakresie, w którym są bezpośrednio powiązane z procesem digitalizacji lub niezbędne do prawidłowego opracowania,
+   zabezpieczenia albo udostępnienia jego rezultatów. Zakup infrastruktury i oprogramowania, wdrażanie systemów informatycznych
+   oraz modernizacja stron lub portali internetowych nie mogą stanowić samodzielnego ani dominującego przedmiotu zadania.
+5. Program nie obejmuje zadań polegających wyłącznie na opracowaniu lub poprawie metadanych, migracji danych, archiwizacji ani
+   zmianie sposobu udostępniania wcześniej zdigitalizowanych zasobów. Działania te mogą stanowić element zadania wyłącznie w
+   zakresie bezpośrednio związanym z digitalizacją realizowaną w ramach projektu.
+6. Realizacja zadania powinna sprzyjać wykorzystaniu istniejącej infrastruktury digitalizacyjnej i systemów udostępniania zasobów,
+   ograniczać powielanie działań digitalizacyjnych oraz wspierać wymianę, agregację i ponowne wykorzystanie powstałych zasobów
+   cyfrowych.
+7. Z zakresu programu wyłączone są zadania dotyczące:
+   a) ponownej digitalizacji zasobów obecnie dostępnych w wersji cyfrowej lub planowanych do cyfrowego udostępnienia,
+      w ramach innych przedsięwzięć.
+   b) tworzenia nowych nagrań audio i audiowizualnych oraz innych utworów i materiałów powstających pierwotnie w postaci cyfrowej
+      (born    digital),   w     szczególności   nagrań    historii mówionej,     audiobooków,      podcastów,    audioprzewodników
+      i animacji,
+   c) przygotowania aplikacji AR/VR, wirtualnych spacerów, gigapanoram oraz rekonstrukcji cyfrowej,
+   d) zadania, których efekty nie będą dostępne dla ogółu społeczeństwa (wymagające logowania do portalu, czy dostępne jedynie dla
+      wybranych grup np. osób posiadających orzeczenie o niepełnosprawności) lub udostępniających rezultaty wyłącznie w formie
+      stacjonarnej (np. siedzibie instytucji).
+8. Ponadto z zakresu programu całkowicie wyłączone są:
+   a) zadania dofinansowane w ramach innych programów ogłoszonych przez ministra oraz programów objętych finansowaniem ze
+      środków budżetu państwa realizowanych przez państwowe instytucje kultury jako zadanie własne;
+   b) zadania dotyczące tworzenia, redagowania, produkcji utworów muzycznych i literackich, w tym przekładów;
+   c) zadania dotyczące opracowania scenariuszy, rozwijania projektów, produkcji, dystrybucji i promocji utworów audiowizualnych.
+9. Program został sprofilowany pod kątem finansowania zadań o charakterze niekomercyjnym.
+
+
+5.30.B3. DODATKOWE ZALECENIA DOTYCZĄCE REALIZOWANYCH ZADAŃ
+
+1. Zakres rzeczowy, harmonogram i kosztorys zadania powinny być ze sobą spójne i odpowiadać przyjętemu sposobowi realizacji
+   procesu digitalizacji. Struktura wydatków powinna potwierdzać, że zasadniczym przedmiotem zadania pozostaje digitalizacja
+   zasobów dziedzictwa kulturowego. Wnioskodawca powinien również wykazać, że posiada lub będzie posiadać odpowiedni zespół,
+   kompetencje oraz infrastrukturę niezbędne do prawidłowej i terminowej realizacji zadania.
+2. Działania promocyjne powinny mieć charakter informacyjny i służyć głównie upowszechnieniu wiedzy o rezultatach projektu oraz
+   sposobach dostępu do zdigitalizowanych zasobów. Mogą obejmować m.in. materiały informacyjne, komunikaty, krótkie materiały
+   filmowe do udostępniania online etc. W ramach działań promocyjnych ze środków finansowych ministra nie kwalifikuje się kosztów
+   organizacji konferencji, warsztatów, konkursów, wydarzeń artystycznych ani innych działań edukacyjnych, kulturalnych lub
+   popularyzatorskich.
+3. Preferowane są zadania realizowane z udziałem partnerów. Zawarte partnerstwo powinno służyć rzeczywistej współpracy przy
+   realizacji zadań, w szczególności wspólnemu wykorzystaniu istniejącej infrastruktury, kompetencji lub systemów udostępniania
+   zasobów. Zakres udziału partnera w zadaniu powinien być jednoznacznie określony we wniosku. Partner nie może być odpłatnym
+                                                                                                                                             28
+
+
+
+
+   wykonawcą prac w ramach zadania. Po uzyskaniu dofinansowania Beneficjent zobowiązany jest przedłożyć wraz z aktualizacją
+                                                                                                                                             Strona
+
+
+
+
+   dokumentacji stosowne umowy partnerskie.
+ Programy KiDN 2027                                                                                              program KULTURA CYFROWA
+4. Wnioskodawca jest zobowiązany do zapewnienia trwałości rezultatów zadania co najmniej w okresie 3 lat od jego zakończenia, w
+   szczególności poprzez bezpieczne przechowywanie oraz utrzymanie dostępu online do zdigitalizowanych zasobów. Koszty
+   związane z zapewnieniem trwałości rezultatów po zakończeniu realizacji zadania ponosi Beneficjent.
+5. Istotnym elementem realizowanych zadań powinna być dbałość o zapewnienie dostępności dla osób ze szczególnymi potrzebami,
+   o których mowa w art. 2 pkt 3 Ustawy z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom ze szczególnymi potrzebami
+   (Dz.U. z 2024 r. poz. 1411), w tym osobom z niepełnosprawnościami oraz osobom doświadczającym czasowych lub trwałych
+   ograniczeń           funkcjonalnych,           w          tym          uwzględnianie           wytycznych         zawartych
+   w Ustawie z dnia 4 kwietnia 2019 r. o dostępności cyfrowej stron internetowych i aplikacji mobilnych podmiotów publicznych
+   (Dz.U. z 2023 r. poz. 1440) z zastrzeżeniem zasad określonych w sekcji 5.30.B.1. p. 7 lit. d.
+6. W zakresie objętym dofinansowaniem ze środków finansowych ministra, koszty realizacji działań głównych oraz koszty osobowe
+   powiązane z realizacją działań głównych nie powinny być niższe od kosztów realizacji pozostałych działań. Ostateczny podział
+   kosztów realizowanych ze środków finansowych ministra jest zatwierdzany przez instytucję zarządzającą na etapie aktualizacji
+   wniosków – zgodnie z zasadami określonymi w sekcji 5.30.D.2.
+7. W przypadku rażących odstępstw od powyższych zaleceń instytucja zarządzająca może:
+          a. odrzucić wniosek na etapie oceny formalnej;
+          b. obniżyć ocenę wartości organizacyjnej zadania;
+          c. zażądać zmian w zakresie merytorycznym i/lub finansowym na etapie aktualizacji zadania, które uzyskało środki
+             finansowe ministra;
+          d. wystąpić do Ministra o obniżenie albo anulowanie środków finansowych ministra.
+
+5.30.C.1. PODSTAWOWE WYMOGI FORMALNE DLA REALIZOWANYCH ZADAŃ
+1. Limity finansowe i inne warunki realizacji zadania
+        preferowany maksymalny % środków MKiDN w budżecie
+   A
+        zadania                                                  80% (dotyczy osobno każdego roku realizacji zadania)
+        podstawowe limity dla wnioskowanej kwoty ze środków      50 000 - 300 000 zł (dotyczy osobno każdego roku realizacji
+   B
+        MKIDN (minimalny/maksymalny)
+                                                                 zadania)
+        możliwość wnioskowania o kwotę wyższą od limitu
+   C
+        podstawowego                                             NIE
+   D    warunkowy limit wnioskowanej kwoty ze środków MKiDN
+                                                                 Nie dotyczy
+   E    możliwość realizacji całości zadania w formule on-line
+                                                                 TAK
+
+   F    możliwość finansowania zadań wieloletnich                TAK – budżet wieloletni, z uwzględnieniem zobowiązań
+                                                                 wieloletnich, nie może przekroczyć 40% budżetu konkursowego
+   G    test pomocy publicznej                                   nie dotyczy
+2. Szczegółowe wymagania dotyczące maksymalnego poziomu środków finansowych ministra w budżecie zadania (patrz pkt.1.A)
+   określa §10 Regulaminu naboru.
+3. Podstawowy limit wnioskowanej kwoty ze środków finansowych ministra (patrz pkt. 1.B.) określa zakres kwot, które mogą być
+   rekomendowane w trybie konkursowym.
+4. Zasady stosowania wariantu testu pomocy publicznej (patrz pkt. 1.G) zostały określone w załączniku nr 4 do ogłoszenia pn.
+   „Zasady udzielania środków finansowych ministra na warunkach określonych przepisami dotyczącymi pomocy publicznej i pomocy
+   de minimis”.
+
+
+
+
+                                                                                                                                           29
+                                                                                                                                           Strona
+ Programy KiDN 2027                                                                                       program KULTURA CYFROWA
+5.30.C.2. GŁÓWNY ZAKRES ZADANIA ORAZ WYMAGANIA DOTYCZĄCE DZIAŁAŃ REALIZOWANYCH W RAMACH ZADANIA
+ 1. Zasady ogólne:
+
+ a) Przedmiotem realizowanych zadań jest wytworzenie wiarygodnej i wysokiej jakości dokumentacji cyfrowej zasobów
+    dziedzictwa kulturowego, przygotowanej do długoterminowej archiwizacji i powszechnego udostępnienia.
+ b) Realizowane zadania powinny obejmować w szczególności:
+    - wykonanie cyfrowych odwzorowań z zastosowaniem właściwych dla danego rodzaju zasobu technik digitalizacji 2D lub
+    3D oraz zgodnie z obowiązującymi standardami digitalizacji wraz z przeprowadzeniem kontroli jakości,
+    - zabezpieczenie rezultatów digitalizacji, w tym przekazaniem kopii wzorcowych wraz z wymaganymi metadanymi
+    i informacją o statusie prawnym do właściwego Centrum Kompetencji do spraw digitalizacji,
+    - merytoryczne i techniczne opracowanie zdigitalizowanych zasobów, w tym przygotowanie metadanych niezbędnych do
+    ich identyfikacji, wyszukiwania, wymiany i długoterminowego przechowywania,
+    - bezpłatne udostępnienie rezultatów zadania w Internecie, w sposób umożliwiający ich wyszukiwanie, dostępność
+    i możliwość ponownego wykorzystania.
+ c) Wszystkie rezultaty wytworzone w ramach zadania i finansowane ze środków Programu, powinny zostać udostępnione
+    w Internecie, z zastrzeżeniem ograniczeń wynikających z obowiązujących przepisów prawa.
+
+2. Wybór zasobów do digitalizacji
+
+ a) Dobór zasobów do digitalizacji powinien wynikać z ich znaczenia dla zachowania i upowszechniania dziedzictwa
+    kulturowego.
+ b) Wnioskodawca jest zobowiązany uzasadnić wybór zasobów objętych projektem, wskazując przyjęte kryteria selekcji oraz
+    znaczenie ich digitalizacji.
+ c) Przy wyborze zasobów należy uwzględnić w szczególności:
+    - wartość historyczną, naukową, artystyczną, kulturową lub społeczną;
+    - unikatowość, rzadkość lub reprezentatywność dla określonego zbioru, kolekcji, zjawiska lub obszaru dziedzictwa;
+    - stan zachowania oraz stopień zagrożenia zniszczeniem, degradacją lub utratą;
+    - kompletność zasobu oraz znaczenie wybranych obiektów dla zachowania kontekstu i spójności kolekcji lub
+    dokumentowanego zjawisk;
+    - znaczenie zasobu dla badań naukowych, edukacji, dokumentowania dziedzictwa lub innych form jego ponownego
+    wykorzystania;
+    - możliwość istotnego zwiększenia społecznego dostępu do zasobu w wyniku jego digitalizacji.
+ d) W przypadku obiektów objętych ochroną prawnoautorską Wnioskodawca powinien na etapie składania wniosku wykazać
+    możliwość uzyskania praw lub zgód niezbędnych do przeprowadzenia pełnego procesu digitalizacji oraz udostępnienia
+    rezultatów.
+ e) Obiekty planowane do digitalizacji powinny być uprzednio zinwentaryzowane i posiadać podstawowe dane umożliwiające
+    ich jednoznaczną identyfikację. Zaleca się dołączenie do wniosku wykazu obiektów planowanych do digitalizacji.
+ f) W przypadku digitalizacji zabytków nieruchomych zaleca się konsultację wyboru obiektów oraz zakresu planowanej
+    digitalizacji z Narodowym Instytutem Dziedzictwa w celu ograniczenia ryzyka powielania realizowanych lub planowanych
+    działań digitalizacyjnych.
+ g) W przypadku gdy stan zachowania wybranych obiektów wymaga ich przygotowania lub zabezpieczenia przed
+    digitalizacją, dopuszcza się wykonanie niezbędnych prac konserwatorskich wyłącznie w zakresie umożliwiającym
+    bezpieczne przeprowadzenie procesu digitalizacji. Program nie służy finansowaniu kompleksowej konserwacji lub
+    restauracji obiektów. Koszty przygotowania i zabezpieczenia konserwatorskiego (w tym zakup materiałów do konserwacji
+    i archiwizacji digitalizowanych zasobów) nie mogą przekroczyć 20% kwoty wnioskowanej.
+    W przypadku projektów wieloletnich ww. limit przewidziany jest na dany rok realizacji zadania (nie sumuje się dla całego
+    projektu).
+
+3. Digitalizacja
+
+ a) Cyfrowe odwzorowania powinny być wykonane zgodnie z właściwymi dla danego rodzaju zasobu zaleceniami
+    i wytycznymi dotyczącymi digitalizacji udostępnionymi na stronie Programu.
+ b) Digitalizacja powinna być prowadzona z zastosowaniem technik i parametrów właściwych dla danego rodzaju zasobów,
+    w szczególności:
+    - w zakresie digitalizacji 2D z wykorzystaniem fotografii cyfrowej lub skanowania,
+    - w zakresie digitalizacji 3D z wykorzystaniem w szczególności fotogrametrii, skanowania laserowego lub metod
+    z oświetleniem strukturalnym, w wyniku których powstanie metryczny trójwymiarowy model MESH zawierający teksturę
+    odwzorowującą wygląd obiektu.
+ c) W ramach zadania nie dopuszcza się ponownej digitalizacji obiektów zdigitalizowanych. W uzasadnionych sytuacjach,
+    w przypadku obiektów szczególnie cennych o unikatowym charakterze, posiadających dokumentację dwuwymiarową,
+    która jest niewystarczająca dla pełnego odwzorowania istotnych cech obiektu, dopuszcza się wykonanie digitalizacji
+    uzupełniającej z zastosowaniem profesjonalnych technik digitalizacji trójwymiarowej. Wówczas stosowne uzasadnienie
+    należy umieścić w treści wniosku.
+ d) W przypadku digitalizacji 3D zwłaszcza zabytków architektury zakres zadania powinien obejmować wykonanie
+    kompletnej dokumentacji cyfrowej obiektu tj. zarówno jego bryły zewnętrznej w tym elewacji, dachu, etc. jak
+    i przestrzeni wewnętrznych, przy czym dokumentacja ta nie może ograniczać się do wybranych, reprezentacyjnych lub
+    ogólnodostępnych części obiektu, ale powinna obejmować również przestrzenie istotne do odwzorowania jego konstrukcji
+    tj. klatki schodowe, poddasza, więźbę dachową etc.
+ e) Proces digitalizacji powinien prowadzić do wytworzenia kopii wzorcowej dokumentacji cyfrowej o jakości
+    i parametrach umożliwiających jej długoterminowe przechowywanie oraz ponowne wykorzystanie m.in. do tworzenia
+    kopii użytkowych bez konieczności ponownej digitalizacji obiektu. W przypadku digitalizacji 3D integralną część
+    dokumentacji cyfrowej stanowią również materiały źródłowe pozyskane w procesie digitalizacji, które powinny zostać
+    zarchiwizowane w zakresie i jakości umożliwiającej ich długoterminowe przechowywanie, ponowne przetwarzanie wraz
+                                                                                                                                    30
+
+
+
+
+    z wytworzeniem modelu 3D i jego kolejnych wersji użytkowych.
+ f) Wnioskodawca jest zobowiązany zapewnić kontrolę jakości rezultatów digitalizacji na etapie ich wytwarzania i odbioru.
+                                                                                                                                    Strona
+Programy KiDN 2027                                                                                        program KULTURA CYFROWA
+ g) Kopia wzorcowa każdego obiektu zdigitalizowanego w ramach zadania, wraz z wymaganymi metadanymi oraz informacją
+    o statusie prawnym, musi zostać przekazana właściwemu Centrum Kompetencji do spraw digitalizacji lub jego następcy
+    prawnemu tj. do:
+    - Biblioteki Narodowej – Centrum Kompetencji w zakresie digitalizacji zasobów bibliotecznych,
+    - Narodowego Archiwum Cyfrowego – Centrum Kompetencji w zakresie digitalizacji zasobów archiwalnych,
+    - Narodowego Instytutu Dziedzictwa – Centrum Kompetencji w zakresie digitalizacji zasobów zabytków,
+    - Narodowego Instytutu Muzeów – Centrum Kompetencji w zakresie digitalizacji zasobów muzealiów,
+    - Filmoteki Narodowej-Instytutu Audiowizualnego – Centrum Kompetencji w zakresie digitalizacji zasobów
+    audiowizualnych.
+ h) Kopie wzorcowe należy przekazać w terminie umożliwiającym ich weryfikację przez wskazane we wniosku
+    Centrum Kompetencji ds. digitalizacji, nie później niż 30 dni przed zakończeniem realizacji zadania,
+    a w przypadku zadań wieloletnich – nie później niż 30 dni przed zakończeniem każdego roku realizacji,
+    w którym wykonano cyfrowe odwzorowania.
+ i) Obowiązkowo w harmonogramie zadania należy uwzględnić przekazanie kopii wzorcowych do właściwego Centrum
+    Kompetencji ds. digitalizacji. W przypadku różnorodnych kolekcji możliwe jest przekazanie kopii wzorcowej do kilku
+    instytucji pełniących funkcję Centrum Kompetencji, zgodnie z zakresem ich kompetencji.
+ j) Warunkiem rozliczenia środków finansowych Ministra jest przedłożenie wraz z raportem rozliczeniowym potwierdzenia
+    przekazania kopii wzorcowych do właściwego Centrum Kompetencji.
+
+4. Opracowanie merytoryczne zasobów i metadane
+
+ a) Każdy obiekt zdigitalizowany w ramach zadania powinien zostać opracowany i opisany metadanymi w zakresie
+    niezbędnym do jego jednoznacznej identyfikacji, wyszukiwania, zarządzania, długoterminowego przechowywania,
+    udostępniania i ponownego wykorzystania.
+ b) Zakres i struktura metadanych powinny być dostosowane do rodzaju digitalizowanego zasobu oraz zgodne z przyjętymi
+    standardami. Metadane powinny obejmować, odpowiednio do charakteru zasobu, informacje opisowe, administracyjne,
+    techniczne oraz dotyczące statusu prawnego.
+ c) Metadane powinny być przygotowywane w sposób umożliwiający ich wymianę, agregację i wykorzystanie w innych
+    systemach informatycznych.
+ d) W ramach zadania dopuszcza się uzupełnienie lub dostosowanie istniejących metadanych w zakresie niezbędnym do ich
+    prawidłowego opracowania, archiwizacji, udostępnienia i ponownego wykorzystania cyfrowych odwzorowań. Program nie
+    służy finansowaniu podstawowej inwentaryzacji zbiorów i ich katalogowania.
+ e) W ramach zadania dopuszcza się również przygotowanie materiałów niezbędnych do ich publikacji i zwiększenia
+    dostępności, w szczególności plików użytkowych, wyników OCR, transkrypcji, napisów, audiodeskrypcji oraz tekstów
+    alternatywnych. Materiały te powinny być powiązane z właściwymi obiektami cyfrowymi i, o ile pozwalają na to przepisy
+    prawa, udostępnione wraz z nimi.
+ f) Działania o których mowa powyżej (lit. d-e), mają charakter uzupełniający i nie mogą stanowić głównego przedmiotu
+    zadania.
+
+5. Udostępnianie rezultatów
+
+ a) Beneficjenci zobowiązani są do bezpłatnego udostępnienia online nie mniej niż 90% zasobu będącego
+    przedmiotem digitalizacji. Udostępnienie to musi nastąpić w trakcie realizacji zadania, a zatem być przewidziane
+    w harmonogramie umieszczonym we wniosku. Udostępnienie mniej niż 100% zasobu w ramach zadania musi być
+    uzasadnione względami formalno-prawnymi.
+ b) Udostępnione zbiory powinny być opatrzone metadanymi obejmującymi co najmniej wskazany poniżej zakres
+    jednostek informacji tj.: numer identyfikacyjny, typ obiektu, nazwa/tytuł obiektu, twórca, opis skrócony, data,
+    miejsce, materiał, wymiary/czas trwania, rodzaj rekordu, właściciel obiektu, licencja. Szczegółowe wytyczne zawarto
+    w zaleceniach udostępnionych na stronie Programu.
+ c) Zdigitalizowane zasoby wraz z metadanymi powinny być udostępniane z wykorzystaniem istniejących platform,
+    w szczególności prowadzonych przez Centra Kompetencji ds. digitalizacji, krajowych lub regionalnych agregatorów
+    danych oraz dostępnych bibliotek cyfrowych. Przy wyborze sposobu udostępniania należy w pierwszej kolejności
+    wykorzystywać istniejące rozwiązania zapewniające trwałość, interoperacyjność, możliwość wyszukiwania
+    i ponownego wykorzystania danych.
+ d) W ramach zadania nie przewiduje się tworzenia nowych stron internetowych lub portali wyłącznie na potrzeby
+    udostępniania rezultatów digitalizacji, jeśli możliwe jest wykorzystanie istniejących rozwiązań. Udostępnienie
+    zasobów wyłącznie za pośrednictwem strony internetowej lub portalu prowadzonego przez Wnioskodawcę jest
+    dopuszczalne, jeżeli nie istnieje zewnętrzna platforma właściwa dla danego rodzaju zasobu albo publikacja na takiej
+    platformie nie jest możliwa ze względów technicznych lub formalnych. W takim przypadku Beneficjent powinien
+    zapewnić możliwość wymiany lub agregacji metadanych oraz długoterminową trwałość i dostępność rezultatów.
+ e) Wszystkie rezultaty powstałe w ramach projektu, które służą zwiększeniu dostępności lub możliwości ponownego
+    wykorzystania zdigitalizowanych zasobów, w szczególności wyniki OCR, transkrypcje, napisy, audiodeskrypcje, noty
+    i inne opracowania, powinny być udostępniane wraz z zasobami, których dotyczą.
+ f) Udostępnianie rezultatów powinno odbywać się zgodnie z tzw. zasadami FAIR (Findability, Accessibility,
+    Interoperability, Reusability) tj. umożliwiać co najmniej:
+    - odnalezienie zdigitalizowanych obiektów i ich metadanych,
+    - trwały dostęp do zdigitalizowanych materiałów,
+    - wymianę lub agregację danych z wykorzystaniem powszechnie stosowanych standardów,
+    - pobranie i ponowne wykorzystanie opracowanych w ramach zadania materiałów, o ile pozwala na to ich status
+    prawny.
+                                                                                                                                    31
+                                                                                                                                    Strona
+ Programy KiDN 2027                                                                                                  program KULTURA CYFROWA
+
+
+5.30.C.3. DODATKOWY ZAKRES ZADANIA ORAZ WYMAGANIA DOTYCZĄCE DZIAŁAŃ DODATKOWYCHREALIZOWANYCH
+W RAMACH ZADANIA
+  •   Wskazane działania mogą być realizowane tylko jako zadania dodatkowe – towarzyszące zadaniom głównym, wspierającym proces
+      digitalizacji.
+  •   W zakresie objętym dofinansowaniem ze środków finansowych ministra, koszty realizacji działań dodatkowych oraz koszty osobowe
+      powiązane z realizacją działań dodatkowych nie powinny być wyższe od kosztów realizacji działań głównych.
+  •   Ostateczny podział kosztów realizowanych ze środków ministra jest zatwierdzany przez instytucję zarządzającą na etapie aktualizacji
+      wniosków.
+
+
+
+                 rodzaj działania                              charakterystyka i wymagania dotyczące realizacji działania
+
+
+
+                                                          Zakup infrastruktury (sprzętu i oprogramowania) ma na celu wspieranie działań
+                                                          polegających na digitalizacji, archiwizacji oraz udostępnianiu zasobów dziedzictwa
+                                                          kulturowego. Rodzaje kwalifikowane sprzętu i oprogramowania opisano w sekcji
+                                                          5.30.D.1.p.V).
+                      Zakup oprogramowania                Zakup nowych narzędzi (sprzętu czy oprogramowania) powinien być uzasadniony
+                                                          brakiem odpowiedniej infrastruktury albo niewystarczającymi możliwościami
+                                                          dotychczasowych rozwiązań.
+
+                                                          Zakup lub wdrożenie systemu do zarządzania zbiorami może być finansowany
+                                                          wyłącznie jako element wspierający realizację projektu digitalizacyjnego.
+                                                          Wnioskodawca powinien wykazać brak możliwości osiągnięcia rezultatów projektu
+                                                          przy wykorzystaniu dotychczas stosowanego rozwiązania. Zakup lub wdrożenie
+                                                          nowego systemu nie może być głównym celem zadania. System powinien
+                                                          zapewniać możliwość eksportu danych zgodnie z obowiązującymi standardami
+                                                          oraz interoperacyjność z innymi systemami.
+
+                       Zakup wyposażenia
+                                                          Na zakup infrastruktury (sprzętu i oprogramowania) obowiązuje limit do
+                                                          25% kwoty ze środków finansowych ministra na dany rok realizacji
+                                                          zadania (nie sumuje się dla całego projektu).
+
+
+
+
+                                                          W ramach środków finansowych ministra kwalifikowana jest modernizacja
+                                                          istniejących portali lub modułów służących udostępnianiu zdigitalizowanych
+                                                          zasobów , obejmująca w szczególności rozwój funkcjonalności:
+                                                          - wyszukiwania, prezentacji, przeglądania oraz pobierania zasobów cyfrowych,
+                                                          - dostosowanie części serwisu służącej udostępnianiu zasobów do wymagań
+                                                          dostępności cyfrowej (WCAG 2.2), w tym możliwości publikacji materiałów
+                                                          zwiększających dostępność tj. audiodeskrypcji, napisów, transkrypcji, tłumaczeń
+                                                          na polski język migowy, etc.
+                                                          - integracji z innymi systemami m.in. poprzez przygotowanie i wdrożenie
+                  Strona/portal internetowy
+                                                          mechanizmów wymiany danych typu API (pod warunkiem, że w ramach
+                                                          realizowanego projektu zostaną one faktycznie wykorzystane do integracji
+                                                          z innym zewnętrznym systemem lub portalem udostępniającym zasoby
+                                                          dziedzictwa kulturowego).
+
+                                                          Nie kwalifikują się koszty bieżącego utrzymania, administrowania, hostingu,
+                                                          serwisowania stron internetowych i portali do udostępniania zbiorów. Koszty
+                                                          te mogą być ponoszone w ramach wykazania wkładu własnego.
+                                                                                                                                               32
+                                                                                                                                               Strona
+Programy KiDN 2027                                                                                                  program KULTURA CYFROWA
+
+
+5.30.D. WYMAGANIA ODNOŚNIE MONTAŻU FINANSOWEGO ZADANIA
+D.1. Wykaz kosztów kwalifikowanych
+      1) Wykaz dotyczy wyłącznie kosztów realizowanych w ramach środków finansowych ministra. Przed wyborem konkretnych kosztów,
+         które będą finansowane w ramach środków ministra, należy też zapoznać się z sekcją D.2.
+      2) Wnioski, w przypadku których ponad 10% wnioskowanej kwoty ze środków finansowych ministra będzie przeznaczone na koszty
+         niezgodne z wykazem kosztów kwalifikowanych, będą odrzucane jako błędne formalnie.
+      3) UWAGA! Wszystkie koszty ponoszone ze środków finansowych ministra muszą zostać zaakceptowane przez instytucję
+         zarządzającą (IZ) na etapie aktualizacji wniosku zgodnie z zasadami określonymi w sekcji D.2.A.
+      4) Koszty będą finansowane w oparciu o umowy zlecenia/o dzieło wraz z rachunkiem, umowy o pracę wraz z niezbędnym
+         oddelegowaniem lub dodatkowym aneksem zwiększającym wymiar/zakres etatu, faktury, rachunki, polisy, rozliczenia.
+
+Koszty działań merytorycznych możliwe do finansowania ze środków finansowych ministra
+    I.   Wszystkie koszty, niezbędne do merytorycznej realizacji i koordynacji działań z zakresu programu wskazanych w sekcji 5.30.C.2,
+         realizowanych przez beneficjenta zgodnie z opisem przedstawionym we wniosku.
+    II. Koszty honorariów/wynagrodzeń wszystkich osób realizujących działania wskazane w pkt. I.
+   III. W zakresie określonym w pkt. I-II zgodne z programem są w również:
+   1) koszty materiałów niezbędnych do merytorycznej realizacji działań wskazanych w sekcji 5.30.C.2, tj. dysków twardych do celów
+       sporządzenia kopii wzorcowej;
+   2) koszty zakupu licencji/ nabycia autorskich praw majątkowych do zasobów będących przedmiotem zadania;
+   3) inne koszty zgodne z definicją określoną w pkt. I i II, zaakceptowane przez IZ w trybie określonym w sekcji 5.30.D.2.A.
+Uwaga: Koszty przygotowania i zabezpieczenia konserwatorskiego (w tym zakup materiałów do konserwacji i archiwizacji digitalizowanych
+zasobów) nie mogą przekroczyć 20% wnioskowanej kwoty ze środków finansowych ministra. W przypadku projektów wieloletnich ww.
+limit przewidziany jest na dany rok realizacji zadania (nie sumuje się dla całego projektu).
+
+Koszty działań technicznych i organizacyjnych możliwe do finansowania ze środków finansowych ministra
+IV.  Wszystkie koszty organizacyjne i techniczne, niezbędne do realizacji i koordynacji działań z zakresu programu wskazanych w
+     sekcji 5.30.C.2, realizowanych przez beneficjenta zgodnie z opisem przedstawionym we wniosku,
+     w szczególności:
+   1) wynajem wyposażenia - niezbędnego do działań merytorycznych wskazanych w sekcji 5.30.C.2.;
+   2) transport obiektów do/z pracowni digitalizacji (rozliczane będą na podstawie faktury za usługę transportu lub –
+      w przypadku przewozu prywatnym samochodem – na podstawie umowy użyczenia samochodu prywatnego do celów służbowych i
+      ewidencji przebiegu załączonej do umowy). Koszty te nie mogą być rozliczane na podstawie faktur za paliwo czy biletów
+      podróżnych;
+   3) zakup usług reklamowych/promocyjnych (niezgodne z programem są: działania dotyczące przygotowania gadżetów promocyjnych,
+      tj. kubki, koszulki, czapki etc.; koszty cateringu, zakupu artykułów spożywczych, opłat konferencyjnych, noclegów, delegacji
+      krajowych i zagranicznych oraz materiałów plastycznych na zajęcia edukacyjne; zakupy środków trwałych);
+   4) koszty związane z dostosowaniem formy przekazu w celu zapewnienia dostępności osobom ze szczególnymi potrzebami, o których
+      mowa w art. 2 pkt 3 ustawy z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom ze szczególnymi potrzebami (Dz.U. z 2024
+      r. poz. 1411), w tym osobom z niepełnosprawnościami;
+   5) inne koszty zgodne z definicją określoną w pkt. IV, zaakceptowane przez IZ w trybie określonym w sekcji 5.30.D.2.A.
+
+      V.   Tworzenie (zakup) infrastruktury (sprzętu i oprogramowania) na potrzeby digitalizacji w już istniejących pracowniach
+           digitalizacyjnych i na potrzeby archiwizacji i przechowywania danych cyfrowych oraz udostępniania zasobów:
+         1) zakup infrastruktury na potrzeby digitalizacji w już istniejących pracowniach digitalizacyjnych: skanery, aparaty
+            i kamery cyfrowe, zestawy komputerowe, podzespoły komputerowe, programy i systemy informatyczne współpracujące ze
+            sprzętem do digitalizacji, programy informatyczne służące do oceny jakości prowadzonej digitalizacji, wzorniki,
+            oprzyrządowanie techniczne służące procesowi digitalizacji, oprogramowanie do opracowania zasobów do udostępniania;
+         2) zakup infrastruktury na potrzeby archiwizacji i przechowywania danych cyfrowych oraz udostępniania zasobów: serwery,
+            macierze dyskowe, biblioteki taśmowe, urządzenia telekomunikacyjne, programy i systemy informatyczne, nośniki danych;
+         3) usługi w zakresie instalacji, konfiguracji zakupionego sprzętu oraz oprogramowania wraz z przeprowadzeniem szkoleń z
+            obsługi;
+         4) kwalifikowane będą wyłącznie koszty wyraźnie wydzielone jako koszty dotyczące zakupu infrastruktury (sprzętu i
+            oprogramowania) przeznaczonego do digitalizacji, udostępniania i archiwizacji do 25% środków finansowych
+            ministra. Koszty przekraczające 25% wnioskowanej kwoty ze środków finansowych ministra będą traktowane jako koszty
+            niekwalifikowane.            Limit             25%          kosztów          na          rozbudowę         infrastruktury
+            w przypadku projektów wieloletnich przewidziany jest na dany rok realizacji (nie sumuje się dla całego projektu).
+            (NIEKWALIFIKOWANE są koszty zakupu pamięci USB, powerbanków, dronów, stołów/ekranów multimedialnych, łączy
+            internetowych, etc.).
+      VI. Na etapie aktualizacji wniosku instytucja zarządzająca może zażądać obniżenia lub wycofania wydatków na koszty określone w
+           pkt. V.1-3 w przypadku stwierdzenia, że przeznaczenie kosztów nie spełnia wymogów określonych w pkt. V.4.
+
+Koszty dodatkowe możliwe do finansowania ze środków finansowych ministra
+  VII. Koszty, do których wnioskodawca sporządzi uzasadnienie we wniosku, wykazując potrzebę ich ponoszenia, w związku z realizacją
+         lub koordynacją działań z zakresu programu wskazanych w sekcji 5.30.C.2, realizowanych przez beneficjenta zgodnie z opisem
+         przedstawionym we wniosku, w szczególności:
+       1) koszty obsługi biurowej;
+       2) koszty obsługi prawnej/PR/finansowej – z zastrzeżeniem pkt. IX.1;
+       3) koszty przygotowania i druku plakatu informacyjnego wynikającego z rozporządzenia Rady Ministrów z dnia 7 maja 2021 r. w
+           sprawie określenia działań informacyjnych podejmowanych przez podmioty realizujące zadania finansowane lub dofinansowane
+           z budżetu państwa lub z państwowych funduszy celowych (Dz.U. z 2021 r. poz. 953 z późn. zm.);
+       4) inne koszty zgodne z definicją określoną w pkt. VII, zaakceptowane przez IZ w trybie określonym w sekcji D.2.A.
+ VIII.   Koszty, o których mowa w pkt. VII:
+       1) ogółem, dla całego zadania, nie mogą przekroczyć ani 10% środków MKiDN, ani kwoty 30 000 zł;
+       2) do limitu wskazanego w pkt. 1 wlicza się również, z zastrzeżeniem pkt. IX.1, honoraria i wynagrodzenia,
+           w przypadku, gdy ich wypłata jest dokonywana w ramach kosztów określonych w pkt. VII.
+                                                                                                                                              33
+
+
+
+
+  IX.        Niezgodne z wykazem kosztów kwalifikowanych są:
+           1) koszty prowadzenia konta i przelewów bankowych;
+                                                                                                                                              Strona
+
+
+
+
+           2) wszystkie inne rodzaje kosztów niezgodne z pkt. I-VIII.
+Programy KiDN 2027                                                                                                     program KULTURA CYFROWA
+5.30. D.2. WYMAGANIA DODATKOWE DOTYCZĄCE MONTAŻU FINANSOWEGO ZADANIA
+D.2.A. Informacje dodatkowe odnośnie kosztów ponoszonych ze środków finansowych MKiDN
+
+    I.    Na etapie aktualizacji wniosku instytucja zarządzająca lub Departament Finansowy dokonują ostatecznej weryfikacji
+          kosztów ponoszonych w ramach przyznanych środków finansowych ministra pod kątem ich zgodności z zakresem
+          programu.
+    II.   W związku z pkt. I instytucja zarządzająca może zażądać zmiany wysokości danego kosztu lub jego całkowitego usunięcia z
+          zakresu finansowanego ze środków MKiDN, w przypadku, gdy w ocenie instytucji zarządzającej wysokość danego kosztu będzie
+          nieproporcjonalna do pozostałych kosztów realizacji zadania lub dany koszt będzie niezgodny
+          z realizacją celów wiodących zadania. Może to dotyczyć wszystkich kosztów wskazanych w sekcji D.1.,
+          a w szczególności:
+          1) kosztów wynagrodzeń/honorariów;
+          2) kosztów promocji;
+          3) kosztów organizacyjnych i technicznych.
+
+D.2.A. Informacje dodatkowe odnośnie do kosztów finansowanych bez udziału środków MKiDN
+
+     I.   Jako inne źródła finansowania zadania mogą być kwalifikowane – umowy barterowe ujęte w ewidencji księgowej
+          wnioskodawcy/beneficjenta.
+
+    II.   Jako inne źródła finansowania zadania nie mogą być kwalifikowane:
+          1) wycena pracy wolontariuszy;
+          2) wycena wkładu rzeczowego;
+          3) wkład finansowy współorganizatorów zadania i inne środki finansowe, które na etapie realizacji zadania nie zostaną ujęte w
+             ewidencji księgowej wnioskodawcy/ beneficjenta.
+
+5.30.E. KRYTERIA OCENY WARTOŚCI MERYTORYCZNEJ WNIOSKÓW
+
+
+Ocena podstawowa
+
+
+•    W przypadku kryterium o złożonej charakterystyce na wysokość punktacji wpłynąć może zarówno spełnianie wielu elementów ujętych w
+     charakterystyce, jak i koncentracja na wybranych spośród nich.
+
+
+
+
+                                          kryteria oceny                                                         punktacja
+
+a) Znaczenie i wartość zasobów przeznaczonych do digitalizacji. Ocena znaczenia
+   zasobów dziedzictwa kulturowego objętych zadaniem, w szczególności ich wartości
+   historycznej, naukowej, artystycznej, dokumentacyjnej lub społecznej, unikatowości oraz
+   znaczenie dla zachowania dziedzictwa kulturowego dla przyszłych pokoleń.
+
+b) Dobór i reprezentatywność kolekcji. Ocena zasadności wyboru obiektów do digitalizacji,
+   w tym przyjętych kryteriów wyboru oraz kompletności, spójności lub reprezentatywności
+   wybranej kolekcji.
+
+c) Potencjał wykorzystania rezultatów projektu. Ocena możliwości ponownego                                       0-60 pkt.
+   wykorzystania powstałej w ramach zadania dokumentacji cyfrowej jako trwałego
+   i wiarygodnego źródła danych, w szczególności działalności badawczej, edukacyjnej, ochronie
+   dziedzictwa oraz szeroko pojętych sektorach kreatywnych;
+
+d) Proces digitalizacji. Ocena prawidłowości zaplanowania procesu digitalizacji, w tym
+   adekwatności doboru technik i parametrów digitalizacji do rodzaju i specyfiki zasobów,
+   zgodności z obowiązującymi standardami oraz sposobu opracowania metadanych, archiwizacji
+   i zabezpieczenia kopii wzorcowych.
+                                                                                                                                                 34
+                                                                                                                                                 Strona
+Programy KiDN 2027                                                                                                            program KULTURA CYFROWA
+Rekomendacja eksperta
+
+•   Ocenę w kategorii „Rekomendacja eksperta” uzyskują wyłącznie wnioski, które uzyskają ocenę co najmniej 45 pkt. w kategorii „Ocena podstawowa”.
+•   W przypadku kryterium o złożonej charakterystyce na wysokość punktacji wpłynąć może zarówno spełnianie wielu elementów ujętych w
+    charakterystyce, jak i koncentracja na wybranych spośród nich.
+
+
+
+                                           kryteria oceny                                                               punktacja
+Zadanie wyróżnia się na tle innych pozytywnie ocenionych przez eksperta z uwagi na:
+
+a) Spójność i adekwatność koncepcji realizacji zadania. Ocena realności harmonogramu,
+   sposobu organizacji i zarządzania zadaniem, podziału odpowiedzialności oraz kompetencji
+   osób i partnerów zaangażowanych w jego realizację.
+
+b) Adekwatność kosztów do zakresu i rezultatów zadania. Ocena zasadności planowanych
+   kosztów do zakresu, specyfiki i rezultatów zadania oraz racjonalności poszczególnych kategorii
+   wydatków.
+
+                                                                                                                        0-40 pkt.
+c) Sposób udostępnienia i dostępność rezultatów zadania. Ocena zakresu
+   i sposobu udostępnienia zasobów, zapewnienia interoperacyjności, otwartości oraz możliwości
+   ponownego wykorzystania materiałów cyfrowych.
+
+d) Wykorzystanie istniejących zasobów i infrastruktury. Ocena stopnia wykorzystania
+   istniejącej    infrastruktury    technicznej,     systemów,       repozytoriów,    portali
+   i innych dostępnych rozwiązań oraz zasadności tworzenia lub pozyskiwania nowych rozwiązań
+   na potrzeby zadania.
+
+
+                                                                                punktacja ogółem:                      0-100 pkt.
+
+
+
+
+                                                                                                                                                        35
+                                                                                                                                                        Strona
+Programy KiDN 2027                                                                                                           program KULTURA CYFROWA
+5.30.F. WYMAGANIA DOTYCZĄCE AKTUALIZACJI WNIOSKÓW
+5.30.F.1 Instrukcja sporządzenia aktualizacji wniosku
+
+
+                wymogi dla beneficjenta                                                        opis
+Złożenie aktualizacji wniosku w SOP i przesłanie wydruku     Należy wygenerować PDF dokumentu w SOP i przesłać go w wersji
+Potwierdzenia złożenia aktualizacji wniosku wraz z           papierowej lub przez e-Doręczenia. Instytucja zarządzająca akceptuje też
+podpisami osób upoważnionych.                                pełny wydruk wniosku.
+Przesłanie obowiązkowych załączników.                        Patrz sekcja 5.30.F.2.
+
+
+
+Składając aktualizację wniosku w SOP beneficjent zobowiązany jest do:
+   • niezwiększania procentowego udziału dofinansowania ze środków ministra w stosunku do całkowitego budżetu zadania;
+   • zachowania całkowitej zgodności kosztów realizowanych w ramach dofinansowania ze środków ministra z wykazem kosztów
+      kwalifikowanych
+
+Termin złożenia aktualizacji w SOP.
+W przypadku zadań, które uzyskały środki finansowe ministra w trybie konkursowym:
+    • jeśli realizacja zadania rozpoczyna się w terminie krótszym niż miesiąc od dnia rozstrzygnięcia naboru aktualizację należy
+       przesyłać niezwłocznie po uzyskaniu informacji o przyznaniu środków;
+    • w przypadku pozostałych zadań, aktualizację należy przesłać na minimum 1 miesiąc przed terminem rozpoczęcia realizacji
+       zadania, ale nie później niż do 30 września 2027 r.
+W przypadku zadań, na realizację których środki finansowe ministra przyznano w trybie rezerwy ministra po rozstrzygnięciu naboru
+instytucja zarządzająca określa datę przesłania aktualizacji w SOP.
+
+
+
+5.30.F.2 Wykaz załączników składanych przez beneficjenta na etapie aktualizacji wniosku
+
+                                                  standardowy sposób przesłania
+                     załącznik                                                                         przesłanie załącznika w SOP
+                                                           załącznika
+                                                 Należy dostarczyć tylko wówczas, gdy
+                                                 podmiot posiada statut/akt założycielski
+                                                 lub umowę spółki. Dotyczy w                  Należy przesłać kopię załącznika w wersji
+Kopia statutu/aktu założycielskiego/umowy
+                                                 szczególności organizacji pozarządowych i    papierowej, kopia powinna mieć poświadczenie
+spółki                                           instytucji kultury. Konieczność przesłania   zgodności z oryginałem przez osoby uprawnione;
+                                                 załącznika wskazuje instytucja               lub
+                                                 zarządzająca.                                w wersji elektronicznej za pośrednictwem e-
+                                                                                              doręczeń, załącznik powinien być podpisany
+                                                                                              kwalifikowanym podpisem elektronicznym przez
+                                                 Dotyczy w szczególności organizacji
+Kopia odpisu z właściwego rejestru, dekretu o                                                 osoby uprawnione.
+                                                 pozarządowych, instytucji kultury, spółek
+powołaniu podmiotu lub innego dokumentu
+                                                 (odpis z rejestru) oraz kościołów i
+potwierdzającego osobowość prawną                związków wyznaniowych (dekret).              UWAGA! Zamiast wersji papierowej lub wysłanej
+                                                                                              przez e-Doręczenia, Instytucja Zarządzająca może
+                                                 Należy dostarczyć jedynie wówczas, gdy       zażądać wysłanie kopii dokumentu tylko jako
+                                                 podmiot        reprezentuje      osoba       załącznika do formularza elektronicznego w SOP.
+Pełnomocnictwo dla osób upoważnionych do
+                                                 nieuprawniona przez statut lub zapis w
+reprezentacji podmiotu                           odpowiednim rejestrze.
+
+
+                                                 Załącznik nieobowiązkowy.
+                                                 Oświadczenia należy dostarczyć w SOP i przez e-Doręczenia wyłącznie w przypadku jeśli
+                                                 beneficjent posiada kwalifikowany podpis elektroniczny zgodny przepisami ROZPORZĄDZENIA
+Oświadczenie o elektronicznym procedowaniu       PARLAMENTU EUROPEJSKIEGO I RADY (UE) NR 910/2014 z dnia 23 lipca 2014 r. w sprawie
+sprawy                                           identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku
+                                                 wewnętrznym oraz uchylające dyrektywę 1999/93/WE i Ustawy z dnia 5 września 2016 r. o
+                                                 usługach zaufania oraz identyfikacji elektronicznej (Dz.U. z 2024 r. poz. 1725) i jest
+                                                 zainteresowany elektronicznym procedowaniem sprawy.
+
+
+
+                                                 Należy dostarczyć, jeśli beneficjent zadeklarował współpracę z partnerem we wniosku będącym
+Kopia umowy partnerskiej                         przedmiotem oceny. Liczba umów partnerskich musi odpowiadać ilości
+                                                 zadeklarowanych Partnerów zadania.
+
+
+
+
+Oświadczenie o stosowaniu się do standardów,
+jako minimalnych wymagań zawartych w
+Katalogach Dobrych Praktyk i Standardach
+Digitalizacji dotyczących poszczególnych typów   Wzór stosownego oświadczenia dostępny jest na stronie programu.
+zbiorów oraz
+o statusie prawnym zbioru przeznaczonego do
+opracowania/digitalizacji/udostępnienia
+                                                                                                                                                       36
+                                                                                                                                                       Strona
+

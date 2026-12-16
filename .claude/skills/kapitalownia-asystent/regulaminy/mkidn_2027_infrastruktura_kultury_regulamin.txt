@@ -1,0 +1,684 @@
+Źródło: https://www.gov.pl/attachment/5c37908d-6f1a-4417-aac8-5276b1c87b43 (strona https://www.gov.pl/web/kultura/infrastruktura-kultury-2027), pobrano 16.12.2026 ok. 00:15 UTC; pdftotext -layout; TYLKO część „Specyfikacja” (zał. 5); część wspólna ogłoszenia jest w mkidn_2027_gry_wideo_regulamin.txt
+
+
+Programy KiDN 2027                                                                                       program INFRASTRUKTURA KULTURY
+
+
+5.31. Program rządowy Infrastruktura kultury. Specyfikacja
+5.31.A.1. PODSTAWOWE INFORMACJE O PROGRAMIE
+
+                                      Departament Szkolnictwa Artystycznego
+ Instytucja zarządzająca:             Ministerstwo Kultury i Dziedzictwa Narodowego
+                                      ul. Krakowskie Przedmieście 15, 00-071 Warszawa
+
+
+
+                                      patrz sekcja 5.31.A.2.
+
+ Podmioty uprawnione do               Wszystkich beneficjentów dotyczy obowiązek prowadzenia wyodrębnionej ewidencji
+ składania wniosków:                  księgowej środków finansowych ministra oraz wydatków dokonywanych z tych
+                                      środków.
+
+
+
+
+ Wiodący zakres merytoryczny:         Infrastruktura
+
+
+
+ Zakres terytorialny                  realizacja zadania, w zakresie objętym dofinansowaniem ze środków finansowych
+ realizowanych zadań:                 ministra, odbywa się na terytorium Rzeczypospolitej Polskiej.
+
+
+
+                                      jeden wnioskodawca może złożyć maksymalnie 1 wniosek w programie, do limitu są
+ Limit składanych wniosków            wliczane wnioski, które uzyskały środki finansowe ministra w trybie wieloletnim w
+                                      roku 2025 i 2026.
+
+
+
+                                      •   zadania 1-roczne (01.01.2027 - 31.12.2027)
+ Terminy realizacji zadań             •   zadania 2-letnie (01.01.2027 - 31.12.2028)
+                                      •   zadania 3-letnie (01.01.2027 - 31.12.2029)
+
+
+
+                                      •   dofinansowanie ze środków ministra może zostać udzielone w reżimie pomocy
+                                          publicznej, zgodnie art. 53 rozporządzenia Komisji (UE) nr 651/2014 z dnia 17
+                                          czerwca 2014 r. 13;
+ Pomoc publiczna:                     •   dofinansowanie ze środków ministra może zostać udzielone w reżimie pomocy de
+                                          minimis, zgodnie z rozporządzeniem Komisji (UE) 2023/2831 z dnia 13 grudnia
+                                          2023 r. w sprawie stosowania art. 107 i 108 Traktatu o funkcjonowaniu Unii
+                                          Europejskiej do pomocy de minimis.
+
+
+
+
+                                      na etapie naboru wymagane jest:
+                                      • złożenie wniosku elektronicznego w systemie SOP.
+                                      na etapie naboru:
+                                      • nie są wymagane załączniki, natomiast Instytucja Zarządzająca może zwrócić się o
+                                         dostarczenie w wyznaczonym przez siebie terminie wszystkich lub wybranych
+                                         załączników wskazanych w sekcji 5.31.F.
+ Formularze/załączniki                na etapie naboru można złożyć:
+                                      • dodatkowe załączniki na temat zadania, o których mowa w §5 ust.2 Regulaminu
+                                         naboru.
+                                      na etapie sporządzania umowy wymagane jest:
+                                      • złożenie aktualizacji wniosku w systemie SOP
+                                      • złożenie załączników do aktualizacji.
+                                                                                                                                          27
+                                                                                                                                          Strona
+
+
+
+
+13 Patrz §6 Ogłoszenia.
+Programy KiDN 2027                                                                                             program INFRASTRUKTURA KULTURY
+5.31.A.2. – UPRAWNIENI WNIOSKODAWCY
+Z sektora finansów publicznych
+ państwowe instytucje kultury w tym instytucje współprowadzone przez ministra i JST wpisane w rejestrze instytucji kultury, dla
+ których organizatorem jest minister
+
+samorządowe instytucje kultury w tym instytucje współprowadzone przez ministra i JST wpisane w rejestrze instytucji kultury,
+dla których organizatorem jest minister
+z wyłączeniem:
+
+•   domów kultury, ośrodków kultury, centrów kultury i sztuki;
+•   bibliotek posiadających status samorządowej instytucji kultury, w skład których wchodzą domy kultury, ośrodki kultury, centra
+    kultury i sztuki;
+•   gminnych bibliotek publicznych będących samodzielnymi instytucjami kultury, dla których organem założycielskim jest
+    odpowiednio: gmina wiejska, gmina miejsko-wiejska, powiat bez ograniczenia liczby mieszkańców, gmina miejska do 200
+    tys. mieszkańców.
+
+jednostki samorządu terytorialnego
+
+z wyłączeniem:
+
+•   JST jako organizator dla: domów kultury, ośrodków kultury, centrów kultury i sztuki;
+•   JST jako organizator: bibliotek, w skład których wchodzą domy kultury, ośrodki kultury, centra kultury i sztuki;
+•   JST jako organizator dla gminnych bibliotek publicznych będących samodzielnymi instytucjami kultury, działających w: gminie
+    wiejskiej, gminie miejsko-wiejskiej, powiecie bez ograniczenia liczby mieszkańców, gminie miejskiej do 200 tys. mieszkańców;
+
+
+
+Spoza sektora finansów publicznych
+organizacje pozarządowe
+kościoły i związki wyznaniowe oraz ich osoby prawne
+
+
+
+
+                                                                                                                                                28
+                                                                                                                                                Strona
+Programy KiDN 2027                                                                                   program INFRASTRUKTURA KULTURY
+
+
+5.31.B. CELE STRATEGICZNE I ZAKRES PROGRAMU
+
+
+
+1. Zadania finansowane w ramach programu powinny realizować cel strategicznych pn. Rozwój infrastruktury kultury i
+   dziedzictwa kulturowego - efektem realizacji wskazanego celu powinno być zapewnienie optymalnych warunków dla
+   działalności instytucji kultury oraz innych podmiotów działających w tym obszarze. Szeroki katalog działań, obejmujący
+   roboty budowlane, opracowywanie dokumentacji technicznej, zakup wyposażenia niezbędnego dla realizacji celów
+   statutowych czy renowację instrumentów muzycznych, daje możliwość finansowania zadań w obszarze sprawności
+   efektywności funkcjonowania zaplecza materiałowo-technicznego podmiotów objętych zakresem programu.
+2. Realizacja powyższego celu strategicznego może odbywać się w ramach zadania pn. Realizacja działań z zakresu
+   infrastruktury kultury, w ramach którego można zrealizować działania dotyczące rozwoju infrastruktury poprzez:
+      a) wykonanie robót budowlanych – budowy, odbudowy, rozbudowy, nadbudowy, przebudowy, montażu, remontu,
+          rozbiórki obiektu budowlanego oraz wykonanie niezbędnych urządzeń budowlanych;
+      b) zakup wyposażenia na potrzeby prowadzenia działalności kulturalnej;
+      c) renowację instrumentów muzycznych;
+      d) przygotowanie dokumentacji technicznej niezbędnej do prowadzenia inwestycji, w tym projektów architektonicznych,
+          studiów wykonalności, analiz oddziaływania na środowisko.
+3. Wszystkie zadania określone w pkt. 2 muszą być:
+   a) zgodnie z zakresem programu określonym w pkt. 4-6;
+   b) realizowane zgodnie z zaleceniami i wymogami określonymi w sekcji 5.31.C.
+4. Z zakresu programu całkowicie wyłączone są zadania dofinansowane w ramach innych programów ogłoszonych przez
+   ministra właściwego do spraw kultury i dziedzictwa narodowego oraz programów objętych finansowaniem ze środków
+   budżetu państwa realizowanych przez państwowe instytucje kultury jako zadanie własne.
+5. Dla optymalnej realizacji celu programu należy tez brać pod uwagę przedstawione niżej zagadnienia.
+   1) Ze względu na zróżnicowany stan instytucji kultury oraz innych podmiotów działających w tym obszarze, szczególnie
+      istotne jest finansowanie zadań spójnych z planem rozwoju danego podmiotu i przyczyniających się do zwiększenia jego
+      potencjału edukacyjno-animacyjnego dotyczących: poprawy stanu infrastruktury kultury zwiększającej dostęp do oferty
+      kulturalnej i podnoszącej jej atrakcyjność, wdrażania nowoczesnych technologii, wzmocnienia działalności o charakterze
+      ponadregionalnym. Założenia programu dopuszczają finansowanie zadań o charakterze interwencyjnym, związanych
+      m.in. z wdrażaniem działań zapewniających podstawowe warunki niezbędne do prowadzenia działalności, koniecznością
+      zakończenia wieloletnich inwestycji, likwidacją skutków zdarzeń losowych, klęsk żywiołowych.
+   2) Istotnym celem programu jest zwiększenie dostępności do efektów realizowanych zadań osobom ze szczególnymi
+      potrzebami, o których mowa w art. 2 pkt 3 ustawy z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom ze
+      szczególnymi potrzebami (Dz.U. z 2024 r. poz. 1411), w tym osobom z niepełnosprawnościami.
+   3) Efektem, wdrażanego w ramach programu, procesu modernizacji infrastruktury powinno być wprowadzanie wysokich
+      standardów działalności realizowanej przez instytucje kultury oraz podmioty działające w obszarze kultury, stwarzanie
+      warunków dla uczestnictwa w kulturze różnych grup społecznych oraz dążenie do zwiększenia roli tych instytucji w
+      przestrzeni publicznej i wzmacniania ich znaczenia w pobudzaniu aktywności obywatelskiej.
+6. Przy ocenie zadań istotne mogą też być czynniki nie związane bezpośrednio z wartością merytoryczną zadania, w
+   szczególności:
+   a) rola zadania w życiu kulturalnym w wymiarze lokalnym, ogólnopolskim lub regionalnym, w szczególności w zakresie
+      aktywizacji społeczności lokalnej lub współpracy na szczeblu lokalnym, ogólnopolskim i międzynarodowym;
+   b) zawarte w zadaniu pozytywne wzorce dla innych zadań o podobnym profilu i zasięgu terytorialnym;
+   c) istotne wartości społeczne w szczególności:
+           otwartość zadania na udział osób ze specjalnymi potrzebami, mniejszości i grupy o ograniczonym dostępie do
+             kultury;
+           zwiększenie potencjału podmiotu (wartość dodana/innowacyjne rozwiązania/dobre praktyk;
+          rozszerzenie i uatrakcyjnienie oferty kulturalnej oraz wdrażanie nowoczesnych technologii.
+
+
+                                                                                                                                      29
+                                                                                                                                      Strona
+Programy KiDN 2027                                                                                                         program INFRASTRUKTURA KULTURY
+5.31.C. PODSTAWOWE WYMOGI FORMALNE DLA REALIZOWANYCH ZADAŃ
+
+1. Limity finansowe i inne warunki realizacji zadania
+         preferowany maksymalny % środków MKiDN w budżecie
+   A
+         zadania                                                    80% (dotyczy osobno każdego roku realizacji zadania)
+         podstawowe limity dla wnioskowanej kwoty ze środków
+   B
+         MKIDN (minimalny/maksymalny)
+                                                                    50 000 - 700 000 zł (dotyczy osobno każdego roku realizacji zadania)
+         możliwość wnioskowania o kwotę wyższą od limitu
+   C
+         podstawowego                                               TAK
+   D     warunkowy limit wnioskowanej kwoty ze środków MKiDN
+                                                                    5 000 000 zł (dotyczy osobno każdego roku realizacji zadania)
+   E     możliwość realizacji całości zadania w formule on-line
+                                                                    NIE
+
+   F     możliwość finansowania zadań wieloletnich                  TAK – budżet wieloletni, z uwzględnieniem zobowiązań wieloletnich, nie może
+                                                                    przekroczyć 40% budżetu konkursowego
+   G     test pomocy publicznej                                                    1 wariant
+2. Szczegółowe wymagania dotyczące maksymalnego poziomu środków finansowych ministra w budżecie zadania (patrz pkt.1.A)
+   określa §10 Regulaminu naboru.
+3. W przypadku jednostek samorządu terytorialnego maksymalne dofinansowanie nie może stanowić więcej niż 80% kosztów
+   realizacji zadania zgodnie z art. 128 ust. 2 Ustawy o finansach publicznych (Dz. U. 2024 poz. 157 poz. 1530, ze zm.)
+4. Łączna kwota dotacji przyznanych w kolejnych latach na dofinansowanie inwestycji realizowanej przez jednostkę niezaliczaną do
+   sektora finansów publicznych, o której mowa w art. 132 ust. 2 pkt 4, ze środków niepochodzących z budżetu Unii Europejskiej nie
+   może być wyższa niż 50% planowanej wartości kosztorysowej inwestycji, chyba że odrębne ustawy stanowią inaczej - art. 133
+   Ustawy o finansach publicznych (Dz. U. 2024 poz. 1530, ze zm)
+5. Podstawowy limit wnioskowanej kwoty ze środków finansowych ministra (patrz pkt. 1.B.) określa zakres kwot, które mogą być
+   rekomendowane w trybie konkursowym.
+6. Formularz elektroniczny umożliwia złożenie wniosku o przyznanie środków finansowych ministra powyżej maksymalnej kwoty
+   wnioskowanej (patrz pkt. 1.D.) ale kwota powyżej limitu podstawowego może być przyznana wyłącznie w trybie rezerwy Ministra.
+7. Złożenie wniosku na kwotę powyżej limitu wskazanego w pkt. 1.B. wymaga dodatkowego uzasadnienia.
+8. UWAGA! Instytucja zarządzająca zastrzega sobie możliwość:
+      a) odrzucenia wniosku z kwotą wnioskowaną powyżej kwoty podstawowej – w przypadku braku (czytelnego) uzasadnienia
+          we wniosku dotyczącego kwoty powyżej limitu podstawowego;
+       b) obniżenia oceny wniosku z kwotą wnioskowaną powyżej kwoty podstawowej – w przypadku rażących braków
+          w zakresie szczegółowości i rzetelności w opisie merytorycznego i finansowego zakresu zadania.
+9. Zasady stosowania wariantu testu pomocy publicznej (patrz pkt. 1.G) zostały określone w załączniku nr 4 do ogłoszenia pn.
+   „Zasady udzielania środków finansowych ministra na warunkach określonych przepisami dotyczącymi pomocy publicznej i pomocy
+   de minimis”.
+
+
+
+
+5.31.D. WYMAGANIA ODNOŚNIE MONTAŻU FINANSOWEGO ZADANIA
+5.31.D1. – Wykaz kosztów kwalifikowanych
+• Wykaz dotyczy kosztów realizowanych w ramach całego budżetu zadania.
+• Wnioski, w przypadku których ponad 10% budżetu całego zadania będzie przeznaczone na koszty niezgodne z wykazem kosztów
+  kwalifikowanych, będą odrzucane jako błędne formalnie.
+• Możliwe jest finansowanie kosztów bieżących i inwestycyjnych.
+• Przed wyborem konkretnych kosztów, które będą finansowane w ramach środków ministra, należy zapoznać się z Wytycznymi w
+  zakresie kwalifikacji zadań inwestycyjnych do programów rządowych „Infrastruktura kultury”, „Infrastruktura Szkolnictwa
+  Artystycznego” oraz „Infrastruktura domów kultury” na 2027 rok. Dokument jest dostępny na stronie internetowej MKIDN w zakładce
+  programu.
+
+            Zakres zadania                                                Opis kosztów kwalifikowanych
+                                              Koszty podstawowe:
+                                              – wykonanie robót budowlanych – budowy, odbudowy, rozbudowy, nadbudowy,
+                                                 przebudowy, montażu, remontu, rozbiórki obiektu budowlanego oraz wykonanie
+                                                 niezbędnych urządzeń budowlanych;
+                                              – budowa – wykonanie obiektu budowlanego w określonym miejscu, a także odbudowa,
+                                                 rozbudowa, nadbudowa obiektu budowlanego;
+                                              – roboty budowlane – prowadzenie prac polegających na budowie, przebudowie, montażu,
+                                                 remoncie lub rozbiórce obiektu budowlanego;
+                                              – przebudowa – wykonanie robót budowlanych, w wyniku których następuje zmiana
+                                                 parametrów użytkowych lub technicznych istniejącego obiektu budowlanego, z wyjątkiem
+I. Wykonanie prac budowlanych
+                                                 charakterystycznych parametrów, jak: kubatura, powierzchnia zabudowy, wysokość,
+                                                 długość, szerokość bądź liczba kondygnacji;
+                                              – remont – wykonywanie w istniejącym obiekcie budowlanym robót budowlanych
+                                                 polegających na odtworzeniu stanu pierwotnego, a niestanowiących bieżącej konserwacji,
+                                                 przy czym dopuszcza się stosowanie wyrobów budowlanych innych niż użyto w stanie
+                                                 pierwotnym;
+                                              – urządzenia budowlane – urządzenia techniczne związane z obiektem budowlanym,
+                                                                                                                                                            30
+
+
+
+
+                                                 zapewniające możliwość użytkowania obiektu zgodnie z jego przeznaczeniem, jak
+                                                                                                                                                            Strona
+
+
+
+
+                                                 przyłącza i urządzenia instalacyjne, w tym służące oczyszczeniu lub gromadzeniu ścieków,
+                                                 a także przejazdy, ogrodzenia, place postojowa i place pod śmietniki.
+Programy KiDN 2027                                                                                        program INFRASTRUKTURA KULTURY
+                                    Koszty dodatkowe:
+                                    – nadzór budowlany/inwestorski/autorski – kontrola obiektów i procesów budowlanych;
+                                    – wykonanie i umieszczenie tablicy informacyjnej dotyczącej projektu;
+                                    –  koszty postępowania przetargowego.
+                                    Koszty podstawowe dotyczące zakupu środków trwałych służących wielokrotnemu
+                                    wykorzystaniu, takich jak:
+                                    – instrumenty (nowe i używane) oraz akcesoria muzyczne;
+                                    – sprzęt komputerowy i oprogramowanie;
+                                    – urządzenia biurowe;
+                                    – meble;
+                                    – systemy zabezpieczające przed kradzieżą/włamaniem/pożarem w obiektach nie wpisanych
+                                       do rejestru zabytków prowadzonych przez Wojewódzkiego Konserwatora Zabytków;
+                                    – systemy monitoringu i telewizji przemysłowej;
+                                    − rolety, żaluzje, kotary;
+                                    – sprzęt/system nagłośnieniowy, oświetleniowy, multimedialny;
+                                    – wyposażenie pracowni specjalistycznych, np. pracowni plastycznych (sztalugi, antyramy,
+                                       piece ceramiczne, koła garncarskie itp.), muzycznych, baletowych, krawieckich,
+                                       scenograficznych, fotograficznych (aparaty fotograficzne, obiektywy, lampy, statywy,
+                                       akcesoria ciemniowe itp.), filmowych, multimedialnych (tablice interaktywne, sprzęt audio-
+                                       video, komputerowy, czytniki, tablety, oprogramowanie itp.), sal wystawowych (gabloty,
+II. Zakup wyposażenia
+                                       systemy ekspozycyjne, manekiny itp.); sal teatralnych i kinowych (fotele teatralno-kinowe,
+                                       kurtyny, żaluzje, rolety, wyposażenie audio-video, rampy oświetleniowe, zaplecze
+                                       techniczne itp.); panele akustyczne;
+                                    – wyposażenie służące organizacji imprez plenerowych (np. scena, podesty sceniczne,
+                                       balustrady, schody, zadaszenia, generatory prądu);
+                                    – specjalistyczny sprzęt umożliwiający osobom ze szczególnymi potrzebami, w tym osobom
+                                       z niepełnosprawnościami dostęp do oferty kulturalnej (w tym sprzęt komputerowy wraz z
+                                       oprogramowaniem, pętle indukcyjne, audioprzewodniki, systemy Tour Guide z
+                                       nadajnikami, tyflomapy i tyflografiki, lupy elektroniczne i powiększalniki, przenośne
+                                       taborety, krzesła muzealne, krzesła ewakuacyjne);
+                                    – inne środki trwałe niezbędne do prowadzenia działalności kulturalnej.
+                                    Dodatkowe koszty:
+                                    – montaż/instalacja/uruchomienie/konfiguracja zakupionego sprzętu lub wyposażenia
+                                    –   dostawy zakupionego sprzętu lub wyposażenia; dostawy zakupionego sprzętu lub
+                                       wyposażenia;
+                                    – wykonanie i umieszczenie tablicy informacyjnej dotyczącej projektu;
+                                    − projekt aranżacji wnętrz;
+                                    − koszty postępowania przetargowego.
+
+                                    Koszty podstawowe dotyczące renowacji instrumentów muzycznych (za wyjątkiem
+                                    wpisanych do rejestru zabytków ruchomych prowadzonych przez Wojewódzkiego
+                                    Konserwatora Zabytków):
+                                    −   koszty wykonania prac przy renowacji instrumentów muzycznych;
+                                    −   koszty wykonania prac organmistrzowskich.
+III. Renowacja instrumentów
+muzycznych                          Koszty dodatkowe:
+                                    −   koszty wykonania dokumentacji technicznej niezbędnej do renowacji instrumentów
+                                        muzycznych (w tym projektu aranżacji wnętrz);
+                                    −   koszty postępowania przetargowego;
+                                    −   montaż/dostawa/strojenie/intonacja instrumentu/ów;
+                                    −   wykonanie i umieszczenie tablicy informacyjnej dotyczącej projektu.
+
+
+                                    Przygotowanie dokumentacji technicznej/ekspertyz niezbędnych do prowadzenia
+                                    inwestycji:
+                                     −  projekt architektoniczny;
+                                     −  dokumentacja branżowa
+                                     −  studium wykonalności;
+                                     −  analiza oddziaływań na środowisko;
+IV. Przygotowanie dokumentacji
+                                     −  projekt aranżacji wnętrz;
+technicznej
+                                     −  projekt adaptacji akustycznej/ekspertyza akustyczna;
+                                     −  audyt dostępności architektonicznej;
+                                     −  inna dokumentacja techniczna.
+
+                                    Koszty dodatkowe:
+                                    −   koszty postępowania przetargowego;
+                                    −   wykonanie i umieszczenie tablicy informacyjnej dotyczącej projektu.
+
+5.31.D2. – Wykaz kosztów niekwalifikowanych
+            Zakres zadania                                  Opis kosztów niekwalifikowanych
+                                    Koszty niekwalifikowane dotyczą:
+    I.     Wykonanie prac           – kosztów osobowych (podróży służbowych, honorariów, wynagrodzeń za prowadzenie i
+           budowlanych              rozliczenie zadania) z wyjątkiem kosztów nadzoru budowlanego/inwestorskiego/autorskiego oraz
+                                    kosztów instalacji systemu urządzeń, oprogramowania);
+    II.    Zakup wyposażenia        – kosztów administracyjnych (obsługi biurowej, rozmów telefonicznych);
+                                    – kosztów eksploatacji bieżącej obiektu (opłat za prąd, wodę, gaz, wywóz nieczystości);
+    III.   Renowacja instrumentów
+                                                                                                                                           31
+
+
+
+
+                                    – kosztów promocji (z wyjątkiem kosztów związanych z wykonaniem i umieszczeniem tablic
+           muzycznych
+                                    informacyjnych, w tym tablicy informacyjnej wynikającej z rozporządzenia Rady Ministrów z dnia
+                                                                                                                                           Strona
+
+
+
+
+                                    7 maja 2021 r. w sprawie określenia działań informacyjnych podejmowanych przez podmioty
+Programy KiDN 2027                                                                                            program INFRASTRUKTURA KULTURY
+    IV.    Przygotowanie dokumentacji   realizujące zadania finansowane lub dofinansowane z budżetu państwa lub z państwowych
+           technicznej                  funduszy celowych (Dz.U. z 2021 r. poz. 953 z późn. zm.));
+                                        – kosztów organizacji cateringu podczas uroczystości związanych z odbiorem obiektu, czy
+                                        promocją zadania;
+                                        – kosztów zakupu urządzeń gastronomicznych, sprzętu AGD i naczyń;
+                                        – kosztów zakupu sejfów/kas pancernych;
+                                        – kosztów wykonania/zakupu makiet obiektów;
+                                        – kosztów zakupu materiałów budowalnych (konstrukcyjnych, izolacyjnych, instalacyjnych,
+                                        wykończeniowych) stosowanych do wykonania prac budowlanych, jako wyodrębnionego kosztu;
+                                        – kosztów zakupu narzędzi ręcznych i elektronarzędzi;
+                                        – kosztów przeprowadzenie konkursów architektonicznych (w tym nagród/wyróżnień, kosztów
+                                        sądu konkursowego).
+                                        – kosztów zakupu i renowacji strojów (ludowych, mundurów, itp.), eksponatów muzealnych,
+                                        rekwizytów,
+                                        - kosztów renowacji mebli;
+                                        – kosztów zakupu książek, czasopism i innych zasobów bibliotecznych, płyt CD/DVD/BD,
+                                        czytników;
+                                        – kosztów prac budowlanych przy formach trwałego upamiętnienia, w tym zakupu/wykonania
+                                        pomników, tablic pamiątkowych, popiersi, rzeźb, murali i innych;
+                                        – kosztów związanych z pracami przy zbiornikach wodnych i terenach zielonych (wycinka drzew,
+                                        konserwacja i nasadzanie zieleni) wraz z zakupem maszyn, urządzeń, narzędzi używanych do
+                                        ich pielęgnacji;
+                                        – kosztów zakupu usług informatycznych (koszty informatyczne oraz programistyczne, koszty
+                                        tworzenia: programów, systemów informatycznych, baz danych, stron internetowych, portali,
+                                        ekspozycji multimedialnych, hostingu, dostosowania form przekazu do potrzeb osób ze
+                                        szczególnymi potrzebami, w tym osób z niepełnosprawnościami);
+                                        – środki transportu dalekiego/zewnętrznego: środki transportu lądowego: pojazdy szynowe,
+                                        pojazdy samochodowe, pojazdy jednośladowe (motocykle, rowery, hulajnogi elektryczne);
+                                        urządzenia transportu osobistego, urządzenia wspomagające ruch; środki transportu wodnego:
+                                        śródlądowego, morskiego; środki transportu lotniczego; środki transportu specjalnego
+                                        (poduszkowiec, amfibia);
+                                        – środki transportu bliskiego/wewnętrznego (urządzenia dźwigowo-transportowe): urządzenia
+                                        dźwigowe (dźwignice), urządzenia transportowe (wózki i przenośniki).
+                                        – kosztów zakupu telefonów komórkowych;
+                                        – kosztów zakupu zabawek, gier planszowych, puzzli, konsol do gier, sprzętu sportowo-
+                                        rekreacyjnego, itd.;
+                                        – kosztów zakupu sprzętu medycznego i rehabilitacyjnego;
+                                        –    kosztów administracyjnych opłat związanych z uzyskiwaniem stosowanych pozwoleń
+                                        budowlanych;
+                                        – kosztów opłat dodatkowych naliczanych przy zakupie sprzętu sprowadzanego spoza terytorium
+                                        Polski (cła, podatku VAT od importu, opłat skarbowych, frachtu kolejowego i drogowego,
+                                        pełnomocnictw i innych);
+                                        – kosztów ubezpieczenia zakupionego wyposażenia;
+                                        – kosztów szkoleń.
+                                        W przypadku obiektów zabytkowych wpisanych do rejestru wojewódzkiego
+                                        konserwatora zabytków w niniejszym programie nie będą dofinansowywane
+                                        następujące prace:
+                                        1) sporządzenie ekspertyz technicznych i konserwatorskich;
+                                        2) przeprowadzenie badań konserwatorskich, architektonicznych lub archeologicznych;
+                                        3) wykonanie dokumentacji konserwatorskiej;
+                                        4) opracowanie programu prac konserwatorskich i restauratorskich;
+                                        5) wykonanie projektu budowlanego zgodnie z przepisami Prawa budowlanego;
+                                        6) sporządzenie projektu odtworzenia kompozycji wnętrz;
+                                        7) zabezpieczenie, zachowanie i utrwalenie substancji zabytku;
+                                        8) stabilizacja konstrukcyjna części składowych zabytku lub ich odtworzenie w zakresie
+                                        niezbędnym dla zachowania tego zabytku;
+                                        9) odnowienie lub uzupełnienie tynków i okładzin architektonicznych albo ich całkowite
+                                        odtworzenie,
+                                        z uwzględnieniem charakterystycznej dla tego zabytku kolorystyki;
+                                        10) odtworzenie zniszczonej przynależności zabytku, jeżeli odtworzenie to nie przekracza 50%
+                                        oryginalnej substancji tej przynależności;
+                                        11) odnowienie lub całkowite odtworzenie okien, w tym ościeżnic i okiennic, zewnętrznych odrzwi
+                                        i drzwi, więźby dachowej, pokrycia dachowego, rynien i rur spustowych;
+                                        12) modernizacja instalacji elektrycznej w zabytkach drewnianych lub w zabytkach, które
+                                        posiadają oryginalne, wykonane z drewna części składowe i przynależności;
+                                        13) wykonanie izolacji przeciwwilgociowej;
+                                        14) uzupełnianie narysów ziemnych dzieł architektury obronnej oraz zabytków archeologicznych
+                                        nieruchomych o własnych formach krajobrazowych;
+                                        15) działania zmierzające do wyeksponowania istniejących, oryginalnych elementów
+                                        zabytkowego układu parku lub ogrodu;
+                                        16) zakup materiałów konserwatorskich i budowlanych, niezbędnych do wykonania prac i robót
+                                        przy zabytku wpisanym do rejestru, o których mowa w pkt 7-15;
+                                        17) zakup i montaż instalacji przeciwwłamaniowej oraz przeciwpożarowej i odgromowej
+                                                                                                                                               32
+                                                                                                                                               Strona
+Programy KiDN 2027                                                                                                 program INFRASTRUKTURA KULTURY
+5.31.D3. – WYMAGANIA DODATKOWE DOTYCZĄCE MONTAŻU FINANSOWEGO ZADANIA
+D3a. – Informacje dodatkowe odnośnie kosztów ponoszonych ze środków finansowych MKiDN
+
+  I.    Na etapie aktualizacji wniosku instytucja zarządzająca dokonuje ostatecznej weryfikacji kosztów ponoszonych w
+        ramach przyznanych środków finansowych ministra pod kątem ich zgodności z zakresem programu.
+ II.    W związku z pkt. I instytucja zarządzająca może zażądać zmiany wysokości danego kosztu lub jego całkowitego usunięcia z
+        zakresu finansowanego ze środków MKiDN, w przypadku, gdy w ocenie instytucji zarządzającej wysokość danego kosztu będzie
+        nieproporcjonalna do pozostałych kosztów realizacji zadania lub dany koszt będzie niezgodny
+        z realizacją celów strategicznych zadania. Może to dotyczyć wszystkich kosztów wskazanych w sekcji D1.
+
+
+
+D3b. – Informacje dodatkowe odnośnie do kosztów finansowanych bez udziału środków MKiDN
+        Jako inne źródła finansowania zadanie nie mogą być kwalifikowane:
+           1) wycena pracy wolontariuszy,
+           2) wycena wkładu rzeczowego,
+           3) wkład finansowy współorganizatorów zadania i inne środki finansowe, które na etapie realizacji zadania nie zostaną ujęte w
+               ewidencji księgowej wnioskodawcy/ beneficjenta.
+
+
+
+
+5.31.E. KRYTERIA OCENY WARTOŚCI MERYTORYCZNEJ WNIOSKÓW
+
+  Ocena podstawowa
+  •    W przypadku kryterium o złożonej charakterystyce na wysokość punktacji wpłynąć może zarówno spełnianie wielu elementów ujętych w
+       charakterystyce, jak i koncentracja na wybranych spośród nich.
+
+                                           kryteria oceny                                                        punktacja
+       a) Ocena zdolności wnioskodawcy do prowadzenia działań inwestycyjnych (na podstawie
+          opisu zadań inwestycyjnych zrealizowanych w czasie 3 ostatnich lat i/lub
+          zapewnienia odpowiedniego wsparcia merytorycznego na etapie planowania i
+          realizacji inwestycji).
+       b) Korzyści wynikające z realizacji zadania dla wnioskodawcy i odbiorców (m.in.
+          adekwatność podjętych działań do sytuacji, w której znajduje się wnioskodawca,
+          zwiększenia potencjału wnioskodawcy, wartość dodana, innowacyjne
+          rozwiązania, dobre praktyki, rozszerzenie i uatrakcyjnienie oferty kulturalnej,
+          wdrażanie nowoczesnych technologii).                                                                   0-60 pkt.
+       c) Kompleksowość i spójność koncepcji, jasno określone cele i oczekiwane korzyści
+          wynikające z realizacji zadania.
+       d) Ocena realności kosztorysu, wskazanie we wniosku powiązania wydatków z
+          konkretnymi działaniami w obrębie zadania (niezbędność wydatku),
+          adekwatność wysokości planowanych kosztów do skali zadania, liczby odbiorców,
+          nakładu pracy i innych obiektywnych wskaźników (adekwatność wydatku),
+          efektywność i racjonalność wydatków.
+
+
+
+
+  Rekomendacja eksperta
+  •    Ocenę w kategorii „Rekomendacja eksperta” uzyskują wyłącznie wnioski, które uzyskają ocenę co najmniej 45 pkt. w kategorii „Ocena
+       podstawowa”.
+  •    W przypadku kryterium o złożonej charakterystyce na wysokość punktacji wpłynąć może zarówno spełnianie wielu elementów ujętych w
+       charakterystyce, jak i koncentracja na wybranych spośród nich.
+                                           kryteria oceny                                                        punktacja
+
+
+       a) Walory merytoryczne zadania wyróżniają zadanie w kontekście innych pozytywnie
+          ocenionych przez eksperta zadań z tego samego regionu/województwa/miasta.
+       b) Walory merytoryczne zadania wyróżniają zadanie w kontekście innych pozytywnie
+          ocenionych przez eksperta zadań o podobnym zakresie działania.
+       c) Walory merytoryczne zadania wyróżniają zadanie w kontekście innych pozytywnie
+          ocenionych przez eksperta zadań z tej samej kategorii wnioskodawców.
+       d) Tematyka lub forma zadania jest unikalna w kontekście innych pozytywnie ocenionych                     0-40 pkt.
+          przez eksperta zadań.
+       e) Zadanie zostało zaprojektowane z uwzględnieniem dostępności
+       f) dla osób ze szczególnymi potrzebami, o których mowa w ustawie z dnia 19 lipca 2019
+          r. o zapewnianiu dostępności osobom ze szczególnymi potrzebami, w tym osób z
+          niepełnosprawnościami.
+                                                                                                                                                    33
+
+
+
+
+                                                                             punktacja ogółem:                  0-100 pkt.
+                                                                                                                                                    Strona
+Programy KiDN 2027                                                                                                 program INFRASTRUKTURA KULTURY
+
+
+
+5.31.F. WYMAGANIA DOTYCZĄCE AKTUALIZACJI WNIOSKÓW
+5.31.F.1 Instrukcja sporządzenia aktualizacji wniosku
+
+                   wymogi dla beneficjenta                                                      opis
+Złożenie aktualizacji wniosku w SOP i przesłanie wydruku         Należy wygenerować PDF dokumentu w SOP i przesłać go w wersji
+Potwierdzenia złożenia aktualizacji wniosku wraz z podpisami     papierowej lub przez e-Doręczenia. Instytucja zarządzająca akceptuje
+osób upoważnionych.                                              też pełny wydruk wniosku.
+Przesłanie obowiązkowych załączników.                            Patrz sekcja 5.31.F.2.
+
+
+                                                                 Załącznik nieobowiązkowy.
+                                                                 Oświadczenia należy dostarczyć w SOP i przez e-Doręczenia wyłącznie w
+                                                                 przypadku jeśli beneficjent posiada kwalifikowany podpis elektroniczny
+                                                                 zgodny przepisami ROZPORZĄDZENIA PARLAMENTU EUROPEJSKIEGO I RADY
+                                                                 (UE) NR 910/2014 z dnia 23 lipca 2014 r. w sprawie identyfikacji
+Oświadczenie o elektronicznym procedowaniu sprawy
+                                                                 elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na
+                                                                 rynku wewnętrznym oraz uchylające dyrektywę 1999/93/WE i Ustawy z dnia
+                                                                 5 września 2016 r. o usługach zaufania oraz identyfikacji elektronicznej
+                                                                 (Dz.U. z 2024 r. poz. 1725) i jest zainteresowany elektronicznym
+                                                                 procedowaniem sprawy.
+
+
+
+
+Składając aktualizację wniosku w SOP beneficjent zobowiązany jest do:
+   • niezwiększania procentowego udziału dofinansowania ze środków ministra w stosunku do całkowitego budżetu zadania;
+   • zachowania całkowitej zgodności kosztów realizowanych w ramach dofinansowania ze środków ministra z wykazem kosztów
+      kwalifikowanych
+
+Termin złożenia aktualizacji w SOP.
+W przypadku zadań, które uzyskały środki finansowe ministra w trybie konkursowym:
+    • jeśli realizacja zadania rozpoczyna się w terminie krótszym niż miesiąc od dnia rozstrzygnięcia naboru aktualizację należy
+       przesyłać niezwłocznie po uzyskaniu informacji o przyznaniu środków;
+    • w przypadku pozostałych zadań, aktualizację należy przesłać na minimum 1 miesiąc przed terminem rozpoczęcia realizacji
+       zadania, ale nie później niż do 30 września 2027 r.
+W przypadku zadań, na realizację których środki finansowe ministra przyznano w trybie rezerwy ministra po rozstrzygnięciu naboru
+instytucja zarządzająca określa datę przesłania aktualizacji w SOP.
+
+
+
+
+5.31.F.2 Wykaz załączników składanych przez beneficjenta na etapie aktualizacji wniosku
+
+F.2.A. Zasady przesyłania załączników
+
+
+
+
+W przypadku załączników określonych w sekcjach F.2.B i F2.C. :
+
+    1. Należy przesłać kopię załączników w wersji papierowej, kopia powinna mieć poświadczenie zgodności z oryginałem przez
+       osoby uprawnione;
+       lub
+       w wersji elektronicznej za pośrednictwem e-doręczeń, załącznik powinien być podpisany kwalifikowanym podpisem
+       elektronicznym przez osoby uprawnione.
+    2. Instytucja Zarządzająca może zażądać wysłanie kopii dokumentu jako załącznika do formularza elektronicznego w SOP.
+                                                                                                                                                    34
+                                                                                                                                                    Strona
+Programy KiDN 2027                                                                                                   program INFRASTRUKTURA KULTURY
+
+
+
+F.2. B. Wykaz załączników składanych przez beneficjenta na etapie aktualizacji wniosku (ze względu na zakres
+zadania)
+                                                                                                Zakres zadania
+                                                                                                        Zakup                 Przygotowanie
+                                                                           Wykonanie prac       wyposażenia/Renowacja         dokumentacji
+                                                                            budowlanych             instrumentów                techniczne
+                                                                                                     muzycznych
+                           Załączniki
+Kopia dokumentu potwierdzającego posiadanie przez
+wnioskodawcę tytułu prawnego do nieruchomości (poświadczona                      TAK                       NIE                      TAK
+za zgodność z oryginałem)
+
+
+Kopia pozwolenia na budowę/zgłoszenia prac budowlanych
+potwierdzona za zgodność z oryginałem (w przypadku, gdy na
+prowadzone prace nie jest wymagane pozwolenie na budowę ani
+                                                                                 TAK                       NIE                      NIE
+zgłoszenie prac budowlanych, należy załączyć oświadczenie
+beneficjenta, że planowane prace nie wymagają powyższych
+dokumentów) poświadczona za zgodność z oryginałem
+
+
+Szczegółowa kalkulacja kosztów                                                   TAK                       TAK                      TAK
+
+Wartość kosztorysowa inwestycji budowlanej                                      TAK*                       NIE                      NIE
+
+Kopia decyzji o wpisie do rejestru zabytków prowadzonego przez
+wojewódzkiego konserwatora zabytków (poświadczona za                           TAK**                       NIE                      NIE
+zgodność z oryginałem)
+
+Kopia pozwolenia wojewódzkiego konserwatora zabytków na
+prowadzenie prac wraz z zaleceniami konserwatorskimi,
+                                                                               TAK**                       NIE                      NIE
+określającymi zakres i sposób prowadzenia planowanych przy
+zabytkach prac (poświadczona za zgodność z oryginałem)
+
+* załącznik wymagany wyłącznie dla podmiotów spoza sektora finansów publicznych (organizacji pozarządowych oraz kościołów i związków wyznaniowych)
+** należy dołączyć jedynie wówczas, gdy obiekt budowlany, którego dotyczy zadanie, jest wpisany do rejestru zabytków prowadzonego przez
+wojewódzkiego konserwatora zabytków, patrz też sekcje 5.31.D.1 i D.2
+
+
+
+
+F.2 C. Wykaz załączników składanych przez beneficjenta na etapie aktualizacji wniosku (ze względu na formę
+prawną)
+                                                                          Załączniki
+         Rodzaj podmiotu                     Kopia statutu/aktu           Kopia odpisu           Pełnomocnictwo dla        Kopia dokumentu
+                                             założycielskiego lub     z właściwego rejestru      osób upoważnionych        potwierdzającego
+                                                umowy spółki            (potwierdzona za           do reprezentacji            prawo do
+                                              (potwierdzona za             zgodność z                 podmiotu             reprezentowania
+                                                 zgodność z                oryginałem)                                        podmiotu
+                                                 oryginałem)
+
+
+
+     samorządowa instytucja kultury                  TAK                       TAK                        NIE                      TAK*
+
+
+      państwowa instytucja kultury                   TAK                       TAK                        NIE                      TAK*
+
+
+  jednostka samorządu terytorialnego                 TAK                        NIE                      TAK                       TAK*
+
+
+         organizacja pozarządowa                     TAK                       TAK                        NIE                      TAK*
+
+
+     kościół lub związek wyznaniowy                  NIE                       TAK                       TAK                       TAK*
+
+
+* należy dostarczyć jedynie wówczas, gdy podmiot reprezentuje osoba nieuprawniona przez statut lub zapis w odpowiednim rejestrze
+                                                                                                                                                      35
+                                                                                                                                                      Strona
+Programy KiDN 2027                                                                                                program INFRASTRUKTURA KULTURY
+
+
+
+F.2 D. Wykaz załączników składanych przez beneficjenta na etapie aktualizacji wniosku – pomoc publiczna
+
+                                             O konieczności przesłania załącznika w SOP i wersji papierowej (lub przez e-Doręczenia)
+                                             decyduje instytucja zarządzająca – w zależności od wyniku I etapu testu pomocy publicznej.
+                                             Formularz należy wypełnić wyłącznie w wersji elektronicznej i przesłać na adres poczty
+ Szczegółowa informacja dotycząca pomocy     elektronicznej wskazany przez instytucje zarządzającą. UWAGA! W przypadku konieczności
+ publicznej                                  przedstawienia szczegółowych informacji na potrzeby sporządzenia testu pomocy publicznej
+                                             instytucja zarządzająca może wystąpić do beneficjenta o przedstawienie informacji w osobnym
+                                             piśmie. Formularz załącznika jest dostępny na stronie internetowej ministerstwa w zakładce
+                                             programu.
+
+
+ Formularz informacji przedstawianych przy
+ ubieganiu się o pomoc inną niż pomoc w      Należy dostarczyć w SOP i wersji papierowej (lub przez e-Doręczenia) wyłącznie w
+                                             przypadku, jeśli beneficjent występuje jako przedsiębiorstwo w rozumieniu art. 1 załącznika I do
+ rolnictwie lub rybołówstwie, pomoc de
+                                             rozporządzenia Komisji (UE) nr 651/2014 14 i otrzymuje dofinansowanie ze środków MKiDN jako
+ minimis lub pomoc de minimis w rolnictwie   pomoc publiczną.
+ lub rybołówstwie
+
+
+                                             Należy dostarczyć w SOP i wersji papierowej (lub przez e-Doręczenia)wyłącznie w
+ Formularz informacji przedstawianych przy   przypadku, jeśli beneficjent występuje jako przedsiębiorstwo w rozumieniu art. 1 załącznika I do
+ ubieganiu się o pomoc de minimis            rozporządzenia Komisji (UE) nr 651/2014 i otrzymuje dofinansowanie ze środków MKiDN jako
+                                             pomoc de minimis.
+
+
+
+
+                                                                                                                                                   36
+                                                                                                                                                   Strona
+14
+     Patrz §6 Ogłoszenia.
+
