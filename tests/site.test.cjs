@@ -240,6 +240,23 @@ test('wysyłka bez JavaScriptu przekierowuje na stronę podziękowania', async (
   assert.equal(r.headers.get('location'), '/dziekujemy/');
 });
 
+test('zgłoszenie z formularza MKiDN 2027 ma w temacie program i wynik', async () => {
+  const post = body => fetch(base + '/api/formularz.php', { method: 'POST', headers: { Accept: 'application/json', 'Content-Type': 'application/x-www-form-urlencoded', 'X-Forwarded-For': '1' }, body: new URLSearchParams(body) });
+  const wspolne = { rodzaj: 'firma', firma_forma: 'Spółka (KRS)', firma_staz: 'Działalność: Tak, aktywna', firma_branza: 'MKiDN 2027, Gry wideo', firma_cel: 'Grywalny prototyp gry', wojewodztwo: 'mazowieckie', budzet: 'Od 150 do 300 tys. zł', zrodlo: 'mkidn-strona-mkidn', opis: 'TEST zgłoszenia MKiDN, nie jest to zgłoszenie klienta.', email: 'test@example.com', zgoda: 'tak' };
+  let r = await post({ ...wspolne, mkidn_program: 'Gry wideo', mkidn_wynik: 'kwalifikuje się' });
+  assert.equal(r.status, 200);
+  let m = lastMail();
+  assert.equal(m.subject, '[TEST] MKiDN 2027, Gry wideo, kwalifikuje się: Firma lub spółka, mazowieckie');
+  assert.match(m.body, /Program MKiDN 2027: Gry wideo/);
+  assert.match(m.body, /Źródło zgłoszenia: mkidn-strona-mkidn/);
+  // wartości spoza listy nie trafiają do tematu
+  r = await post({ ...wspolne, mkidn_program: 'Cokolwiek', mkidn_wynik: 'wygrana' });
+  assert.equal(r.status, 200);
+  m = lastMail();
+  assert.equal(m.subject, '[TEST] Zgłoszenie ze strony: Firma lub spółka, mazowieckie');
+  assert.doesNotMatch(m.body, /Program MKiDN/);
+});
+
 test('menu mobilne otwiera się i zamyka klawiszem Escape', async () => {
   const p = await browser.newPage({ viewport: { width: 390, height: 844 } });
   try {

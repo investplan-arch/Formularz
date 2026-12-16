@@ -19,6 +19,7 @@ bezpośrednio na GitHubie (ikona ołówka przy pliku).
 | `faq.md` | częste pytania (każde pytanie zaczyna się od `###`) |
 | `kontakt.md` | formularz kwalifikacyjny i tekst obok niego |
 | `feniks-poz.md` | strona usługi FEnIKS dla przychodni z formularzem (rodzaj `poz` zaznaczony z góry; treść przed `<!-- formularz -->` idzie nad formularz) |
+| `programy-ministra-kultury.md` | strona usługi Programy Ministra Kultury 2027 (Gry wideo, Moda, Design, Nowe media), przycisk prowadzi do formularza `mkidn/` |
 | `zamow.md` | cennik i zamówienie (usługi są w `site/uslugi.json`) |
 | `platnosc.md` | strona przed płatnością 850 zł (link do wysyłania klientom zamiast buy.stripe.com) |
 | `zamowienie.md` | ankieta po płatności (adres powrotu ze Stripe) |

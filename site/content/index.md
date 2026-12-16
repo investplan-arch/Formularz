@@ -45,6 +45,14 @@ Trwa III nabór grantów NFZ FEnIKS dla POZ, do 7 stycznia 2027 r. Przychodnia m
 [Wniosek FEnIKS dla przychodni](/feniks-poz/)
 :::
 
+::: section note
+## Tworzysz gry, modę, design albo nowe media?
+
+Do 18 stycznia 2027 r. trwa nabór do czterech programów Ministra Kultury dla sektorów kreatywnych. Firma, fundacja albo stowarzyszenie może dostać od 25 do 400 tys. zł na prototyp, kolekcję, targi albo szkolenia w 2027 roku. Sprawdzamy, czy projekt pasuje do programu, i przygotowujemy wniosek.
+
+[Programy Ministra Kultury 2027](/programy-ministra-kultury/)
+:::
+
 
 ::: nabory
 ## Nabory, które kończą się wkrótce

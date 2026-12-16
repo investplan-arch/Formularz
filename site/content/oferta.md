@@ -53,6 +53,9 @@ Przygotowujemy wnioski do konkursów grantowych, pomagamy zaplanować działania
 ### Przychodnie POZ {#poz}
 Przygotowujemy wnioski o grant NFZ FEnIKS dla POZ na sprzęt medyczny, sprzęt IT i dostosowanie pomieszczeń. Dobieramy zakres z katalogu NFZ i uzasadniamy wszystkie kryteria obowiązkowe. [Wniosek FEnIKS dla przychodni](/feniks-poz/)
 
+### Branże kreatywne {#kreatywne}
+Przygotowujemy wnioski do programów Ministra Kultury Gry wideo, Moda, Design i Nowe media 2027 na prototypy, kolekcje, targi i szkolenia. Najpierw sprawdzamy, czy projekt pasuje do programu. [Programy Ministra Kultury 2027](/programy-ministra-kultury/)
+
 ### Ochotnicze Straże Pożarne {#osp}
 Pomagamy jednostkom OSP pozyskać środki na sprzęt, wyposażenie i szkolenia, między innymi z programu Fundacji ORLEN Razem dla bezpieczeństwa. [Więcej o dotacjach dla OSP](/dotacje-dla-osp/)
 :::

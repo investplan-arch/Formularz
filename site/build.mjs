@@ -593,6 +593,7 @@ ${ctaBand}
           <li><a href="/fundacje-i-stowarzyszenia/">Fundacje i stowarzyszenia</a></li><li><a href="/duze-projekty/">Duże projekty grantowe</a></li>
           <li><a href="/dotacje-dla-osp/">Dotacje dla OSP</a></li>
           <li><a href="/feniks-poz/">FEnIKS dla przychodni POZ</a></li>
+          <li><a href="/programy-ministra-kultury/">Programy Ministra Kultury 2027</a></li>
         </ul>
       </div>
       <div>
