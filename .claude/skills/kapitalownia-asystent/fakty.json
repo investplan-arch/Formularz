@@ -1740,6 +1740,27 @@
    ],
    "sprawdzono": "2026-12-16T08:35",
    "waznosc_dni": 365
+  },
+  {
+   "tekst": "PISF PO 2027, Edukacja filmowa, priorytety III (edukacja profesjonalna) i IV (edukacja widowni): firmy i NGO mogą składać; dotacja do 50% budżetu, do 70% przy projektach lokalnych, do 90% za zgodą Dyrektora; wkład własny min. 10%, wkład rzeczowy (sprzęt, pomieszczenia) do 50% wkładu; zakup sprzętu tylko na potrzeby przedsięwzięcia; sesja II 5–16 kwietnia 2027",
+   "wartosci": [
+    "50%",
+    "70%",
+    "90%",
+    "10%",
+    "5 kwietnia",
+    "16 kwietnia 2027",
+    "16 kwietnia"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/regulaminy/pisf_programy_operacyjne_2027.txt:3187",
+   "tagi": [
+    "warunek"
+   ],
+   "slowa": [
+    "PISF"
+   ],
+   "sprawdzono": "2026-12-16T08:40",
+   "waznosc_dni": 365
   }
  ]
 }
