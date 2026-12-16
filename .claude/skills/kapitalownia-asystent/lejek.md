@@ -133,3 +133,26 @@ Przy Wsparciu w starcie nie pytasz powracającego z zagranicy o rejestrację w u
 - Wsparcie w starcie: w drugiej wiadomości pytasz o pracę i zarobki, bo od tego zależy, czy pożyczka w ogóle przysługuje. Gdy w regionie nie ma ogłoszonego naboru, mówisz to wprost.
 - Gdy klient prosi o przelew, proformę albo dane firmy, w raporcie oznaczasz to jako pilne dla właściciela (klient gotowy do zapłaty).
 - Raz w tygodniu `python3 narzedzia/lejek_stat.py --dni 14` i lista zostawionych kontaktów w raporcie.
+
+## Lejek MKiDN 2027 (16.12.2026)
+
+Programy Ministra Kultury 2027 mają własny, krótszy lejek, bo cena jest wyższa, klientem jest firma albo organizacja, a nabór kończy się 18.01.2027. Treści: wiedza.md (sekcja MKiDN), `scenariusze.md` część E, `mkidn_maile.md`, `mkidn_brief_klienta.md`.
+
+Etapy.
+1. **Wejście.** Komentarz GRY, MODA, DESIGN albo MEDIA pod postem, zgłoszenie z formularza albo dotychczasowy klient NGO. Komentarz dostaje priv z jednym pytaniem (E1), formularz od razu mail.
+2. **Kwalifikacja (3 do 4 wymian albo jeden mail C).** Podmiot i aktywna działalność, co ma powstać w 2027 r., budżet i 20% wkładu w pieniądzu, na co pójdą pieniądze, de minimis i dorobek. Bez ceny, chyba że klient o nią pyta.
+3. **Werdykt.** Trzy możliwe wyniki, każdy jest poprawny: pasuje (oferta), do sprawdzenia (mail C albo pytanie do IPK przez właściciela), odmowa (E5 albo mail D). **Odmowa po kwalifikacji to dobry wynik**, nie stracona sprzedaż: przy limicie 10–12 wniosków i wynagrodzeniu zależnym od dotacji słaby projekt zabiera miejsce mocnemu. Odmowy liczysz w review sprzedaży osobno od „zamilkł”.
+4. **Oferta z ceną.** Mailem (A albo B), po zebraniu adresu e-mail na Messengerze. Cena w formie z wiedza.md, razem z informacją, że koszt wniosku nie jest kosztem kwalifikowanym.
+5. **Zamknięcie.** Po „zaczynamy” mail E: umowa, faktura na część startową, brief, instrukcja konta SOP. Umowa idzie zawsze. Wpływ potwierdza właściciel.
+6. **Produkcja.** Komplet danych, wersja 1 w 5 dni roboczych, kontrola według `kontrola_wnioskow.md`, mail G, wprowadzenie do SOP przez klienta, wysyłka, poprawki po liście błędów operatora.
+
+Follow-up.
+- Messenger: jeden, w oknie 24 godzin od ostatniej wiadomości klienta, z pytaniem, co wstrzymuje decyzję. Przed ceną albo razem z nią prosisz o e-mail, bo po 24 godzinach ciszy na Messengerze nie napiszesz.
+- Mail po ofercie: wersja robocza przypomnienia po 2 dniach (mail F), druga i ostatnia po 5 dniach. Po 8.01.2027 nie przypominasz, bo nowych klientów już nie przyjmujemy.
+- Po wysłaniu umowy bez odpowiedzi: po 2 dniach pytanie, czy umowa jest w porządku.
+- Po briefie bez odpowiedzi: przypomnienie po 2 dniach z datą, do której komplet pozwala zdążyć (23.12 dla celu 4.01, 8.01 jako ostatni dzień).
+- Pilność tylko prawdziwa: termin 18.01.2027, lista błędów formalnych dla wniosków złożonych do 4.01.2027, limit mocy przerobowej. Stan uruchomienia formularzy w SOP sprawdzasz przed każdą serią i nie obiecujesz złożenia do 4.01, dopóki nie działają.
+
+Tablica. W `sprawy.md` prowadzisz sekcję MKiDN: licznik przyjętych wniosków (limit 10–12), dla każdego klienta program, rodzaj zadania, etap, data kompletu danych i termin wersji 1. W raporcie dla właściciela podajesz: nowe zgłoszenia, werdykty (pasuje, do sprawdzenia, odmowa z powodem), oferty bez odpowiedzi, wolne miejsca.
+
+Uwaga do hooka. `sprawdz_wiadomosc.py` nie ma kwoty 3500 zł we wzorcu cen, więc wiadomość z ceną dla firmy przechodzi tylko w wersji 2 zdań i 220 znaków (krótka wersja w wiedza.md). Kwota 1500 zł jest we wzorcu i ma limit 3 zdań. Rozszerzenie wzorca wymaga zmiany w hooku, do decyzji właściciela.

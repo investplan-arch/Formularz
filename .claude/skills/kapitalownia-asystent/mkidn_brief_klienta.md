@@ -134,7 +134,7 @@ Nie przyjmujemy: gier wideo (osobny program), zwykłego filmu, serialu, teledysk
 
 ## 6. Fundacje i stowarzyszenia w pozostałych programach Ministra Kultury
 
-Zanim wyślesz brief, przeczytaj pełną specyfikację wybranego programu ze strony programu (kwoty, limit wniosków, rodzaje zadań, kryteria, załączniki) i zapisz fakty przez `narzedzia/fakt.py`. W kompendium (sekcja 11) jest tylko rozpoznanie. Blok wspólny obowiązuje w całości, a do niego te pytania.
+Zanim wyślesz brief, przeczytaj pełną specyfikację wybranego programu (`regulaminy/mkidn_2027_<program>_regulamin.txt`, a gdy pliku nie ma, ze strony programu; kwoty, limit wniosków, rodzaje zadań, kryteria, załączniki) i zapisz fakty przez `narzedzia/fakt.py`. W kompendium (sekcja 11) jest tylko rozpoznanie. Blok wspólny obowiązuje w całości, a do niego te pytania.
 
 1. * Statut albo link do niego oraz numer KRS. Czy organizacja prowadzi działalność gospodarczą?
 2. * Którego programu dotyczy wniosek i jakie zadanie ma być zrealizowane (wydarzenie, cykl zajęć, festiwal, wydawnictwo, warsztaty)?

@@ -185,7 +185,7 @@ Opcja „wprowadzamy treści na koncie klienta jego danymi logowania” nie jest
 11. Firmy dostają dotację jako pomoc de minimis, limit 300 000 euro na 3 lata, liczony ze wszystkimi innymi pomocami (2.3).
 12. Ocena do 100 pkt: ocena podstawowa 0–60, rekomendacja eksperta 0–40 tylko od 45 pkt w ocenie podstawowej, operator może odjąć do 10 pkt za nieścisłości. Minimum do rekomendacji to 60 pkt, ale w edycji IPK 2025/2026 najniższa ocena z dotacją wynosiła ok. 79–80 pkt. Trybu odwoławczego nie ma. Wyniki do 3 miesięcy od zamknięcia naboru (2.7, 2.6, 8).
 
-Dla wariantu NGO w pozostałych programach kwoty, operator i limit wniosków są inne w każdym programie (tabela w kompendium 11). Tam jest tylko rozpoznanie: przed ofertą czytasz pełną specyfikację danego programu ze strony programu i zapisujesz fakty przez `narzedzia/fakt.py`.
+Dla wariantu NGO w pozostałych programach kwoty, operator i limit wniosków są inne w każdym programie (tabela w kompendium 11). Tam jest tylko rozpoznanie: przed ofertą czytasz pełną specyfikację danego programu (`regulaminy/mkidn_2027_<program>_regulamin.txt`, a gdy pliku nie ma, ze strony programu) i zapisujesz fakty przez `narzedzia/fakt.py`. Którzy dotychczasowi klienci pasują do których programów, jest w `analizy/2026-12-16_mkidn_dopasowanie_klientow.md`.
 
 **5 pytań kwalifikujących** (kompendium 11; na Messengerze po jednym, w mailu razem).
 1. Na kogo będzie wniosek: firma z CEIDG, spółka z KRS, fundacja albo stowarzyszenie? Czy działalność jest aktywna, niezawieszona?
