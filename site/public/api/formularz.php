@@ -138,6 +138,17 @@ if ($isAlert) {
 }
 if (($_POST['powiadomienia'] ?? '') === 'tak') $rows['Zgoda na e-maile o naborach w powiecie'] = 'TAK (zaznaczona przez klienta)';
 
+// Formularz kwalifikacyjny MKiDN 2027 (formularz.kapitalownia.pl/mkidn/): program i wynik trafiają do tematu maila.
+// Pola są opcjonalne i przyjmują tylko wartości z list, więc zwykłe zgłoszenia działają bez zmian.
+$mkidnProgram = oneLine(clean('mkidn_program', 40));
+if (!in_array($mkidnProgram, ['Gry wideo', 'Moda', 'Design', 'Nowe media', 'inny program'], true)) $mkidnProgram = '';
+$mkidnWynik = oneLine(clean('mkidn_wynik', 40));
+if (!in_array($mkidnWynik, ['kwalifikuje się', 'do sprawdzenia', 'nie kwalifikuje się'], true)) $mkidnWynik = '';
+if ($mkidnProgram !== '') {
+    $rows['Program MKiDN 2027'] = $mkidnProgram;
+    if ($mkidnWynik !== '') $rows['Wynik wstępnej kwalifikacji'] = $mkidnWynik;
+}
+
 $budzet = oneLine(clean('budzet', 40));
 if ($budzet !== '') $rows['Budżet'] = $budzet;
 if (($term = oneLine(clean('termin', 40))) !== '') $rows['Termin'] = $term;
@@ -159,6 +170,7 @@ if ($errors) {
 $isTest = str_starts_with(mb_strtoupper($opis), 'TEST') || str_starts_with(mb_strtoupper($imie), 'TEST');
 
 $subject = ($isTest ? '[TEST] ' : '') . ($isOrder ? '[ZAMÓWIENIE] Ankieta po płatności: ' : ($zrodlo === 'ocena-szans' ? 'Ocena szans ze strony: ' : 'Zgłoszenie ze strony: ')) . $types[$type] . ', ' . $woj;
+if ($mkidnProgram !== '' && !$isOrder && !$isAlert) $subject = ($isTest ? '[TEST] ' : '') . 'MKiDN 2027, ' . $mkidnProgram . ($mkidnWynik !== '' ? ', ' . $mkidnWynik : '') . ': ' . $types[$type] . ', ' . $woj;
 if ($isAlert) $subject = ($isTest ? '[TEST] ' : '') . 'Alert naborów: ' . ($rows['Alert naborów, rodzaj'] ?? '') . ', ' . $woj . ', ' . $m;
 $lines = [$isOrder ? 'Ankieta po opłaceniu zamówienia. Sprawdź płatność w panelu Stripe po adresie e-mail klienta.' : 'Nowe zgłoszenie z formularza na kapitalownia.pl', ''];
 if ($imie !== '') $lines[] = 'Imię: ' . $imie;
