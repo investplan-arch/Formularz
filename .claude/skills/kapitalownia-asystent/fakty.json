@@ -1536,6 +1536,132 @@
    ],
    "sprawdzono": "2026-12-15T23:53",
    "waznosc_dni": 3
+  },
+  {
+   "tekst": "Cena Kapitałowni (właściciel 16.12.2026): wniosek do programów Ministra Kultury 2027 Gry wideo, Moda, Design, Nowe media dla firm: 3500 zł netto na start i 3% netto przyznanej dotacji po podpisaniu umowy z operatorem; bez dotacji część procentowa nie jest pobierana",
+   "wartosci": [
+    "3500 zł",
+    "3500 zł netto",
+    "3%",
+    "3 %"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md:130",
+   "tagi": [
+    "cena",
+    "MKiDN"
+   ],
+   "slowa": [
+    "Ministra Kultury",
+    "MKiDN",
+    "Programy Ministra",
+    "IPK",
+    "gry wideo",
+    "gier",
+    "moda",
+    "mody",
+    "design",
+    "nowe media",
+    "SOP",
+    "operator"
+   ],
+   "sprawdzono": "2026-12-16T01:21",
+   "waznosc_dni": 365
+  },
+  {
+   "tekst": "Cena Kapitałowni (właściciel 16.12.2026): wniosek do pozostałych programów Ministra Kultury 2027 dla fundacji i stowarzyszeń: 1500 zł na start i 2,5% przyznanej dotacji po podpisaniu umowy z operatorem; bez dotacji część procentowa nie jest pobierana",
+   "wartosci": [
+    "1500 zł",
+    "2,5%",
+    "2,5 %"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md:130",
+   "tagi": [
+    "cena",
+    "MKiDN"
+   ],
+   "slowa": [
+    "Ministra Kultury",
+    "MKiDN",
+    "Programy Ministra",
+    "IPK",
+    "gry wideo",
+    "gier",
+    "moda",
+    "mody",
+    "design",
+    "nowe media",
+    "SOP",
+    "operator"
+   ],
+   "sprawdzono": "2026-12-16T01:21",
+   "waznosc_dni": 365
+  },
+  {
+   "tekst": "Terminy wewnętrzne MKiDN 2027 (właściciel 16.12.2026): wersja 1 wniosku w 5 dni roboczych od kompletu danych i wpłaty; klientów przyjmujemy do 8 stycznia 2027 r.; klienci przyjęci do 23 grudnia 2026 r. celują w złożenie do 4 stycznia 2027 r.",
+   "wartosci": [
+    "5 dni",
+    "5 dni roboczych",
+    "8 stycznia",
+    "8.01.2027",
+    "23 grudnia",
+    "23.12.2026"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md:130",
+   "tagi": [
+    "warunek",
+    "MKiDN"
+   ],
+   "slowa": [
+    "Ministra Kultury",
+    "MKiDN",
+    "Programy Ministra",
+    "IPK",
+    "gry wideo",
+    "gier",
+    "moda",
+    "mody",
+    "design",
+    "nowe media",
+    "SOP",
+    "operator"
+   ],
+   "sprawdzono": "2026-12-16T01:21",
+   "waznosc_dni": 365
+  },
+  {
+   "tekst": "MKiDN 2027, wyliczenia i SOP z kompendium: przy dotacji 400 000 zł wkład własny 100 000 zł w budżecie 500 000 zł; przy dotacji 100 000 zł wkład 25 000 zł w budżecie 125 000 zł; konto SOP zalecane min. 36 godzin przed końcem naboru, link aktywacyjny ważny 1 godzinę, blokada 24 godziny; załącznik w SOP do 1 MB",
+   "wartosci": [
+    "100 000 zł",
+    "500 000 zł",
+    "125 000 zł",
+    "36 godzin",
+    "1 godzinę",
+    "24 godziny",
+    "1 MB",
+    "2027 roku",
+    "2027 r."
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/kompendium_mkidn_kreatywne_2027.md",
+   "tagi": [
+    "warunek",
+    "MKiDN"
+   ],
+   "slowa": [
+    "Ministra Kultury",
+    "MKiDN",
+    "Programy Ministra",
+    "IPK",
+    "gry wideo",
+    "gier",
+    "moda",
+    "mody",
+    "design",
+    "nowe media",
+    "SOP",
+    "operator"
+   ],
+   "sprawdzono": "2026-12-16T01:21",
+   "waznosc_dni": 365
   }
  ]
 }
