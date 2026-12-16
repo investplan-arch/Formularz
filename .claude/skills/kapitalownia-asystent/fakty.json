@@ -1761,6 +1761,41 @@
    ],
    "sprawdzono": "2026-12-16T08:40",
    "waznosc_dni": 365
+  },
+  {
+   "tekst": "MKiDN Edukacja kulturalna 2027: koszty dodatkowe (obsługa biurowa, prawna, PR, finansowa) ogółem nie więcej niż 10% środków MKiDN i nie więcej niż 30 000 zł; IZ może obniżyć nieproporcjonalne wynagrodzenia i promocję",
+   "wartosci": [
+    "10%",
+    "30 tys. zł",
+    "30 000 zł",
+    "30 tys zł"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/regulaminy/mkidn_2027_edukacja_kulturalna_regulamin.txt:489",
+   "tagi": [
+    "warunek"
+   ],
+   "slowa": [
+    "Edukacji kulturalnej",
+    "Edukacja kulturalna"
+   ],
+   "sprawdzono": "2026-12-16T09:43",
+   "waznosc_dni": 365
+  },
+  {
+   "tekst": "PISF PO 2027 Edukacja profesjonalna: koszty zarządzania przedsięwzięciem do 15% kwoty, koszty osobowe do 35% kwoty",
+   "wartosci": [
+    "15%",
+    "35%"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/regulaminy/pisf_programy_operacyjne_2027.txt:3266",
+   "tagi": [
+    "warunek"
+   ],
+   "slowa": [
+    "PISF"
+   ],
+   "sprawdzono": "2026-12-16T09:43",
+   "waznosc_dni": 365
   }
  ]
 }
