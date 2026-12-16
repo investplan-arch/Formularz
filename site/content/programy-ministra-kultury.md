@@ -73,7 +73,7 @@ Nikt nie może obiecać dotacji i my też tego nie robimy. Zanim przyjmiemy zlec
 
 1. **Kwalifikacja** Wypełniasz krótki formularz. Sprawdzamy formę prawną, rodzaj zadania, budżet i wkład własny, a potem odpisujemy, czy i do którego programu warto składać.
 2. **Wniosek** Układamy koncepcję zadania pod kryteria ekspertów, harmonogram i kosztorys zgodny z wykazem kosztów. Przygotowujemy treść do wszystkich pól wniosku.
-3. **Złożenie z Twojego konta** Wniosek musi wyjść z konta wnioskodawcy w systemie SOP, bo wysłanie z cudzego konta jest błędem formalnym. Zakładasz konto na swój NIP, wklejasz przygotowaną treść i klikasz wyślij. Prowadzimy Cię przez to krok po kroku.
+3. **Złożenie z Twojego konta** Wniosek musi wyjść z konta wnioskodawcy w systemie SOP, bo wysłanie z cudzego konta jest błędem formalnym. Zakładasz konto na swój NIP, a my wprowadzamy tam cały wniosek i po Twojej akceptacji go składamy.
 :::
 
 ::: section
