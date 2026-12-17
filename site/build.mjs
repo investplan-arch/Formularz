@@ -13,6 +13,7 @@ import matter from 'gray-matter';
 import { marked } from 'marked';
 import { formHtml } from './templates/form.mjs';
 import { naboryModul } from './templates/nabory.mjs';
+import * as home2 from './templates/home2.mjs';
 import { oczyscNabory } from '../narzedzia/nabory/wspolne.mjs';
 
 const root = dirname(fileURLToPath(import.meta.url));
@@ -441,7 +442,7 @@ function renderFaq(md) {
 
 // Zasoby z sumą kontrolną w nazwie (długi cache)
 const assetDir = join(root, 'assets');
-const cssSrc = readFileSync(join(assetDir, 'css', 'style.css'), 'utf8');
+const cssSrc = readFileSync(join(assetDir, 'css', 'style.css'), 'utf8') + '\n' + readFileSync(join(assetDir, 'css', 'redesign.css'), 'utf8');
 const jsSrc = readFileSync(join(assetDir, 'js', 'site.js'), 'utf8');
 const hash = s => createHash('sha256').update(s).digest('hex').slice(0, 8);
 const cssName = `assets/style.${hash(cssSrc)}.css`;
@@ -456,7 +457,8 @@ function layout(page, bodyHtml, extraHead = '') {
   const nav = site.nav.map(n => `<li><a href="${n.href}"${path.startsWith(n.href) ? ' aria-current="page"' : ''}>${n.label}</a></li>`).join('');
   const hero = page.hero || {};
   const isHome = page.layout === 'home';
-  const heroHtml = isHome ? homeHeroHtml(hero) : page.noHero ? '' : hero.image ? `<section class="hero hero--photo hero--sub">
+  const dzisIso = new Date().toISOString().slice(0, 10);
+  const heroHtml = page.heroB ? home2.heroB({ site, nb, dzis: dzisIso }) : isHome ? home2.heroA({ site }) : page.noHero ? '' : hero.image ? `<section class="hero hero--photo hero--sub">
     <img class="hero__bg" src="/assets/foto/${hero.image}-1600.webp" srcset="/assets/foto/${hero.image}-800.webp 800w, /assets/foto/${hero.image}-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="1067" fetchpriority="high" decoding="async">
     <div class="wrap hero__inner">
       ${hero.eyebrow ? `<p class="eyebrow">${esc(hero.eyebrow)}</p>` : ''}
@@ -473,7 +475,7 @@ function layout(page, bodyHtml, extraHead = '') {
       </div>
     </div>
   </section>`;
-  const ctaBand = ['contact', 'legal', 'shop'].includes(page.layout) || page.noindex ? '' : `<section class="cta-band">
+  const ctaBand = isHome || ['contact', 'legal', 'shop'].includes(page.layout) || page.noindex ? '' : `<section class="cta-band">
     <div class="wrap cta-band__inner">
       <div>
         <h2>Sprawdźmy, jakie finansowanie pasuje do Ciebie</h2>
@@ -533,11 +535,11 @@ ${page.noindex ? '' : `<link rel="canonical" href="${canonical}">`}
 <meta property="og:description" content="${esc(page.description)}">
 <meta property="og:url" content="${canonical}">
 <meta property="og:image" content="${site.url}/assets/${page.og || 'og.png'}">
-<meta name="theme-color" content="#f7f6f3">
+<meta name="theme-color" content="#f6f4ee">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="preload" href="/assets/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/source-serif-4-latin-ext-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/${cssName}">
 <noscript><link rel="stylesheet" href="/assets/noscript.css"></noscript>
 ${extraHead}
@@ -557,7 +559,7 @@ ${previewBar}
         ${site.messenger ? `<a class="icon-link" href="${esc(site.messenger)}" rel="noopener" aria-label="Napisz na Messengerze"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.4 2 2 6.1 2 11.6c0 2.9 1.2 5.4 3.1 7.1v3.3l3-1.7c1.2.3 2.5.5 3.9.5 5.6 0 10-4.1 10-9.6S17.6 2 12 2zm1 12.9-2.5-2.7-5 2.7 5.5-5.8 2.6 2.7 4.9-2.7z"/></svg></a>` : ''}
       </span>
     </nav>
-    <a class="btn btn--primary btn--small header-cta" href="/kontakt/"><span class="header-cta__dlugo">Zapytaj o wniosek</span><span class="header-cta__krotko">Zapytaj</span></a>
+    <a class="btn btn--primary btn--small header-cta" href="/kontakt/"><span class="header-cta__dlugo">Opisz sytuację</span><span class="header-cta__krotko">Napisz</span></a>
   </div>
 </header>
 <main id="tresc">
@@ -625,7 +627,7 @@ writeFileSync(join(out, cssName), cssSrc);
 writeFileSync(join(out, jsName), jsSrc);
 cpSync(join(assetDir, 'img'), join(out, 'assets'), { recursive: true });
 const fontDir = join(root, '..', 'node_modules', '@fontsource-variable');
-for (const pkg of ['geist', 'newsreader']) {
+for (const pkg of ['geist', 'newsreader', 'source-serif-4', 'ibm-plex-sans']) {
   for (const sub of ['latin', 'latin-ext']) {
     const f = `${pkg}-${sub}-wght-normal.woff2`;
     cpSync(join(fontDir, pkg, 'files', f), join(out, 'assets', 'fonts', f));
@@ -723,7 +725,10 @@ for (const file of readdirSync(join(root, 'content')).filter(f => f.endsWith('.m
       ? 'Strona nie używa plików cookies ani pikseli reklamowych. Liczbę odwiedzin mierzymy narzędziem GoatCounter, które nie zapisuje plików cookies, nie śledzi Cię między stronami i nie przechowuje adresu IP, a dane przechowuje zbiorczo.'
       : 'Strona nie używa plików cookies, narzędzi analitycznych, pikseli reklamowych ani zewnętrznych czcionek.');
   let html, extraHead = '';
-  if (page.layout === 'faq') {
+  const h2dane = { site, nb, opinie, dzis: updated, previewMode: mode === 'preview' };
+  if (page.layout === 'home') {
+    html = home2.body(h2dane);
+  } else if (page.layout === 'faq') {
     const faq = renderFaq(body);
     html = faq.html;
     extraHead = `<script type="application/ld+json">${JSON.stringify(faq.ld)}</script>`;
@@ -784,6 +789,7 @@ if (nb) {
     mkdirSync(dirname(target), { recursive: true });
     writeFileSync(target, layout(page, html));
   };
+  if (mode === 'preview') zapisz({ path: '/podglad-hero-b/', layout: 'home', heroB: true, noindex: true, title: 'Podgląd, koncepcja B | Kapitałownia', description: 'Podgląd roboczy.', hero: {} }, home2.body({ site, nb, opinie, dzis: updated, previewMode: true }));
   zapisz({ path: '/nabory/', layout: 'nabory', title: 'Aktualne nabory dotacji i pożyczek, mapa naborów | Kapitałownia',
     description: `Mapa naborów: ${nb.aktywne.length} trwających i nadchodzących naborów dotacji, grantów i pożyczek z funduszy UE, urzędów pracy, NIW, NFZ i BGK. Filtry po województwie i odbiorcy, aktualizacja codziennie.`,
     hero: { title: 'Mapa naborów' }, noHero: true }, nb.strona);

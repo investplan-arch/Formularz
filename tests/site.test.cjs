@@ -301,17 +301,38 @@ test('cennik bez ceny i linku Stripe kieruje do wyceny, a nie do płatności', (
   for (const [, href] of h.matchAll(/href="(https:\/\/buy\.stripe\.com[^"]*)"/g)) assert.match(href, /^https:\/\/buy\.stripe\.com\//);
 });
 
-test('pierwszy ekran: zdjęcie, nagłówek pod frazę, bez cen i kwot, pasek doświadczenia', () => {
+test('pierwszy ekran: nagłówek pod frazę, arkusz z zakresem opracowania, bez cen, dane firmy do sprawdzenia', () => {
   const h = readFileSync(join(dist, 'index.html'), 'utf8');
-  const hero = h.split('class="hero hero--photo"')[1].split('</section>')[0];
-  assert.match(hero, /<h1[^>]*>Dotacje i pożyczki dla firm/);
-  assert.match(hero, /hero-warszawa-1280\.webp/);
-  assert.match(hero, /href="\/ocena-szans\/"/);
+  const hero = h.split('class="hero2 hero2--a"')[1].split('</section>')[0];
+  assert.match(hero, /<h1[^>]*>Dotacje i granty dla/);
+  assert.match(hero, /href="#zgloszenie"/);
   assert.match(hero, /href="\/nabory\/"/);
+  assert.match(hero, /class="arkusz"/);
+  assert.match(hero, /NIP 7393982505/);
   assert.doesNotMatch(hero, /\d\s?zł/);
-  const proof = h.split('class="proof proof--a"')[1].split('</section>')[0];
-  for (const t of ['4 lata', '211', 'wniosków z przyznanym dofinansowaniem', '86%', 'NIP 7393982505']) assert.ok(proof.includes(t), t);
-  assert.doesNotMatch(h.split('<main')[0] + h.split('class="site-nav"')[1].split('</nav>')[0], /href="\/zamow\/"/);
+  assert.doesNotMatch(hero, /<img/); // bez zdjęć stockowych w pierwszym ekranie
+  assert.doesNotMatch(h, /href="\/zamow\/"/); // cennik nie jest linkowany ze strony głównej (decyzja właściciela)
+  assert.match(h, /id="zgloszenie"/);
+});
+
+test('krótkie zgłoszenie na stronie głównej: 5 pól, walidacja, wysyłka do tego samego backendu', async () => {
+  const p = await browser.newPage();
+  try {
+    await p.goto(base + '/');
+    const f = p.locator('form[data-krotki]');
+    assert.equal(await f.locator('select, textarea, input[type=email], input[type=checkbox]').count(), 5);
+    await f.locator('button[type=submit]').click();
+    assert.equal(await f.locator('[aria-invalid="true"]').count(), 5);
+    await f.locator('[name=inne_kto]').selectOption('Prowadzę firmę');
+    await f.locator('[name=opis]').fill('TEST krótkiego zgłoszenia ze strony głównej, Olsztyn.');
+    await f.locator('[name=wojewodztwo]').selectOption('warmińsko-mazurskie');
+    await f.locator('[name=email]').fill('test@example.com');
+    await f.locator('[name=zgoda]').check();
+    const n = readdirSync(mailDir).length;
+    await f.locator('button[type=submit]').click();
+    await p.waitForSelector('.kform__status[data-kind="ok"]');
+    assert.equal(readdirSync(mailDir).length, n + 1);
+  } finally { await p.close(); }
 });
 
 test('link z programu wybiera usługę w formularzu', async () => {

@@ -558,3 +558,67 @@
   }
 
 })();
+
+/* Krótkie zgłoszenie na stronie głównej (5 pól). Wysyła do tego samego /api/formularz.php co pełny formularz. */
+(function () {
+  var form = document.querySelector('form[data-krotki]');
+  if (!form) return;
+  var status = form.querySelector('.kform__status'), btn = form.querySelector('button[type="submit"]'), label = btn.textContent, busy = false;
+  var KEY = 'kap-krotki';
+  try {
+    var saved = JSON.parse(sessionStorage.getItem(KEY) || '{}');
+    ['inne_kto', 'opis', 'wojewodztwo', 'email'].forEach(function (n) { if (saved[n] && !form.elements[n].value) form.elements[n].value = saved[n]; });
+  } catch (e) {}
+  form.addEventListener('input', function () {
+    try { sessionStorage.setItem(KEY, JSON.stringify({ inne_kto: form.elements.inne_kto.value, opis: form.elements.opis.value, wojewodztwo: form.elements.wojewodztwo.value, email: form.elements.email.value })); } catch (e) {}
+  });
+  function msg(el) {
+    var v = (el.value || '').trim();
+    if (el.name === 'inne_kto' && !v) return 'Wybierz jedną z opcji.';
+    if (el.name === 'wojewodztwo' && !v) return 'Wybierz województwo.';
+    if (el.name === 'opis' && v.length < 20) return 'Napisz trochę więcej, co najmniej 20 znaków.';
+    if (el.name === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) return 'Podaj poprawny adres e-mail.';
+    if (el.name === 'zgoda' && !el.checked) return 'Zaznacz to pole, żebyśmy mogli odpowiedzieć.';
+    return '';
+  }
+  function mark(el, m) {
+    var box = el.closest('.kform__pole').querySelector('.kform__blad');
+    if (!box.id) box.id = 'blad-' + el.name;
+    if (m) { el.setAttribute('aria-invalid', 'true'); el.setAttribute('aria-describedby', box.id); box.textContent = m; box.hidden = false; }
+    else { el.removeAttribute('aria-invalid'); box.hidden = true; box.textContent = ''; }
+  }
+  function show(kind, html) { status.setAttribute('data-kind', kind); status.innerHTML = html; status.hidden = false; }
+  var fields = ['inne_kto', 'opis', 'wojewodztwo', 'email', 'zgoda'].map(function (n) { return form.elements[n]; });
+  fields.forEach(function (el) { el.addEventListener('change', function () { if (el.getAttribute('aria-invalid')) mark(el, msg(el)); }); });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (busy) return;
+    status.hidden = true;
+    var first = null;
+    fields.forEach(function (el) { var m = msg(el); mark(el, m); if (m && !first) first = el; });
+    if (first) { first.focus(); return; }
+    if (form.getAttribute('data-mode') === 'preview') { show('ok', '<strong>Wersja robocza.</strong> Formularz przeszedł walidację, ale w podglądzie nie wysyła danych.'); return; }
+    busy = true; btn.disabled = true; btn.textContent = 'Wysyłanie…';
+    fetch(form.action, { method: 'POST', headers: { Accept: 'application/json', 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' }, body: new URLSearchParams(new FormData(form)).toString() })
+      .then(function (res) { return res.json().catch(function () { return {}; }).then(function (d) { return { res: res, d: d }; }); })
+      .then(function (r) {
+        if (r.res.ok && r.d && r.d.ok) {
+          try { sessionStorage.removeItem(KEY); } catch (e) {}
+          var em = form.elements.email.value.trim();
+          form.reset();
+          show('ok', '<strong>Dziękujemy, zgłoszenie dotarło.</strong> Odpowiemy na adres <span></span>.');
+          status.querySelector('span').textContent = em;
+          btn.hidden = true;
+          return;
+        }
+        if (r.d && r.d.errors) {
+          var any = false;
+          Object.keys(r.d.errors).forEach(function (n) { if (form.elements[n] && form.elements[n].type !== 'hidden') { mark(form.elements[n], r.d.errors[n]); any = true; } });
+          if (any) return;
+        }
+        throw new Error('blad');
+      })
+      .catch(function () { show('err', '<strong>Nie udało się wysłać zgłoszenia.</strong> Twoje odpowiedzi zostały w formularzu. Spróbuj ponownie za chwilę albo napisz na <a href="mailto:kontakt@kapitalownia.pl">kontakt@kapitalownia.pl</a>.'); })
+      .then(function () { busy = false; btn.disabled = false; btn.textContent = label; });
+  });
+})();
