@@ -1,3 +1,21 @@
+# NAJPIERW TO: komentarze w grupach, programy Ministra Kultury 2027 (polecenie właściciela 17.12.2026 rano)
+
+Właściciel: „Rozpocznij komentowanie postów na grupach, komentuj posty ludzi szukających dotacji. Znajdź najpierw najlepsze posty, najlepiej o program Ministra.” Zasady z `posty.md`, sekcja „Zatwierdzone komentarze pod cudzymi postami” (zgoda właściciela z 20.10.2026), plus poniższe.
+
+## Krok 1. Lista najlepszych postów (najpierw lista, potem komentarze)
+1. Przejrzyj grupy z `posty.md` oraz wyszukaj na Facebooku (jako strona Kapitałownia): „ministerstwo kultury dotacja”, „MKiDN 2027”, „program ministra kultury”, „dotacja na festiwal”, „dotacja na nagłośnienie”, „dotacja na koncert”, „dotacja dla zespołu”, „gry wideo dotacja”, „dotacja na film”, „fundacja kultura dotacja”.
+2. Bierz tylko posty z ostatnich 14 dni, w których ktoś SAM szuka pieniędzy albo pomocy z wnioskiem (fundacja, stowarzyszenie, zespół, orkiestra, teatr, studio gier, firma kreatywna). Pomijaj posty, pod którymi Kapitałownia już pisała.
+3. NIE komentuj postów firm, które oferują pisanie wniosków (konkurencja). Właściciel o to prosił, ale sesja w chmurze wstrzymała tę część: to nie jest w zgodzie z `posty.md` (komentujemy tylko osoby szukające pomocy), grozi usunięciem z grup i wygląda na podbieranie. Wyjątek tylko na wyraźne „tak” właściciela po tym wyjaśnieniu.
+4. Zapisz listę w `sprawy.md` (link, grupa, kto, czego szuka, który program) i wyślij właścicielowi top 10 przed komentowaniem, jeśli jest przy telefonie. Jeśli nie odpowiada w 30 min, komentuj według zasad.
+
+## Krok 2. Komentarze
+- Jako strona Kapitałownia, kilkanaście dziennie, z odstępami, każdy dopasowany do posta. Bez cen. Kończysz zaproszeniem na priv.
+- Fakty, które wolno podać (sprawdzone w regulaminach MKiDN 2027): nabór w systemie SOP do 18.01.2027; wnioski złożone do 4.01.2027 dostają od ministerstwa listę błędów formalnych do poprawy; zwykle dotacja do 80% budżetu, czyli wkład własny około 20% w pieniądzu. Kwoty programów tylko z `regulaminy/mkidn_2027_*`.
+- Wzór (dopasuj, nie kopiuj):
+  > Dzień dobry, na to są teraz programy Ministra Kultury na 2027 r., nabór trwa do 18 stycznia. Warto złożyć przed 4 stycznia, bo wtedy ministerstwo odsyła listę błędów formalnych do poprawy. Przygotowujemy takie wnioski w Kapitałowni, zapraszam na priv, podpowiem, który program pasuje.
+- Sprzęt (nagłośnienie, scena, instrumenty) dla NGO: program Infrastruktura kultury. Festiwal tańca: Taniec. Warsztaty: Edukacja kulturalna. Gry, moda, design: programy kreatywne (też dla firm).
+- Każdemu, kto odpisze albo napisze na priv: prowadzi główna sesja (CLAUDE.md), więc zgłoś w raporcie i w `sprawy.md`, chyba że jesteś główną sesją.
+
 # PILNE: zadania dla sesji z Chrome (pierwsze konto), od sesji na drugim koncie
 
 **BIORĘ 15.12 godz. 16.30, sesja epic-cannon (polecenie właściciela: dokończyć wszystkie wnioski i wysłać klientom maile, że mogą składać):** wszystkie wnioski NIW: SPWS/Pardus (nowy, login przyszedł 15.33), Matusik 109944 i 109949, Niezłomni 110321, Max Dance 109592, Czinar 110586, Jemielnica 110611, OSP Łazy 105452, Scena 110273 i 109337, Wikingowie 110331, Wysłuchani 110933. Inne sesje: nie zapisywać w generatorze i nie pisać do tych klientów bez dopisania się tutaj.
