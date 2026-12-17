@@ -1,3 +1,5 @@
+**STAN 17.12 rano, sesja session_01CZYHfQupopbw8W4AuUR2D5 („NIW przed 16.12”):** właściciel polecił „wykonaj ZADANIA_DLA_SESJI_CHROME”, ale ta sesja NIE ma rozszerzenia Claude in Chrome (po podłączeniu Maca ma tam tylko powłokę i pliki). Komentarzy w grupach nie zaczęła, żadnego posta nie przejrzała. Zadanie jest WOLNE dla sesji uruchomionej na Macu z rozszerzeniem Chrome. Punkty 1–4 i 7–9 niżej (generator NIW) są zamknięte, nabór skończył się 16.12 o 12.00.
+
 # NAJPIERW TO: komentarze w grupach, programy Ministra Kultury 2027 (polecenie właściciela 17.12.2026 rano)
 
 Właściciel: „Rozpocznij komentowanie postów na grupach, komentuj posty ludzi szukających dotacji. Znajdź najpierw najlepsze posty, najlepiej o program Ministra.” Zasady z `posty.md`, sekcja „Zatwierdzone komentarze pod cudzymi postami” (zgoda właściciela z 20.10.2026), plus poniższe.
