@@ -21,7 +21,7 @@ Repozytorium strony i formularza: `investplan-arch/Formularz`. Strona kapitalown
 | 11 | `/splot/`, `/niw/`, `/mkidn/` dają 404 | POTWIERDZAM | 404 na kapitalownia.pl. Te adresy działają tylko na formularz.kapitalownia.pl |
 | 12 | Zakończone nabory PROO i NOWEFIO mają noindex | POTWIERDZAM | `build.mjs:798` ustawia `noindex` dla statusu „zakończony”, a po 14 dniach strona znika i daje 404 |
 | 13 | Formularz sprzedażowy i ankieta do dokumentacji nierozdzielone | POTWIERDZAM | `/kontakt/` ma 41 pól w kodzie i 10 wymaganych. Formularz klienta ma 32 pola i 17 wymaganych |
-| 14 | Formularz MKiDN żąda kontaktu przed wynikiem | DO POTWIERDZENIA | Sprawdza osobny audyt formularzy, wynik w sekcji 5 |
+| 14 | Formularz MKiDN żąda kontaktu przed wynikiem | POTWIERDZAM | Wynik pojawia się dopiero na ekranie 9, po imieniu, województwie, e-mailu i zgodzie, mimo obietnicy „od razu”. Tak samo działają formularze SPLOT i NIW |
 | 15 | Powtarzające się treści | POTWIERDZAM | „Uczciwie o szansach”, „Jak pracujemy” i opinie są na 3 podstronach w tym samym brzmieniu |
 
 Czego poprzedni audytor nie zauważył:
@@ -53,6 +53,26 @@ Czego poprzedni audytor nie zauważył:
 14. Preload nieużywanego fontu, WebP bez nagłówka cache.
 15. 355 krótkich stron naborów w mapie strony z codziennie nową datą.
 16. Powtórzone sekcje między stroną główną, O nas i Ofertą.
+
+## 2a. Formularze i docieranie zgłoszeń (osobny audyt, pełny raport w `2026-12-17_audyt_formularzy.md`)
+
+Formularze na kapitalownia.pl (`/kontakt/`, `/feniks-poz/`, `/zamowienie/`, `/ocena-szans/`, alert naborów) działają poprawnie aż do funkcji wysyłki poczty. Zgłoszenia giną na subdomenie formularz.kapitalownia.pl i po wysyłce.
+
+### P0
+1. **Ankieta klienta na formularz.kapitalownia.pl ufa usłudze FormSubmit i nie ma drugiej drogi.** Według komentarzy w kodzie od 5.12 FormSubmit potrafi zwrócić sukces bez wysłania maila. Formularze MKiDN, SPLOT i NIW dostały poprawkę, ankieta klienta (`index.html`) nie.
+2. **Cała subdomena pokazuje „wysłano”, gdy nic nie doszło.** W teście MKiDN, SPLOT i NIW pokazały sukces przy błędzie 500, 429 i bez internetu. Ankieta klienta przy braku sieci przenosi na stronę błędu i traci wpisane dane.
+3. **Druga droga ucina ankietę do 3000 znaków.** W teście z 5488 znaków i 18 pól doszło 3000 znaków i 13 pól, a serwer odpowiedział sukcesem.
+4. **Zgłoszenia nie są nigdzie zapisywane.** Jedna skrzynka Gmail dla obu dróg, brak dziennika na serwerze i brak stałej kontroli dostarczenia.
+
+### P1
+5. SPF domeny obejmuje jeden adres serwera, a home.pl wysyła z wielu. Możliwy „softfail”, do potwierdzenia w nagłówkach maila w Gmailu.
+6. Limit 5 zgłoszeń na godzinę z jednego adresu IP, szóste dostaje mylący komunikat.
+7. Ankieta klienta przychodzi drugą drogą z tematem jak zwykłe zapytanie.
+8. Formularze SPLOT i NIW przy samym telefonie ustawiają adres odpowiedzi na naszą własną skrzynkę.
+9. `/zamowienie/` i mail po ankiecie odsyłają do Stripe.
+10. `/kontakt/` ma 11 do 14 widocznych pól i 6 do 9 wymaganych, więc nie jest krótkim formularzem.
+
+Nie sprawdzono: faktycznego dostarczania i nagłówków w Gmailu, adresów wysyłki home.pl, prawdziwego Safari, czytników ekranu.
 
 ## 3. Ścieżki pięciu klientów (stan obecny)
 
