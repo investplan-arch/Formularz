@@ -795,7 +795,7 @@ if (nb) {
     if (tytuly.has(t)) t += ` (${n.slug})`;
     tytuly.add(t);
     zapisz({ path: `/nabory/${n.slug}/`, layout: 'nabor', title: `${t} | Nabory Kapitałownia`, description: nb.opis(n),
-      hero: { title: n.tytul }, crumb: { name: 'Mapa naborów', item: '/nabory/' }, noindex: n.status === 'zakonczony' }, d.html);
+      hero: { title: n.tytul }, crumb: { name: 'Mapa naborów', item: '/nabory/' }, noindex: n.status === 'zakonczony' && n.zrodloId !== 'reczne' }, d.html);
   }
   for (const p of nb.powiatowe) {
     if (nabory.some(n => `/nabory/${n.slug}/` === p.path)) throw new Error(`Kolizja adresu strony powiatowej z naborem: ${p.path}`);

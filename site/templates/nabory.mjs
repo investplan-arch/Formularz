@@ -109,10 +109,12 @@ export function naboryModul({ nabory, wojewodztwa, viewBox, esc, dzis, urzedy = 
   const szczegoly = n => {
     const podobne = aktywne.filter(m => m.slug !== n.slug && (m.program === n.program || m.adresaci.some(a => n.adresaci.includes(a))) && m.woj.some(w => n.woj.includes(w) || w === 'polska')).slice(0, 4);
     const wiersz = (k, v) => v ? `<div><dt>${k}</dt><dd>${v}</dd></div>` : '';
+    const zakonczonyProgram = n.status === 'zakonczony' && n.zrodloId === 'reczne';
     const akapity = t => esc(t).split('\n').filter(Boolean).map(l => `<p>${l}</p>`).join('');
     const html = `<section class="section nb-detail"><div class="wrap nb-detail__grid">
         <div class="nb-detail__main">
           <p class="nb__tags">${tagi(n)} ${zostalo(n)}</p>
+          ${zakonczonyProgram ? `<p class="nb-ended"><strong>Ten nabór jest zakończony.</strong> Opis zostawiamy, bo pomaga przygotować się do kolejnej edycji. Warunki następnego naboru poda instytucja w nowym ogłoszeniu.</p>` : ''}
           <dl class="nb-facts">
             ${wiersz('Termin', esc(termin(n)))}
             ${wiersz('Gdzie', esc(gdzie(n)))}
@@ -128,9 +130,11 @@ export function naboryModul({ nabory, wojewodztwa, viewBox, esc, dzis, urzedy = 
         </div>
         <aside class="nb-detail__aside">
           <div class="nb-cta">
-            <h2>Chcesz złożyć wniosek?</h2>
+            ${zakonczonyProgram ? `<h2>Chcesz zdążyć na kolejną edycję?</h2>
+            <p>Napisz, czym zajmuje się Twoja organizacja albo firma. Odezwiemy się, gdy ruszy następny nabór, i podpowiemy, co warto przygotować wcześniej.</p>
+            <p><a class="btn btn--primary" href="/kontakt/?nabor=${encodeURIComponent(n.slug)}">Daj znać o kolejnej edycji</a></p>` : `<h2>Chcesz złożyć wniosek?</h2>
             <p>Sprawdzimy w regulaminie, czy spełniasz warunki, i napiszemy wniosek. Ocena szans jest bezpłatna.</p>
-            <p><a class="btn btn--primary" href="/kontakt/?nabor=${encodeURIComponent(n.slug)}">Zapytaj o ten nabór</a></p>
+            <p><a class="btn btn--primary" href="/kontakt/?nabor=${encodeURIComponent(n.slug)}">Zapytaj o ten nabór</a></p>`}
             ${n.usluga ? `<p><a href="${n.usluga}">Zobacz, jak pomagamy w tym programie</a></p>` : ''}
           </div>
           <p><a href="/nabory/">Wszystkie nabory na mapie</a></p>

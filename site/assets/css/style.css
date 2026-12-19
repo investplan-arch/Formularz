@@ -641,6 +641,8 @@ mark { background: var(--tag-yellow-bg); color: var(--tag-yellow); padding: 0 .2
 .nb-facts dt { font-size: .8rem; color: var(--muted); font-weight: 600; }
 .nb-facts dd { margin: 2px 0 0; color: var(--ink); }
 .nb-detail h2 { font-size: 1.6rem; margin-top: 1.2em; }
+.nb-ended { margin: 16px 0 24px; padding: 14px 18px; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid #b42318; border-radius: var(--radius); color: var(--ink-2); }
+.nb-ended strong { color: var(--ink); }
 .nb-detail__src { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .nb-cta { background: var(--navy); color: #d6dcea; padding: 26px; border-radius: 6px; position: sticky; top: 90px; }
 .nb-cta h2 { color: #fff; font-size: 1.5rem; margin-top: 0; }

@@ -14,6 +14,19 @@ og: og-zabezpieczenie-dotacji-poreczyciel.png
 
 Zanim urząd pracy przeleje dotację na założenie firmy, musisz ustanowić zabezpieczenie jej zwrotu. Katalog dopuszczalnych form wynika z rozporządzenia wydanego do ustawy o rynku pracy i służbach zatrudnienia z 2025 r. Najczęściej wybierane jest poręczenie, ale nie jest jedyną drogą. Szczegółowe wymagania, na przykład ilu poręczycieli potrzeba i jaki muszą mieć dochód, ustala już każdy powiatowy urząd pracy w swoim regulaminie. Dlatego to, co wystarcza w jednym powiecie, w sąsiednim może okazać się za mało.
 
+## Najkrócej: ile musi zarabiać poręczyciel i ilu ich trzeba
+
+Przepisy krajowe nie podają ani progu zarobków, ani liczby poręczycieli. Ustala je każdy powiatowy urząd pracy w swoim regulaminie, dlatego odpowiedź zależy od powiatu.
+
+| Pytanie | Odpowiedź |
+|---|---|
+| Ile musi zarabiać poręczyciel? | Tyle, ile wymaga regulamin Twojego urzędu. Przykład z PUP w Żarach na 2026 r. to dochód netto co najmniej 120% minimalnego wynagrodzenia, liczony po odjęciu rat i stałych zobowiązań |
+| Ilu poręczycieli trzeba? | Zależy od urzędu. W Żarach standardowo dwóch, a za zgodą dyrektora trzech z dochodem co najmniej 110% minimalnego wynagrodzenia |
+| Kto nie może poręczać? | To też określa regulamin. W Żarach nie może to być małżonek we wspólności majątkowej z wnioskodawcą ani osoba z zaległościami wobec Funduszu Pracy, a w Łodzi poręczyciel musi mieć od 18 do 75 lat |
+| Co zamiast poręczyciela? | Blokada środków na rachunku, zastaw rejestrowy, gwarancja bankowa, poręczenie firmy albo weksel in blanco lub akt notarialny połączony z inną formą |
+
+**Nie masz poręczyciela albo nie wiesz, czy spełni wymagania?** Sprawdzamy w regulaminie Twojego urzędu, jakie zabezpieczenia są dopuszczone, i przygotowujemy wniosek z biznesplanem. [Sprawdź, co jest możliwe w Twoim urzędzie pracy](/ocena-szans/).
+
 ## Po co urzędowi zabezpieczenie
 
 Dotacja z PUP, w nowej ustawie nazywana dofinansowaniem podjęcia działalności gospodarczej, jest bezzwrotna tylko wtedy, gdy wywiążesz się z umowy. Musisz prowadzić firmę co najmniej 12 miesięcy, wydać pieniądze zgodnie z wnioskiem i rozliczyć się w terminie. Jeśli tak się nie stanie, urząd żąda zwrotu z odsetkami ustawowymi. Zabezpieczenie daje mu realną możliwość odzyskania pieniędzy, gdy beneficjent sam ich nie odda.
