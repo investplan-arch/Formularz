@@ -119,9 +119,8 @@ test('zakończony program krajowy zostaje w indeksie, zakończony nabór z autom
     }
   }
   const ht = readFileSync(join(dist, '.htaccess'), 'utf8');
-  assert.match(ht, /RewriteRule \^mkidn\/\?\$ \/programy-ministra-kultury\/ \[L,R=301\]/);
-  assert.match(ht, /RewriteRule \^splot\/\?\$ \/nabory\/splot-2-0\/ /);
-  assert.match(ht, /RewriteRule \^niw\/\?\$ \/fundacje-i-stowarzyszenia\/ /);
+  for (const [z, na] of [['mkidn', '/programy-ministra-kultury/'], ['splot', '/nabory/splot-2-0/'], ['niw', '/fundacje-i-stowarzyszenia/']])
+    assert.ok(ht.includes(`RewriteRule ^${z}/?$ https://%{HTTP_HOST}${na} `), `przekierowanie /${z}/ od razu na https`);
 });
 
 test('wersja robocza nie jest indeksowana i nie zawiera obsługi wysyłki', () => {

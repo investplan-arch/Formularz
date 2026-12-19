@@ -19,9 +19,9 @@ AddDefaultCharset UTF-8
   RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?]
   RewriteRule ^(.*/)?index\.html$ https://%{HTTP_HOST}/$1 [L,R=301]
   # Krótkie adresy używane w postach i rozmowach (wcześniej dawały 404)
-  RewriteRule ^mkidn/?$ /programy-ministra-kultury/ [L,R=301]
-  RewriteRule ^splot/?$ /nabory/splot-2-0/ [L,R=302]
-  RewriteRule ^niw/?$ /fundacje-i-stowarzyszenia/ [L,R=302]
+  RewriteRule ^mkidn/?$ https://%{HTTP_HOST}/programy-ministra-kultury/ [L,R=301]
+  RewriteRule ^splot/?$ https://%{HTTP_HOST}/nabory/splot-2-0/ [L,R=302]
+  RewriteRule ^niw/?$ https://%{HTTP_HOST}/fundacje-i-stowarzyszenia/ [L,R=302]
   # Ukryte pliki
   RewriteRule (^|/)\.(?!well-known) - [F]
 </IfModule>
