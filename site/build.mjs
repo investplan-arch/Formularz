@@ -211,12 +211,12 @@ function proofHtml(wariant = 'a') {
   const lista = `<ul class="proof__list">${dane.map(([k, v, l]) => `<li>${wariant === 'b' ? ikona(k) : ''}<span class="proof__value">${v}</span><span class="proof__label">${l}</span></li>`).join('')}</ul>`;
   if (wariant === 'b') return `<section class="proof proof--b" aria-labelledby="liczby-h"><div class="wrap">
       <h2 id="liczby-h">Kapitałownia w liczbach</h2>
-      <p class="proof__sub">Pracujemy zdalnie z klientami z całej Polski. Firma wpisana do CEIDG${firmaFooter ? `, ${esc(firmaFooter)}` : ''}.</p>
+      <p class="proof__sub">Pracujemy zdalnie z klientami z całej Polski.</p>
       ${lista}
     </div></section>`;
   return `<section class="proof proof--a" aria-label="Doświadczenie Kapitałowni"><div class="wrap">
       ${lista}
-      <p class="proof__note">Pracujemy zdalnie z klientami z całej Polski. Firma wpisana do CEIDG${firmaFooter ? `, ${esc(firmaFooter)}` : ''}.</p>
+      <p class="proof__note">Pracujemy zdalnie z klientami z całej Polski.</p>
       <div class="programs-strip"><p class="programs-strip__label">Przygotowujemy wnioski do programów</p><ul>${['Narodowy Instytut Wolności', 'Fundusze Europejskie', 'PFRON', 'Bank Gospodarstwa Krajowego', 'Urzędy pracy', 'Lokalne Grupy Działania', 'Krajowy Fundusz Szkoleniowy', 'Konkursy samorządów'].map(n => `<li>${n}</li>`).join('')}</ul></div>
     </div></section>`;
 }
