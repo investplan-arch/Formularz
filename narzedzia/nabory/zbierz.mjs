@@ -59,8 +59,10 @@ const naboryWszystkie = [...reczne, ...zebrane].map(n => {
     dodano: pierwszeWidziane.get(n.url) || dzis
   };
 })
-  // Zakończone pokazujemy jeszcze 14 dni, nabory z urzędów pracy bez terminu tylko 45 dni od pierwszego zobaczenia
-  .filter(n => n.status !== 'zakonczony' || (n.do && (new Date(dzis) - new Date(n.do)) / 864e5 <= 14))
+  // Zakończone pokazujemy jeszcze 14 dni, nabory z urzędów pracy bez terminu tylko 45 dni od pierwszego zobaczenia.
+  // Programy krajowe dodane ręcznie (PROO, NOWEFIO, SPLOT, FEnIKS) zostają do roku po terminie: ich strony mają ruch z Google
+  // i wracają w kolejnych edycjach, więc nie mogą znikać ani wypadać z indeksu.
+  .filter(n => n.status !== 'zakonczony' || (n.do && (new Date(dzis) - new Date(n.do)) / 864e5 <= (n.zrodloId === 'reczne' ? 365 : 14)))
   .filter(n => n.do || n.status === 'ciagly' || n.zrodloId !== 'urzedy-pracy' || (new Date(dzis) - new Date(n.dodano)) / 864e5 <= 45)
   .sort((a, b) => (a.status === 'zakonczony') - (b.status === 'zakonczony') || String(a.do || '9999').localeCompare(String(b.do || '9999')) || a.tytul.localeCompare(b.tytul, 'pl'));
 

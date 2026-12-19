@@ -101,6 +101,29 @@ test('produkcja jest indeksowana, ma sitemap i robots', () => {
   assert.match(readFileSync(join(dist, '404.html'), 'utf8'), /noindex/);
 });
 
+test('zakończony program krajowy zostaje w indeksie, zakończony nabór z automatu wypada', () => {
+  const { nabory } = JSON.parse(readFileSync(join(root, 'site/nabory.json'), 'utf8'));
+  const sitemap = readFileSync(join(dist, 'sitemap.xml'), 'utf8');
+  const zak = nabory.filter(n => n.status === 'zakonczony');
+  for (const n of zak) {
+    const h = readFileSync(join(dist, 'nabory', n.slug, 'index.html'), 'utf8');
+    if (n.zrodloId === 'reczne') {
+      assert.doesNotMatch(h, /name="robots"/, `${n.slug} nie może mieć noindex`);
+      assert.match(h, /rel="canonical"/);
+      assert.match(h, /Ten nabór jest zakończony/);
+      assert.match(h, /Daj znać o kolejnej edycji/);
+      assert.ok(sitemap.includes(`/nabory/${n.slug}/`), `${n.slug} ma być w mapie witryny`);
+    } else {
+      assert.match(h, /<meta name="robots" content="noindex, nofollow">/, `${n.slug} powinien mieć noindex`);
+      assert.ok(!sitemap.includes(`/nabory/${n.slug}/`));
+    }
+  }
+  const ht = readFileSync(join(dist, '.htaccess'), 'utf8');
+  assert.match(ht, /RewriteRule \^mkidn\/\?\$ \/programy-ministra-kultury\/ \[L,R=301\]/);
+  assert.match(ht, /RewriteRule \^splot\/\?\$ \/nabory\/splot-2-0\/ /);
+  assert.match(ht, /RewriteRule \^niw\/\?\$ \/fundacje-i-stowarzyszenia\/ /);
+});
+
 test('wersja robocza nie jest indeksowana i nie zawiera obsługi wysyłki', () => {
   const prev = join(tmp, 'preview');
   execFileSync('node', [join(root, 'site/build.mjs'), `--out=${prev}`]);

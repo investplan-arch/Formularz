@@ -14,6 +14,18 @@ og: og-srodki-pfron-na-dzialalnosc.png
 
 Środki PFRON na rozpoczęcie działalności to bezzwrotne wsparcie z art. 12a ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych. Może je dostać osoba z orzeczeniem o niepełnosprawności, która jest zarejestrowana w powiatowym urzędzie pracy jako bezrobotna albo jako poszukująca pracy i nie pozostaje w zatrudnieniu. Kwota wynosi do 6-krotności przeciętnego wynagrodzenia, a przy zobowiązaniu do prowadzenia firmy przez co najmniej 24 miesiące do 15-krotności. Umowę zawiera się ze starostą, a w praktyce sprawę prowadzi powiatowy urząd pracy.
 
+## Najkrócej: komu, ile i gdzie
+
+| Pytanie | Odpowiedź |
+|---|---|
+| Kto może dostać? | Osoba z orzeczeniem o niepełnosprawności, zarejestrowana w urzędzie pracy jako bezrobotna albo poszukująca pracy, która nie pozostaje w zatrudnieniu |
+| Ile? | Do 6-krotności przeciętnego wynagrodzenia przy 12 miesiącach prowadzenia firmy i do 15-krotności przy 24 miesiącach. Urząd w swoim naborze może ustalić niższy limit |
+| Czy trzeba oddać? | Nie, jeśli prowadzisz firmę przez zadeklarowany okres i rozliczysz wydatki zgodnie z umową |
+| Gdzie złożyć wniosek? | W powiatowym urzędzie pracy właściwym dla miejsca zamieszkania, w terminie naboru |
+| Czy można łączyć z dotacją z urzędu pracy? | Nie, na założenie tej samej firmy trzeba wybrać jedną formę |
+
+**Chcesz złożyć wniosek o środki PFRON?** Przygotowujemy wniosek z biznesplanem i specyfikacją zakupów oraz pomagamy wybrać wariant 12 albo 24 miesiące. [Napisz, w jakim powiecie mieszkasz i co chcesz otworzyć](/kontakt/?usluga=pfron).
+
 ## Co to za wsparcie i skąd pochodzą pieniądze
 
 Pieniądze pochodzą z Państwowego Funduszu Rehabilitacji Osób Niepełnosprawnych, ale nie składa się po nie wniosku bezpośrednio do PFRON. Fundusz przekazuje środki samorządom powiatów, a starosta, zwykle przez powiatowy urząd pracy, ogłasza nabory i podpisuje umowy. Środki można przeznaczyć na podjęcie działalności gospodarczej, działalności rolniczej albo na wkład do spółdzielni socjalnej.
