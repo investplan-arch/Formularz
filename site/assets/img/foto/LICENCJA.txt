@@ -31,3 +31,4 @@ rozliczenie-gemini: grafika własna Kapitałowni wygenerowana w Gemini (Nano Ban
 zabezpieczenie-gemini: grafika własna Kapitałowni wygenerowana w Gemini (Nano Banana), 8.12.2026
 ngo-gemini: grafika własna Kapitałowni wygenerowana w Gemini (Nano Banana), 8.12.2026
 porownanie-grafika: grafika własna Kapitałowni (SVG narysowany w kodzie, wzorowany na szkicu z Canvy), 9.12.2026
+biuro: grafika własna Kapitałowni wygenerowana przez AI (dostarczona przez właściciela 19.12.2026), przycięta do 16:9

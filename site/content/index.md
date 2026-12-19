@@ -88,6 +88,8 @@ Opinie osób, z którymi pracowaliśmy. Wszystkie wystawiły nam pięć gwiazdek
 
 Od 4 lat przygotowujemy wnioski i biznesplany dla osób zakładających firmę, przedsiębiorców i organizacji.
 
+![Biuro z napisem Kapitałownia na ścianie, praca nad dokumentami przy biurkach](/assets/foto/biuro-1200.webp)
+
 - **Sprawdzamy warunki, zanim zamówisz.** Jeśli program nie jest dla Ciebie, mówimy to od razu.
 - **Aktualne informacje.** Kwoty i warunki podajemy według stron instytucji publicznych, z datą sprawdzenia.
 - **Jasne warunki i termin.** Zanim zaczniemy, wiesz, co dostaniesz i kiedy. Standardowy wniosek z biznesplanem przygotowujemy w ciągu 7 dni.
