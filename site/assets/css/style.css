@@ -151,6 +151,7 @@ mark { background: var(--tag-yellow-bg); color: var(--tag-yellow); padding: 0 .2
 .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 72px; }
 .split__head { position: sticky; top: 104px; align-self: start; }
 .split__head p { color: var(--muted); }
+.split__foto { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin-top: 28px; border-radius: var(--radius); }
 .split__body ul { list-style: none; padding: 0; margin: 0; }
 .split__body li { padding: 20px 0 20px 32px; border-top: 1px solid var(--line); margin: 0; position: relative; }
 .split__body li::before { content: ""; position: absolute; left: 2px; top: 27px; width: 12px; height: 7px; border-left: 2px solid var(--blue); border-bottom: 2px solid var(--blue); transform: rotate(-45deg); }

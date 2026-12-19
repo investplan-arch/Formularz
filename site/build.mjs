@@ -420,7 +420,14 @@ function renderBlock(type, extra, md) {
     // Głowa to nagłówek i akapit pod nim, a gdy akapitu nie ma, sam nagłówek
     const h2end = html.indexOf('</h2>') + 5;
     const end = /^\s*<p>/.test(html.slice(h2end)) ? html.indexOf('</p>', h2end) + 4 : h2end;
-    return `<section class="section${cls}"><div class="wrap split"><div class="split__head">${html.slice(0, end)}</div><div class="split__body">${html.slice(end)}</div></div></section>`;
+    // Zdjęcie zapisane w treści zaraz pod głową trafia do lewej kolumny, pod nagłówek
+    let body = html.slice(end), foto = '';
+    const fm = body.match(/^\s*<p><img src="\/assets\/foto\/([\w-]+)-1200\.webp" alt="([^"]*)"\s*\/?><\/p>/);
+    if (fm) {
+      body = body.slice(fm[0].length);
+      foto = `<img class="split__foto" src="/assets/foto/${fm[1]}-1200.webp" srcset="/assets/foto/${fm[1]}-640.webp 640w, /assets/foto/${fm[1]}-1200.webp 1200w" sizes="(max-width: 1060px) calc(100vw - 40px), 420px" alt="${fm[2]}" width="1200" height="675" loading="lazy" decoding="async">`;
+    }
+    return `<section class="section${cls}"><div class="wrap split"><div class="split__head">${html.slice(0, end)}${foto}</div><div class="split__body">${body}</div></div></section>`;
   }
   if (extra.split(/\s+/).includes('note')) return `<section class="section${cls}"><div class="wrap"><div class="note prose">${html}</div></div></section>`;
   return `<section class="section${cls}"><div class="wrap prose">${html}</div></section>`;
