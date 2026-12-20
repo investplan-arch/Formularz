@@ -1,3 +1,34 @@
+# NAJPIERW TO (20.12.2026 ok. 16.30): ok. 10 komentarzy z pazurem pod postami o MKiDN 2027, FEnIKS POZ i SPLOT, NAJPIERW DO AKCEPTACJI
+
+Polecenie właściciela: „niech poodpisuje na posty w komentarzach, najlepiej MKiDN, FEnIKS itd., znajdź ok. 10 postów i daj mi do akceptacji ze screenami. Komentarz inteligentny, ale z pazurem. Jak trzeba komuś docisnąć za brak wiedzy albo błędy w przekazywanej wiedzy, to lecimy. Ze smakiem, ale z pazurem.”
+
+Krok 1. Szukanie (Chrome, Facebook jako strona Kapitałownia, nowa karta, nie zamykaj kart właściciela)
+1. Szukaj postów z ostatnich 14 dni w grupach (lista w `.claude/skills/kapitalownia-asystent/posty.md`) i w wyszukiwarce FB: „ministerstwo kultury dotacja 2027”, „MKiDN 2027”, „edukacja kulturalna”, „infrastruktura kultury”, „program ministra kultury”, „FEnIKS POZ”, „grant NFZ POZ”, „dotacja dla przychodni”, „SPLOT 2.0”, „SPLOT wartości”.
+2. Bierz dwa rodzaje postów:
+   a) ktoś szuka pieniędzy albo pomocy z wnioskiem (fundacja, stowarzyszenie, zespół, teatr, firma kreatywna, przychodnia POZ),
+   b) ktoś podaje BŁĘDNE informacje o naborze (zły termin, zła kwota, zły wkład własny, „nie trzeba wkładu”, „może każdy”, „pieniądze pewne”, mylenie programów). Tu komentarz prostuje fakt z cytatem z regulaminu.
+3. Pomijaj posty, pod którymi Kapitałownia już pisała. Nie komentuj samych reklam konkurencji tylko po to, żeby się wcisnąć. Prostujesz wyłącznie konkretny błąd merytoryczny, nigdy osobę.
+4. Wybierz ok. 10 najlepszych (największy zasięg, świeże, realny klient albo realny błąd).
+
+Krok 2. Komentarze NIE są publikowane, dopóki właściciel nie zaakceptuje
+Dla każdego posta przygotuj: zrzut ekranu posta (zapisz w `marketing/komentarze-2012/NN.png` i wypchnij na `koordynacja-grupy`), link, grupę, autora, co jest w poście (1 zdanie), typ (a/b), projekt komentarza, źródło faktu (plik i fragment regulaminu). Zbierz to w `marketing/komentarze-2012/lista.md`, wypchnij i wyślij właścicielowi krótką listę z numerami. Publikujesz dopiero te numery, które właściciel zatwierdzi.
+
+Styl komentarza („ze smakiem, ale z pazurem”)
+- 2–4 zdania, jako strona Kapitałownia, bez cen, bez linków w treści, na końcu zaproszenie na priv albo pytanie.
+- Pazur = pewność i konkret, nie złośliwość. Wzór przy błędzie: „Drobna, ale ważna poprawka, bo przez nią ktoś może stracić nabór. [fakt z regulaminu]. [co z tego wynika dla czytającego]. Jak ktoś chce sprawdzić swój projekt przed 4 stycznia, zapraszam na priv.” Bez „Pan się myli”, bez ironii wobec osoby, bez wyśmiewania. Docisnąć fakt, nie człowieka.
+- Wzór przy szukającym: konkretna odpowiedź na jego problem (który program, jaki próg, jaki haczyk, np. wkład 20% w pieniądzu, JDG nie wypłaci sobie honorarium, brak środków trwałych), potem zaproszenie na priv.
+- Bez dwukropków i myślników jako wtrąceń, krótkie zdania, zgodnie z `styl.md` i `posty.md`.
+
+Fakty wolno brać TYLKO z tych plików (każdy fakt z regulaminu albo kompendium):
+- MKiDN 2027: `kompendium_mkidn_kreatywne_2027.md`, `regulaminy/mkidn_2027_*` (nabór w SOP do 18.01.2027, wnioski złożone do 4.01.2027 dostają listę błędów formalnych, zwykle dotacja do 80% budżetu, czyli ok. 20% wkładu w pieniądzu; kwoty i podmioty uprawnione inne w każdym programie, sprawdź konkretny).
+- FEnIKS dla POZ: `kompendium_feniks_poz.md`, `feniks_poz.md` (nabór do 7.01.2027, sprawdź kwoty i warunki w kompendium).
+- SPLOT 2.0: `regulaminy/splot_4_GD_2026_regulamin.txt` (10–15 tys. euro, bez wkładu własnego, nabór do 28.12.2026 godz. 12.00, uprawnione NGO w tym KGW i OSP).
+Czego nie da się potwierdzić w tych plikach, nie piszesz.
+
+Granice: nie piszesz na priv do nikogo, kto sam nie napisał albo nie skomentował. Kilka komentarzy dziennie z odstępami. Odpowiedzi ludzi pod komentarzami i wiadomości na priv prowadzi główna sesja (session_01CZYHfPgv9UusvTnPrbwP29 lub ta, w której pisze właściciel), więc zgłaszasz je w `sprawy.md`.
+
+Po publikacji zatwierdzonych komentarzy dopisz w `sprawy.md` (link, treść, godzina) i oznacz to zadanie jako ZROBIONE.
+
 # NAJPIERW TO (20.12.2026 ok. 13.30): dwa komentarze w grupie, polecenie właściciela
 
 **ZROBIONE 20.12 ok. 13.45 (sesja z Chrome na Macu): oba posty sprawdzone, żaden NIE skomentowany.** Post 2233282517400412 to reklama LUKproject (konkurencja), post 2232183844176946 to informacja portalu granty.pl. W żadnym nikt nie szuka pomocy, brak komentarzy. Szczegóły w sprawy.md. Komentarz tylko po wyraźnym „tak” właściciela.
