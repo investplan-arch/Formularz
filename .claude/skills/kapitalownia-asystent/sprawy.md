@@ -10,6 +10,13 @@ Ten plik zawiera tylko sprawy w toku. Starsze wpisy są w `sprawy_archiwum.md` (
 Przed odpowiedzią zawsze czytasz całą rozmowę na Messengerze, bo stan mógł się zmienić. Po każdej zmianie aktualizujesz ten plik.
 
 
+## Komentarze w grupie NGO Polska, 20.12.2026 ok. 13.45 (sesja z Chrome, Mac)
+
+Polecenie właściciela: skomentować dwa posty w grupie 127659064629445. Oba otwarte jako strona Kapitałownia, oba bez komentarzy, Kapitałownia tam nie pisała. **Nie skomentowałem żadnego** (zasada z `posty.md`: komentujemy tylko posty osób szukających pieniędzy albo pomocy z wnioskiem, punkt 4 zadania).
+- https://www.facebook.com/groups/127659064629445/?multi_permalinks=2233282517400412 : LUKproject, 16.12, ogłoszenie Programów Ministra Kultury 2027 z ofertą pomocy i numerem telefonu. Konkurencja, nikt nie szuka pomocy.
+- https://www.facebook.com/groups/127659064629445/?multi_permalinks=2232183844176946 : granty.pl, 15.12, informacja o Programach MKiDN 2027 (SOP do 18.01.2027, Ochrona zabytków prace planowane do 13.01). Portal informacyjny, nikt nie szuka pomocy.
+Jeśli właściciel mimo to chce komentarz, czeka na jego wyraźne „tak” i treść do akceptacji.
+
 ## Stan spraw w skrócie (14.12 wieczór)
 
 **NIW PROO 1a i NOWEFIO, nabór do 16.12 godz. 12.00. Żaden wniosek nie jest jeszcze złożony.** Składa klient po naszych poprawkach w generatorze (zadania dla sesji z Chrome w `ZADANIA_DLA_SESJI_CHROME.md`).

@@ -1,5 +1,7 @@
 # NAJPIERW TO (20.12.2026 ok. 13.30): dwa komentarze w grupie, polecenie właściciela
 
+**ZROBIONE 20.12 ok. 13.45 (sesja z Chrome na Macu): oba posty sprawdzone, żaden NIE skomentowany.** Post 2233282517400412 to reklama LUKproject (konkurencja), post 2232183844176946 to informacja portalu granty.pl. W żadnym nikt nie szuka pomocy, brak komentarzy. Szczegóły w sprawy.md. Komentarz tylko po wyraźnym „tak” właściciela.
+
 Właściciel w sesji epic-cannon (bez Chrome): „odpisz na te posty komentarzem, przekaż sesji”. Sesja w chmurze nie widzi treści postów, bo grupa wymaga zalogowania. Zrób to Ty, sesjo z Chrome.
 
 Posty (grupa 127659064629445):
