@@ -1,6 +1,6 @@
 ---
-title: KFS 2027, dofinansowanie szkoleń pracowników do 90% | Kapitałownia
-description: Krajowy Fundusz Szkoleniowy 2027. Priorytety ministra, 421,6 mln zł w planie, do 70% kosztów szkolenia, a w firmach do 9 osób do 90%. Kto może dostać środki i jak złożyć wniosek w urzędzie pracy.
+title: KFS 2027, dofinansowanie szkoleń do 90% | Kapitałownia
+description: Jak uzyskać dofinansowanie szkoleń z KFS w 2027 roku? Poznaj priorytety, warunki dla pracodawców i zasady składania wniosków w urzędzie pracy.
 path: /wiedza/kfs-2027/
 layout: article
 date: 2026-12-07

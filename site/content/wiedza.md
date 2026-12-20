@@ -1,5 +1,5 @@
 ---
-title: Poradniki o dotacjach, PUP, PFRON, KFS, NGO, POZ | Kapitałownia
+title: Poradniki o dotacjach dla firm i organizacji | Kapitałownia
 description: Praktyczne poradniki o dotacji z urzędu pracy, środkach PFRON, premii LGD, pożyczce BGK, KFS, grantach FEnIKS dla przychodni POZ i wnioskach fundacji.
 path: /wiedza/
 layout: wiedza

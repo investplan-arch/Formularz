@@ -33,7 +33,7 @@ const wynDni = Math.round((Date.now() - new Date(wyn.komunikat)) / 864e5);
 if (wynDni > 100) console.log(`Uwaga, przeciętne wynagrodzenie w site/wynagrodzenie.json ma ${wynDni} dni. Sprawdź nowy komunikat GUS.`);
 const updated = new Date().toISOString().slice(0, 10);
 const updatedText = new Intl.DateTimeFormat('pl-PL', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date());
-const buyable = u => typeof u.cena === 'number' && Boolean(u.stripe);
+const buyable = u => u.id === 'sprawdzenie' && !u.nieaktywna && typeof u.cena === 'number' && Boolean(u.stripe);
 const payments = uslugi.some(buyable);
 
 // Dane firmy są wymagane w polityce prywatności i regulaminie
@@ -149,12 +149,12 @@ function sourcesHtml() {
 // Cennik nie jest publiczny: ceny pokazujemy tylko na niezindeksowanej stronie /zamow/ (właściciel 7.12.2026)
 let cenyWidoczne = false;
 function serviceCard(u) {
-  if (!cenyWidoczne) return `<article class="service service--lekka" id="usluga-${u.id}">
+  if (!cenyWidoczne || !buyable(u)) return `<article class="service service--lekka" id="usluga-${u.id}">
     <span class="card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${IKONY_USLUG[u.id] || ikonaKarty(u.nazwa)}</svg></span>
     <h3>${esc(u.nazwa)}</h3>
     <p>${esc(u.opis)}</p>
     <ul class="checklist">${u.zakres.map(z => `<li>${esc(z)}</li>`).join('')}</ul>
-    <a class="card__link service__link" href="/kontakt/?usluga=${u.id}">Zapytaj o wycenę${arrow}</a>
+    <a class="card__link service__link" href="${u.id === 'sprawdzenie' && !cenyWidoczne ? '/sprawdzenie-wniosku/' : '/kontakt/?usluga=' + u.id}">${u.id === 'sprawdzenie' && !cenyWidoczne ? 'Zobacz zakres sprawdzenia' : 'Zapytaj o wycenę'}${arrow}</a>
   </article>`;
   const priced = typeof u.cena === 'number';
   const buy = buyable(u);

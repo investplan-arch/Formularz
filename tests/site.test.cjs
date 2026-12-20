@@ -313,15 +313,20 @@ test('lista usług w config.php zgadza się z site/uslugi.json', () => {
   assert.deepEqual(php, json);
 });
 
-test('cennik bez ceny i linku Stripe kieruje do wyceny, a nie do płatności', () => {
+test('tylko sprawdzenie można kupić online, wszystkie pozostałe linki Stripe są ukryte', () => {
   const h = readFileSync(join(dist, 'zamow/index.html'), 'utf8');
-  const uslugi = JSON.parse(readFileSync(join(root, 'site/uslugi.json'), 'utf8')).uslugi.filter(u => !u.nieaktywna);
-  for (const u of uslugi) {
-    assert.match(h, new RegExp(`id="usluga-${u.id}"`));
-    if (typeof u.cena !== 'number' || !u.stripe) assert.match(h, new RegExp(`href="/kontakt/\\?usluga=${u.id}"`));
-    else assert.ok(h.includes(`href="${u.stripe}"`));
+  const services = JSON.parse(readFileSync(join(root, 'site/uslugi.json'), 'utf8')).uslugi;
+  const check = services.find(u => u.id === 'sprawdzenie');
+  assert.match(h, /id="usluga-sprawdzenie"/);
+  for (const u of services.filter(u => u.id !== 'sprawdzenie')) assert.ok(!h.includes('id="usluga-' + u.id + '"'));
+  const payments = [];
+  for (const f of htmlFiles()) {
+    for (const [, href] of readFileSync(f,'utf8').matchAll(/href="(https:\/\/buy\.stripe\.com[^"]*)"/g)) {
+      assert.equal(f, join(dist, 'zamow/index.html'));
+      payments.push(href);
+    }
   }
-  for (const [, href] of h.matchAll(/href="(https:\/\/buy\.stripe\.com[^"]*)"/g)) assert.match(href, /^https:\/\/buy\.stripe\.com\//);
+  assert.deepEqual(payments, check.stripe && typeof check.cena === 'number' && !check.nieaktywna ? [check.stripe] : []);
 });
 
 test('pierwszy ekran: zdjęcie, nagłówek pod frazę, bez cen i kwot, pasek doświadczenia', () => {
@@ -329,7 +334,7 @@ test('pierwszy ekran: zdjęcie, nagłówek pod frazę, bez cen i kwot, pasek do�
   const hero = h.split('class="hero hero--photo"')[1].split('</section>')[0];
   assert.match(hero, /<h1[^>]*>Dotacje i pożyczki dla firm/);
   assert.match(hero, /hero-warszawa-1280\.webp/);
-  assert.match(hero, /href="\/ocena-szans\/"/);
+  assert.match(hero, /href="\/kontakt\/"/);
   assert.match(hero, /href="\/nabory\/"/);
   assert.doesNotMatch(hero, /\d\s?zł/);
   const proof = h.split('class="proof proof--a"')[1].split('</section>')[0];
@@ -367,7 +372,7 @@ test('ankieta po płatności wymaga usługi i oznacza wiadomość jako zamówien
   assert.ok((await r.json()).errors.usluga);
 });
 
-const allPaths = ['/', '/nabory/', '/oferta/', '/finansowanie-na-start/', '/rozwoj-firmy/', '/fundacje-i-stowarzyszenia/', '/wspolpraca/', '/faq/', '/zamow/', '/kontakt/', '/zamowienie/', '/regulamin/', '/polityka-prywatnosci/', '/dziekujemy/', '/404.html'];
+const allPaths = ['/', '/nabory/', '/oferta/', '/finansowanie-na-start/', '/rozwoj-firmy/', '/fundacje-i-stowarzyszenia/', '/wspolpraca/', '/faq/', '/sprawdzenie-wniosku/', '/zamow/', '/kontakt/', '/zamowienie/', '/regulamin/', '/polityka-prywatnosci/', '/dziekujemy/', '/404.html'];
 
 test('każda podstrona bez poziomego przewijania przy 320, 768, 1024 i 1440 px', async () => {
   for (const width of [320, 768, 1024, 1440]) {
@@ -495,7 +500,7 @@ test('szkic formularza wraca po odświeżeniu i znika po wysłaniu', async () =>
 
 test('bez linków Stripe nie ma przycisków zakupu ani obietnicy płatności online', () => {
   const uslugi = JSON.parse(readFileSync(join(root, 'site/uslugi.json'), 'utf8')).uslugi;
-  if (uslugi.some(u => typeof u.cena === 'number' && u.stripe)) return;
+  if (uslugi.some(u => u.id === 'sprawdzenie' && !u.nieaktywna && typeof u.cena === 'number' && u.stripe)) return;
   for (const f of ['index.html', 'finansowanie-na-start/index.html', 'zamow/index.html']) {
     const h = readFileSync(join(dist, f), 'utf8');
     assert.doesNotMatch(h, />Zamów wniosek</, f);
@@ -512,22 +517,17 @@ test('stopka na telefonie ma odstęp od linii podziału', async () => {
   } finally { await p.close(); }
 });
 
-test('usługi z ceną pokazują opłatę początkową, success fee i łączny koszt', () => {
-  const h = readFileSync(join(dist, 'zamow/index.html'), 'utf8');
-  const uslugi = JSON.parse(readFileSync(join(root, 'site/uslugi.json'), 'utf8')).uslugi;
-  for (const u of uslugi.filter(x => typeof x.cena === 'number' && x.successFee && !x.nieaktywna)) {
-    const card = h.split(`id="usluga-${u.id}"`)[1].split('</article>')[0];
-    assert.match(card, new RegExp(`${u.cena} zł`));
-    if (typeof u.successFee === 'string') {
-      // procent kwoty, np. 5% grantu, zamiast kwoty w złotych
-      assert.ok(card.includes(`+ ${u.successFee}`));
-      if (u.netto) assert.match(card, new RegExp(`${u.cena} zł netto`));
-    } else {
-      assert.match(card, new RegExp(`\\+ ${u.successFee.toLocaleString('pl-PL').replace(/ /g, ' ')} zł ${u.feeKiedy || 'po przyznaniu środków'}`));
-      assert.match(card, /Łącznie/);
-    }
-    assert.ok(card.includes(u.stripe ? `href="${u.stripe}"` : `href="/kontakt/?usluga=${u.id}"`));
+test('firmy i NGO mają kontakt mailowy i formularz, opis sprawdzenia prowadzi do zamówienia', () => {
+  for (const slug of ['rozwoj-firmy','fundacje-i-stowarzyszenia']) {
+    const h = readFileSync(join(dist, slug, 'index.html'), 'utf8').split('hero__actions')[1].split('</p>')[0];
+    assert.ok(h.includes('href="mailto:kontakt@kapitalownia.pl?subject='));
+    assert.ok(h.includes('href="/kontakt/"'));
   }
+  const offer = readFileSync(join(dist,'sprawdzenie-wniosku/index.html'),'utf8');
+  assert.ok(offer.includes('href="/zamow/"'));
+  assert.ok(offer.includes('3 dni robocze') || offer.includes('3 dni roboczych'));
+  const order = readFileSync(join(dist,'zamow/index.html'),'utf8');
+  if (order.includes('buy.stripe.com')) assert.ok(order.includes('249 zł'));
 });
 
 test('mapa naborów: województwo z mapy filtruje listę, a każdy nabór ma podstronę z linkiem do ogłoszenia', async () => {
@@ -574,7 +574,7 @@ test('cennik nie jest publiczny: poza stroną zamówienia i płatności nie ma n
     const h = readFileSync(f, 'utf8');
     const text = h.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ');
     assert.doesNotMatch(text, ceny, `cena w ${f}`);
-    assert.doesNotMatch(h, /href="\/zamow\//, `link do cennika w ${f}`);
+    if (!f.endsWith("/sprawdzenie-wniosku/index.html")) assert.doesNotMatch(h, /href="\/zamow\//, `link do cennika w ${f}`);
   }
   assert.match(readFileSync(join(dist, 'zamow', 'index.html'), 'utf8'), /noindex/);
 });

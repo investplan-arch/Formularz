@@ -1,5 +1,5 @@
 ---
-title: Środki PFRON na założenie firmy 2027, do 139 tys. zł bez zwrotu | Kapitałownia
+title: Środki PFRON na założenie firmy 2027 | Kapitałownia
 description: Środki PFRON na działalność to do 15-krotności przeciętnego wynagrodzenia, czyli do 139 755 zł bez zwrotu. Kto je dostanie, jakie są warunki z art. 12a i jak przygotować wniosek.
 path: /wiedza/srodki-pfron-na-dzialalnosc/
 layout: article

@@ -1,15 +1,23 @@
 ---
 title: Dotacje i pożyczki, wnioski i biznesplany | Kapitałownia
-description: Kapitałownia przygotowuje wnioski o dotacje i pożyczki dla osób zakładających firmę, przedsiębiorców, fundacji i stowarzyszeń. Urząd pracy, PFRON, LGD, BGK, NIW, fundusze UE. Bezpłatna ocena szans.
+description: Przygotowujemy wnioski o dotacje, granty i pożyczki. Sprawdzamy też gotowe wnioski i biznesplany. Opisz swój projekt i uzyskaj bezpłatną ocenę.
 path: /
 layout: home
 hero:
   title: Dotacje i pożyczki dla firm, osób zakładających działalność i organizacji
   lead: Sprawdzamy, z którego programu możesz skorzystać, i przygotowujemy kompletny wniosek z biznesplanem, zgodny z regulaminem naboru. Urzędy pracy, PFRON, Lokalne Grupy Działania, BGK, Narodowy Instytut Wolności, NFZ i fundusze europejskie.
   cta: Bezpłatna ocena szans
-  ctaHref: /ocena-szans/
+  ctaHref: /kontakt/
 ---
 
+
+::: section note
+## Masz już gotowy wniosek?
+
+Przed złożeniem sprawdzimy dokumenty, budżet i załączniki. Listę uwag otrzymasz e-mailem w ciągu 3 dni roboczych od otrzymania kompletu plików.
+
+[Sprawdzenie wniosku o dotację](/sprawdzenie-wniosku/)
+:::
 
 ::: cards white foto
 ## W czym pomagamy
@@ -68,7 +76,7 @@ Robot codziennie sprawdza strony urzędów pracy, NIW, NFZ i programów unijnych
 1. **Sprawdzenie kwalifikacji** Wypełniasz krótki formularz. Odpisujemy, z jakich programów możesz skorzystać i czego potrzebujesz.
 2. **Zakres i umowa** Ustalamy, co przygotujemy, w jakim terminie i na jakich warunkach. Część wynagrodzenia jest płatna dopiero po przyznaniu środków.
 3. **Ankieta** Odpowiadasz na pytania o planowaną działalność i wydatki. Nie musisz pisać nic od zera.
-4. **Gotowe dokumenty** W ciągu 7 dni dostajesz biznesplan i wniosek gotowe do złożenia, z instrukcją, gdzie i jak je złożyć.
+4. **Gotowe dokumenty** Dokumenty przygotowujemy w ciągu 7 dni od otrzymania kompletu materiałów i informacji. Sposób złożenia zależy od programu.
 
 [Szczegóły współpracy](/wspolpraca/)
 :::

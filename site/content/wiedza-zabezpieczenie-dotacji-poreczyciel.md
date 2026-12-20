@@ -1,5 +1,5 @@
 ---
-title: Kto może być poręczycielem dotacji z urzędu pracy w 2027 | Kapitałownia
+title: Poręczyciel dotacji z PUP. Wymagania i alternatywy | Kapitałownia
 description: Ile musi zarabiać poręczyciel dotacji z PUP, ilu poręczycieli trzeba i co wybrać zamiast żyranta. Weksel, blokada środków, gwarancja bankowa i akt notarialny w praktyce urzędów.
 path: /wiedza/zabezpieczenie-dotacji-poreczyciel/
 layout: article
@@ -13,6 +13,8 @@ og: og-zabezpieczenie-dotacji-poreczyciel.png
 ---
 
 Zanim urząd pracy przeleje dotację na założenie firmy, musisz ustanowić zabezpieczenie jej zwrotu. Katalog dopuszczalnych form wynika z rozporządzenia wydanego do ustawy o rynku pracy i służbach zatrudnienia z 2025 r. Najczęściej wybierane jest poręczenie, ale nie jest jedyną drogą. Szczegółowe wymagania, na przykład ilu poręczycieli potrzeba i jaki muszą mieć dochód, ustala już każdy powiatowy urząd pracy w swoim regulaminie. Dlatego to, co wystarcza w jednym powiecie, w sąsiednim może okazać się za mało.
+
+Masz przygotowane dokumenty? [Sprawdzimy Twój wniosek i biznesplan przed złożeniem](/sprawdzenie-wniosku/).
 
 ## Najkrócej: ile musi zarabiać poręczyciel i ilu ich trzeba
 

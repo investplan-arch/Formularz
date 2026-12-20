@@ -1,5 +1,5 @@
 ---
-title: Wsparcie w starcie 2026, umorzenie i jak dostać pożyczkę | Kapitałownia
+title: Jak dostać pożyczkę Wsparcie w starcie | Kapitałownia
 description: Pożyczka Pierwszy biznes - Wsparcie w starcie w praktyce. Kto może ją dostać, jak znaleźć pośrednika, jaki biznesplan i zabezpieczenie przygotować, jak liczyć ratę.
 path: /wiedza/wsparcie-w-starcie-jak-dostac-pozyczke/
 layout: article

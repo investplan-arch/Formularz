@@ -6,11 +6,11 @@ path: /fundacje-i-stowarzyszenia/
 hero:
   eyebrow: Organizacje pozarządowe
   title: Wnioski grantowe i obsługa projektów dla organizacji
-  lead: Pracujemy z fundacjami, stowarzyszeniami, kołami gospodyń i OSP, od organizacji, które dopiero powstają, po duże projekty za kilkaset tysięcy złotych. Dobieramy program, piszemy wniosek i pomagamy w rozliczeniu.
-  cta: Duże projekty grantowe
-  ctaHref: /duze-projekty/
-  secondary: Bezpłatna ocena organizacji
-  secondaryHref: /kontakt/?usluga=ngo
+  lead: Napisz, czym zajmuje się organizacja, komu pomoże projekt i gdzie go zrealizujecie. Możliwości finansowania i zakres współpracy omówimy e-mailem.
+  cta: Opisz projekt e-mailem
+  ctaHref: mailto:kontakt@kapitalownia.pl?subject=Projekt%20organizacji
+  secondary: Wypełnij formularz
+  secondaryHref: /kontakt/
   image: organizacje
 ---
 
@@ -97,3 +97,12 @@ Oceniający czytają wiele wniosków. Wygrywają te, w których wszystkie częś
 
 Organizacje mogą korzystać z programów rządowych, samorządowych, funduszy europejskich, naborów LGD oraz konkursów fundacji prywatnych. Terminy i zasady zmieniają się co roku, dlatego przy każdym zgłoszeniu sprawdzamy aktualne ogłoszenia.
 :::
+
+::: section note
+## Masz już gotowy wniosek?
+
+Przed złożeniem sprawdzimy dokumenty, budżet i załączniki. Listę uwag otrzymasz e-mailem w ciągu 3 dni roboczych od otrzymania kompletu plików.
+
+[Sprawdzenie wniosku o dotację](/sprawdzenie-wniosku/)
+:::
+

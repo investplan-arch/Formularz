@@ -6,18 +6,18 @@ path: /rozwoj-firmy/
 hero:
   eyebrow: Rozwój firmy
   title: Środki na inwestycje i rozwój firmy
-  lead: Gdy firma działa i chcesz zrobić kolejny krok, warto sprawdzić, czy część wydatków może pokryć dotacja albo tańsza pożyczka. Pomagamy to ocenić i przygotować dokumentację.
-  cta: Opisz inwestycję, odpiszemy z programem
-  ctaHref: /kontakt/
-  secondary: Napisz na Messengerze
-  secondaryHref: https://m.me/1235937636280516
+  lead: Napisz, czym zajmuje się firma, gdzie planujesz inwestycję i co chcesz sfinansować. Odpowiemy e-mailem, jakie możliwości warto rozważyć.
+  cta: Opisz inwestycję e-mailem
+  ctaHref: mailto:kontakt@kapitalownia.pl?subject=Rozwoj%20firmy
+  secondary: Wypełnij formularz
+  secondaryHref: /kontakt/
   image: rozwoj-firmy
 ---
 
 ::: services ids=pozyczka-rozwojowa,kfs,feng
 ## Programy dla działających firm
 
-Na start płacisz za przygotowanie dokumentów. Wynagrodzenie za sukces należy się dopiero po podpisaniu umowy pożyczki albo po wypłacie grantu.
+Na start płacisz za przygotowanie dokumentów. Wynagrodzenie za sukces należy się dopiero po podpisaniu umowy pożyczki albo po wypłacie grantu. Zasady finansowania szkoleń znajdziesz w poradniku [KFS 2027](/wiedza/kfs-2027/).
 :::
 
 ::: section
@@ -62,3 +62,12 @@ Im więcej z tych informacji masz pod ręką, tym szybciej ocenimy, który progr
 
 Dotacje i preferencyjne pożyczki dla firm zwykle stanowią pomoc publiczną, w tym pomoc de minimis, która ma swoje limity. Przy wstępnej ocenie pytamy o wcześniej otrzymane wsparcie, żeby uniknąć problemów na etapie umowy.
 :::
+
+::: section note
+## Masz już gotowy wniosek?
+
+Przed złożeniem sprawdzimy dokumenty, budżet i załączniki. Listę uwag otrzymasz e-mailem w ciągu 3 dni roboczych od otrzymania kompletu plików.
+
+[Sprawdzenie wniosku o dotację](/sprawdzenie-wniosku/)
+:::
+

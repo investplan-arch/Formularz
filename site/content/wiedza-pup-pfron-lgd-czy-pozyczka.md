@@ -1,5 +1,5 @@
 ---
-title: PUP, PFRON, LGD czy pożyczka BGK na start firmy | Kapitałownia
+title: PUP, PFRON, LGD czy pożyczka BGK na start | Kapitałownia
 description: Dotacja z PUP, środki PFRON, premia LGD czy pożyczka Wsparcie w starcie. Porównanie kwot, warunków i zwrotu oraz zasady łączenia źródeł finansowania na start.
 path: /wiedza/pup-pfron-lgd-czy-pozyczka/
 layout: article

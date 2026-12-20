@@ -513,6 +513,11 @@
       if (r.res.ok && r.data && r.data.ok) {
         success.querySelector('[data-email]').textContent = form.elements.email.value.trim();
         clearDraft();
+        try {
+          if (window.location.pathname === '/kontakt/' && window.goatcounter && window.goatcounter.count) {
+            window.goatcounter.count({ path: 'kontakt-przyjeto', title: 'Przyjęte zgłoszenie', event: true });
+          }
+        } catch (e) { /* Pomiar nie może zablokować potwierdzenia. */ }
         form.hidden = true;
         success.hidden = false;
         success.focus();

@@ -1,5 +1,5 @@
 ---
-title: Czy dostanę dotację na firmę? Bezpłatna ocena szans | Kapitałownia
+title: Czy dostanę dotację na firmę? Test 6 pytań | Kapitałownia
 description: Odpowiedz na 6 pytań i sprawdź, czy możesz ubiegać się o dotację z urzędu pracy, środki PFRON, premię z LGD albo pożyczkę BGK Wsparcie w starcie.
 path: /ocena-szans/
 hero:
@@ -15,5 +15,5 @@ hero:
 ::: section note
 ## Co dalej po wyniku
 
-Wynik to pierwszy krok. Jeśli program pasuje, wyślij [formularz kwalifikacyjny](/kontakt/). Sprawdzimy aktualny nabór i regulamin w Twoim urzędzie albo LGD i odpiszemy z oceną. Jeśli masz już gotowy wniosek, możemy go [sprawdzić](/kontakt/?usluga=sprawdzenie) przed złożeniem.
+Wynik to pierwszy krok. Jeśli program pasuje, wyślij [formularz kwalifikacyjny](/kontakt/). Sprawdzimy aktualny nabór i regulamin w Twoim urzędzie albo LGD i odpiszemy z oceną. Jeśli masz już gotowy wniosek, możemy go [sprawdzić](/sprawdzenie-wniosku/) przed złożeniem.
 :::

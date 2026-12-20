@@ -1,5 +1,5 @@
 ---
-title: Ile kosztuje założenie fundacji w 2027? Koszty, KRS i konto | Kapitałownia
+title: Ile kosztuje założenie fundacji w 2027 roku? | Kapitałownia
 description: Ile kosztuje założenie fundacji. Wpis do KRS 250 zł, z działalnością gospodarczą 500 zł i 100 zł ogłoszenia, do tego notariusz. Statut, akt notarialny i wniosek do KRS krok po kroku.
 path: /wiedza/jak-zalozyc-fundacje/
 layout: article
