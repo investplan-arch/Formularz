@@ -1,5 +1,7 @@
 # NAJPIERW TO (20.12.2026 ok. 13.30): dwa komentarze w grupie, polecenie właściciela
 
+**ZROBIONE 20.12 ok. 13.45 (sesja z Chrome na Macu): oba posty sprawdzone, żaden NIE skomentowany.** Post 2233282517400412 to reklama LUKproject (konkurencja), post 2232183844176946 to informacja portalu granty.pl. W żadnym nikt nie szuka pomocy, brak komentarzy. Szczegóły w sprawy.md. Komentarz tylko po wyraźnym „tak” właściciela.
+
 Właściciel w sesji epic-cannon (bez Chrome): „odpisz na te posty komentarzem, przekaż sesji”. Sesja w chmurze nie widzi treści postów, bo grupa wymaga zalogowania. Zrób to Ty, sesjo z Chrome.
 
 Posty (grupa 127659064629445):
@@ -14,6 +16,8 @@ Jak:
 5. Odstęp między komentarzami kilka minut.
 6. Po wykonaniu dopisz w `sprawy.md`: link, kto, czego szukał, treść komentarza. Kto odpisze albo napisze na priv, tego prowadzi główna sesja.
 7. Na końcu oznacz to zadanie tutaj jako ZROBIONE z godziną i wypchnij na `koordynacja-grupy`.
+
+**STAN 20.12, sesja session_01CZYHfQupopbw8W4AuUR2D5:** nie ma rozszerzenia Claude in Chrome, posty niezobaczone, komentarzy brak. Zadanie WOLNE dla sesji na Macu z Chrome.
 
 **STAN 17.12 rano, sesja session_01CZYHfQupopbw8W4AuUR2D5 („NIW przed 16.12”):** właściciel polecił „wykonaj ZADANIA_DLA_SESJI_CHROME”, ale ta sesja NIE ma rozszerzenia Claude in Chrome (po podłączeniu Maca ma tam tylko powłokę i pliki). Komentarzy w grupach nie zaczęła, żadnego posta nie przejrzała. Zadanie jest WOLNE dla sesji uruchomionej na Macu z rozszerzeniem Chrome. Punkty 1–4 i 7–9 niżej (generator NIW) są zamknięte, nabór skończył się 16.12 o 12.00.
 
