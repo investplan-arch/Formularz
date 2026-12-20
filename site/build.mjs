@@ -195,24 +195,16 @@ const heroLimity = [
   { nazwa: 'Pożyczka Wsparcie w starcie', x: 20, link: '/wsparcie-w-starcie/', opis: '0,25% rocznie, także dla pracujących z zarobkami do średniej krajowej' }
 ];
 function proofHtml(wariant = 'a') {
-  const ikony = {
-    czas: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
-    wniosek: '<path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 14l2 2 4-4"/>',
-    wykres: '<path d="M4 19h16M7 16V10M12 16V6M17 16v-4"/>',
-    gwiazda: '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>'
-  };
   const dane = [
-    ['czas', '4 lata', 'przygotowujemy wnioski i biznesplany'],
+    ['czas', '4 lata', 'doświadczenia'],
     ['wniosek', '211', 'wniosków z przyznanym dofinansowaniem'],
     ['wykres', '86%', 'skuteczności złożonych wniosków'],
     ...(opinie.length ? [['gwiazda', '5/5', '<a href="#opinie">średnia ocen w opiniach klientów</a>']] : [])
   ];
-  const ikona = k => `<span class="proof__icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">${ikony[k]}</svg></span>`;
-  const lista = `<ul class="proof__list">${dane.map(([k, v, l]) => `<li>${wariant === 'b' ? ikona(k) : ''}<span class="proof__value">${v}</span><span class="proof__label">${l}</span></li>`).join('')}</ul>`;
-  if (wariant === 'b') return `<section class="proof proof--b" aria-labelledby="liczby-h"><div class="wrap">
-      <h2 id="liczby-h">Kapitałownia w liczbach</h2>
-      <p class="proof__sub">Pracujemy zdalnie z klientami z całej Polski. Firma wpisana do CEIDG${firmaFooter ? `, ${esc(firmaFooter)}` : ''}.</p>
+  const lista = `<ul class="proof__list">${dane.map(([k, v, l]) => `<li><span class="proof__value">${v}</span><span class="proof__label">${l}</span></li>`).join('')}</ul>`;
+  if (wariant === 'b') return `<section class="proof proof--b" aria-label="Kapitałownia w liczbach"><div class="wrap">
       ${lista}
+      <p class="proof__note">Pracujemy zdalnie w całej Polsce. Firma wpisana do CEIDG${firmaFooter ? `, ${esc(firmaFooter)}` : ''}.</p>
     </div></section>`;
   return `<section class="proof proof--a" aria-label="Doświadczenie Kapitałowni"><div class="wrap">
       ${lista}
@@ -463,7 +455,17 @@ function layout(page, bodyHtml, extraHead = '') {
   const nav = site.nav.map(n => `<li><a href="${n.href}"${path.startsWith(n.href) ? ' aria-current="page"' : ''}>${n.label}</a></li>`).join('');
   const hero = page.hero || {};
   const isHome = page.layout === 'home';
-  const heroHtml = isHome ? homeHeroHtml(hero) : page.noHero ? '' : hero.image ? `<section class="hero hero--photo hero--sub">
+  const heroHtml = isHome ? homeHeroHtml(hero) : page.noHero ? '' : path === '/o-nas/' && hero.image === 'biuro' ? `<section class="office">
+    <div class="wrap office__grid">
+      <div>
+        <p class="eyebrow">${esc(hero.eyebrow)}</p>
+        <h1>${esc(hero.title)}</h1>
+        <p class="lead">${esc(hero.lead)}</p>
+        <div class="hero__actions"><a class="btn btn--primary" href="${hero.ctaHref}">${esc(hero.cta)}</a><a class="office__link" href="${hero.secondaryHref}">${esc(hero.secondary)} <span aria-hidden="true">→</span></a></div>
+      </div>
+      <figure><img src="/assets/foto/biuro-1200.webp" srcset="/assets/foto/biuro-640.webp 640w, /assets/foto/biuro-1200.webp 1200w" sizes="(max-width: 800px) 100vw, 55vw" width="1200" height="675" alt="Wizualizacja biura z napisem Kapitałownia na ścianie" fetchpriority="high"><figcaption>Wizualizacja biura</figcaption></figure>
+    </div>
+  </section>` : hero.image ? `<section class="hero hero--photo hero--sub">
     <img class="hero__bg" src="/assets/foto/${hero.image}-1600.webp" srcset="/assets/foto/${hero.image}-800.webp 800w, /assets/foto/${hero.image}-1600.webp 1600w" sizes="100vw" alt="" width="1600" height="1067" fetchpriority="high" decoding="async">
     <div class="wrap hero__inner">
       ${hero.eyebrow ? `<p class="eyebrow">${esc(hero.eyebrow)}</p>` : ''}
@@ -475,7 +477,7 @@ function layout(page, bodyHtml, extraHead = '') {
     <div class="wrap">
       <div class="hero__text">
         <h1>${esc(hero.title || page.title)}</h1>
-        ${hero.lead ? `<p class="lead">${esc(hero.lead)}</p>` : ''}
+        ${hero.lead ? `<p class="lead">${path === '/kontakt/' ? esc(hero.lead).replace('kontakt@kapitalownia.pl', '<a href="mailto:kontakt@kapitalownia.pl">kontakt@kapitalownia.pl</a>') : esc(hero.lead)}</p>` : ''}
         ${hero.cta ? `<p class="hero__actions"><a class="btn btn--primary btn--large" href="${hero.ctaHref || '/kontakt/'}">${esc(hero.cta)}</a>${hero.secondary ? `<a class="btn btn--ghost btn--large" href="${hero.secondaryHref}">${esc(hero.secondary)}</a>` : ''}</p>` : ''}
       </div>
     </div>

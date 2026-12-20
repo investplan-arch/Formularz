@@ -4,13 +4,13 @@ description: Kapitałownia od 4 lat przygotowuje wnioski o dotacje i pożyczki o
 path: /o-nas/
 hero:
   eyebrow: O nas
-  title: Doradztwo w pozyskiwaniu dotacji i pożyczek
-  lead: Sprawdzamy, który program pasuje do Twojej sytuacji, i przygotowujemy komplet dokumentów zgodny z regulaminem naboru. Dla osób zakładających firmę, przedsiębiorców, rolników i organizacji pozarządowych.
-  cta: Bezpłatna ocena szans
-  ctaHref: /ocena-szans/
-  secondary: Napisz do nas
-  secondaryHref: /kontakt/
-  image: spotkanie
+  title: Zespół Kapitałowni
+  lead: Przygotowujemy wnioski o dotacje, pożyczki i granty dla klientów z całej Polski. Zanim zaczniemy pisać, sprawdzamy regulamin naboru i ustalamy z Tobą zakres prac na piśmie.
+  cta: Opisz swój projekt
+  ctaHref: /kontakt/
+  secondary: Jak pracujemy
+  secondaryHref: /wspolpraca/
+  image: biuro
 ---
 
 ::: proof b

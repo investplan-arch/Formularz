@@ -296,7 +296,7 @@ test('menu mobilne otwiera się i zamyka klawiszem Escape', async () => {
 
 test('brak naruszeń dostępności (axe, poziom WCAG AA)', async () => {
   const axe = readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
-  for (const path of ['/', '/nabory/', '/oferta/', '/finansowanie-na-start/', '/zamow/', '/kontakt/', '/zamowienie/', '/faq/', '/regulamin/', '/polityka-prywatnosci/', '/404.html']) {
+  for (const path of ['/', '/nabory/', '/oferta/', '/o-nas/', '/finansowanie-na-start/', '/zamow/', '/kontakt/', '/zamowienie/', '/faq/', '/regulamin/', '/polityka-prywatnosci/', '/404.html']) {
     const p = await browser.newPage();
     try {
       await p.goto(base + path);
@@ -372,7 +372,7 @@ test('ankieta po płatności wymaga usługi i oznacza wiadomość jako zamówien
   assert.ok((await r.json()).errors.usluga);
 });
 
-const allPaths = ['/', '/nabory/', '/oferta/', '/finansowanie-na-start/', '/rozwoj-firmy/', '/fundacje-i-stowarzyszenia/', '/wspolpraca/', '/faq/', '/sprawdzenie-wniosku/', '/zamow/', '/kontakt/', '/zamowienie/', '/regulamin/', '/polityka-prywatnosci/', '/dziekujemy/', '/404.html'];
+const allPaths = ['/', '/nabory/', '/oferta/', '/finansowanie-na-start/', '/rozwoj-firmy/', '/fundacje-i-stowarzyszenia/', '/wspolpraca/', '/faq/', '/o-nas/', '/sprawdzenie-wniosku/', '/zamow/', '/kontakt/', '/zamowienie/', '/regulamin/', '/polityka-prywatnosci/', '/dziekujemy/', '/404.html'];
 
 test('każda podstrona bez poziomego przewijania przy 320, 768, 1024 i 1440 px', async () => {
   for (const width of [320, 768, 1024, 1440]) {
@@ -577,4 +577,19 @@ test('cennik nie jest publiczny: poza stroną zamówienia i płatności nie ma n
     if (!f.endsWith("/sprawdzenie-wniosku/index.html")) assert.doesNotMatch(h, /href="\/zamow\//, `link do cennika w ${f}`);
   }
   assert.match(readFileSync(join(dist, 'zamow', 'index.html'), 'utf8'), /noindex/);
+});
+
+test('Biuro w nagłówku O nas, kontakt bez zdjęcia, liczby bez ikon', () => {
+  const about = readFileSync(join(dist,'o-nas/index.html'),'utf8');
+  const contact = readFileSync(join(dist,'kontakt/index.html'),'utf8');
+  for (const w of [640,1200]) {
+    const file = 'assets/foto/biuro-' + w + '.webp';
+    assert.ok(about.includes('/' + file));
+    assert.ok(existsSync(join(dist,file)));
+  }
+  assert.ok(!about.includes('/assets/foto/spotkanie-'));
+  assert.ok(!about.includes('proof__icon'));
+  assert.ok(!contact.includes('/assets/foto/praca-'));
+  assert.ok(contact.includes('mailto:kontakt@kapitalownia.pl'));
+  assert.ok(contact.includes('/api/formularz.php'));
 });

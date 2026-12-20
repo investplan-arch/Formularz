@@ -5,9 +5,8 @@ path: /kontakt/
 layout: contact
 hero:
   eyebrow: Kwalifikacja i kontakt
-  title: Sprawdź, czy się kwalifikujesz
-  lead: Formularz zajmie kilka minut. Pytania dopasują się do Twojej sytuacji. Odpiszemy e-mailem ze wstępną oceną i propozycją dalszych kroków.
-  image: praca
+  title: Opisz swój projekt
+  lead: Napisz, na co potrzebujesz środków i gdzie planujesz inwestycję. Odpowiemy e-mailem. Możesz też napisać bezpośrednio na kontakt@kapitalownia.pl.
 ---
 
 ## Co dalej
