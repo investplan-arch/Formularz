@@ -1,5 +1,7 @@
 # NAJPIERW TO (20.12.2026 ok. 16.30): ok. 10 komentarzy z pazurem pod postami o MKiDN 2027, FEnIKS POZ i SPLOT, NAJPIERW DO AKCEPTACJI
 
+**STAN 20.12 ok. 17.20, sesja z Chrome na Macu: krok 1 ZROBIONY, krok 2 CZEKA NA AKCEPTACJĘ.** 10 postów ze zrzutami, linkami i projektami komentarzy w `marketing/komentarze-2012/lista.md`. Nic nie opublikowane. Po „tak” właściciela publikuje tylko zatwierdzone numery.
+
 Polecenie właściciela: „niech poodpisuje na posty w komentarzach, najlepiej MKiDN, FEnIKS itd., znajdź ok. 10 postów i daj mi do akceptacji ze screenami. Komentarz inteligentny, ale z pazurem. Jak trzeba komuś docisnąć za brak wiedzy albo błędy w przekazywanej wiedzy, to lecimy. Ze smakiem, ale z pazurem.”
 
 Krok 1. Szukanie (Chrome, Facebook jako strona Kapitałownia, nowa karta, nie zamykaj kart właściciela)
