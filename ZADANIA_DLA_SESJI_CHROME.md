@@ -15,6 +15,8 @@ Jak:
 6. Po wykonaniu dopisz w `sprawy.md`: link, kto, czego szukał, treść komentarza. Kto odpisze albo napisze na priv, tego prowadzi główna sesja.
 7. Na końcu oznacz to zadanie tutaj jako ZROBIONE z godziną i wypchnij na `koordynacja-grupy`.
 
+**STAN 20.12, sesja session_01CZYHfQupopbw8W4AuUR2D5:** nie ma rozszerzenia Claude in Chrome, posty niezobaczone, komentarzy brak. Zadanie WOLNE dla sesji na Macu z Chrome.
+
 **STAN 17.12 rano, sesja session_01CZYHfQupopbw8W4AuUR2D5 („NIW przed 16.12”):** właściciel polecił „wykonaj ZADANIA_DLA_SESJI_CHROME”, ale ta sesja NIE ma rozszerzenia Claude in Chrome (po podłączeniu Maca ma tam tylko powłokę i pliki). Komentarzy w grupach nie zaczęła, żadnego posta nie przejrzała. Zadanie jest WOLNE dla sesji uruchomionej na Macu z rozszerzeniem Chrome. Punkty 1–4 i 7–9 niżej (generator NIW) są zamknięte, nabór skończył się 16.12 o 12.00.
 
 # NAJPIERW TO: komentarze w grupach, programy Ministra Kultury 2027 (polecenie właściciela 17.12.2026 rano)
