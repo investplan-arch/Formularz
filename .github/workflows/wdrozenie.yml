@@ -9,6 +9,12 @@ on:
   push:
     branches: [main]
     paths: ['site/**', 'package.json', 'package-lock.json', '.github/workflows/wdrozenie.yml']
+  workflow_call:
+    inputs:
+      ref:
+        description: 'Gałąź do wdrożenia (robot naborów podaje main po swoim commicie)'
+        type: string
+        default: ''
   workflow_dispatch:
     inputs:
       tylko_sprawdz:
@@ -29,6 +35,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: ${{ inputs.ref || github.sha }}
           fetch-depth: 0 # pełna historia, z niej liczone są daty lastmod w sitemap.xml
       - uses: actions/setup-node@v4
         with:
@@ -76,7 +83,7 @@ jobs:
           if-no-files-found: warn
 
       - name: Wgrywanie
-        if: steps.sekrety.outputs.gotowe == 'tak' && (github.event_name == 'push' || !inputs.tylko_sprawdz)
+        if: steps.sekrety.outputs.gotowe == 'tak' && (github.event_name != 'workflow_dispatch' || !inputs.tylko_sprawdz)
         env:
           FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
         run: |
@@ -84,10 +91,10 @@ jobs:
           lftp -u "$FTP_USER","$FTP_PASSWORD" "$FTP_HOST" -e "set ftp:ssl-force true; set ssl:verify-certificate yes; mirror --reverse --verbose --only-newer out $FTP_DIR; bye"
 
       - name: Sprawdzenie po wdrożeniu
-        if: steps.sekrety.outputs.gotowe == 'tak' && (github.event_name == 'push' || !inputs.tylko_sprawdz)
+        if: steps.sekrety.outputs.gotowe == 'tak' && (github.event_name != 'workflow_dispatch' || !inputs.tylko_sprawdz)
         run: |
           sleep 5
-          for p in / /oferta/ /kontakt/ /zamow/ /dotacja-z-urzedu-pracy/ /wsparcie-w-starcie/ /dotacje-dla-osp/ /kalkulator-dotacji/ /ocena-szans/ /wiedza/ /polityka-prywatnosci/ /regulamin/ /sitemap.xml /robots.txt; do
+          for p in / /nabory/ /oferta/ /kontakt/ /zamow/ /dotacja-z-urzedu-pracy/ /wsparcie-w-starcie/ /dotacje-dla-osp/ /kalkulator-dotacji/ /ocena-szans/ /wiedza/ /polityka-prywatnosci/ /regulamin/ /sitemap.xml /robots.txt; do
             printf '%s ' "$p"; curl -s -o /dev/null -w '%{http_code}\n' "https://kapitalownia.pl$p"
           done
           printf 'brak strony (oczekiwane 404): '; curl -s -o /dev/null -w '%{http_code}\n' https://kapitalownia.pl/nie-ma-takiej-strony
@@ -97,6 +104,6 @@ jobs:
           curl -s https://kapitalownia.pl/ | grep -q "$css" && echo "Na serwerze jest nowa wersja ($css)" || { echo "Na serwerze nie ma nowej wersji ($css)"; exit 1; }
 
       - name: Zgłoszenie zmienionych stron do IndexNow
-        if: steps.sekrety.outputs.gotowe == 'tak' && (github.event_name == 'push' || !inputs.tylko_sprawdz)
+        if: steps.sekrety.outputs.gotowe == 'tak' && (github.event_name != 'workflow_dispatch' || !inputs.tylko_sprawdz)
         continue-on-error: true
         run: node scripts/indexnow.cjs out/sitemap.xml kopia/sitemap.xml

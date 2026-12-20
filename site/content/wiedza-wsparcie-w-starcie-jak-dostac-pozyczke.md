@@ -1,6 +1,6 @@
 ---
-title: Jak dostać pożyczkę Wsparcie w starcie 2027 | Kapitałownia
-description: Kto dostanie pożyczkę Wsparcie w starcie, jak znaleźć pośrednika, jaki biznesplan i zabezpieczenie przygotować i jak policzyć ratę oraz umorzenie.
+title: Jak dostać pożyczkę Wsparcie w starcie | Kapitałownia
+description: Pożyczka Pierwszy biznes - Wsparcie w starcie w praktyce. Kto może ją dostać, jak znaleźć pośrednika, jaki biznesplan i zabezpieczenie przygotować, jak liczyć ratę.
 path: /wiedza/wsparcie-w-starcie-jak-dostac-pozyczke/
 layout: article
 date: 2026-10-14
@@ -9,6 +9,8 @@ hero:
   eyebrow: Wiedza
   title: Jak dostać pożyczkę Wsparcie w starcie na założenie firmy?
   lead: Pożyczkę z programu BGK dostaje się u regionalnego pośrednika, który ocenia biznesplan i Twoją zdolność do spłaty. Wyjaśniamy, kto może się o nią starać, co przygotować i kiedy ma przewagę nad dotacją.
+  image: wsparcie-start
+og: og-wsparcie-w-starcie-jak-dostac-pozyczke.png
 ---
 
 Pożyczkę „Pierwszy biznes - Wsparcie w starcie” dostaniesz wtedy, gdy należysz do jednej z grup uprawnionych w programie, złożysz wniosek u pośrednika finansowego obsługującego Twój region i przekonasz go biznesplanem, że firma będzie w stanie spłacać raty. Pośrednik nie sprawdza tylko formalności. Ocenia pomysł, liczby i zabezpieczenie, a decyzję podejmuje samodzielnie. Poniżej opisujemy, jak ten proces wygląda od strony praktycznej i na co zwrócić uwagę, zanim złożysz dokumenty.
@@ -146,7 +148,7 @@ Przed decyzją uczciwie oceń ryzyko. Pożyczkę spłaca się niezależnie od te
 
 ## Jak możemy pomóc
 
-Przygotowujemy biznesplan z prognozą spłaty, wniosek i listę załączników według wzoru Twojego pośrednika. Płacisz 850 zł przy zamówieniu i 1050 zł dopiero po przyznaniu pożyczki. Decyzję podejmuje pośrednik, my odpowiadamy za jakość i kompletność dokumentów. Jeśli nie masz pewności, czy pożyczka to dobry wybór, zacznij od [oceny szans](/ocena-szans/) albo zajrzyj na stronę [Wsparcie w starcie](/wsparcie-w-starcie/).
+Przygotowujemy biznesplan z prognozą spłaty, wniosek i listę załączników według wzoru Twojego pośrednika. Część wynagrodzenia płacisz dopiero po przyznaniu pożyczki. Decyzję podejmuje pośrednik, my odpowiadamy za jakość i kompletność dokumentów. Jeśli nie masz pewności, czy pożyczka to dobry wybór, zacznij od [oceny szans](/ocena-szans/) albo zajrzyj na stronę [Wsparcie w starcie](/wsparcie-w-starcie/).
 
 ## Źródła
 

@@ -1,6 +1,6 @@
 ---
-title: Środki PFRON na firmę 2027, do 139 tys. zł | Kapitałownia
-description: Środki PFRON na działalność do 139 755 zł bez zwrotu. Kto je dostanie, warunki z art. 12a, różnice wobec dotacji z PUP i jak napisać wniosek.
+title: Środki PFRON na założenie firmy 2027 | Kapitałownia
+description: Środki PFRON na działalność to do 15-krotności przeciętnego wynagrodzenia, czyli do 139 755 zł bez zwrotu. Kto je dostanie, jakie są warunki z art. 12a i jak przygotować wniosek.
 path: /wiedza/srodki-pfron-na-dzialalnosc/
 layout: article
 date: 2026-10-14
@@ -8,9 +8,23 @@ hero:
   eyebrow: Wiedza
   title: Środki PFRON na rozpoczęcie działalności. Komu przysługują i ile można dostać?
   lead: Osoba z orzeczeniem o niepełnosprawności może dostać jednorazowe środki PFRON na założenie firmy. Wyjaśniamy warunki, wysokość, procedurę i to, czym ta forma różni się od dotacji z urzędu pracy.
+  image: pfron-start
+og: og-srodki-pfron-na-dzialalnosc.png
 ---
 
 Środki PFRON na rozpoczęcie działalności to bezzwrotne wsparcie z art. 12a ustawy o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych. Może je dostać osoba z orzeczeniem o niepełnosprawności, która jest zarejestrowana w powiatowym urzędzie pracy jako bezrobotna albo jako poszukująca pracy i nie pozostaje w zatrudnieniu. Kwota wynosi do 6-krotności przeciętnego wynagrodzenia, a przy zobowiązaniu do prowadzenia firmy przez co najmniej 24 miesiące do 15-krotności. Umowę zawiera się ze starostą, a w praktyce sprawę prowadzi powiatowy urząd pracy.
+
+## Najkrócej: komu, ile i gdzie
+
+| Pytanie | Odpowiedź |
+|---|---|
+| Kto może dostać? | Osoba z orzeczeniem o niepełnosprawności, zarejestrowana w urzędzie pracy jako bezrobotna albo poszukująca pracy, która nie pozostaje w zatrudnieniu |
+| Ile? | Do 6-krotności przeciętnego wynagrodzenia przy 12 miesiącach prowadzenia firmy i do 15-krotności przy 24 miesiącach. Urząd w swoim naborze może ustalić niższy limit |
+| Czy trzeba oddać? | Nie, jeśli prowadzisz firmę przez zadeklarowany okres i rozliczysz wydatki zgodnie z umową |
+| Gdzie złożyć wniosek? | W powiatowym urzędzie pracy właściwym dla miejsca zamieszkania, w terminie naboru |
+| Czy można łączyć z dotacją z urzędu pracy? | Nie, na założenie tej samej firmy trzeba wybrać jedną formę |
+
+**Chcesz złożyć wniosek o środki PFRON?** Przygotowujemy wniosek z biznesplanem i specyfikacją zakupów oraz pomagamy wybrać wariant 12 albo 24 miesiące. [Napisz, w jakim powiecie mieszkasz i co chcesz otworzyć](/kontakt/?usluga=pfron).
 
 ## Co to za wsparcie i skąd pochodzą pieniądze
 
@@ -130,7 +144,7 @@ Osoba z niepełnosprawnością prowadząca działalność gospodarczą lub gospo
 
 ## Jak możemy pomóc
 
-Kapitałownia przygotowuje wnioski o środki PFRON na rozpoczęcie działalności razem z biznesplanem i specyfikacją zakupów. Pomagamy też ocenić, czy w Twojej sytuacji lepiej sprawdzi się wariant 12 czy 24-miesięczny. Zacznij od [oceny szans](/ocena-szans/) albo przejdź do [zamówienia wniosku](/zamow/). Decyzję o przyznaniu środków zawsze podejmuje starosta.
+Kapitałownia przygotowuje wnioski o środki PFRON na rozpoczęcie działalności razem z biznesplanem i specyfikacją zakupów. Pomagamy też ocenić, czy w Twojej sytuacji lepiej sprawdzi się wariant 12 czy 24-miesięczny. Zacznij od [oceny szans](/ocena-szans/) albo [napisz do nas](/kontakt/?usluga=pfron). Decyzję o przyznaniu środków zawsze podejmuje starosta.
 
 ## Źródła
 

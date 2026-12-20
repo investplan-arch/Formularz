@@ -1,6 +1,6 @@
 ---
 title: KFS 2027, dofinansowanie szkoleń do 90% | Kapitałownia
-description: KFS 2027 pokrywa do 70% kosztów szkoleń, a w firmach do 9 osób do 90%. Priorytety ministra, limity z nowej ustawy i jak złożyć wniosek w PUP.
+description: Jak uzyskać dofinansowanie szkoleń z KFS w 2027 roku? Poznaj priorytety, warunki dla pracodawców i zasady składania wniosków w urzędzie pracy.
 path: /wiedza/kfs-2027/
 layout: article
 date: 2026-12-07
@@ -8,6 +8,8 @@ hero:
   eyebrow: Wiedza
   title: KFS 2027. Jak pracodawca dostaje pieniądze na szkolenia?
   lead: Krajowy Fundusz Szkoleniowy płaci za kursy, egzaminy i studia podyplomowe pracowników oraz właściciela firmy. Wyjaśniamy zasady z nowej ustawy o rynku pracy, priorytety na 2027 rok i to, jak napisać wniosek, który urząd pracy przyjmie.
+  image: kfs-gemini
+og: og-kfs-2027.png
 ---
 
 Krajowy Fundusz Szkoleniowy (KFS) to pieniądze z Funduszu Pracy na kształcenie osób, które już pracują. Wniosek składa pracodawca albo osoba prowadząca jednoosobową firmę, w powiatowym urzędzie pracy właściwym dla siedziby lub miejsca prowadzenia działalności. Od 2025 roku zasady określa ustawa z 20 marca 2025 r. o rynku pracy i służbach zatrudnienia, więc część informacji, które krążą w internecie, jest już nieaktualna.
@@ -72,9 +74,13 @@ Firma utrzymuje zatrudnienie przeszkolonej osoby co najmniej przez 3 miesiące o
 
 Najczęstszy powód odrzucenia to ogólne uzasadnienie, na przykład „rozwój kompetencji pracownika”, bez powiązania z priorytetem i potrzebami firmy.
 
+## Inne wsparcie dla pracodawców
+
+Urząd pracy może też zwrócić koszt wyposażenia nowego stanowiska pracy albo dopłacić do wynagrodzenia zatrudnionej osoby. Zebraliśmy to w poradniku [Dofinansowanie dla pracodawców](/wiedza/dofinansowanie-dla-pracodawcow/).
+
 ## Jak możemy pomóc
 
-Przygotowujemy wniosek pracodawcy o środki KFS razem z uzasadnieniem pod priorytety 2027 roku. [Zobacz cenę w cenniku](/zamow/#usluga-kfs) albo [wyślij krótkie zgłoszenie](/kontakt/?usluga=kfs), a sprawdzimy, czy szkolenie pasuje do priorytetów i kiedy rusza nabór w Twoim urzędzie.
+Przygotowujemy wniosek pracodawcy o środki KFS razem z uzasadnieniem pod priorytety 2027 roku. [Wyślij krótkie zgłoszenie](/kontakt/?usluga=kfs), a sprawdzimy, czy szkolenie pasuje do priorytetów i kiedy rusza nabór w Twoim urzędzie.
 
 ## Źródła
 

@@ -8,6 +8,8 @@ hero:
   eyebrow: Wiedza
   title: Jak rozliczyć dotację z urzędu pracy i nie musieć jej oddawać?
   lead: Rozliczenie składa się z dwóch etapów. Najpierw dokumentujesz wydatki, potem przez co najmniej 12 miesięcy prowadzisz firmę zgodnie z umową. Wyjaśniamy, co sprawdza urząd i kiedy pojawia się obowiązek zwrotu.
+  image: rozliczenie-gemini
+og: og-rozliczenie-dotacji-z-urzedu-pracy.png
 ---
 
 Dotację z powiatowego urzędu pracy rozlicza się w dwóch krokach. W pierwszym składasz zestawienie wydatków na podstawie opłaconych faktur, co według przepisów wykonawczych do ustawy o rynku pracy i służbach zatrudnienia następuje w terminie 2 miesięcy od dnia rozpoczęcia działalności. W drugim przez co najmniej 12 miesięcy prowadzisz firmę, nie zawieszasz jej łącznie na dłużej niż 6 miesięcy i nie podejmujesz zatrudnienia. Dopiero spełnienie obu części oznacza, że środki nie podlegają zwrotowi. Szczegóły, takie jak wzór formularza czy wymagane załączniki, zawsze określa umowa z urzędem i jego regulamin.
@@ -138,7 +140,7 @@ Częsty błąd to założenie, że urząd „nie zauważy” krótkiego etatu al
 
 ## Jak możemy pomóc
 
-Kapitałownia przygotowuje wnioski o dotację z urzędu pracy z biznesplanem i specyfikacją zakupów, którą da się później spokojnie rozliczyć. Jeśli masz już umowę i wątpliwości co do rozliczenia, zawieszenia czy dodatkowej pracy, umów [konsultację](/zamow/#usluga-konsultacja). Szczegóły usługi znajdziesz na stronie [dotacji z urzędu pracy](/dotacja-z-urzedu-pracy/), a ostateczną decyzję w każdej sprawie podejmuje urząd.
+Kapitałownia przygotowuje wnioski o dotację z urzędu pracy z biznesplanem i specyfikacją zakupów, którą da się później spokojnie rozliczyć. Jeśli masz już umowę i wątpliwości co do rozliczenia, zawieszenia czy dodatkowej pracy, umów [konsultację](/kontakt/?usluga=konsultacja). Szczegóły usługi znajdziesz na stronie [dotacji z urzędu pracy](/dotacja-z-urzedu-pracy/), a ostateczną decyzję w każdej sprawie podejmuje urząd.
 
 ## Źródła
 

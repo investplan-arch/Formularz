@@ -18,6 +18,10 @@ AddDefaultCharset UTF-8
   # /index.html i /katalog/index.html na adres z ukośnikiem
   RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?]
   RewriteRule ^(.*/)?index\.html$ https://%{HTTP_HOST}/$1 [L,R=301]
+  # Krótkie adresy używane w postach i rozmowach (wcześniej dawały 404)
+  RewriteRule ^mkidn/?$ /programy-ministra-kultury/ [L,R=301]
+  RewriteRule ^splot/?$ /nabory/splot-2-0/ [L,R=302]
+  RewriteRule ^niw/?$ /fundacje-i-stowarzyszenia/ [L,R=302]
   # Ukryte pliki
   RewriteRule (^|/)\.(?!well-known) - [F]
 </IfModule>

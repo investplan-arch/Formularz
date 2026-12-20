@@ -6,6 +6,11 @@ hero:
   eyebrow: Oferta
   title: Zakres naszej pomocy
   lead: Zajmujemy się całą drogą od pomysłu do kompletnego wniosku. Możesz zlecić nam pełną dokumentację albo wybrany jej element.
+  cta: Bezpłatna ocena szans
+  ctaHref: /ocena-szans/
+  secondary: Napisz do nas
+  secondaryHref: /kontakt/
+  image: zespol
 ---
 
 ::: cards services
@@ -45,6 +50,12 @@ Pomagamy rolnikom i domownikom, którzy chcą rozwinąć gospodarstwo albo uruch
 ### Fundacje i stowarzyszenia {#ngo}
 Przygotowujemy wnioski do konkursów grantowych, pomagamy zaplanować działania, budżet i rezultaty projektu. [Więcej o wsparciu NGO](/fundacje-i-stowarzyszenia/)
 
+### Przychodnie POZ {#poz}
+Przygotowujemy wnioski o grant NFZ FEnIKS dla POZ na sprzęt medyczny, sprzęt IT i dostosowanie pomieszczeń. Dobieramy zakres z katalogu NFZ i uzasadniamy wszystkie kryteria obowiązkowe. [Wniosek FEnIKS dla przychodni](/feniks-poz/)
+
+### Branże kreatywne {#kreatywne}
+Przygotowujemy wnioski do programów Ministra Kultury Gry wideo, Moda, Design i Nowe media 2027 na prototypy, kolekcje, targi i szkolenia. Najpierw sprawdzamy, czy projekt pasuje do programu. [Programy Ministra Kultury 2027](/programy-ministra-kultury/)
+
 ### Ochotnicze Straże Pożarne {#osp}
 Pomagamy jednostkom OSP pozyskać środki na sprzęt, wyposażenie i szkolenia, między innymi z programu Fundacji ORLEN Razem dla bezpieczeństwa. [Więcej o dotacjach dla OSP](/dotacje-dla-osp/)
 :::
@@ -52,5 +63,5 @@ Pomagamy jednostkom OSP pozyskać środki na sprzęt, wyposażenie i szkolenia, 
 ::: section note
 ## O cenach
 
-Ceny usług znajdziesz w [cenniku](/zamow/), gdzie możesz też zamówić usługę i zapłacić online. Przy nietypowym zakresie przygotowujemy wycenę indywidualną, zanim zaczniemy pracę.
+Każdą usługę wyceniamy po krótkim opisie sprawy, zanim zaczniemy pracę. [Napisz do nas](/kontakt/), a odpiszemy z propozycją zakresu i wyceną.
 :::

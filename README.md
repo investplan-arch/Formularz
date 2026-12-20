@@ -18,6 +18,8 @@ bezpośrednio na GitHubie (ikona ołówka przy pliku).
 | `wspolpraca.md` | opis współpracy |
 | `faq.md` | częste pytania (każde pytanie zaczyna się od `###`) |
 | `kontakt.md` | formularz kwalifikacyjny i tekst obok niego |
+| `feniks-poz.md` | strona usługi FEnIKS dla przychodni z formularzem (rodzaj `poz` zaznaczony z góry; treść przed `<!-- formularz -->` idzie nad formularz) |
+| `programy-ministra-kultury.md` | strona usługi Programy Ministra Kultury 2027 (Gry wideo, Moda, Design, Nowe media), przycisk prowadzi do formularza `mkidn/` |
 | `zamow.md` | cennik i zamówienie (usługi są w `site/uslugi.json`) |
 | `platnosc.md` | strona przed płatnością 850 zł (link do wysyłania klientom zamiast buy.stripe.com) |
 | `zamowienie.md` | ankieta po płatności (adres powrotu ze Stripe) |
@@ -55,6 +57,17 @@ Strona nie przechowuje kluczy Stripe. Dla każdej usługi tworzy się w panelu S
 - po płatności przekierowanie na `https://kapitalownia.pl/zamowienie/?usluga=ID` (ID z `uslugi.json`).
 
 Adres linku (https://buy.stripe.com/...) wpisuje się w polu `stripe` danej usługi.
+
+## Mapa naborów
+
+Strona `/nabory/` (mapa województw, filtry, lista) i podstrona dla każdego naboru powstają z pliku `site/nabory.json`. Plik tworzy robot `narzedzia/nabory/zbierz.mjs`, który codziennie rano uruchamia workflow „Nabory” (`.github/workflows/nabory.yml`). Robot zapisuje zmiany na `main` i od razu wywołuje wdrożenie.
+
+Źródła:
+- `zrodla/funduszeunijne.mjs`: wszystkie aktualne i planowane nabory z funduszeunijne.gov.pl (programy krajowe i 16 regionalnych), ze szczegółami, kto może składać, i kwotą.
+- `zrodla/urzedy-pracy.mjs`: ogłoszenia o naborach (KFS, środki na start, refundacje, doposażenie, PFRON) z 340 stron urzędów pracy na praca.gov.pl. Lista urzędów jest w `urzedy-pracy.json`.
+- `reczne.json`: nabory sprawdzone ręcznie w regulaminach (NIW, SPLOT, FEnIKS POZ, Wsparcie w starcie). Nowy wpis musi mieć źródło.
+
+Uruchomienie ręczne: `node narzedzia/nabory/zbierz.mjs` (pełne, około 8 minut) albo `--szybko` (do testów). Gdy źródło nie odpowiada, zostają jego nabory z poprzedniego dnia. Kształty województw w `site/wojewodztwa.json` generuje `narzedzia/nabory/mapa.mjs` z polska-geojson (MIT). Ilustracje w `site/assets/img/ilustracje/` pochodzą z unDraw (MIT).
 
 ## Ustawienia
 

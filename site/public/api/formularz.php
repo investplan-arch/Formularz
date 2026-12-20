@@ -78,6 +78,7 @@ $types = [
     'firma' => 'Firma lub spółka',
     'rolnik' => 'Gospodarstwo rolne',
     'ngo' => 'Fundacja lub stowarzyszenie',
+    'poz' => 'Przychodnia POZ (FEnIKS)',
     'inne' => 'Inna sytuacja',
 ];
 // Pola wymagane i opisy dla każdego rodzaju klienta
@@ -86,11 +87,14 @@ $typeFields = [
     'firma' => ['firma_forma' => ['Forma prawna', true], 'firma_staz' => ['Staż firmy', true], 'firma_branza' => ['Branża', true], 'firma_cel' => ['Cel finansowania', true]],
     'rolnik' => ['rolnik_cel' => ['Cel', true], 'rolnik_profil' => ['Profil gospodarstwa', false]],
     'ngo' => ['ngo_forma' => ['Forma organizacji', true], 'ngo_staz' => ['Od kiedy działa', true], 'ngo_obszar' => ['Obszar działań', true], 'ngo_zasieg' => ['Zasięg projektu', false]],
+    'poz' => ['poz_gmina' => ['Gmina MUŚ', true], 'poz_pacjenci' => ['Pacjenci na liście aktywnej', true], 'poz_historia' => ['Wcześniejsze nabory FEnIKS', true]],
     'inne' => ['inne_kto' => ['Kogo dotyczy', true]],
 ];
 $wojewodztwa = ['dolnośląskie', 'kujawsko-pomorskie', 'lubelskie', 'lubuskie', 'łódzkie', 'małopolskie', 'mazowieckie', 'opolskie', 'podkarpackie', 'podlaskie', 'pomorskie', 'śląskie', 'świętokrzyskie', 'warmińsko-mazurskie', 'wielkopolskie', 'zachodniopomorskie'];
 
 $errors = [];
+// Alert naborów: krótki zapis (e-mail, województwo, powiat), bez pól kwalifikacyjnych
+$isAlert = clean('zrodlo', 40) === 'alert-naborow';
 $type = clean('rodzaj', 20);
 if (!isset($types[$type])) $errors['rodzaj'] = 'Wybierz, kim jesteś.';
 
@@ -99,12 +103,16 @@ if (isset($types[$type])) {
     $rows['Rodzaj klienta'] = $types[$type];
     foreach ($typeFields[$type] as $name => [$label, $required]) {
         $v = oneLine(clean($name));
-        if ($required && $v === '') $errors[$name] = 'To pole jest wymagane.';
+        if ($required && $v === '' && !$isAlert) $errors[$name] = 'To pole jest wymagane.';
         if ($v !== '') $rows[$label] = $v;
     }
     if ($type === 'start' && isset($_POST['start_zrodla']) && is_array($_POST['start_zrodla'])) {
         $src = array_slice(array_filter(array_map(fn($s) => is_string($s) ? oneLine(mb_substr($s, 0, 60)) : '', $_POST['start_zrodla'])), 0, 6);
         if ($src) $rows['Interesujące źródła'] = implode(', ', $src);
+    }
+    if ($type === 'poz' && isset($_POST['poz_zakres']) && is_array($_POST['poz_zakres'])) {
+        $zak = array_slice(array_filter(array_map(fn($s) => is_string($s) ? oneLine(mb_substr($s, 0, 60)) : '', $_POST['poz_zakres'])), 0, 6);
+        if ($zak) $rows['Zakres FEnIKS'] = implode(', ', $zak);
     }
 }
 
@@ -121,7 +129,25 @@ if (($m = oneLine(clean('miejscowosc', 100))) !== '') $rows['Miejscowość lub p
 
 $zrodlo = oneLine(clean('zrodlo', 40));
 if ($zrodlo !== '') $rows['Źródło zgłoszenia'] = $zrodlo;
+$alertyRodzaje = ['start' => 'Dotacja na założenie firmy', 'kfs' => 'KFS', 'firma' => 'Dotacje i pożyczki dla firm', 'ngo' => 'Granty dla organizacji'];
+if ($isAlert) {
+    $ar = clean('alert_rodzaj', 20);
+    $rows['Alert naborów, rodzaj'] = $alertyRodzaje[$ar] ?? 'nie podano';
+    if ($m === '') $errors['miejscowosc'] = 'Wpisz powiat albo miejscowość.';
+    $_POST['powiadomienia'] = 'tak';
+}
 if (($_POST['powiadomienia'] ?? '') === 'tak') $rows['Zgoda na e-maile o naborach w powiecie'] = 'TAK (zaznaczona przez klienta)';
+
+// Formularz kwalifikacyjny MKiDN 2027 (formularz.kapitalownia.pl/mkidn/): program i wynik trafiają do tematu maila.
+// Pola są opcjonalne i przyjmują tylko wartości z list, więc zwykłe zgłoszenia działają bez zmian.
+$mkidnProgram = oneLine(clean('mkidn_program', 40));
+if (!in_array($mkidnProgram, ['Gry wideo', 'Moda', 'Design', 'Nowe media', 'inny program'], true)) $mkidnProgram = '';
+$mkidnWynik = oneLine(clean('mkidn_wynik', 40));
+if (!in_array($mkidnWynik, ['kwalifikuje się', 'do sprawdzenia', 'nie kwalifikuje się'], true)) $mkidnWynik = '';
+if ($mkidnProgram !== '') {
+    $rows['Program MKiDN 2027'] = $mkidnProgram;
+    if ($mkidnWynik !== '') $rows['Wynik wstępnej kwalifikacji'] = $mkidnWynik;
+}
 
 $budzet = oneLine(clean('budzet', 40));
 if ($budzet !== '') $rows['Budżet'] = $budzet;
@@ -144,6 +170,8 @@ if ($errors) {
 $isTest = str_starts_with(mb_strtoupper($opis), 'TEST') || str_starts_with(mb_strtoupper($imie), 'TEST');
 
 $subject = ($isTest ? '[TEST] ' : '') . ($isOrder ? '[ZAMÓWIENIE] Ankieta po płatności: ' : ($zrodlo === 'ocena-szans' ? 'Ocena szans ze strony: ' : 'Zgłoszenie ze strony: ')) . $types[$type] . ', ' . $woj;
+if ($mkidnProgram !== '' && !$isOrder && !$isAlert) $subject = ($isTest ? '[TEST] ' : '') . 'MKiDN 2027, ' . $mkidnProgram . ($mkidnWynik !== '' ? ', ' . $mkidnWynik : '') . ': ' . $types[$type] . ', ' . $woj;
+if ($isAlert) $subject = ($isTest ? '[TEST] ' : '') . 'Alert naborów: ' . ($rows['Alert naborów, rodzaj'] ?? '') . ', ' . $woj . ', ' . $m;
 $lines = [$isOrder ? 'Ankieta po opłaceniu zamówienia. Sprawdź płatność w panelu Stripe po adresie e-mail klienta.' : 'Nowe zgłoszenie z formularza na kapitalownia.pl', ''];
 if ($imie !== '') $lines[] = 'Imię: ' . $imie;
 $lines[] = 'E-mail: ' . $email;

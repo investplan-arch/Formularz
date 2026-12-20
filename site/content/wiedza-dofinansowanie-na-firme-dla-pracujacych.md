@@ -1,6 +1,6 @@
 ---
-title: Dotacja na firmę dla pracujących na etacie 2027
-description: Pracujesz na etacie albo zleceniu? Pożyczka Wsparcie w starcie do 186 tys. zł bez odchodzenia z pracy i premia z LGD są dla Ciebie. Sprawdź warunki.
+title: Dotacja na firmę dla pracujących na etacie 2027 | Kapitałownia
+description: Czy można dostać środki na otwarcie firmy i zachować etat? Porównaj warunki dotacji z urzędu pracy, wsparcia LGD i pożyczki na start.
 path: /wiedza/dofinansowanie-na-firme-dla-pracujacych/
 layout: article
 date: 2026-10-22
@@ -8,9 +8,24 @@ hero:
   eyebrow: Wiedza
   title: Dofinansowanie na firmę, gdy pracujesz na etacie. Co jest dla Ciebie otwarte?
   lead: Etat albo zlecenie zamyka dotację z urzędu pracy, ale nie zamyka wszystkich drzwi. Pokazujemy, z czego możesz skorzystać bez rezygnacji z pracy i kiedy odejście z pracy się opłaca.
+  image: praca-canva
+og: og-dofinansowanie-na-firme-dla-pracujacych.png
 ---
 
 Osoba pracująca na etacie albo na umowie zlecenia nie dostanie dotacji z urzędu pracy, bo ta wymaga statusu bezrobotnego. Bez odchodzenia z pracy możesz natomiast starać się o pożyczkę Pierwszy biznes - Wsparcie w starcie z BGK, jeśli Twój średni miesięczny przychód z ostatnich 3 miesięcy nie przekracza przeciętnego wynagrodzenia, oraz o premię z Lokalnej Grupy Działania, jeśli mieszkasz na jej obszarze. Środki PFRON także wymagają, żeby nie pozostawać w zatrudnieniu.
+
+## Co możesz dostać, pracując na etacie albo zleceniu
+
+| Źródło | Czy dostępne bez odejścia z pracy | Najważniejszy warunek |
+|---|---|---|
+| Dotacja z urzędu pracy | Nie | Wymaga statusu bezrobotnego, a każda umowa o pracę i każde zlecenie go wykluczają |
+| Pożyczka Wsparcie w starcie (BGK) | Tak | Średni miesięczny przychód z ostatnich 3 miesięcy nie przekracza przeciętnego wynagrodzenia. Pracujący spłaca całość, bez umorzenia |
+| Premia z LGD na start | Tak | Mieszkasz na obszarze LGD i przez ostatni rok nie prowadziłeś firmy |
+| Środki PFRON | Nie | Potrzebne orzeczenie, rejestracja w urzędzie pracy i brak zatrudnienia |
+
+**Nie wiesz, która droga pasuje do Twojej sytuacji?** Opisz, gdzie pracujesz i co chcesz otworzyć. Sprawdzimy, które źródła są dla Ciebie otwarte, i przygotujemy biznesplan z wnioskiem. [Sprawdź swoje możliwości w bezpłatnej ocenie szans](/ocena-szans/).
+
+Ten poradnik jest dla osób, które pracują i chcą założyć firmę. Jeśli prowadzisz firmę i szukasz dofinansowania do zatrudnienia pracownika, przeczytaj poradnik [Dofinansowanie dla pracodawców](/wiedza/dofinansowanie-dla-pracodawcow/).
 
 ## Dlaczego etat zamyka dotację z urzędu pracy
 
@@ -68,7 +83,7 @@ Zanim złożysz wypowiedzenie, sprawdź, czy w Twoim urzędzie pracy jest otwart
 
 ## Jak możemy pomóc
 
-Sprawdzamy, które źródła są dla Ciebie otwarte przy obecnej pracy, i przygotowujemy biznesplan oraz wniosek do pośrednika Wsparcia w starcie, LGD albo urzędu pracy. Płacisz 850 zł przy zamówieniu i 1050 zł po przyznaniu środków. Jeśli nie wiesz jeszcze, czy odejść z pracy, zacznij od [bezpłatnej oceny szans](/ocena-szans/). Decyzję o przyznaniu środków zawsze podejmuje instytucja.
+Sprawdzamy, które źródła są dla Ciebie otwarte przy obecnej pracy, i przygotowujemy biznesplan oraz wniosek do pośrednika Wsparcia w starcie, LGD albo urzędu pracy. Wycenę przygotowujemy po krótkim opisie Twojej sprawy, a część wynagrodzenia płacisz dopiero po przyznaniu środków. Jeśli nie wiesz jeszcze, czy odejść z pracy, zacznij od [bezpłatnej oceny szans](/ocena-szans/). Decyzję o przyznaniu środków zawsze podejmuje instytucja.
 
 ## Źródła
 

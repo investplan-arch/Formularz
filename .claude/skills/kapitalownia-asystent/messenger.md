@@ -154,3 +154,14 @@ Każdy warunek programu (kto może, co blokuje, na co wolno wydać, zabezpieczen
 26 osób dostało identyczny priv z liczbami („Wsparcie w starcie to niskooprocentowana pożyczka… 184 tys. zł, 0,25%…”), a 52 identyczny z czterema pytaniami. Na 241 rozmów rozpoczętych przez nas odpisało 40 (17%). Pierwszy priv odnosi się do tego, co osoba napisała w komentarzu, ma najwyżej 2 zdania i jedno pytanie, bez kwot, np.
 > Dzień dobry, pisze Pan pod postem o koparce. Firma już działa czy dopiero ma powstać?
 Liczby i warunki programu podajesz dopiero, gdy osoba odpisze.
+
+## Review rozmów 9.12.2026 (skille cold-email, offers, marko-pl-content, citation-grounding-pl)
+
+Na 5 rozmowach z 29.11 do 8.12 (Damian, Miłosz, Anna, Marla, Dariusz) powtarzały się te błędy:
+1. Priv po komentarzu wysłany szablonem do osoby, która już z nami pisała. Dariusz (Fundacja Acelatus) w październiku zapytał o success fee i nie dostał odpowiedzi, a 7.12 dostał od nowa „Dzień dobry, piszę w sprawie komentarza…”. Przed privem zawsze `get_conversation`. Jeśli jest historia, nawiązujesz do niej i odpowiadasz na pytanie, które zostało bez odpowiedzi.
+2. Cena kilku usług w jednym zdaniu („2250 zł i 1500 zł na start oraz 1,5%”) skończyła się sześcioma pytaniami klienta. Przy dwóch wnioskach każda usługa osobno, ile na start i ile po przyznaniu, i łączna kwota, gdy nic nie przejdzie.
+3. Zakazane zwroty nadal wychodzą: „Tak, jak najbardziej.”, „Okej, dziękuję za info”, „proszę napisać jak się Pani upewni :)”. Lista w styl.md.
+4. Gdy klient odpada z jednego programu, od razu dajesz drugi, do którego się łapie, zamiast czekać na jego sprawdzenie. Przykład: Marla przy wątpliwym progu NOWEFIO, a PROO 1a ścieżka 1 nie ma progu przychodu.
+5. Numer rachunku w czacie (Anna, 4.11) jest niezgodny z CLAUDE.md. Tylko link Stripe albo dane z maila z umową.
+6. Warunki programu podane jako pewnik (np. dzierżawa do 2034 r., 10% wkładu przy zakupie powyżej 10 tys. zł w PROO) sprawdzasz w regulaminie i wpisujesz do faktów, zanim je napiszesz. Przy cytacie z regulaminu w mailu możesz użyć `citation-grounding-pl`.
+7. Gdy termin naboru jest bliski (NIW 16.12), w każdej odpowiedzi jest jeden konkretny następny krok i data, do kiedy potrzebujemy formularza.

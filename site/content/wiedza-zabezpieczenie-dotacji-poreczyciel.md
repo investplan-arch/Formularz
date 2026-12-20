@@ -1,6 +1,6 @@
 ---
-title: Poręczyciel do dotacji z urzędu pracy 2027 | Kapitałownia
-description: Ile musi zarabiać poręczyciel dotacji z PUP, ilu ich trzeba i co zamiast żyranta. Weksel, blokada środków, gwarancja bankowa i akt notarialny.
+title: Poręczyciel dotacji z PUP. Wymagania i alternatywy | Kapitałownia
+description: Ile musi zarabiać poręczyciel dotacji z PUP, ilu poręczycieli trzeba i co wybrać zamiast żyranta. Weksel, blokada środków, gwarancja bankowa i akt notarialny w praktyce urzędów.
 path: /wiedza/zabezpieczenie-dotacji-poreczyciel/
 layout: article
 date: 2026-10-14
@@ -8,9 +8,26 @@ hero:
   eyebrow: Wiedza
   title: Zabezpieczenie dotacji z urzędu pracy. Kto może być poręczycielem i co, jeśli go nie masz?
   lead: Bez zabezpieczenia zwrotu urząd nie podpisze umowy o dotację. Wyjaśniamy, jakie formy przewidują przepisy, jak różnią się wymagania wobec poręczycieli w poszczególnych PUP i jakie ryzyko bierze na siebie osoba, która poręcza.
+  image: zabezpieczenie-gemini
+og: og-zabezpieczenie-dotacji-poreczyciel.png
 ---
 
 Zanim urząd pracy przeleje dotację na założenie firmy, musisz ustanowić zabezpieczenie jej zwrotu. Katalog dopuszczalnych form wynika z rozporządzenia wydanego do ustawy o rynku pracy i służbach zatrudnienia z 2025 r. Najczęściej wybierane jest poręczenie, ale nie jest jedyną drogą. Szczegółowe wymagania, na przykład ilu poręczycieli potrzeba i jaki muszą mieć dochód, ustala już każdy powiatowy urząd pracy w swoim regulaminie. Dlatego to, co wystarcza w jednym powiecie, w sąsiednim może okazać się za mało.
+
+Masz przygotowane dokumenty? [Sprawdzimy Twój wniosek i biznesplan przed złożeniem](/sprawdzenie-wniosku/).
+
+## Najkrócej: ile musi zarabiać poręczyciel i ilu ich trzeba
+
+Przepisy krajowe nie podają ani progu zarobków, ani liczby poręczycieli. Ustala je każdy powiatowy urząd pracy w swoim regulaminie, dlatego odpowiedź zależy od powiatu.
+
+| Pytanie | Odpowiedź |
+|---|---|
+| Ile musi zarabiać poręczyciel? | Tyle, ile wymaga regulamin Twojego urzędu. Przykład z PUP w Żarach na 2026 r. to dochód netto co najmniej 120% minimalnego wynagrodzenia, liczony po odjęciu rat i stałych zobowiązań |
+| Ilu poręczycieli trzeba? | Zależy od urzędu. W Żarach standardowo dwóch, a za zgodą dyrektora trzech z dochodem co najmniej 110% minimalnego wynagrodzenia |
+| Kto nie może poręczać? | To też określa regulamin. W Żarach nie może to być małżonek we wspólności majątkowej z wnioskodawcą ani osoba z zaległościami wobec Funduszu Pracy, a w Łodzi poręczyciel musi mieć od 18 do 75 lat |
+| Co zamiast poręczyciela? | Blokada środków na rachunku, zastaw rejestrowy, gwarancja bankowa, poręczenie firmy albo weksel in blanco lub akt notarialny połączony z inną formą |
+
+**Nie masz poręczyciela albo nie wiesz, czy spełni wymagania?** Sprawdzamy w regulaminie Twojego urzędu, jakie zabezpieczenia są dopuszczone, i przygotowujemy wniosek z biznesplanem. [Sprawdź, co jest możliwe w Twoim urzędzie pracy](/ocena-szans/).
 
 ## Po co urzędowi zabezpieczenie
 
@@ -126,7 +143,7 @@ Uczciwa rozmowa z poręczycielem o biznesplanie i o tym, co się stanie przy prz
 
 ## Jak możemy pomóc
 
-Kapitałownia przygotowuje kompletne wnioski do PUP i pomaga dobrać formę zabezpieczenia do regulaminu Twojego urzędu. Decyzję o przyznaniu środków i akceptacji zabezpieczenia zawsze podejmuje urząd. Jeśli nie wiesz, czy Twoi poręczyciele spełnią wymagania, zacznij od [oceny szans](/ocena-szans/) albo umów [konsultację](/zamow/#usluga-konsultacja).
+Kapitałownia przygotowuje kompletne wnioski do PUP i pomaga dobrać formę zabezpieczenia do regulaminu Twojego urzędu. Decyzję o przyznaniu środków i akceptacji zabezpieczenia zawsze podejmuje urząd. Jeśli nie wiesz, czy Twoi poręczyciele spełnią wymagania, zacznij od [oceny szans](/ocena-szans/) albo umów [konsultację](/kontakt/?usluga=konsultacja).
 
 ## Źródła
 

@@ -1,0 +1,123 @@
+---
+title: Dotacje Ministra Kultury 2027 dla gier, mody, designu i nowych mediów | Kapitałownia
+description: Programy Gry wideo, Moda, Design i Nowe media 2027. Dotacja od 25 do 400 tys. zł dla firm, fundacji i stowarzyszeń, nabór do 18 stycznia 2027 r. Sprawdź warunki i przygotuj wniosek z Kapitałownią.
+path: /programy-ministra-kultury/
+service: Wnioski do Programów Ministra Kultury i Dziedzictwa Narodowego dla sektorów kreatywnych
+hero:
+  eyebrow: Programy Ministra Kultury 2027
+  title: Dotacja dla gier, mody, designu i nowych mediów
+  lead: Minister Kultury i Dziedzictwa Narodowego po raz pierwszy ogłosił cztery programy dla sektorów kreatywnych. Firma albo organizacja może dostać od 25 do 400 tys. zł na projekt realizowany w 2027 roku. Wnioski przyjmowane są do 18 stycznia 2027 r. Sprawdzamy, czy projekt pasuje do programu, i przygotowujemy wniosek z kosztorysem.
+  cta: Sprawdź, czy się kwalifikujesz
+  ctaHref: https://formularz.kapitalownia.pl/mkidn/?zrodlo=strona-mkidn
+  image: zespol
+---
+
+::: section
+## Dla kogo są te programy
+
+Wniosek może złożyć jednoosobowa działalność z CEIDG, spółka z KRS, fundacja, stowarzyszenie albo samorządowa instytucja kultury. Osoba prywatna bez firmy nie może złożyć wniosku. Regulamin nie wymaga minimalnego stażu firmy, konkretnego kodu PKD ani minimalnych obrotów, ale eksperci oceniają doświadczenie zespołu.
+
+- **Gry wideo** dla studiów, twórców z własną firmą i organizacji, które chcą zrobić grywalny prototyp, przetłumaczyć polską grę, dodać ułatwienia dostępu albo pokazać się na targach.
+- **Moda** dla projektantów, marek i organizacji, które przygotowują nową autorską kolekcję w krótkiej serii, jadą na targi i do showroomów albo szkolą branżę.
+- **Design** dla projektantów, studiów i producentów, którzy chcą zbudować i przetestować prototyp nowego produktu albo usługi, wystawić się na targach albo zrobić badanie rynku.
+- **Nowe media** dla studiów animacji, XR i VFX oraz twórców instalacji interaktywnych, którzy chcą zrobić prototyp albo demo i pokazać je na festiwalach i targach.
+:::
+
+::: section
+## Cztery programy na 2027 rok
+
+| Program | Budżet programu | Na co można dostać dotację |
+|---|---|---|
+| Gry wideo | 15 mln zł | grywalny prototyp gry, dostępność i tłumaczenie gry, szkolenia i konferencje branżowe, targi i promocja za granicą, planszówka, komiks albo animacja na podstawie własnej gry, badania branży |
+| Moda | 10 mln zł | nowa kolekcja w krótkiej albo pilotażowej serii, targi, pokazy i showroomy, szkolenia i warsztaty dla branży |
+| Design | 5 mln zł | prototyp nowego produktu albo usługi z testami, wystawy i targi, szkolenia i mentoring, badania branży |
+| Nowe media | 3 mln zł | prototyp, demo albo pilot projektu, festiwale, targi i dystrybucja, szkolenia i warsztaty dla branży |
+
+W każdym z czterech programów dotacja wynosi od 25 000 do 400 000 zł i standardowo pokrywa do 80% budżetu zadania. Operatorem programów jest Instytut Przemysłów Kreatywnych. We wniosku wybiera się jeden rodzaj zadania.
+:::
+
+::: section split
+## Pięć warunków, które sprawdzamy najpierw
+
+Od tych pięciu rzeczy zależy, czy wniosek w ogóle ma sens.
+
+- **Uprawniony wnioskodawca.** Firma z CEIDG albo KRS, fundacja, stowarzyszenie albo samorządowa instytucja kultury. W dniu złożenia wniosku działalność nie może być zawieszona.
+- **Zadanie w 2027 roku.** Projekt zaczyna się i kończy między 1 stycznia a 31 grudnia 2027 r. Zadań wieloletnich nie ma.
+- **Wkład własny 20%.** Liczą się tylko pieniądze. Sprzęt, lokal, własna praca i wolontariat nie są wkładem. O wyższy udział dotacji można wnioskować z uzasadnieniem.
+- **Jeden wniosek w programie.** Każdy wnioskodawca składa jeden wniosek w danym programie. Wniosek wycofany też liczy się do limitu.
+- **Limit pomocy de minimis.** Dotacja dla przedsiębiorstwa jest pomocą de minimis, a limit wynosi 300 000 euro w ciągu trzech lat razem z inną pomocą, którą firma już dostała.
+:::
+
+::: section split
+## Pięć rzeczy, których dotacja nie sfinansuje
+
+Najczęstszy powód, dla którego dobry pomysł nie pasuje do tych programów.
+
+- **Zakup sprzętu, maszyn i oprogramowania na własność.** Środki trwałe oraz wartości niematerialne i prawne są wyłączone niezależnie od ceny. Wynajem sprzętu i bieżące licencje są dopuszczone.
+- **Wynagrodzenie właściciela jednoosobowej firmy.** Osoba prowadząca działalność nie może wypłacić sobie honorarium z dotacji. Pieniądze idą na zespół, podwykonawców, materiały, wynajem i targi.
+- **Pełna produkcja na sprzedaż.** Pełna gra, regularna kolekcja, masowa produkcja i sklep stacjonarny albo internetowy są poza zakresem.
+- **Kampania reklamowa i bieżąca sprzedaż.** Działania wyłącznie reklamowe, zakup mediów i stała obsługa mediów społecznościowych nie są finansowane.
+- **Podcasty i regularna produkcja treści.** Program Nowe media wyłącza podcasty oraz kanały i serie publikowane na bieżąco. Bieżąca działalność firmy też nie jest zadaniem.
+:::
+
+::: section note
+## Uczciwie o szansach
+
+To konkurs. Wnioski oceniają eksperci, a dotacje dostają projekty z najwyższą liczbą punktów, do wyczerpania puli. W poprzedniej edycji programów Instytutu Przemysłów Kreatywnych dotację dostało 110 z 1735 wniosków, czyli około 6%. Pula na 2027 rok jest większa i wynosi 33 mln zł wobec 17 mln zł w poprzedniej edycji, ale nikt nie wie, ile wniosków wpłynie tym razem.
+
+Nikt nie może obiecać dotacji i my też tego nie robimy. Zanim przyjmiemy zlecenie, sprawdzamy, czy projekt pasuje do programu i czy ma argumenty pod kryteria oceny. Jeśli nie pasuje, mówimy to od razu.
+:::
+
+::: section steps
+## Jak pracujemy
+
+1. **Kwalifikacja** Wypełniasz krótki formularz. Sprawdzamy formę prawną, rodzaj zadania, budżet i wkład własny, a potem odpisujemy, czy i do którego programu warto składać.
+2. **Wniosek** Układamy koncepcję zadania pod kryteria ekspertów, harmonogram i kosztorys zgodny z wykazem kosztów. Przygotowujemy treść do wszystkich pól wniosku.
+3. **Złożenie z Twojego konta** Wniosek musi wyjść z konta wnioskodawcy w systemie SOP, bo wysłanie z cudzego konta jest błędem formalnym. Zakładasz konto na swój NIP, a my wprowadzamy tam cały wniosek i po Twojej akceptacji go składamy.
+:::
+
+::: section
+## Terminy
+
+- **18 stycznia 2027 r.** to ostatni dzień naboru. System SOP wyłącza składanie wniosków 19 stycznia o północy.
+- **4 stycznia 2027 r.** to termin wczesnego złożenia. Kto złoży wniosek do tego dnia, dostaje od operatora informację o błędach i uchybieniach formalnych i może poprawić wniosek jeszcze w trakcie naboru.
+- **Konto w SOP** warto założyć co najmniej 36 godzin przed końcem naboru. Link aktywacyjny jest ważny godzinę.
+- **Wyniki** ministerstwo ogłasza do trzech miesięcy od zamknięcia naboru.
+
+<p><a class="btn btn--primary btn--large" href="https://formularz.kapitalownia.pl/mkidn/?zrodlo=strona-mkidn">Sprawdź projekt w formularzu</a></p>
+:::
+
+::: section faq
+## Częste pytania
+
+### Czy osoba prywatna może złożyć wniosek?
+Nie. Wniosek składa firma z CEIDG albo KRS, fundacja, stowarzyszenie albo samorządowa instytucja kultury. Regulamin nie wymaga minimalnego stażu firmy, więc działalność można zarejestrować przed złożeniem wniosku. Trzeba jednak pamiętać, że eksperci oceniają doświadczenie i kompetencje zespołu.
+
+### Czy da się dostać dotację bez wkładu własnego?
+Standardem jest dotacja do 80% budżetu i 20% wkładu w pieniądzu. Regulamin pozwala wnioskować o wyższy udział, nawet o 100%, jeśli we wniosku znajdzie się uzasadnienie. Nie wiadomo, jak eksperci oceniają takie wnioski, dlatego zawsze najpierw szukamy wkładu, na przykład od sponsora albo z przychodów z zadania.
+
+### Czy z dotacji można kupić komputer, maszynę albo licencję?
+Nie. Zakup środków trwałych oraz wartości niematerialnych i prawnych jest wyłączony niezależnie od ceny. Można natomiast wynająć sprzęt i opłacić licencje bieżące, na przykład subskrypcje na czas projektu.
+
+### Prowadzę jednoosobową firmę i pracuję sam. Czy to ma sens?
+Tylko wtedy, gdy projekt ma koszty zewnętrzne. Właściciel jednoosobowej działalności nie może wypłacić sobie honorarium z dotacji, więc pieniądze muszą pójść na podwykonawców, materiały, wynajem albo udział w targach.
+
+### Czy można złożyć wnioski do kilku programów?
+W jednym programie składa się jeden wniosek. Różne zadania można zgłosić do różnych programów, ale tego samego zadania nie wolno składać w dwóch miejscach.
+
+### Czy od wyniku można się odwołać?
+Regulamin naboru nie przewiduje trybu odwoławczego. Minister może przyznać dotację niższą od wnioskowanej, dlatego budżet układamy tak, żeby projekt dało się zrealizować także w mniejszym zakresie.
+:::
+
+::: section
+## Źródła
+
+Dane sprawdzone 15 grudnia 2026 r. w regulaminach programów. Ministerstwo zastrzega, że budżety programów mogą się zmienić.
+
+- [Program Gry wideo 2027, Ministerstwo Kultury i Dziedzictwa Narodowego](https://www.gov.pl/web/kultura/gry-wideo-2027)
+- [Program Moda 2027](https://www.gov.pl/web/kultura/moda-2027)
+- [Program Design 2027](https://www.gov.pl/web/kultura/design-2027)
+- [Program Nowe media 2027](https://www.gov.pl/web/kultura/nowe-media-2027)
+- [Programy Ministra 2027, lista naborów](https://www.gov.pl/web/kultura/programy-2027)
+- [Wyniki programów Instytutu Przemysłów Kreatywnych z edycji 2025/2026](https://ipk.gov.pl/programy/programy-ministra)
+:::

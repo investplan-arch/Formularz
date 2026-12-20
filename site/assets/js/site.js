@@ -1,5 +1,63 @@
 (function () {
   'use strict';
+  // Alert naborów na stronach /nabory/: zapis e-mail + powiat, wysyłka jak formularz kontaktowy
+  var alertF = document.getElementById('alert-naborow');
+  if (alertF) {
+    var aStart = String(Date.now());
+    var aStatus = document.getElementById('alert-naborow-status');
+    var aBlad = function (id, msg) {
+      var el = document.getElementById(id), err = document.getElementById(id + '-error');
+      if (!el || !err) return;
+      err.textContent = msg; err.hidden = !msg;
+      if (msg) { el.setAttribute('aria-invalid', 'true'); el.setAttribute('aria-describedby', id + '-error'); }
+      else { el.removeAttribute('aria-invalid'); el.removeAttribute('aria-describedby'); }
+    };
+    alertF.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var el = alertF.elements, bledy = [];
+      var email = el.email.value.trim(), miejsce = el.miejscowosc.value.trim();
+      aBlad('a-email', /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) ? '' : (bledy.push('a-email'), 'Sprawdź adres, np. nazwa@domena.pl.'));
+      aBlad('a-woj', el.wojewodztwo.value ? '' : (bledy.push('a-woj'), 'Wybierz województwo.'));
+      aBlad('a-miejsce', miejsce ? '' : (bledy.push('a-miejsce'), 'Wpisz powiat albo miejscowość.'));
+      aBlad('a-zgoda', el.zgoda.checked ? '' : (bledy.push('a-zgoda'), 'Zaznacz zgodę, żebyśmy mogli wysłać powiadomienie.'));
+      if (bledy.length) { document.getElementById(bledy[0]).focus(); return; }
+      var fd = new FormData(alertF);
+      fd.set('rodzaj', el.alert_rodzaj.value === 'ngo' ? 'ngo' : el.alert_rodzaj.value === 'start' ? 'start' : 'firma');
+      fd.set('zrodlo', 'alert-naborow');
+      fd.set('powiadomienia', 'tak');
+      fd.set('t', aStart);
+      fd.set('opis', 'Prośba o powiadomienie o naborze. Strona: ' + location.pathname + '. Powiat albo miejscowość: ' + miejsce + '.');
+      var btn = alertF.querySelector('[type="submit"]');
+      btn.disabled = true; aStatus.hidden = true;
+      fetch('/api/formularz.php', { method: 'POST', headers: { Accept: 'application/json' }, body: fd })
+        .then(function (r) { return r.json().catch(function () { return { ok: false }; }); })
+        .then(function (d) {
+          if (!d.ok) throw new Error(d.message || 'blad');
+          aStatus.className = 'form-status form-status--ok';
+          aStatus.textContent = 'Zapisane. Napiszemy na ' + email + ', gdy w Twoim powiecie ruszy nabór.';
+          aStatus.hidden = false;
+          alertF.querySelectorAll('input, select, button').forEach(function (x) { x.disabled = true; });
+          if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'alert-naborow', title: 'Zapis na alert naborów', event: true });
+        })
+        .catch(function () {
+          btn.disabled = false;
+          aStatus.className = 'form-status form-status--error';
+          aStatus.innerHTML = 'Nie udało się zapisać. Spróbuj ponownie albo napisz na <a href="mailto:kontakt@kapitalownia.pl">kontakt@kapitalownia.pl</a>.';
+          aStatus.hidden = false;
+        });
+    });
+  }
+  // Filtry poradników na /wiedza/ (bez JS widać wszystkie karty)
+  var afiltry = document.querySelector('.afiltry');
+  if (afiltry) {
+    afiltry.hidden = false;
+    afiltry.addEventListener('click', function (e) {
+      var b = e.target.closest('.afiltr'); if (!b) return;
+      var g = b.getAttribute('data-filtr');
+      afiltry.querySelectorAll('.afiltr').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      document.querySelectorAll('#acards > .acard').forEach(function (c) { c.hidden = !!g && c.getAttribute('data-grupa') !== g; });
+    });
+  }
 
   // Menu na telefonie
   var toggle = document.querySelector('.nav-toggle');
@@ -141,8 +199,8 @@
       var best = out[0];
       // Pewny wynik przy usłudze na start prowadzi od razu do zamówienia
       var start = best.o === 'tak' && /^(pup|pfron|wws|lgd)$/.test(best.u);
-      cta.href = start ? '/platnosc/' : best.o === 'nie' ? '/kontakt/' : '/kontakt/?usluga=' + best.u;
-      cta.textContent = start ? 'Zamawiam wniosek, 850 zł na start' : 'Poproś o bezpłatną ocenę';
+      cta.href = best.o === 'nie' ? '/kontakt/' : '/kontakt/?usluga=' + best.u;
+      cta.textContent = start ? 'Chcę złożyć wniosek, poproś o wycenę' : 'Poproś o bezpłatną ocenę';
       if (cena) cena.hidden = !start;
       wynik.hidden = false;
       wynik.focus();
@@ -207,6 +265,57 @@
   }
 
   var form = document.getElementById('formularz');
+  // Mapa naborów: filtry, mapa województw, adres z filtrami (#woj-mazowieckie, ?kto=ngo)
+  var nbForm = document.getElementById('nb-filtry');
+  if (nbForm) {
+    var nbList = document.getElementById('nb-lista');
+    var nbItems = Array.prototype.slice.call(nbList.children);
+    var nbCount = document.getElementById('nb-licznik');
+    var nbEmpty = document.getElementById('nb-pusto');
+    var nbMap = Array.prototype.slice.call(document.querySelectorAll('.pl-map__woj'));
+    var odmiana = function (n) { return n === 1 ? 'nabór' : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 'nabory' : 'naborów'; };
+    var nbApply = function (push) {
+      var f = nbForm.elements, q = f.q.value.trim().toLowerCase(), woj = f.woj.value, kto = f.kto.value, forma = f.forma.value, st = f.status.value;
+      var shown = 0;
+      nbItems.forEach(function (li) {
+        var d = li.dataset;
+        var ok = (!woj || (' ' + d.woj + ' ').indexOf(' ' + woj + ' ') > -1 || d.woj.indexOf('polska') > -1) &&
+          (!kto || (' ' + d.kto + ' ').indexOf(' ' + kto + ' ') > -1) &&
+          (!forma || d.forma === forma) &&
+          (st === '' || (st === 'aktywne' ? d.status !== 'zakonczony' : d.status === st)) &&
+          (!q || q.split(/\s+/).every(function (w) { return d.szukaj.indexOf(w) > -1; }));
+        li.hidden = !ok; if (ok) shown++;
+      });
+      var sorted = nbItems.slice().sort(f.sort.value === 'nowe'
+        ? function (a, b) { return nbItems.indexOf(b) - nbItems.indexOf(a); }
+        : function (a, b) { return a.dataset.do < b.dataset.do ? -1 : a.dataset.do > b.dataset.do ? 1 : 0; });
+      sorted.forEach(function (li) { nbList.appendChild(li); });
+      nbCount.textContent = 'Znaleziono ' + shown + ' ' + odmiana(shown) + (woj ? ' w województwie ' + f.woj.options[f.woj.selectedIndex].text : '');
+      nbEmpty.hidden = shown > 0;
+      nbMap.forEach(function (a) { a.classList.toggle('is-active', a.dataset.woj === woj); });
+      if (push && window.history.replaceState) {
+        var p = new URLSearchParams();
+        ['q', 'kto', 'forma'].forEach(function (k) { if (f[k].value) p.set(k, f[k].value); });
+        if (st !== 'aktywne') p.set('status', st);
+        window.history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : '') + (woj ? '#woj-' + woj : ''));
+      }
+    };
+    var init = new URLSearchParams(location.search);
+    ['q', 'kto', 'forma', 'status'].forEach(function (k) { if (init.has(k) && nbForm.elements[k]) nbForm.elements[k].value = init.get(k); });
+    var h = location.hash.match(/^#woj-([a-z-]+)$/); if (h) nbForm.elements.woj.value = h[1];
+    nbForm.addEventListener('input', function () { nbApply(true); });
+    nbForm.addEventListener('submit', function (e) { e.preventDefault(); });
+    nbMap.forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        e.preventDefault();
+        nbForm.elements.woj.value = nbForm.elements.woj.value === a.dataset.woj ? '' : a.dataset.woj;
+        nbApply(true);
+        document.getElementById('lista').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+    nbApply(false);
+  }
+
   if (!form) return;
 
   // Usługa wybrana na stronie programu lub cennika
@@ -404,6 +513,11 @@
       if (r.res.ok && r.data && r.data.ok) {
         success.querySelector('[data-email]').textContent = form.elements.email.value.trim();
         clearDraft();
+        try {
+          if (window.location.pathname === '/kontakt/' && window.goatcounter && window.goatcounter.count) {
+            window.goatcounter.count({ path: 'kontakt-przyjeto', title: 'Przyjęte zgłoszenie', event: true });
+          }
+        } catch (e) { /* Pomiar nie może zablokować potwierdzenia. */ }
         form.hidden = true;
         success.hidden = false;
         success.focus();
@@ -447,4 +561,5 @@
       });
     }
   }
+
 })();

@@ -23,7 +23,7 @@ Prosimy, by w opisie nie podawać informacji o stanie zdrowia ani innych danych 
 
 Dane z formularza przetwarzamy, żeby odpowiedzieć na zgłoszenie i przedstawić wstępną ocenę oraz ewentualną ofertę. Podstawą jest podjęcie działań na Twoje żądanie przed zawarciem umowy (art. 6 ust. 1 lit. b RODO) oraz nasz prawnie uzasadniony interes polegający na prowadzeniu korespondencji (art. 6 ust. 1 lit. f RODO).
 
-Jeśli w ocenie szans zaznaczysz zgodę na informacje o naborach, wyślemy Ci e-mailem wiadomość, gdy w Twoim powiecie ruszy nabór dotacji. Podstawą jest Twoja zgoda (art. 6 ust. 1 lit. a RODO). Możesz ją wycofać w każdej chwili, odpisując na wiadomość albo pisząc na {{email}}. Wycofanie zgody nie wpływa na wcześniejsze wysyłki.
+Jeśli w ocenie szans albo w formularzu „Powiadom mnie” na stronach z naborami zaznaczysz zgodę na informacje o naborach, wyślemy Ci e-mailem wiadomość, gdy w Twoim powiecie ruszy nabór dotacji. Podstawą jest Twoja zgoda (art. 6 ust. 1 lit. a RODO). Możesz ją wycofać w każdej chwili, odpisując na wiadomość albo pisząc na {{email}}. Wycofanie zgody nie wpływa na wcześniejsze wysyłki.
 
 ## Jak działa wysyłka
 

@@ -1,0 +1,50 @@
+# Robot naborów: codziennie rano zbiera aktualne nabory (funduszeunijne.gov.pl, urzędy pracy, lista ręczna),
+# zapisuje site/nabory.json na gałęzi main i wdraża stronę. Ręcznie: Actions > Nabory > Run workflow.
+name: Nabory
+
+on:
+  schedule:
+    - cron: '17 4 * * *' # 5.17 albo 6.17 czasu polskiego
+  workflow_dispatch:
+
+concurrency: nabory
+
+permissions:
+  contents: write
+
+jobs:
+  zbierz:
+    runs-on: ubuntu-latest
+    outputs:
+      zmiana: ${{ steps.zapis.outputs.zmiana }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Zbieranie naborów
+        run: node narzedzia/nabory/zbierz.mjs
+      - name: Zapis zmian
+        id: zapis
+        run: |
+          if git diff --quiet -- site/nabory.json; then
+            echo "zmiana=nie" >> "$GITHUB_OUTPUT"; echo "Bez zmian w naborach"
+          else
+            git config user.name "Robot naborów"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add site/nabory.json
+            git commit -m "Nabory: aktualizacja $(date -u +%Y-%m-%d)"
+            git push origin HEAD:main
+            echo "zmiana=tak" >> "$GITHUB_OUTPUT"
+          fi
+
+  # Commit robota nie uruchamia innych workflow, więc wdrożenie wołamy bezpośrednio
+  wdrozenie:
+    needs: zbierz
+    if: needs.zbierz.outputs.zmiana == 'tak'
+    uses: ./.github/workflows/wdrozenie.yml
+    with:
+      ref: main
+    secrets: inherit

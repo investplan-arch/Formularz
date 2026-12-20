@@ -1,10 +1,11 @@
 ---
-title: Poradniki o dotacjach na start firmy | Kapitałownia
-description: Poradniki o dotacji z urzędu pracy, środkach PFRON, premii LGD, pożyczce Wsparcie w starcie i KFS. Biznesplan, zabezpieczenie, rozliczenie i typowe błędy.
+title: Poradniki o dotacjach dla firm i organizacji | Kapitałownia
+description: Praktyczne poradniki o dotacji z urzędu pracy, środkach PFRON, premii LGD, pożyczce BGK, KFS, grantach FEnIKS dla przychodni POZ i wnioskach fundacji.
 path: /wiedza/
 layout: wiedza
 hero:
   eyebrow: Wiedza
-  title: Poradniki o finansowaniu na start
-  lead: Wszystko, co warto wiedzieć przed złożeniem wniosku o dotację, środki PFRON, premię z LGD albo pożyczkę na start. Piszemy na podstawie przepisów i regulaminów, z podaniem źródeł.
+  title: Poradniki o dotacjach i pożyczkach
+  lead: Wszystko, co warto wiedzieć przed złożeniem wniosku o dotację na start, środki KFS, grant dla fundacji albo przychodni POZ. Piszemy na podstawie przepisów i regulaminów, z podaniem źródeł.
+  image: rozwoj-firmy
 ---

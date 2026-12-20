@@ -9,6 +9,7 @@ export const TYPES = [
   ['firma', 'Prowadzę firmę lub spółkę', 'Chcę sfinansować inwestycję lub rozwój'],
   ['rolnik', 'Prowadzę gospodarstwo rolne', 'Rozwój gospodarstwa lub działalność pozarolnicza'],
   ['ngo', 'Działam w fundacji lub stowarzyszeniu', 'Także organizacje w trakcie zakładania'],
+  ['poz', 'Prowadzę przychodnię POZ', 'Grant NFZ FEnIKS na sprzęt, IT i remont'],
   ['inne', 'Inna sytuacja', 'Opiszę ją w kilku zdaniach']
 ];
 
@@ -39,10 +40,10 @@ function group(type, legend, inner) {
   </fieldset>`;
 }
 
-export function formHtml({ mode, uslugi = [], order = false }) {
+export function formHtml({ mode, uslugi = [], order = false, rodzaj = '', zrodlo = '' }) {
   const c = { required: true, conditional: true };
   const types = TYPES.map(([v, label, desc], i) => `<label class="choice">
-      <input type="radio" name="rodzaj" value="${v}"${i === 0 ? ' id="f-rodzaj"' : ''} required>
+      <input type="radio" name="rodzaj" value="${v}"${i === 0 ? ' id="f-rodzaj"' : ''}${v === rodzaj ? ' checked' : ''} required>
       <span class="choice__body"><span class="choice__label">${label}</span><span class="choice__desc">${desc}</span></span>
     </label>`).join('');
 
@@ -83,6 +84,17 @@ export function formHtml({ mode, uslugi = [], order = false }) {
     ${field({ name: 'ngo_obszar', label: 'Obszar działań', ...c, hint: 'Na przykład edukacja, kultura, sport, pomoc społeczna, ekologia.', attrs: ' maxlength="200" autocomplete="off"' })}
     ${field({ name: 'ngo_zasieg', label: 'Zasięg projektu', options: ['Lokalny', 'Regionalny', 'Ogólnopolski'] })}`)}
 
+  ${group('poz', '<span class="step-no" aria-hidden="true"></span> Przychodnia', `
+    ${field({ name: 'poz_gmina', label: 'Gmina miejsca udzielania świadczeń', ...c, hint: 'Od gminy zależą punkty za lokalizację.', attrs: ' maxlength="120" autocomplete="off"' })}
+    <div class="field-row">
+      ${field({ name: 'poz_pacjenci', label: 'Pacjenci na liście aktywnej', ...c, hint: 'Od liczby pacjentów zależy maksymalna kwota grantu.', options: ['Do 5000', 'Od 5001 do 10 000', 'Powyżej 10 000', 'Nowe miejsce udzielania świadczeń', 'Nie wiem'] })}
+      ${field({ name: 'poz_historia', label: 'Wcześniejsze nabory FEnIKS', ...c, options: ['Nie składaliśmy wniosku', 'Wniosek odrzucony w I lub II naborze', 'Dostaliśmy grant w I lub II naborze'] })}
+    </div>
+    <fieldset class="field field--checks">
+      <legend>Co chcą Państwo sfinansować? <span class="optional">(opcjonalnie)</span></legend>
+      ${['Sprzęt medyczny', 'Sprzęt IT i oprogramowanie', 'Remont lub dostosowanie pomieszczeń', 'Nie wiem, proszę o propozycję'].map(v => `<label class="check"><input type="checkbox" name="poz_zakres[]" value="${v}"> ${v}</label>`).join('')}
+    </fieldset>`)}
+
   ${group('inne', '<span class="step-no" aria-hidden="true"></span> Twoja sytuacja', `
     ${field({ name: 'inne_kto', label: 'Kogo dotyczy zgłoszenie?', ...c, hint: 'Na przykład spółdzielnia, wspólnota, osoba prowadząca działalność nierejestrowaną.', attrs: ' maxlength="200" autocomplete="off"' })}`)}
 
@@ -120,6 +132,7 @@ export function formHtml({ mode, uslugi = [], order = false }) {
     <div class="hp" aria-hidden="true"><label for="f-www">Nie wypełniaj tego pola</label><input id="f-www" name="www" type="text" tabindex="-1" autocomplete="off"></div>
     <input type="hidden" name="t" value="">
     ${order ? '<input type="hidden" name="zamowienie" value="tak">' : ''}
+    ${zrodlo ? `<input type="hidden" name="zrodlo" value="${zrodlo}">` : ''}
   </fieldset>
 
   <div class="form-submit">

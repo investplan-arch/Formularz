@@ -1,6 +1,6 @@
 ---
-title: Dotacja z urzędu pracy 2027, do 55 902 zł | Kapitałownia
-description: Dotacja z urzędu pracy na założenie firmy do 55 902 zł bez zwrotu. Kto ją dostanie, ile realnie dają urzędy i jak przygotować wniosek z biznesplanem.
+title: Dotacja z urzędu pracy na założenie firmy | Kapitałownia
+description: Jednorazowe środki z powiatowego urzędu pracy na podjęcie działalności. Kto może je dostać, ile wynoszą, jakie są warunki i jak przygotować wniosek z biznesplanem.
 service: Przygotowanie wniosku o dotację z urzędu pracy z biznesplanem
 path: /dotacja-z-urzedu-pracy/
 hero:
@@ -9,8 +9,9 @@ hero:
   lead: Jednorazowe środki na podjęcie działalności gospodarczej to najpopularniejsza bezzwrotna pomoc na start. Sprawdzamy zasady Twojego urzędu i przygotowujemy wniosek razem z biznesplanem.
   cta: Sprawdź, czy się kwalifikujesz
   ctaHref: /kontakt/?usluga=pup
-  secondary: Cena i zamówienie
-  secondaryHref: /zamow/#usluga-pup
+  secondary: Napisz na Messengerze
+  secondaryHref: https://m.me/1235937636280516
+  image: pup-start
 ---
 
 ::: section
@@ -67,9 +68,9 @@ Dostajesz komplet dokumentów do złożenia w urzędzie.
 :::
 
 ::: services ids=pup
-## Ile kosztuje przygotowanie wniosku
+## Jak się rozliczamy
 
-Płacisz 850 zł przy zamówieniu. Jeśli urząd przyzna Ci środki, dopłacasz 1050 zł. Jeśli nie, na tym kończą się Twoje koszty.
+Wynagrodzenie dzielimy na dwie części. Drugą płacisz dopiero wtedy, gdy urząd przyzna Ci środki, a przy odmowie jej nie płacisz. Wycenę dostajesz po krótkim opisie sprawy.
 :::
 
 ::: section note

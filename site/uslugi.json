@@ -84,7 +84,8 @@
       "netto": true,
       "stripe": "",
       "successFee": "5% netto przyznanego grantu, płatne po jego wypłacie",
-      "feeTotal": "Jeśli grant nie zostanie przyznany, nic więcej nie płacisz."
+      "feeTotal": "Jeśli grant nie zostanie przyznany, nic więcej nie płacisz.",
+      "nieaktywna": true
     },
     {
       "id": "feng",

@@ -6,6 +6,7 @@ hero:
   eyebrow: Współpraca
   title: Jak pracujemy
   lead: Każdy etap jest jasno ustalony. Wiesz, co przygotowujemy, kiedy i ile to kosztuje, zanim zaczniemy pracę.
+  image: spotkanie
 ---
 
 ::: section steps
@@ -13,7 +14,7 @@ hero:
 
 1. **Zgłoszenie przez formularz** Odpowiadasz na kilka pytań o swoją sytuację, cel i budżet. Nie potrzebujemy na tym etapie dokumentów ani numeru telefonu.
 2. **Wstępna ocena** Analizujemy zgłoszenie i odpisujemy e-mailem. Wskazujemy możliwe źródła finansowania albo uczciwie informujemy, że w tej chwili nie widzimy dobrego dopasowania.
-3. **Zakres i cena** Cena wniosku na start jest stała, 1900 zł w dwóch częściach. Ceny pozostałych usług są w [cenniku](/zamow/), a nietypowe sprawy wyceniamy przed rozpoczęciem pracy.
+3. **Zakres i wycena** Ustalamy zakres dokumentów i termin, a przed rozpoczęciem pracy dostajesz wycenę. Przy wnioskach o środki część wynagrodzenia płacisz dopiero po ich przyznaniu.
 4. **Zbieranie informacji** Przekazujesz nam dane potrzebne do dokumentów. Dajemy listę, żeby niczego nie zabrakło.
 5. **Przygotowanie dokumentów** Piszemy biznesplan, wniosek i załączniki, przy standardowych wnioskach w ciągu 7 dni od otrzymania kompletu informacji. Konsultujemy wersję roboczą i wprowadzamy Twoje uwagi.
 6. **Przekazanie do złożenia** Otrzymujesz komplet dokumentów i informację, jak i gdzie je złożyć.

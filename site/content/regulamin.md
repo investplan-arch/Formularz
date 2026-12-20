@@ -15,7 +15,7 @@ Usługi świadczy {{firma}}, dalej Kapitałownia. Kontakt e-mail [{{email}}](mai
 
 ## 2. Usługi
 
-Kapitałownia przygotowuje dokumenty potrzebne do ubiegania się o finansowanie, w szczególności biznesplany, wnioski i załączniki, zgodnie z opisem usługi na stronie [Cennik i zamówienie](/zamow/) albo z indywidualną ofertą przesłaną e-mailem.
+Kapitałownia przygotowuje dokumenty potrzebne do ubiegania się o finansowanie, w szczególności biznesplany, wnioski i załączniki, zgodnie z opisem usługi w ofercie przesłanej e-mailem albo na stronie zamówienia, do której prowadzi link w tej ofercie.
 
 Usługa nie obejmuje gwarancji przyznania środków. Decyzję podejmuje instytucja prowadząca nabór. Wniosek składa klient, który odpowiada za prawdziwość podanych informacji.
 
@@ -23,7 +23,7 @@ Usługa nie obejmuje gwarancji przyznania środków. Decyzję podejmuje instytuc
 
 Zamówienie składa się przez wybór usługi i opłacenie jej na stronie płatności Stripe albo przez akceptację indywidualnej oferty e-mailem. Umowa zostaje zawarta z chwilą potwierdzenia płatności albo akceptacji oferty.
 
-Ceny podane na stronie są kwotami ostatecznymi w złotych.
+Ceny podane w ofercie i na stronie zamówienia są kwotami ostatecznymi w złotych.
 
 ## 3a. Wynagrodzenie przy wnioskach o finansowanie
 
