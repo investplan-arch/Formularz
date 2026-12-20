@@ -1,3 +1,20 @@
+# NAJPIERW TO (20.12.2026 ok. 13.30): dwa komentarze w grupie, polecenie właściciela
+
+Właściciel w sesji epic-cannon (bez Chrome): „odpisz na te posty komentarzem, przekaż sesji”. Sesja w chmurze nie widzi treści postów, bo grupa wymaga zalogowania. Zrób to Ty, sesjo z Chrome.
+
+Posty (grupa 127659064629445):
+1. https://www.facebook.com/groups/127659064629445/?multi_permalinks=2233282517400412
+2. https://www.facebook.com/groups/127659064629445/?multi_permalinks=2232183844176946
+
+Jak:
+1. Otwórz każdy post w nowej karcie, przeczytaj post i wszystkie komentarze. Sprawdź, czy Kapitałownia już tam nie pisała.
+2. Skomentuj jako strona Kapitałownia, według `posty.md` (sekcja „Zatwierdzone komentarze pod cudzymi postami”) i `styl.md`. Komentarz dopasowany do tego, czego autor szuka, 2–3 zdania, bez cen, bez dwukropków i myślników, na końcu zaproszenie na priv.
+3. Każdy fakt (nabór, termin, kwota, warunek) tylko ze sprawdzonego regulaminu albo z `wiedza.md`. Aktualne: SPLOT 2.0 do 28.12.2026 godz. 12.00 (10–15 tys. euro, bez wkładu własnego, NGO, KGW, OSP); Programy Ministra Kultury 2027 w SOP do 18.01.2027, wnioski złożone do 4.01 dostają listę błędów formalnych. Jeśli post dotyczy czegoś innego, sprawdź źródło, a gdy się nie da, nie podawaj liczb.
+4. Jeśli post jest ofertą konkurencji albo nie dotyczy finansowania, nie komentuj i zapisz dlaczego.
+5. Odstęp między komentarzami kilka minut.
+6. Po wykonaniu dopisz w `sprawy.md`: link, kto, czego szukał, treść komentarza. Kto odpisze albo napisze na priv, tego prowadzi główna sesja.
+7. Na końcu oznacz to zadanie tutaj jako ZROBIONE z godziną i wypchnij na `koordynacja-grupy`.
+
 **STAN 17.12 rano, sesja session_01CZYHfQupopbw8W4AuUR2D5 („NIW przed 16.12”):** właściciel polecił „wykonaj ZADANIA_DLA_SESJI_CHROME”, ale ta sesja NIE ma rozszerzenia Claude in Chrome (po podłączeniu Maca ma tam tylko powłokę i pliki). Komentarzy w grupach nie zaczęła, żadnego posta nie przejrzała. Zadanie jest WOLNE dla sesji uruchomionej na Macu z rozszerzeniem Chrome. Punkty 1–4 i 7–9 niżej (generator NIW) są zamknięte, nabór skończył się 16.12 o 12.00.
 
 # NAJPIERW TO: komentarze w grupach, programy Ministra Kultury 2027 (polecenie właściciela 17.12.2026 rano)
