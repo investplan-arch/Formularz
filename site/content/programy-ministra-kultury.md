@@ -1,19 +1,39 @@
 ---
-title: Dotacje Ministra Kultury 2027 dla gier, mody, designu i nowych mediów | Kapitałownia
-description: Programy Gry wideo, Moda, Design i Nowe media 2027. Dotacja od 25 do 400 tys. zł dla firm, fundacji i stowarzyszeń, nabór do 18 stycznia 2027 r. Sprawdź warunki i przygotuj wniosek z Kapitałownią.
+title: Dotacje Ministra Kultury 2027 dla firm, fundacji i stowarzyszeń | Kapitałownia
+description: Wnioski do programów Ministra Kultury 2027 dla firm (JDG, spółki), fundacji i stowarzyszeń. Gry wideo, Moda, Design, Edukacja kulturalna i inne. Nabór do 18.01.2027.
 path: /programy-ministra-kultury/
-service: Wnioski do Programów Ministra Kultury i Dziedzictwa Narodowego dla sektorów kreatywnych
+service: Wnioski do Programów Ministra Kultury i Dziedzictwa Narodowego 2027 dla firm, fundacji i stowarzyszeń
+crumb:
+  name: Oferta
+  item: /oferta/
 hero:
   eyebrow: Programy Ministra Kultury 2027
-  title: Dotacja dla gier, mody, designu i nowych mediów
-  lead: Minister Kultury i Dziedzictwa Narodowego po raz pierwszy ogłosił cztery programy dla sektorów kreatywnych. Firma albo organizacja może dostać od 25 do 400 tys. zł na projekt realizowany w 2027 roku. Wnioski przyjmowane są do 18 stycznia 2027 r. Sprawdzamy, czy projekt pasuje do programu, i przygotowujemy wniosek z kosztorysem.
-  cta: Sprawdź, czy się kwalifikujesz
+  title: Wniosek do programów Ministra Kultury 2027 dla firm, fundacji i stowarzyszeń
+  lead: Dotację z Ministerstwa Kultury może dostać jednoosobowa firma, spółka, fundacja albo stowarzyszenie. Nabór do wszystkich programów trwa do 18 stycznia 2027 r. Sprawdzamy, do którego programu pasuje Twój projekt, i piszemy wniosek z kosztorysem.
+  cta: Sprawdź, czy projekt pasuje
   ctaHref: https://formularz.kapitalownia.pl/mkidn/?zrodlo=strona-mkidn
+  secondary: Napisz na Messengerze
+  secondaryHref: https://m.me/1235937636280516
   image: zespol
 ---
 
+::: cards white
+## Dwie ścieżki, zależnie od tego, kto składa wniosek
+
+Każdy program ma własną listę uprawnionych podmiotów. Zanim przyjmiemy zlecenie, sprawdzamy ją w regulaminie konkretnego programu.
+
+### Firma, jednoosobowa działalność albo spółka
+Firma wpisana do CEIDG albo KRS, z działalnością niezawieszoną w dniu złożenia wniosku. Najczęściej programy Gry wideo, Moda, Design i Nowe media, w których dotacja wynosi od 25 do 400 tys. zł. Firmy mogą też składać wnioski między innymi w programach Edukacja kulturalna, Muzyka, Taniec i Kultura dostępna. Dla firmy dotacja jest pomocą de minimis albo inną pomocą publiczną.
+[Sprawdź projekt firmy](https://formularz.kapitalownia.pl/mkidn/?zrodlo=strona-mkidn-firma)
+
+### Fundacja albo stowarzyszenie
+Organizacja pozarządowa może składać wnioski w czterech programach kreatywnych i w programach dla kultury, na przykład Edukacja kulturalna, Muzyka, Taniec, Kultura ludowa i tradycyjna albo Wydarzenia artystyczne dla dzieci i młodzieży. Kwoty, operator i limit wniosków są w każdym programie inne.
+[Sprawdź projekt organizacji](https://formularz.kapitalownia.pl/mkidn/?zrodlo=strona-mkidn-ngo)
+:::
+
+
 ::: section
-## Dla kogo są te programy
+## Programy kreatywne. Dla kogo są Gry wideo, Moda, Design i Nowe media
 
 Wniosek może złożyć jednoosobowa działalność z CEIDG, spółka z KRS, fundacja, stowarzyszenie albo samorządowa instytucja kultury. Osoba prywatna bez firmy nie może złożyć wniosku. Regulamin nie wymaga minimalnego stażu firmy, konkretnego kodu PKD ani minimalnych obrotów, ale eksperci oceniają doświadczenie zespołu.
 
@@ -24,7 +44,7 @@ Wniosek może złożyć jednoosobowa działalność z CEIDG, spółka z KRS, fun
 :::
 
 ::: section
-## Cztery programy na 2027 rok
+## Cztery programy kreatywne na 2027 rok
 
 | Program | Budżet programu | Na co można dostać dotację |
 |---|---|---|
@@ -37,9 +57,9 @@ W każdym z czterech programów dotacja wynosi od 25 000 do 400 000 zł i standa
 :::
 
 ::: section split
-## Pięć warunków, które sprawdzamy najpierw
+## Pięć warunków w programach kreatywnych
 
-Od tych pięciu rzeczy zależy, czy wniosek w ogóle ma sens.
+W programach Gry wideo, Moda, Design i Nowe media od tych pięciu rzeczy zależy, czy wniosek w ogóle ma sens.
 
 - **Uprawniony wnioskodawca.** Firma z CEIDG albo KRS, fundacja, stowarzyszenie albo samorządowa instytucja kultury. W dniu złożenia wniosku działalność nie może być zawieszona.
 - **Zadanie w 2027 roku.** Projekt zaczyna się i kończy między 1 stycznia a 31 grudnia 2027 r. Zadań wieloletnich nie ma.
@@ -49,15 +69,32 @@ Od tych pięciu rzeczy zależy, czy wniosek w ogóle ma sens.
 :::
 
 ::: section split
-## Pięć rzeczy, których dotacja nie sfinansuje
+## Pięć rzeczy, których programy kreatywne nie sfinansują
 
-Najczęstszy powód, dla którego dobry pomysł nie pasuje do tych programów.
+Najczęstszy powód, dla którego dobry pomysł nie pasuje do czterech programów kreatywnych.
 
 - **Zakup sprzętu, maszyn i oprogramowania na własność.** Środki trwałe oraz wartości niematerialne i prawne są wyłączone niezależnie od ceny. Wynajem sprzętu i bieżące licencje są dopuszczone.
 - **Wynagrodzenie właściciela jednoosobowej firmy.** Osoba prowadząca działalność nie może wypłacić sobie honorarium z dotacji. Pieniądze idą na zespół, podwykonawców, materiały, wynajem i targi.
 - **Pełna produkcja na sprzedaż.** Pełna gra, regularna kolekcja, masowa produkcja i sklep stacjonarny albo internetowy są poza zakresem.
 - **Kampania reklamowa i bieżąca sprzedaż.** Działania wyłącznie reklamowe, zakup mediów i stała obsługa mediów społecznościowych nie są finansowane.
 - **Podcasty i regularna produkcja treści.** Program Nowe media wyłącza podcasty oraz kanały i serie publikowane na bieżąco. Bieżąca działalność firmy też nie jest zadaniem.
+:::
+
+::: section
+## Inne programy Ministra Kultury 2027 dla firm i organizacji
+
+Te programy mają ten sam termin naboru, do 18 stycznia 2027 r., i ten sam system SOP. We wszystkich z tabeli wniosek mogą złożyć firmy z CEIDG albo KRS, organizacje pozarządowe, samorządowe instytucje kultury oraz kościoły i związki wyznaniowe. Preferowany udział dotacji to 80% budżetu zadania.
+
+| Program | Kto prowadzi nabór | Kwota wniosku | Wnioski na jeden podmiot |
+|---|---|---|---|
+| Edukacja kulturalna | Narodowe Centrum Kultury | od 50 do 300 tys. zł, zadania na 1, 2 albo 3 lata | 1 |
+| Muzyka | Narodowy Instytut Muzyki | od 50 do 300 tys. zł na każdy rok zadania | do 2 |
+| Taniec | Narodowy Instytut Muzyki | od 25 do 150 tys. zł na każdy rok zadania | do 2 |
+| Kultura ludowa i tradycyjna | Ministerstwo Kultury | od 25 do 300 tys. zł na każdy rok zadania | do 2 |
+| Wydarzenia artystyczne dla dzieci i młodzieży | Ministerstwo Kultury | od 50 do 300 tys. zł na każdy rok zadania | do 2 |
+| Kultura dostępna | Narodowe Centrum Kultury | od 25 do 150 tys. zł | 1 |
+
+Edukacja kulturalna finansuje projekty edukacyjno animacyjne i szkolenia dla kadr kultury, ale nie zadania realizowane w całości w internecie. Firmy mogą tu startować tak samo jak fundacje i stowarzyszenia. Przed wyceną czytamy pełną specyfikację wybranego programu, bo zakres zadań i koszty kwalifikowane różnią się między programami.
 :::
 
 ::: section note
@@ -87,11 +124,33 @@ Nikt nie może obiecać dotacji i my też tego nie robimy. Zanim przyjmiemy zlec
 <p><a class="btn btn--primary btn--large" href="https://formularz.kapitalownia.pl/mkidn/?zrodlo=strona-mkidn">Sprawdź projekt w formularzu</a></p>
 :::
 
-::: section faq
+::: cards white
+## Przeczytaj, zanim złożysz wniosek
+
+### Programy Ministra Kultury 2027 krok po kroku
+Który program wybrać, kto może składać, wkład własny, konto w SOP i terminy.
+[Czytaj poradnik](/wiedza/programy-ministra-kultury-2027/)
+
+### Zmiany dla NGO w 2027 roku
+Co zmienia się dla fundacji i stowarzyszeń w nowym roku.
+[Czytaj poradnik](/wiedza/zmiany-ngo-2027/)
+
+### Jak założyć fundację
+Gdy projekt potrzebuje organizacji, a jeszcze jej nie masz.
+[Czytaj poradnik](/wiedza/jak-zalozyc-fundacje/)
+:::
+
+::: faq
 ## Częste pytania
 
+### Czy firma może dostać dotację z Ministerstwa Kultury?
+Tak. Jednoosobowa działalność z CEIDG i spółka z KRS mogą składać wnioski w programach Gry wideo, Moda, Design i Nowe media, a także między innymi w programach Edukacja kulturalna, Muzyka, Taniec i Kultura dostępna. Warunek wspólny to działalność niezawieszona w dniu złożenia wniosku. Dla firmy dotacja jest pomocą publiczną, najczęściej de minimis, więc liczy się też pomoc, którą firma dostała wcześniej.
+
+### Które programy są dla fundacji i stowarzyszeń?
+Organizacja pozarządowa może składać wnioski we wszystkich programach z tej strony. Najczęściej pasują Edukacja kulturalna, Muzyka, Taniec, Kultura ludowa i tradycyjna oraz Wydarzenia artystyczne dla dzieci i młodzieży. Program dobieramy do tego, czym zajmuje się organizacja.
+
 ### Czy osoba prywatna może złożyć wniosek?
-Nie. Wniosek składa firma z CEIDG albo KRS, fundacja, stowarzyszenie albo samorządowa instytucja kultury. Regulamin nie wymaga minimalnego stażu firmy, więc działalność można zarejestrować przed złożeniem wniosku. Trzeba jednak pamiętać, że eksperci oceniają doświadczenie i kompetencje zespołu.
+Nie. W programach z tej strony wniosek składa firma z CEIDG albo KRS, fundacja, stowarzyszenie albo instytucja z listy w regulaminie programu. Regulamin nie wymaga minimalnego stażu firmy, więc działalność można zarejestrować przed złożeniem wniosku. Trzeba jednak pamiętać, że eksperci oceniają doświadczenie i kompetencje zespołu.
 
 ### Czy da się dostać dotację bez wkładu własnego?
 Standardem jest dotacja do 80% budżetu i 20% wkładu w pieniądzu. Regulamin pozwala wnioskować o wyższy udział, nawet o 100%, jeśli we wniosku znajdzie się uzasadnienie. Nie wiadomo, jak eksperci oceniają takie wnioski, dlatego zawsze najpierw szukamy wkładu, na przykład od sponsora albo z przychodów z zadania.
@@ -103,7 +162,7 @@ Nie. Zakup środków trwałych oraz wartości niematerialnych i prawnych jest wy
 Tylko wtedy, gdy projekt ma koszty zewnętrzne. Właściciel jednoosobowej działalności nie może wypłacić sobie honorarium z dotacji, więc pieniądze muszą pójść na podwykonawców, materiały, wynajem albo udział w targach.
 
 ### Czy można złożyć wnioski do kilku programów?
-W jednym programie składa się jeden wniosek. Różne zadania można zgłosić do różnych programów, ale tego samego zadania nie wolno składać w dwóch miejscach.
+W programach kreatywnych i w Edukacji kulturalnej składa się jeden wniosek, w części pozostałych do dwóch. Różne zadania można zgłosić do różnych programów, ale tego samego zadania nie wolno składać w dwóch miejscach.
 
 ### Czy od wyniku można się odwołać?
 Regulamin naboru nie przewiduje trybu odwoławczego. Minister może przyznać dotację niższą od wnioskowanej, dlatego budżet układamy tak, żeby projekt dało się zrealizować także w mniejszym zakresie.
@@ -112,12 +171,13 @@ Regulamin naboru nie przewiduje trybu odwoławczego. Minister może przyznać do
 ::: section
 ## Źródła
 
-Dane sprawdzone 15 grudnia 2026 r. w regulaminach programów. Ministerstwo zastrzega, że budżety programów mogą się zmienić.
+Dane sprawdzone 15 i 16 grudnia 2026 r. w regulaminach programów. Ministerstwo zastrzega, że budżety programów mogą się zmienić.
 
 - [Program Gry wideo 2027, Ministerstwo Kultury i Dziedzictwa Narodowego](https://www.gov.pl/web/kultura/gry-wideo-2027)
 - [Program Moda 2027](https://www.gov.pl/web/kultura/moda-2027)
 - [Program Design 2027](https://www.gov.pl/web/kultura/design-2027)
 - [Program Nowe media 2027](https://www.gov.pl/web/kultura/nowe-media-2027)
 - [Programy Ministra 2027, lista naborów](https://www.gov.pl/web/kultura/programy-2027)
+- [Program Edukacja kulturalna 2027](https://www.gov.pl/web/kultura/edukacja-kulturalna-2027)
 - [Wyniki programów Instytutu Przemysłów Kreatywnych z edycji 2025/2026](https://ipk.gov.pl/programy/programy-ministra)
 :::

@@ -4,6 +4,7 @@ description: Biznesplan do urzędu pracy krok po kroku. Co oceniają urzędnicy,
 path: /wiedza/biznesplan-do-urzedu-pracy/
 layout: article
 date: 2026-10-14
+updated: 2026-12-20
 hero:
   eyebrow: Wiedza
   title: Jak napisać biznesplan, który przejdzie ocenę w urzędzie pracy?
@@ -121,7 +122,7 @@ Więcej takich pułapek opisujemy w artykule o [błędach we wniosku o dotację]
 
 ## Jak możemy pomóc
 
-Kapitałownia przygotowuje wnioski do PUP razem z biznesplanem na wzorze Twojego urzędu. Wycenę przygotowujemy po krótkim opisie Twojej sprawy, a część wynagrodzenia płacisz dopiero po przyznaniu środków. Jeśli masz już gotowy wniosek, możemy go [sprawdzić](/kontakt/?usluga=sprawdzenie) i przekazać uwagi w ciągu 3 dni roboczych. Ocenę i decyzję zawsze podejmuje urząd.
+Kapitałownia [pisze biznesplany do urzędu pracy](/biznesplan-do-urzedu-pracy/) razem z wnioskiem, na wzorze Twojego urzędu. Wycenę przygotowujemy po krótkim opisie Twojej sprawy, a część wynagrodzenia płacisz dopiero po przyznaniu środków. Jeśli masz już gotowy wniosek, możemy go [sprawdzić](/kontakt/?usluga=sprawdzenie) i przekazać uwagi w ciągu 3 dni roboczych. Ocenę i decyzję zawsze podejmuje urząd.
 
 ## Źródła
 

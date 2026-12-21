@@ -45,6 +45,36 @@ Rozwój gospodarstwa albo działalność pozarolnicza na wsi. Sprawdzamy nabory 
 [Oferta dla rolników](/oferta/#rolnicy)
 :::
 
+::: cards white
+## Najczęściej zamawiane wnioski
+
+Każda usługa ma osobną stronę z warunkami programu, zakresem pracy i odpowiedziami na częste pytania.
+
+### Biznesplan do urzędu pracy
+Biznesplan i wniosek o dotację na wzorze Twojego urzędu, z prognozą i uzasadnieniem wydatków.
+[Biznesplan do urzędu pracy](/biznesplan-do-urzedu-pracy/)
+
+### Wniosek o środki PFRON
+Dla osób z orzeczeniem, które chcą otworzyć firmę. Wybór wariantu 12 albo 24 miesiące i komplet dokumentów.
+[Wniosek PFRON](/wniosek-pfron/)
+
+### Wniosek do LGD na start
+Biznesplan pod lokalną strategię i kryteria punktowe Twojej Lokalnej Grupy Działania.
+[Wniosek do LGD](/wniosek-lgd/)
+
+### Pożyczka Wsparcie w starcie
+Biznesplan i dokumenty dla pośrednika BGK, także dla osób pracujących.
+[Wsparcie w starcie](/wsparcie-w-starcie/)
+
+### Wniosek o środki KFS
+Dofinansowanie szkoleń pracowników i właściciela firmy, wniosek pod priorytety 2027 roku.
+[Wniosek KFS](/wniosek-kfs/)
+
+### Programy Ministra Kultury
+Dotacje dla firm, fundacji i stowarzyszeń w programach na 2027 rok, nabór do 18 stycznia.
+[Programy Ministra Kultury](/programy-ministra-kultury/)
+:::
+
 ::: section note
 ## Prowadzisz przychodnię POZ?
 
@@ -56,7 +86,7 @@ Trwa III nabór grantów NFZ FEnIKS dla POZ, do 7 stycznia 2027 r. Przychodnia m
 ::: section note
 ## Tworzysz gry, modę, design albo nowe media?
 
-Do 18 stycznia 2027 r. trwa nabór do czterech programów Ministra Kultury dla sektorów kreatywnych. Firma, fundacja albo stowarzyszenie może dostać od 25 do 400 tys. zł na prototyp, kolekcję, targi albo szkolenia w 2027 roku. Sprawdzamy, czy projekt pasuje do programu, i przygotowujemy wniosek.
+Do 18 stycznia 2027 r. trwa nabór do programów Ministra Kultury. W czterech programach dla sektorów kreatywnych firma, fundacja albo stowarzyszenie może dostać od 25 do 400 tys. zł na prototyp, kolekcję, targi albo szkolenia w 2027 roku. Firmy i organizacje mogą też składać wnioski między innymi w Edukacji kulturalnej, Muzyce i Tańcu. Sprawdzamy, czy projekt pasuje do programu, i przygotowujemy wniosek.
 
 [Programy Ministra Kultury 2027](/programy-ministra-kultury/)
 :::

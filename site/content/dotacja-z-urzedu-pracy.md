@@ -58,7 +58,7 @@ Ustawa pozwala przyznać do 6-krotności przeciętnego wynagrodzenia z dnia zawa
 ::: section split
 ## Co dla Ciebie przygotowujemy
 
-Dostajesz komplet dokumentów do złożenia w urzędzie.
+Dostajesz komplet dokumentów do złożenia w urzędzie. Jak piszemy sam biznesplan, opisujemy na stronie [biznesplan do urzędu pracy](/biznesplan-do-urzedu-pracy/).
 
 - **Sprawdzenie warunków** w regulaminie Twojego urzędu.
 - **Biznesplan** z opisem działalności, rynku i prognozą finansową.
@@ -76,7 +76,7 @@ Wynagrodzenie dzielimy na dwie części. Drugą płacisz dopiero wtedy, gdy urz�
 ::: section note
 ## Ważne przed złożeniem wniosku
 
-Jeśli zamkniesz firmę przed upływem 12 miesięcy, urząd zażąda zwrotu środków razem z odsetkami ustawowymi. Zastanów się więc, czy plan jest realny, zanim podpiszesz umowę. Jeśli masz orzeczenie o niepełnosprawności, sprawdź też [środki PFRON na działalność](/finansowanie-na-start/#program-pfron), a jeśli potrzebujesz większej kwoty, porównaj dotację z [pożyczką BGK Wsparcie w starcie](/wsparcie-w-starcie/).
+Jeśli zamkniesz firmę przed upływem 12 miesięcy, urząd zażąda zwrotu środków razem z odsetkami ustawowymi. Zastanów się więc, czy plan jest realny, zanim podpiszesz umowę. Jeśli masz orzeczenie o niepełnosprawności, sprawdź też [wniosek o środki PFRON](/wniosek-pfron/), a jeśli potrzebujesz większej kwoty, porównaj dotację z [pożyczką BGK Wsparcie w starcie](/wsparcie-w-starcie/).
 
 Decyzję o przyznaniu środków podejmuje urząd. Nikt nie może jej zagwarantować. My odpowiadamy za jakość i kompletność dokumentów.
 :::

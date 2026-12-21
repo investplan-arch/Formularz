@@ -4,6 +4,7 @@ description: Czy można dostać środki na otwarcie firmy i zachować etat? Por�
 path: /wiedza/dofinansowanie-na-firme-dla-pracujacych/
 layout: article
 date: 2026-10-22
+updated: 2026-12-20
 hero:
   eyebrow: Wiedza
   title: Dofinansowanie na firmę, gdy pracujesz na etacie. Co jest dla Ciebie otwarte?
@@ -83,7 +84,7 @@ Zanim złożysz wypowiedzenie, sprawdź, czy w Twoim urzędzie pracy jest otwart
 
 ## Jak możemy pomóc
 
-Sprawdzamy, które źródła są dla Ciebie otwarte przy obecnej pracy, i przygotowujemy biznesplan oraz wniosek do pośrednika Wsparcia w starcie, LGD albo urzędu pracy. Wycenę przygotowujemy po krótkim opisie Twojej sprawy, a część wynagrodzenia płacisz dopiero po przyznaniu środków. Jeśli nie wiesz jeszcze, czy odejść z pracy, zacznij od [bezpłatnej oceny szans](/ocena-szans/). Decyzję o przyznaniu środków zawsze podejmuje instytucja.
+Sprawdzamy, które źródła są dla Ciebie otwarte przy obecnej pracy, i przygotowujemy biznesplan oraz wniosek do pośrednika Wsparcia w starcie, [do LGD](/wniosek-lgd/) albo urzędu pracy. Wycenę przygotowujemy po krótkim opisie Twojej sprawy, a część wynagrodzenia płacisz dopiero po przyznaniu środków. Jeśli nie wiesz jeszcze, czy odejść z pracy, zacznij od [bezpłatnej oceny szans](/ocena-szans/). Decyzję o przyznaniu środków zawsze podejmuje instytucja.
 
 ## Źródła
 

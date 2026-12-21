@@ -96,6 +96,8 @@ Oceniający czytają wiele wniosków. Wygrywają te, w których wszystkie częś
 ## Źródła grantów
 
 Organizacje mogą korzystać z programów rządowych, samorządowych, funduszy europejskich, naborów LGD oraz konkursów fundacji prywatnych. Terminy i zasady zmieniają się co roku, dlatego przy każdym zgłoszeniu sprawdzamy aktualne ogłoszenia.
+
+Do 18 stycznia 2027 r. fundacje i stowarzyszenia mogą składać wnioski do [programów Ministra Kultury](/programy-ministra-kultury/), na przykład Edukacja kulturalna, Muzyka, Taniec albo Kultura ludowa i tradycyjna.
 :::
 
 ::: section note

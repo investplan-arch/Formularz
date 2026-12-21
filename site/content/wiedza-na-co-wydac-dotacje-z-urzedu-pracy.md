@@ -4,6 +4,7 @@ description: Na co można wydać dotację z urzędu pracy, a czego PUP zwykle ni
 path: /wiedza/na-co-wydac-dotacje-z-urzedu-pracy/
 layout: article
 date: 2026-10-14
+updated: 2026-12-20
 hero:
   eyebrow: Wiedza
   title: Na co można wydać dotację z urzędu pracy, a na co lepiej jej nie planować?
@@ -119,7 +120,7 @@ Zgodnie z rozporządzeniem z 2025 r. rozliczenie otrzymanych środków składasz
 
 ## Jak możemy pomóc
 
-Kapitałownia przygotowuje wnioski do PUP razem ze specyfikacją wydatków dopasowaną do regulaminu Twojego urzędu. Decyzję o przyznaniu dotacji i akceptacji wydatków zawsze podejmuje urząd. Jeśli masz już gotowy wniosek, możemy go [sprawdzić](/kontakt/?usluga=sprawdzenie) i przekazać uwagi w ciągu 3 dni roboczych.
+Kapitałownia przygotowuje wnioski do PUP razem z [biznesplanem](/biznesplan-do-urzedu-pracy/) i specyfikacją wydatków dopasowaną do regulaminu Twojego urzędu. Decyzję o przyznaniu dotacji i akceptacji wydatków zawsze podejmuje urząd. Jeśli masz już gotowy wniosek, możemy go [sprawdzić](/kontakt/?usluga=sprawdzenie) i przekazać uwagi w ciągu 3 dni roboczych.
 
 ## Źródła
 

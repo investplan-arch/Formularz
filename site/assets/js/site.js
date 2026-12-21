@@ -167,10 +167,10 @@
       else out.push({ o: 'moze', p: 'Dotacja z urzędu pracy', t: 'Najczęściej trzeba mieć status osoby bezrobotnej w urzędzie pracy. Sprawdzimy Twoją sytuację.', l: '/dotacja-z-urzedu-pracy/', u: 'pup' });
       // PFRON (art. 12a ustawy o rehabilitacji)
       if (orz) {
-        if (srodki === 'tak') out.push({ o: 'nie', p: 'Środki PFRON na działalność', t: 'Środków PFRON nie można dostać, jeśli wcześniej otrzymano bezzwrotne środki publiczne na ten cel.', l: '/finansowanie-na-start/#program-pfron', u: 'pfron' });
-        else if (pracuje) out.push({ o: 'nie', p: 'Środki PFRON na działalność', t: 'Środki PFRON na start wymagają, żeby nie pozostawać w zatrudnieniu. Po odejściu z pracy i rejestracji w urzędzie ta ścieżka się otwiera.', l: '/finansowanie-na-start/#program-pfron', u: 'pfron' });
-        else if ((bezrob || poszuk) && !firma) out.push({ o: srodki === 'niewiem' ? 'moze' : 'tak', p: 'Środki PFRON na działalność', t: 'Dla osób z orzeczeniem, zarejestrowanych w urzędzie pracy. Do ' + kwoty.pfron + ' albo do ' + kwoty.pfron24 + ' przy zobowiązaniu na 24 miesiące.' + (srodki === 'niewiem' ? ' Sprawdzimy, czy nie przyznano Ci wcześniej podobnych środków.' : ''), l: '/finansowanie-na-start/#program-pfron', u: 'pfron', n: srodki === 'niewiem' ? 0 : kwoty.n_pfron24, g: srodki === 'niewiem' ? 0 : kwoty.n_pfron24 });
-        else out.push({ o: 'moze', p: 'Środki PFRON na działalność', t: 'Potrzebna jest rejestracja w urzędzie pracy jako osoba bezrobotna albo poszukująca pracy, która nie pracuje.', l: '/finansowanie-na-start/#program-pfron', u: 'pfron' });
+        if (srodki === 'tak') out.push({ o: 'nie', p: 'Środki PFRON na działalność', t: 'Środków PFRON nie można dostać, jeśli wcześniej otrzymano bezzwrotne środki publiczne na ten cel.', l: '/wniosek-pfron/', u: 'pfron' });
+        else if (pracuje) out.push({ o: 'nie', p: 'Środki PFRON na działalność', t: 'Środki PFRON na start wymagają, żeby nie pozostawać w zatrudnieniu. Po odejściu z pracy i rejestracji w urzędzie ta ścieżka się otwiera.', l: '/wniosek-pfron/', u: 'pfron' });
+        else if ((bezrob || poszuk) && !firma) out.push({ o: srodki === 'niewiem' ? 'moze' : 'tak', p: 'Środki PFRON na działalność', t: 'Dla osób z orzeczeniem, zarejestrowanych w urzędzie pracy. Do ' + kwoty.pfron + ' albo do ' + kwoty.pfron24 + ' przy zobowiązaniu na 24 miesiące.' + (srodki === 'niewiem' ? ' Sprawdzimy, czy nie przyznano Ci wcześniej podobnych środków.' : ''), l: '/wniosek-pfron/', u: 'pfron', n: srodki === 'niewiem' ? 0 : kwoty.n_pfron24, g: srodki === 'niewiem' ? 0 : kwoty.n_pfron24 });
+        else out.push({ o: 'moze', p: 'Środki PFRON na działalność', t: 'Potrzebna jest rejestracja w urzędzie pracy jako osoba bezrobotna albo poszukująca pracy, która nie pracuje.', l: '/wniosek-pfron/', u: 'pfron' });
       }
       // Wsparcie w starcie (art. 172 i 187 ustawy o rynku pracy)
       var umorzenie = ' Po roku prowadzenia firmy można umorzyć do ' + kwoty.umorzenie + ', ale nie więcej niż połowę pożyczki.';
@@ -181,9 +181,9 @@
       else if (s === 'pracuje') out.push({ o: 'nie', p: 'Pożyczka BGK Wsparcie w starcie', t: 'Przy przychodzie wyższym od przeciętnego wynagrodzenia pracujący nie dostaną tej pożyczki. Zostają pożyczki dla firm i premia z LGD.', l: '/wsparcie-w-starcie/', u: 'wws' });
       else out.push({ o: 'moze', p: 'Pożyczka BGK Wsparcie w starcie', t: 'Program obejmuje kilka grup osób. Sprawdzimy, czy należysz do jednej z nich.', l: '/wsparcie-w-starcie/', u: 'wws' });
       // LGD
-      if (miejsce === 'miasto') out.push({ o: 'nie', p: 'Premia z Lokalnej Grupy Działania', t: 'LGD działają głównie na obszarach wiejskich i w mniejszych miejscowościach.', l: '/finansowanie-na-start/#program-lgd', u: 'lgd' });
-      else if (firma) out.push({ o: 'nie', p: 'Premia z Lokalnej Grupy Działania', t: 'Premię na start dostaje osoba, która w ostatnim roku nie prowadziła firmy.', l: '/finansowanie-na-start/#program-lgd', u: 'lgd' });
-      else out.push({ o: 'moze', p: 'Premia z Lokalnej Grupy Działania', t: 'Bezzwrotna premia, dostępna również dla osób pracujących. Sprawdzimy, czy Twoja gmina należy do LGD i kiedy jest najbliższy nabór. Kwotę określa ogłoszenie.', l: '/finansowanie-na-start/#program-lgd', u: 'lgd' });
+      if (miejsce === 'miasto') out.push({ o: 'nie', p: 'Premia z Lokalnej Grupy Działania', t: 'LGD działają głównie na obszarach wiejskich i w mniejszych miejscowościach.', l: '/wniosek-lgd/', u: 'lgd' });
+      else if (firma) out.push({ o: 'nie', p: 'Premia z Lokalnej Grupy Działania', t: 'Premię na start dostaje osoba, która w ostatnim roku nie prowadziła firmy.', l: '/wniosek-lgd/', u: 'lgd' });
+      else out.push({ o: 'moze', p: 'Premia z Lokalnej Grupy Działania', t: 'Bezzwrotna premia, dostępna również dla osób pracujących. Sprawdzimy, czy Twoja gmina należy do LGD i kiedy jest najbliższy nabór. Kwotę określa ogłoszenie.', l: '/wniosek-lgd/', u: 'lgd' });
       var maks = out.reduce(function (m, r) { return r.o === 'tak' && r.n > m ? r.n : m; }, 0);
       var bezzwrotnie = out.reduce(function (m, r) { return r.o === 'tak' && r.g > m ? r.g : m; }, 0);
       var zl = function (n) { return n.toLocaleString('pl-PL') + ' zł'; };
@@ -323,6 +323,16 @@
     var wanted = new URLSearchParams(window.location.search).get('usluga');
     var sel = form.elements.usluga;
     if (wanted && sel && sel.querySelector('option[value="' + wanted.replace(/[^\w-]/g, '') + '"]')) sel.value = wanted;
+  } catch (e) { /* stare przeglądarki */ }
+
+  // Źródło zgłoszenia z linku (np. /kontakt/?usluga=pfron&zrodlo=poradnik-pfron), gdy strona nie ma własnego
+  try {
+    var zr = (new URLSearchParams(window.location.search).get('zrodlo') || '').replace(/[^\w-]/g, '').slice(0, 40);
+    if (zr && !form.elements.zrodlo && zr !== 'alert-naborow' && zr !== 'ocena-szans') {
+      var hz = document.createElement('input');
+      hz.type = 'hidden'; hz.name = 'zrodlo'; hz.value = zr;
+      form.appendChild(hz);
+    }
   } catch (e) { /* stare przeglądarki */ }
 
   var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;

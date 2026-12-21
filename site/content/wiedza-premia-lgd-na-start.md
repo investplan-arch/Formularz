@@ -4,6 +4,7 @@ description: Wsparcie z LGD na rozpoczęcie działalności w PS WPR 2023-2027. K
 path: /wiedza/premia-lgd-na-start/
 layout: article
 date: 2026-10-14
+updated: 2026-12-20
 hero:
   eyebrow: Wiedza
   title: Premia z LGD na start firmy. Jak to działa w latach 2023-2027?
@@ -123,7 +124,7 @@ Jeśli nie wiesz, czy LGD to dla Ciebie najlepsza droga, porównaj ją z dotacj�
 
 ## Jak możemy pomóc
 
-Kapitałownia przygotowuje wnioski i biznesplany do LGD w całej Polsce, zdalnie. Analizujemy LSR i kryteria Twojej grupy, liczymy możliwe punkty i budujemy spójny budżet. O przyznaniu wsparcia decyduje Rada LGD i samorząd województwa, ale dobrze przygotowany wniosek daje Ci uczciwą szansę w konkursie. Zacznij od [bezpłatnej oceny szans](/ocena-szans/) albo [napisz do nas](/kontakt/).
+Kapitałownia przygotowuje wnioski i biznesplany do LGD w całej Polsce, zdalnie. Analizujemy LSR i kryteria Twojej grupy, liczymy możliwe punkty i budujemy spójny budżet. O przyznaniu wsparcia decyduje Rada LGD i samorząd województwa, ale dobrze przygotowany wniosek daje Ci uczciwą szansę w konkursie. Zobacz, [jak przygotowujemy wniosek do LGD](/wniosek-lgd/), albo zacznij od [bezpłatnej oceny szans](/ocena-szans/).
 
 ## Źródła
 

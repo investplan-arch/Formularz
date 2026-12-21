@@ -4,6 +4,7 @@ description: Dotacja z urzędu pracy krok po kroku. Kto może ją dostać, jak w
 path: /wiedza/dotacja-z-urzedu-pracy-krok-po-kroku/
 layout: article
 date: 2026-10-14
+updated: 2026-12-20
 hero:
   eyebrow: Wiedza
   title: Jak dostać dotację z urzędu pracy krok po kroku?
@@ -134,7 +135,7 @@ Przed rozpoczęciem pracy nad wnioskiem przejdź przez tę listę.
 
 ## Jak możemy pomóc
 
-Kapitałownia przygotowuje wnioski o dotację z urzędu pracy dla klientów z całej Polski, zgodnie ze wzorem i regulaminem konkretnego urzędu. Część wynagrodzenia płacisz dopiero po przyznaniu środków, a przy odmowie jej nie płacisz. Decyzję zawsze podejmuje urząd. Jeśli chcesz najpierw sprawdzić swoją sytuację, skorzystaj z [oceny szans](/ocena-szans/).
+Kapitałownia przygotowuje wnioski o dotację z urzędu pracy dla klientów z całej Polski, zgodnie ze wzorem i regulaminem konkretnego urzędu. Część wynagrodzenia płacisz dopiero po przyznaniu środków, a przy odmowie jej nie płacisz. Decyzję zawsze podejmuje urząd. Najwięcej pracy wymaga [biznesplan do urzędu pracy](/biznesplan-do-urzedu-pracy/), który piszemy razem z wnioskiem. Jeśli chcesz najpierw sprawdzić swoją sytuację, skorzystaj z [oceny szans](/ocena-szans/).
 
 ## Źródła
 
