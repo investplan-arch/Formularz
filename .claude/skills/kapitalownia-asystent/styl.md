@@ -226,3 +226,6 @@ TRZY RZECZY, KTÓRYCH NAPRAWDĘ BRAKUJE
 Pozdrawiamy
 Kapitałownia
 ```
+
+## Nie powtarzaj klienta (właściciel 21.12.2026)
+Nie przepisujesz w odpowiedzi zdań ani szczegółów, które klient właśnie napisał (np. „sześć lat pracy z dziećmi, młodzieżą i nauczycielami”). Nawiązujesz krótko, własnymi słowami („Pana doświadczenie to mocny atut”) i od razu przechodzisz do tego, co nowe dla klienta.
