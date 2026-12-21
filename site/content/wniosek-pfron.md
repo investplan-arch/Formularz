@@ -103,7 +103,7 @@ Z tymi problemami spotykamy się najczęściej przy wnioskach PFRON.
 ::: section note
 ## Jak się rozliczamy
 
-Wynagrodzenie dzielimy na dwie części. Pierwszą płacisz przy zamówieniu, drugą dopiero wtedy, gdy starosta przyzna środki. Jeśli wniosek nie przejdzie, drugiej części nie płacisz, a przygotowanie wniosku do kolejnego naboru jest w cenie. Dokładną kwotę podajemy przed rozpoczęciem pracy, po krótkim opisie Twojej sprawy. Za każdą płatność wystawiamy fakturę.
+Wynagrodzenie dzielimy na dwie części. Pierwszą płacisz przy zamówieniu, drugą dopiero wtedy, gdy starosta przyzna środki. Jeśli wniosek nie przejdzie, drugiej części nie płacisz. Dokładną kwotę podajemy przed rozpoczęciem pracy, po krótkim opisie Twojej sprawy. Za każdą płatność wystawiamy fakturę.
 
 Decyzję o przyznaniu środków podejmuje starosta i nikt nie może jej zagwarantować. My odpowiadamy za jakość i kompletność dokumentów.
 :::

@@ -105,7 +105,7 @@ To widzimy najczęściej, gdy ktoś przysyła nam biznesplan do sprawdzenia.
 ::: section note
 ## Jak się rozliczamy
 
-Wynagrodzenie dzielimy na dwie części. Pierwszą płacisz przy zamówieniu, drugą dopiero wtedy, gdy urząd przyzna dotację. Jeśli wniosek nie przejdzie, drugiej części nie płacisz, a przygotowanie wniosku do kolejnego naboru jest w cenie. Dokładną kwotę podajemy przed rozpoczęciem pracy. Za każdą płatność wystawiamy fakturę.
+Wynagrodzenie dzielimy na dwie części. Pierwszą płacisz przy zamówieniu, drugą dopiero wtedy, gdy urząd przyzna dotację. Jeśli wniosek nie przejdzie, drugiej części nie płacisz. Dokładną kwotę podajemy przed rozpoczęciem pracy. Za każdą płatność wystawiamy fakturę.
 
 Biznesplan do banku albo funduszu pożyczkowego, bez wniosku o dotację, wyceniamy osobno.
 :::

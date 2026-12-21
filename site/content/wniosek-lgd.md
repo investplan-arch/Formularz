@@ -101,7 +101,7 @@ Te błędy kosztują punkty albo kończą się zwrotem pomocy.
 ::: section note
 ## Jak się rozliczamy
 
-Wynagrodzenie dzielimy na dwie części. Pierwszą płacisz przy zamówieniu, drugą dopiero wtedy, gdy dostaniesz pomoc. Jeśli wniosek nie przejdzie, drugiej części nie płacisz, a przygotowanie wniosku do kolejnego naboru jest w cenie. Dokładną kwotę podajemy przed rozpoczęciem pracy. Za każdą płatność wystawiamy fakturę.
+Wynagrodzenie dzielimy na dwie części. Pierwszą płacisz przy zamówieniu, drugą dopiero wtedy, gdy dostaniesz pomoc. Jeśli wniosek nie przejdzie, drugiej części nie płacisz. Dokładną kwotę podajemy przed rozpoczęciem pracy. Za każdą płatność wystawiamy fakturę.
 
 O przyznaniu pomocy decyduje Rada LGD i samorząd województwa. Nikt nie może tego zagwarantować. Możemy zadbać o to, żeby wniosek zebrał wszystkie punkty, które Ci się należą.
 :::
