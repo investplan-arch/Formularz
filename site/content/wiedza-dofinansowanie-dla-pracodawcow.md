@@ -4,6 +4,7 @@ description: Refundacja wyposażenia stanowiska pracy do 55 902 zł, grant na pr
 path: /wiedza/dofinansowanie-dla-pracodawcow/
 layout: article
 date: 2026-12-08
+updated: 2026-12-20
 hero:
   eyebrow: Wiedza
   title: Dofinansowanie dla pracodawców. Co daje urząd pracy, gdy zatrudniasz?
@@ -58,7 +59,7 @@ Przy niedotrzymaniu warunków zwracasz pomoc z odsetkami. Przy dopłacie z art. 
 
 ## Szkolenia pracowników
 
-Jeśli chcesz przeszkolić osoby, które już zatrudniasz, właściwym źródłem jest Krajowy Fundusz Szkoleniowy. Dopłaca do 70% kosztów szkolenia, a w firmie zatrudniającej do 9 osób do 90%. Zasady i priorytety na 2027 rok opisaliśmy w poradniku [KFS 2027](/wiedza/kfs-2027/).
+Jeśli chcesz przeszkolić osoby, które już zatrudniasz, właściwym źródłem jest Krajowy Fundusz Szkoleniowy. Dopłaca do 70% kosztów szkolenia, a w firmie zatrudniającej do 9 osób do 90%. Zasady i priorytety na 2027 rok opisaliśmy w poradniku [KFS 2027](/wiedza/kfs-2027/), a wniosek możemy [przygotować za Ciebie](/wniosek-kfs/).
 
 ## Co wybrać
 

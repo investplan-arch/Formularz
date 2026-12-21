@@ -296,7 +296,7 @@ test('menu mobilne otwiera się i zamyka klawiszem Escape', async () => {
 
 test('brak naruszeń dostępności (axe, poziom WCAG AA)', async () => {
   const axe = readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
-  for (const path of ['/', '/nabory/', '/oferta/', '/o-nas/', '/finansowanie-na-start/', '/zamow/', '/kontakt/', '/zamowienie/', '/faq/', '/regulamin/', '/polityka-prywatnosci/', '/404.html']) {
+  for (const path of ['/', '/nabory/', '/oferta/', '/o-nas/', '/finansowanie-na-start/', '/wniosek-pfron/', '/wniosek-lgd/', '/biznesplan-do-urzedu-pracy/', '/wniosek-kfs/', '/programy-ministra-kultury/', '/zamow/', '/kontakt/', '/zamowienie/', '/faq/', '/regulamin/', '/polityka-prywatnosci/', '/404.html']) {
     const p = await browser.newPage();
     try {
       await p.goto(base + path);
@@ -592,4 +592,74 @@ test('Biuro w nagłówku O nas, kontakt bez zdjęcia, liczby bez ikon', () => {
   assert.ok(!contact.includes('/assets/foto/praca-'));
   assert.ok(contact.includes('mailto:kontakt@kapitalownia.pl'));
   assert.ok(contact.includes('/api/formularz.php'));
+});
+
+// Strony usług pod frazy sprzedażowe (właściciel 20.12.2026)
+const STRONY_USLUG = [
+  { path: '/wniosek-pfron/', fraza: /PFRON/, usluga: 'pfron', zrodlo: 'strona-pfron', poradnik: '/wiedza/srodki-pfron-na-dzialalnosc/' },
+  { path: '/wniosek-lgd/', fraza: /LGD/, usluga: 'lgd', zrodlo: 'strona-lgd', poradnik: '/wiedza/premia-lgd-na-start/' },
+  { path: '/biznesplan-do-urzedu-pracy/', fraza: /[Bb]iznesplan do (Twojego )?urzędu pracy/, usluga: 'pup', zrodlo: 'strona-biznesplan-pup', poradnik: '/wiedza/biznesplan-do-urzedu-pracy/' },
+  { path: '/wniosek-kfs/', fraza: /KFS/, usluga: 'kfs', zrodlo: 'strona-kfs', poradnik: '/wiedza/kfs-2027/' },
+];
+const czytaj = path => readFileSync(join(dist, path.slice(1), 'index.html'), 'utf8');
+const ldTypy = h => [...h.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1])['@type']).flat();
+
+test('strony usług: tytuł i h1 pod frazę, formularz z usługą i źródłem, schema, sitemap', () => {
+  const sitemap = readFileSync(join(dist, 'sitemap.xml'), 'utf8');
+  for (const u of STRONY_USLUG) {
+    const h = czytaj(u.path);
+    assert.match(h.match(/<title>(.+?)<\/title>/)[1], u.fraza, `tytuł ${u.path}`);
+    assert.match(h.match(/<h1[^>]*>(.+?)<\/h1>/)[1], u.fraza, `h1 ${u.path}`);
+    assert.ok(h.includes(`<link rel="canonical" href="https://kapitalownia.pl${u.path}">`), `canonical ${u.path}`);
+    assert.ok(h.includes('id="formularz"') && h.includes('href="#zgloszenie"'), `formularz i przycisk ${u.path}`);
+    assert.ok(h.includes(`<option value="${u.usluga}" selected>`), `usługa wybrana ${u.path}`);
+    assert.ok(h.includes(`name="zrodlo" value="${u.zrodlo}"`), `źródło ${u.path}`);
+    for (const t of ['Service', 'FAQPage', 'BreadcrumbList']) assert.ok(ldTypy(h).includes(t), `${t} na ${u.path}`);
+    assert.ok((h.match(/class="faq__item"/g) || []).length >= 5, `co najmniej 5 pytań na ${u.path}`);
+    assert.ok(h.includes(`href="${u.poradnik}"`), `link do poradnika na ${u.path}`);
+    assert.ok(sitemap.includes(`<loc>https://kapitalownia.pl${u.path}</loc>`), `sitemap ${u.path}`);
+    assert.doesNotMatch(h, /gwarantujemy|chętnie pomożemy/i, u.path);
+  }
+});
+
+test('poradniki prowadzą do stron usług, a strona główna, oferta i stopka do nich linkują', () => {
+  for (const u of STRONY_USLUG) {
+    const h = czytaj(u.poradnik);
+    assert.ok(h.includes(`class="inline-cta"`) && h.includes(`href="${u.path}"`), `ramka usługi w ${u.poradnik}`);
+    for (const strona of ['/', '/oferta/']) assert.ok(czytaj(strona).includes(`href="${u.path}"`), `${strona} linkuje do ${u.path}`);
+  }
+  const stopka = czytaj('/o-nas/').split('<footer')[1];
+  for (const u of STRONY_USLUG) assert.ok(stopka.includes(`href="${u.path}"`), `stopka ${u.path}`);
+});
+
+test('strona MKiDN pokazuje ścieżkę dla firm i dla organizacji, z FAQ o firmach', () => {
+  const h = czytaj('/programy-ministra-kultury/');
+  const title = h.match(/<title>(.+?)<\/title>/)[1];
+  assert.match(title, /firm/);
+  assert.match(title, /fundacji/);
+  assert.match(h.match(/<h1[^>]*>(.+?)<\/h1>/)[1], /firm/);
+  assert.ok(h.includes('Czy firma może dostać dotację z Ministerstwa Kultury?'));
+  assert.ok(h.includes('zrodlo=strona-mkidn-firma') && h.includes('zrodlo=strona-mkidn-ngo'));
+  assert.ok(h.includes('Edukacja kulturalna'));
+  assert.ok(ldTypy(h).includes('FAQPage'));
+  assert.ok(h.includes('href="/wiedza/programy-ministra-kultury-2027/"'));
+});
+
+test('kwoty z {{kwota:x}} liczą się od przeciętnego wynagrodzenia i nie zostają w treści', () => {
+  const wyn = JSON.parse(readFileSync(join(root, 'site/wynagrodzenie.json'), 'utf8'));
+  const zl = n => n.toLocaleString('pl-PL', { minimumFractionDigits: 2, maximumFractionDigits: 2 }).replace(/\s/g, '\u00a0') + '\u00a0zł';
+  const h = czytaj('/wniosek-pfron/');
+  assert.ok(h.includes(zl(15 * wyn.kwota)), 'limit 15-krotności');
+  for (const f of htmlFiles()) assert.doesNotMatch(readFileSync(f, 'utf8'), /\{\{(kwota|gus)/, f);
+});
+
+test('formularz kontaktowy przenosi źródło z adresu do zgłoszenia', async () => {
+  const p = await browser.newPage();
+  try {
+    await p.goto(base + '/kontakt/?usluga=kfs&zrodlo=poradnik-kfs');
+    assert.equal(await p.$eval('#formularz [name="zrodlo"]', el => el.value), 'poradnik-kfs');
+    assert.equal(await p.$eval('#f-usluga', el => el.value), 'kfs');
+    await p.goto(base + '/kontakt/?zrodlo=alert-naborow');
+    assert.equal(await p.$('#formularz [name="zrodlo"]'), null);
+  } finally { await p.close(); }
 });

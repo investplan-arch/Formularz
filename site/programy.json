@@ -65,7 +65,7 @@
         "zasady różnią się między powiatami"
       ],
       "usluga": "pfron",
-      "link": "/wiedza/srodki-pfron-na-dzialalnosc/",
+      "link": "/wniosek-pfron/",
       "krotnosc": 6,
       "krotnoscMax": 15
     },
@@ -110,7 +110,7 @@
         "rzadkie nabory"
       ],
       "usluga": "lgd",
-      "link": "/wiedza/premia-lgd-na-start/"
+      "link": "/wniosek-lgd/"
     }
   ]
 }

@@ -40,7 +40,7 @@ function group(type, legend, inner) {
   </fieldset>`;
 }
 
-export function formHtml({ mode, uslugi = [], order = false, rodzaj = '', zrodlo = '' }) {
+export function formHtml({ mode, uslugi = [], order = false, rodzaj = '', zrodlo = '', usluga = '' }) {
   const c = { required: true, conditional: true };
   const types = TYPES.map(([v, label, desc], i) => `<label class="choice">
       <input type="radio" name="rodzaj" value="${v}"${i === 0 ? ' id="f-rodzaj"' : ''}${v === rodzaj ? ' checked' : ''} required>
@@ -102,7 +102,7 @@ export function formHtml({ mode, uslugi = [], order = false, rodzaj = '', zrodlo
     <legend><span class="step-no" aria-hidden="true"></span> Cel i budżet</legend>
     <div class="field">
       <label for="f-usluga">${order ? 'Zamówiona usługa' : 'Która usługa Cię interesuje?'}${order ? '' : ' <span class="optional">(opcjonalnie)</span>'}</label>
-      <select id="f-usluga" name="usluga"${order ? ' required' : ''}><option value="">${order ? 'Wybierz' : 'Jeszcze nie wiem'}</option>${uslugi.map(([id, n]) => `<option value="${id}">${n}</option>`).join('')}</select>
+      <select id="f-usluga" name="usluga"${order ? ' required' : ''}><option value="">${order ? 'Wybierz' : 'Jeszcze nie wiem'}</option>${uslugi.map(([id, n]) => `<option value="${id}"${id === usluga ? ' selected' : ''}>${n}</option>`).join('')}</select>
       <p class="field__error" id="f-usluga-error" hidden></p>
     </div>
     <div class="field-row">

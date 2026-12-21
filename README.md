@@ -19,7 +19,8 @@ bezpośrednio na GitHubie (ikona ołówka przy pliku).
 | `faq.md` | częste pytania (każde pytanie zaczyna się od `###`) |
 | `kontakt.md` | formularz kwalifikacyjny i tekst obok niego |
 | `feniks-poz.md` | strona usługi FEnIKS dla przychodni z formularzem (rodzaj `poz` zaznaczony z góry; treść przed `<!-- formularz -->` idzie nad formularz) |
-| `programy-ministra-kultury.md` | strona usługi Programy Ministra Kultury 2027 (Gry wideo, Moda, Design, Nowe media), przycisk prowadzi do formularza `mkidn/` |
+| `programy-ministra-kultury.md` | strona usługi Programy Ministra Kultury 2027 dla firm, fundacji i stowarzyszeń (programy kreatywne i inne, m.in. Edukacja kulturalna), przycisk prowadzi do formularza `mkidn/` |
+| `wniosek-pfron.md`, `wniosek-lgd.md`, `biznesplan-do-urzedu-pracy.md`, `wniosek-kfs.md` | strony usług z formularzem na dole (`layout: contact`, pola `rodzaj`, `usluga` i `zrodlo` wybierają ścieżkę, usługę i źródło zgłoszenia) |
 | `zamow.md` | cennik i zamówienie (usługi są w `site/uslugi.json`) |
 | `platnosc.md` | strona przed płatnością 850 zł (link do wysyłania klientom zamiast buy.stripe.com) |
 | `zamowienie.md` | ankieta po płatności (adres powrotu ze Stripe) |
@@ -29,6 +30,10 @@ bezpośrednio na GitHubie (ikona ołówka przy pliku).
 Na górze pliku, między liniami `---`, są tytuł strony dla wyszukiwarki (`title`), opis (`description`)
 i nagłówek strony (`hero`). Niżej jest zwykły tekst w formacie Markdown:
 `## Nagłówek`, `**pogrubienie**`, `[tekst linku](/kontakt/)`, listy zaczynające się od `-`.
+
+Blok `::: faq` (nagłówek `##`, pytania `###`) to rozwijane pytania, które trafiają też do danych FAQPage dla Google.
+`{{kwota:6}}` wstawia 6-krotność przeciętnego wynagrodzenia z `site/wynagrodzenie.json`, a `{{gus}}` okres i kwotę tego wynagrodzenia.
+Adres `/kontakt/?usluga=pfron&zrodlo=nazwa` wybiera usługę i dopisuje źródło do zgłoszenia.
 
 Bloki zaczynające się od `::: cards` i kończące `:::` to siatka kart. Każda karta zaczyna się od `###`,
 a link w ostatniej linii karty staje się przyciskiem „więcej”.

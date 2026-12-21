@@ -4,6 +4,7 @@ description: Dotacja z PUP, środki PFRON, premia LGD czy pożyczka Wsparcie w s
 path: /wiedza/pup-pfron-lgd-czy-pozyczka/
 layout: article
 date: 2026-10-14
+updated: 2026-12-20
 hero:
   eyebrow: Wiedza
   title: Dotacja z PUP, PFRON, LGD czy pożyczka BGK, co wybrać na start?
@@ -119,7 +120,7 @@ Częsty błąd to założenie firmy zaraz po otrzymaniu pierwszych środków i d
 
 ## Jak możemy pomóc
 
-Pomagamy wybrać źródło finansowania i przygotowujemy wnioski do PUP, PFRON, LGD oraz dokumenty do pożyczki Wsparcie w starcie. Część wynagrodzenia płacisz dopiero po przyznaniu środków. Jeśli wahasz się między kilkoma programami, zacznij od [konsultacji](/kontakt/?usluga=konsultacja), na której przejdziemy przez Twoją sytuację. Decyzję o przyznaniu środków zawsze podejmuje instytucja.
+Pomagamy wybrać źródło finansowania i przygotowujemy [biznesplan i wniosek do urzędu pracy](/biznesplan-do-urzedu-pracy/), [wniosek PFRON](/wniosek-pfron/), [wniosek do LGD](/wniosek-lgd/) oraz dokumenty do [pożyczki Wsparcie w starcie](/wsparcie-w-starcie/). Część wynagrodzenia płacisz dopiero po przyznaniu środków. Jeśli wahasz się między kilkoma programami, zacznij od [konsultacji](/kontakt/?usluga=konsultacja), na której przejdziemy przez Twoją sytuację. Decyzję o przyznaniu środków zawsze podejmuje instytucja.
 
 ## Źródła
 

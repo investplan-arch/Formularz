@@ -4,6 +4,7 @@ description: Jak uzyskać dofinansowanie szkoleń z KFS w 2027 roku? Poznaj prio
 path: /wiedza/kfs-2027/
 layout: article
 date: 2026-12-07
+updated: 2026-12-20
 hero:
   eyebrow: Wiedza
   title: KFS 2027. Jak pracodawca dostaje pieniądze na szkolenia?
@@ -80,7 +81,7 @@ Urząd pracy może też zwrócić koszt wyposażenia nowego stanowiska pracy alb
 
 ## Jak możemy pomóc
 
-Przygotowujemy wniosek pracodawcy o środki KFS razem z uzasadnieniem pod priorytety 2027 roku. [Wyślij krótkie zgłoszenie](/kontakt/?usluga=kfs), a sprawdzimy, czy szkolenie pasuje do priorytetów i kiedy rusza nabór w Twoim urzędzie.
+Przygotowujemy wniosek pracodawcy o środki KFS razem z uzasadnieniem pod priorytety 2027 roku. [Zobacz, jak przygotowujemy wniosek KFS](/wniosek-kfs/), a w zgłoszeniu napisz o szkoleniach. Sprawdzimy, czy szkolenie pasuje do priorytetów i kiedy rusza nabór w Twoim urzędzie.
 
 ## Źródła
 

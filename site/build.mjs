@@ -148,6 +148,8 @@ function sourcesHtml() {
 
 // Cennik nie jest publiczny: ceny pokazujemy tylko na niezindeksowanej stronie /zamow/ (właściciel 7.12.2026)
 let cenyWidoczne = false;
+// Pytania z bloków ::: faq na stronach usług trafiają do FAQPage w nagłówku strony
+let faqLd = [];
 function serviceCard(u) {
   if (!cenyWidoczne || !buyable(u)) return `<article class="service service--lekka" id="usluga-${u.id}">
     <span class="card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${IKONY_USLUG[u.id] || ikonaKarty(u.nazwa)}</svg></span>
@@ -182,8 +184,8 @@ function serviceCard(u) {
 // Kalkulator limitów. Mnożniki wynikają z przepisów, kwota bazowa z komunikatu GUS.
 const limity = [
   { id: 'pup', nazwa: 'Dotacja z urzędu pracy', x: 6, typ: 'Dotacja', link: '/dotacja-z-urzedu-pracy/', uwaga: 'Górny limit z ustawy. Każdy urząd ustala własny limit, w naborach z 2026 roku najczęściej od 30 do 40 tys. zł.' },
-  { id: 'pfron', nazwa: 'Środki PFRON, firma przez 12 miesięcy', x: 6, typ: 'Dotacja', link: '/finansowanie-na-start/#program-pfron', uwaga: 'Dla osób z orzeczeniem o niepełnosprawności, przy zobowiązaniu do prowadzenia firmy co najmniej 12 miesięcy.' },
-  { id: 'pfron24', nazwa: 'Środki PFRON, firma przez 24 miesiące', x: 15, typ: 'Dotacja', link: '/finansowanie-na-start/#program-pfron', uwaga: 'Wyższy limit przy zobowiązaniu do prowadzenia firmy co najmniej 24 miesiące.' },
+  { id: 'pfron', nazwa: 'Środki PFRON, firma przez 12 miesięcy', x: 6, typ: 'Dotacja', link: '/wniosek-pfron/', uwaga: 'Dla osób z orzeczeniem o niepełnosprawności, przy zobowiązaniu do prowadzenia firmy co najmniej 12 miesięcy.' },
+  { id: 'pfron24', nazwa: 'Środki PFRON, firma przez 24 miesiące', x: 15, typ: 'Dotacja', link: '/wniosek-pfron/', uwaga: 'Wyższy limit przy zobowiązaniu do prowadzenia firmy co najmniej 24 miesiące.' },
   { id: 'wws', nazwa: 'Pożyczka BGK Wsparcie w starcie', x: 20, typ: 'Pożyczka', link: '/wsparcie-w-starcie/', uwaga: 'Pożyczkę trzeba spłacić, w czasie do 7 lat. Pośrednik ocenia zdolność do spłaty.' }
 ];
 const dataGus = new Intl.DateTimeFormat('pl-PL', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(wyn.komunikat));
@@ -191,7 +193,7 @@ const dataGus = new Intl.DateTimeFormat('pl-PL', { day: 'numeric', month: 'long'
 // Pierwszy ekran strony głównej: co robimy, ile można dostać, ile to kosztuje i dlaczego warto zaufać
 const heroLimity = [
   { nazwa: 'Dotacja z urzędu pracy', x: 6, link: '/dotacja-z-urzedu-pracy/', opis: 'bezzwrotnie, urzędy dają zwykle od 30 do 40 tys. zł' },
-  { nazwa: 'Środki PFRON', x: 15, link: '/finansowanie-na-start/#program-pfron', opis: 'bezzwrotnie, dla osób z orzeczeniem o niepełnosprawności' },
+  { nazwa: 'Środki PFRON', x: 15, link: '/wniosek-pfron/', opis: 'bezzwrotnie, dla osób z orzeczeniem o niepełnosprawności' },
   { nazwa: 'Pożyczka Wsparcie w starcie', x: 20, link: '/wsparcie-w-starcie/', opis: '0,25% rocznie, także dla pracujących z zarobkami do średniej krajowej' }
 ];
 function proofHtml(wariant = 'a') {
@@ -381,6 +383,13 @@ function renderBlock(type, extra, md) {
     const compact = /\bcompact\b/.test(extra);
     return `<section class="section section--programs" id="programy"><div class="wrap">${sectionHead(md)}${programsHtml(ids, compact)}${compact ? `<p class="small sources-note">Dane sprawdzone: ${esc(sprawdzono)}, według stron instytucji publicznych. Źródła podajemy przy <a href="/finansowanie-na-start/#programy">pełnym opisie programów</a>.</p>` : sourcesHtml()}</div></section>`;
   }
+  if (type === 'faq') {
+    const first = Math.max(0, md.search(/^### /m));
+    const faq = renderFaq(md.slice(first));
+    faqLd.push(...faq.ld.mainEntity);
+    const head = md.slice(0, first);
+    return `<section class="section${cls}" id="pytania"><div class="wrap narrow">${sectionHead(head)}${faq.inner}</div></section>`;
+  }
   if (type === 'kalkulator') return `<section class="section section--tool"><div class="wrap">${sectionHead(md)}${kalkulatorHtml()}</div></section>`;
   if (type === 'ocena') return `<section class="section section--tool"><div class="wrap narrow">${sectionHead(md)}${ocenaHtml()}</div></section>`;
   if (type === 'opinie') return opinie.length ? `<section class="section section--reviews" id="opinie"><div class="wrap">${sectionHead(md)}${opinieHtml()}</div></section>` : '';
@@ -435,7 +444,7 @@ function renderFaq(md) {
     '@context': 'https://schema.org', '@type': 'FAQPage',
     mainEntity: qa.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a.replace(/<[^>]+>/g, '').trim() } }))
   };
-  return { html: `<section class="section"><div class="wrap narrow faq">${html}</div></section>`, ld };
+  return { html: `<section class="section"><div class="wrap narrow faq">${html}</div></section>`, inner: `<div class="faq">${html}</div>`, ld };
 }
 
 // Zasoby z sumą kontrolną w nazwie (długi cache)
@@ -589,6 +598,9 @@ ${ctaBand}
         <ul class="site-footer__links">
           <li><a href="/finansowanie-na-start/">Wszystkie programy na start</a></li>
           <li><a href="/dotacja-z-urzedu-pracy/">Dotacja z urzędu pracy</a></li>
+          <li><a href="/biznesplan-do-urzedu-pracy/">Biznesplan do urzędu pracy</a></li>
+          <li><a href="/wniosek-pfron/">Wniosek o środki PFRON</a></li>
+          <li><a href="/wniosek-lgd/">Wniosek do LGD na start</a></li>
           <li><a href="/wsparcie-w-starcie/">Pożyczka Wsparcie w starcie</a></li>
           <li><a href="/ocena-szans/">Ocena szans</a></li>
           <li><a href="/kalkulator-dotacji/">Kalkulator dotacji</a></li>
@@ -598,11 +610,12 @@ ${ctaBand}
         <p class="site-footer__head">Firmy i organizacje</p>
         <ul class="site-footer__links">
           <li><a href="/rozwoj-firmy/">Rozwój firmy</a></li>
+          <li><a href="/wniosek-kfs/">Wniosek o środki KFS</a></li>
           <li><a href="/oferta/#rolnicy">Rolnicy</a></li>
           <li><a href="/fundacje-i-stowarzyszenia/">Fundacje i stowarzyszenia</a></li><li><a href="/duze-projekty/">Duże projekty grantowe</a></li>
           <li><a href="/dotacje-dla-osp/">Dotacje dla OSP</a></li>
           <li><a href="/feniks-poz/">FEnIKS dla przychodni POZ</a></li>
-          <li><a href="/programy-ministra-kultury/">Programy Ministra Kultury 2027</a></li>
+          <li><a href="/programy-ministra-kultury/">Programy Ministra Kultury 2027 dla firm i NGO</a></li>
         </ul>
       </div>
       <div>
@@ -656,7 +669,7 @@ const deps = body => [
   /::: *programs/.test(body) ? 'programy.json' : null,
   /::: *services|\{\{cena/.test(body) ? 'uslugi.json' : null,
   /::: *opinie/.test(body) ? 'opinie.json' : null,
-  /::: *(kalkulator|ocena)/.test(body) ? 'wynagrodzenie.json' : null
+  /::: *(kalkulator|ocena)|\{\{(kwota|gus)/.test(body) ? 'wynagrodzenie.json' : null
 ].filter(Boolean);
 let todos = 0;
 // Artykuły z sekcji Wiedza: lista potrzebna do strony /wiedza/ i do powiązanych tekstów
@@ -669,10 +682,20 @@ const GRUPY_ARTYKULOW = {
   '/wiedza/dofinansowanie-dla-pracodawcow/': 'firma',
   '/wiedza/zmiany-ngo-2027/': 'ngo',
   '/wiedza/jak-zalozyc-fundacje/': 'ngo',
+  '/wiedza/programy-ministra-kultury-2027/': 'ngo',
 };
 const grupaArtykulu = path => GRUPY_ARTYKULOW[path] || 'start';
+// Poradnik prowadzi do strony usługi, której dotyczy (boczna ramka na komputerze, pod treścią na telefonie)
 const ASIDE_CTA_STRONY = {
-  '/wiedza/dofinansowanie-dla-pracodawcow/': { tytul: 'Zatrudniasz pracownika?', tekst: 'Sprawdzimy, czy Twój urząd pracy ma nabór, i przygotujemy wniosek o refundację stanowiska pracy.', href: '/kontakt/', przycisk: 'Zapytaj o wniosek' },
+  '/wiedza/dofinansowanie-dla-pracodawcow/': { tytul: 'Zatrudniasz pracownika?', tekst: 'Sprawdzimy, czy Twój urząd pracy ma nabór, i przygotujemy wniosek o refundację stanowiska pracy. Chcesz przeszkolić ludzi, których już masz? Zobacz wniosek KFS.', href: '/wniosek-kfs/', przycisk: 'Wniosek o środki KFS' },
+  '/wiedza/srodki-pfron-na-dzialalnosc/': { tytul: 'Wniosek o środki PFRON', tekst: 'Piszemy wniosek do starosty razem z biznesplanem i pomagamy wybrać wariant 12 albo 24 miesiące.', href: '/wniosek-pfron/', przycisk: 'Zobacz, jak pracujemy' },
+  '/wiedza/premia-lgd-na-start/': { tytul: 'Wniosek do LGD na start', tekst: 'Czytamy LSR i kryteria Twojej LGD, liczymy punkty i piszemy biznesplan pod konkurs.', href: '/wniosek-lgd/', przycisk: 'Zobacz, jak pracujemy' },
+  '/wiedza/biznesplan-do-urzedu-pracy/': { tytul: 'Biznesplan na wzorze Twojego urzędu', tekst: 'Piszemy biznesplan z prognozą, ZUS i uzasadnieniem każdego wydatku. Gotowy w 7 dni od kompletu informacji.', href: '/biznesplan-do-urzedu-pracy/', przycisk: 'Zobacz, co dostajesz' },
+  '/wiedza/kfs-2027/': { tytul: 'Wniosek o środki KFS', tekst: 'Dobieramy szkolenie do priorytetów 2027 i piszemy uzasadnienie, które urząd pracy przyjmie.', href: '/wniosek-kfs/', przycisk: 'Zobacz, jak pracujemy' },
+  '/wiedza/dotacja-z-urzedu-pracy-krok-po-kroku/': { tytul: 'Biznesplan do urzędu pracy', tekst: 'Najwięcej punktów wniosek traci w biznesplanie i uzasadnieniu wydatków. Tę część piszemy za Ciebie.', href: '/biznesplan-do-urzedu-pracy/', przycisk: 'Zobacz, co dostajesz' },
+  '/wiedza/na-co-wydac-dotacje-z-urzedu-pracy/': { tytul: 'Uzasadnienie wydatków', tekst: 'Każdy zakup musi wynikać z biznesplanu. Piszemy biznesplan i specyfikację wydatków na wzorze Twojego urzędu.', href: '/biznesplan-do-urzedu-pracy/', przycisk: 'Zobacz, co dostajesz' },
+  '/wiedza/programy-ministra-kultury-2027/': { tytul: 'Wniosek do programów Ministra Kultury', tekst: 'Piszemy wnioski dla firm, fundacji i stowarzyszeń. Najpierw sprawdzamy, czy projekt pasuje do programu.', href: '/programy-ministra-kultury/', przycisk: 'Zobacz, jak pracujemy' },
+  '/wiedza/zmiany-ngo-2027/': { tytul: 'Programy Ministra Kultury 2027', tekst: 'Fundacje, stowarzyszenia i firmy mogą składać wnioski do 18 stycznia 2027 r. Sprawdzimy, który program pasuje.', href: '/programy-ministra-kultury/', przycisk: 'Zobacz programy' },
 };
 const ASIDE_CTA = {
   start: { tytul: 'Potrzebujesz pomocy z wnioskiem?', tekst: 'Sprawdzimy, czy program pasuje do Twojej sytuacji. Ocena jest bezpłatna.', href: '/ocena-szans/', przycisk: 'Bezpłatna ocena szans' },
@@ -702,6 +725,14 @@ function articleHtml(page, body) {
     toc.push([id, t.replace(/<[^>]+>/g, '')]);
     return `<h2 id="${id}">${t}</h2>`;
   }).replace(/<table>/g, '<div class="table-wrap" tabindex="0" role="region" aria-label="Tabela, przewiń w bok"><table class="prose-table">').replace(/<\/table>/g, '</table></div>');
+  // Poradnik z przypisaną stroną usługi: ramka z linkiem po drugiej sekcji, widoczna też na telefonie
+  const usl = ASIDE_CTA_STRONY[page.path];
+  if (usl && usl.href !== '/kontakt/') {
+    const ramka = `<aside class="inline-cta" aria-label="${esc(usl.tytul)}"><p class="inline-cta__title">${usl.tytul}</p><p>${usl.tekst}</p><a class="btn btn--primary btn--small" href="${usl.href}">${usl.przycisk}</a></aside>`;
+    let n = 0;
+    html = html.replace(/<h2 id=/g, m => (++n === 3 ? ramka + m : m));
+    if (n < 3) html += ramka;
+  }
   const me = articles.find(a => a.path === page.path) || { minutes: 1 };
   const grupaMe = grupaArtykulu(page.path);
   const inne = articles.filter(a => a.path !== page.path);
@@ -722,12 +753,16 @@ for (const file of readdirSync(join(root, 'content')).filter(f => f.endsWith('.m
   const { data, content } = matter(readFileSync(join(root, 'content', file), 'utf8'));
   const page = { ...data, source: file };
   cenyWidoczne = page.path === '/zamow/';
+  faqLd = [];
   todos += (content.match(/<!--\s*TODO/g) || []).length;
   page.lastmod = lastmodOf([join('content', file), ...deps(content)]);
   const body = content
     .replaceAll('{{firma}}', firmaText)
     .replaceAll('{{email}}', site.email)
     .replaceAll('{{updated}}', updatedText)
+    // {{kwota:6}} to 6-krotność przeciętnego wynagrodzenia z site/wynagrodzenie.json, {{gus}} to okres tej kwoty
+    .replace(/\{\{kwota:(\d+)\}\}/g, (_, x) => zl(Number(x) * wyn.kwota))
+    .replaceAll('{{gus}}', `${wyn.okres} (${zl(wyn.kwota)})`)
     .replaceAll('{{statystyki}}', gc
       ? 'Strona nie używa plików cookies ani pikseli reklamowych. Liczbę odwiedzin mierzymy narzędziem GoatCounter, które nie zapisuje plików cookies, nie śledzi Cię między stronami i nie przechowuje adresu IP, a dane przechowuje zbiorczo.'
       : 'Strona nie używa plików cookies, narzędzi analitycznych, pikseli reklamowych ani zewnętrznych czcionek.');
@@ -759,7 +794,7 @@ for (const file of readdirSync(join(root, 'content')).filter(f => f.endsWith('.m
     </aside>`;
     // Treść przed znacznikiem <!-- formularz --> idzie nad formularz (strony usług), reszta do bocznej kolumny.
     const [przed, po] = body.includes('<!-- formularz -->') ? body.split('<!-- formularz -->') : ['', body];
-    html = `${przed.trim() ? renderBody(przed) : ''}<section class="section section--form" id="zgloszenie"><div class="wrap form-layout">${formHtml({ mode, uslugi: options, order: Boolean(page.order), rodzaj: page.rodzaj || '', zrodlo: page.zrodlo || '' })}<aside class="form-aside form-aside--steps">${md2html(po)}</aside>${contacts}</div></section>`;
+    html = `${przed.trim() ? renderBody(przed) : ''}<section class="section section--form" id="zgloszenie"><div class="wrap form-layout">${formHtml({ mode, uslugi: options, order: Boolean(page.order), rodzaj: page.rodzaj || '', zrodlo: page.zrodlo || '', usluga: page.usluga || '' })}<aside class="form-aside form-aside--steps">${md2html(po)}</aside>${contacts}</div></section>`;
   } else if (page.layout === 'article') {
     html = articleHtml(page, body);
     extraHead = `<script type="application/ld+json">${JSON.stringify({
@@ -778,6 +813,7 @@ for (const file of readdirSync(join(root, 'content')).filter(f => f.endsWith('.m
   } else {
     html = renderBody(body);
   }
+  if (faqLd.length && !page.noindex) extraHead += `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqLd })}</script>`;
   pages.push(page);
   const target = join(out, fileFor(page.path));
   mkdirSync(dirname(target), { recursive: true });

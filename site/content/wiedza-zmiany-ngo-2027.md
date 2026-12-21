@@ -4,6 +4,7 @@ description: Co zmienia się dla fundacji i stowarzyszeń od 1 stycznia 2027. Fa
 path: /wiedza/zmiany-ngo-2027/
 layout: article
 date: 2026-12-07
+updated: 2026-12-20
 hero:
   eyebrow: Wiedza
   title: Fundacja i stowarzyszenie od 1 stycznia 2027. Co się zmienia?
@@ -49,7 +50,7 @@ Oferty w konkursach ogłoszonych przed 1 września 2026 roku i oferty małych gr
 
 ## Jak możemy pomóc
 
-Piszemy wnioski grantowe dla fundacji, stowarzyszeń, OSP i kół gospodyń wiejskich, od małych grantów po programy Narodowego Instytutu Wolności. Zobacz, [co robimy dla organizacji](/fundacje-i-stowarzyszenia/), albo [opisz krótko swoją organizację](/kontakt/), a podpowiemy, który nabór pasuje.
+Piszemy wnioski grantowe dla fundacji, stowarzyszeń, OSP i kół gospodyń wiejskich, od małych grantów po programy Narodowego Instytutu Wolności. Do 18 stycznia 2027 r. trwa nabór do [programów Ministra Kultury dla fundacji, stowarzyszeń i firm](/programy-ministra-kultury/). Zobacz, [co robimy dla organizacji](/fundacje-i-stowarzyszenia/), albo [opisz krótko swoją organizację](/kontakt/), a podpowiemy, który nabór pasuje.
 
 ## Źródła
 

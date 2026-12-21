@@ -17,7 +17,7 @@ hero:
 ::: services ids=pozyczka-rozwojowa,kfs,feng
 ## Programy dla działających firm
 
-Na start płacisz za przygotowanie dokumentów. Wynagrodzenie za sukces należy się dopiero po podpisaniu umowy pożyczki albo po wypłacie grantu. Zasady finansowania szkoleń znajdziesz w poradniku [KFS 2027](/wiedza/kfs-2027/).
+Na start płacisz za przygotowanie dokumentów. Wynagrodzenie za sukces należy się dopiero po podpisaniu umowy pożyczki albo po wypłacie grantu. Zasady finansowania szkoleń znajdziesz w poradniku [KFS 2027](/wiedza/kfs-2027/), a zakres naszej pracy na stronie [wniosek KFS](/wniosek-kfs/).
 :::
 
 ::: section
