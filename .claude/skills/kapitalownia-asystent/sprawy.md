@@ -516,3 +516,37 @@ Dla głównej sesji, z powiadomień strony 17.12 ok. 7.05: **Kasia Sz** i **Sylw
 - 22.12 **Elizabetta Bajka (Mała Warsztatownia)**: 22.12 0.41 przysłała 3 zdjęcia w odpowiedzi na pytanie o zajęcia. DO ODPISANIA, zdjęć jeszcze nie przejrzano.
 - 22.12 ok. 1.15 **Messenger na polecenie właściciela, WYSŁANE:** **Elizabetta Bajka** (Mała Warsztatownia, Kraków, rękodzieło dla dzieci i dorosłych, zbiera 1,5% przez Fundację Młodzi Młodym): z oferty zajęcia plastyczne i drewniane, mydła i czekolada słabsze (nasza ocena), program niekomercyjny, dłuższy cykl; pytanie firma czy fundacja i dla kogo. **Mateusz Ruczaj**: LGD Puszcza Białowieska (Hajnówka) obejmuje gminę wiejską Bielsk Podlaski, NIE miasto; nabór 8/2025 (18.09–13.10.2025) wspierał firmy eventowe i wynajem urządzeń rozrywkowych, nabór 12/2026 (24.02–10.03.2026) wprost je wykluczał; otwartego naboru dla firm nie ma, harmonogramu 2027 na stronie nie znaleziono; pytanie o adres w CEIDG (miasto czy wieś) i od kiedy firma działa. Reszta rozmów czeka na klientów. Sylwester Naguszewski: właściciel miał być dostępny 21.12 po 18, wyniku nie znamy.
 - 22.12 **Spark (SPLOT)**: decyzja właściciela: wersja końcowa z instrukcją złożenia, alternatywnie telefon 24.12 z samego rana. W TOKU wersja 3.
+
+
+## Komentarze pod naszymi postami w grupach, 22.12.2026 ok. 0.20–1.10 (sesja z Chrome, wyjątek właściciela: tylko pierwszy priv i odpowiedź publiczna)
+
+Pierwszy priv wysłany i odpowiedź publiczna widoczna. Dalej prowadzi główna sesja.
+
+Post Edukacja kulturalna, grupa DOTACJE Unijne 2024-2027, https://www.facebook.com/groups/434338129371071/posts/1171964625608414/
+- **Stefan Szulc**: warsztaty teatralne z młodzieżą przy teatrze i koncerty familijne, pytał, czy osoby fizyczne mogą się ubiegać. Priv: „Dzień dobry, warsztaty teatralne z młodzieżą mieszczą się w programie, ale wniosku nie złoży osoba fizyczna bez działalności gospodarczej. Grupę formalnie prowadzi teatr, stowarzyszenie czy firma?” Odpisał, sprawę przejęła główna sesja.
+- **Agnieszka Liburska**: „Warsztaty teatralne dla młodzieży polonijnej?”. Priv: „Dzień dobry, program obejmuje tylko działania realizowane w Polsce. Czy młodzi przyjechaliby na warsztaty do kraju, czy zajęcia miałyby się odbywać za granicą?” Sprawę przejęła główna sesja.
+- **Angela La**: „zainteresowana”. Priv: „Dzień dobry, Edukacja kulturalna wspiera projekty, w których uczestnicy sami coś tworzą, na przykład na warsztatach. Jakie zajęcia chce Pani zorganizować?”
+- **Elizabetta Bajka**: warsztaty rękodzieła Mała Warsztatownia. Priv: „Dzień dobry, rękodzieło ma szansę zmieścić się w programie, o ile nie jest to kultura ludowa, bo tę regulamin wyłącza. Co uczestnicy robią na zajęciach w Małej Warsztatowni?”
+- **Kinga Bogdańska**: „Proszę o szczegóły”. Priv: „Dzień dobry, wniosek może złożyć fundacja, stowarzyszenie, firma albo samorządowa instytucja kultury, a uczestnicy mają sami tworzyć, nie tylko oglądać. Kogo Pani reprezentuje?”
+- **Hania Olżyńska Jąkalska**: „Poproszę o kontakt”. Priv: „Dzień dobry, odzywamy się w sprawie dotacji na zajęcia artystyczne w przyszłym roku. Jaki projekt ma Pani w planach i kto miałby w nim uczestniczyć?”
+- Sonia Zabrocka i Paweł Sasim pisali, że nie dostali wiadomości. Rozmowy istnieją, priv nie ponawiany, dodana odpowiedź publiczna, że wiadomość może być w prośbach o wiadomość.
+- Małgorzata Krej i Wera Wereszczyńska: mają naszą wcześniejszą odpowiedź publiczną z zaproszeniem na priv, rozmowy brak.
+
+Post SPLOT 2.0, ta sama grupa, https://www.facebook.com/groups/434338129371071/posts/1161065410031669/
+- **Wiki Samon**: szuka osoby do pisania wniosków dla swojej fundacji (kultura, oświata, eventy), chce rozliczenia procentem od dotacji. Priv: „Dzień dobry, fundacja o takim profilu może celować w SPLOT 2.0 albo Edukację kulturalną, oba nabory jeszcze trwają. Który pomysł na projekt jest najbardziej dopracowany?” Odpowiedź publiczna jest. Uwaga dla głównej sesji: temat rozliczenia od sukcesu wróci, trzymać się cennika.
+
+Stare komentarze pod postami „Do 15 000 EUR”, SPLOT duże granty (nabór do 28.12.2026 godz. 12.00). Facebook nie daje już przycisku priv, rozmów brak, dodana tylko odpowiedź publiczna z prośbą o wiadomość do strony:
+- https://www.facebook.com/groups/382500297954236/posts/1130603639810561/ (Dotacje unijne - Wsparcie w starcie): Agata Bartkiewicz, Lidia Bukowska, Karolina Hojdus, Renata Rozmiarek („Grant”).
+- https://www.facebook.com/groups/724772859869740/posts/1252103513803336/ (Dotacje, Fundacje, Stowarzyszenia, Wnioski): Agnieszka Mielczarek, Magdalena Sieron, Ibazela Jachnicka, Kasia Libront („Grant”), Iwona Buler („Tak”).
+- https://www.facebook.com/groups/329157923561846/posts/1006541319156833/: Dorota Nowakowska („Grant”).
+- https://www.facebook.com/groups/1416568616858601/posts/1729289728919820/: Agnieszka Danel-Kuras, Agnieszka Bronowska („Proszę o szczegóły”).
+- Bez odpowiedzi publicznej, bo rozmowa na Messengerze już jest: Katarzyna Woyda, Małgorzata Banach, Agnieszka Czinar (klientka), Evi NoHouse, Jacek Kubicki.
+
+NIEOBSŁUŻONE, czeka na decyzję właściciela (stare komentarze, bez przycisku priv albo nabór zamknięty):
+- Wsparcie w starcie, https://www.facebook.com/groups/434338129371071/posts/1114241768047367/ (4–8 tygodni): kilkadziesiąt osób z „Priv” i „Proszę o informację”, rozmów nie sprawdzano. Konkretne pytania: Przemek Lucas (cena i kiedy płatność), Maciej Koch (czy na spółkę), Andrzej Zieliński (rozwój działalności w 2027), Jus Luc (czy kwota dotyczy miast).
+- NIW: https://www.facebook.com/groups/434338129371071/posts/1135744079230469/ Jerzy Pytasz, Krzysztof Białecki (bez rozmowy), Damian Stępień i Jacek Ponurko (rozmowa jest, Ponurko pisał, że nic nie dostał, i pytał o koszt); https://www.facebook.com/groups/434338129371071/posts/1146989784772565/ Monika Buczek (rozmowa jest); https://www.facebook.com/groups/1416568616858601/posts/1749007693614690/ Karolina Nowak („Proszę o ofertę”); https://www.facebook.com/groups/382500297954236/posts/1147258334811758/ Olga Karlikowska i Jacek Kubicki (rozmowa jest), Sebastian Matysiak (rozmowy nie sprawdzano).
+- Start fundacji, https://www.facebook.com/groups/dotacjecalapolska/posts/3718550668286022/ Gosia Piotrowska. Start firmy, https://www.facebook.com/groups/724772859869740/posts/1241470608199960/ Justyna Grąbka Zięba („Proszę o oferte”), Katarzyna Sutor Selvaraj („Priv”, rozmowy nie sprawdzano).
+- Płock, https://www.facebook.com/groups/grupaplock/posts/4426120304191305/ Anna Goralska, Katarzyna Wiśniewska, Wiśniewska Natallia (bez rozmowy), Andrzej Więczkowski (rozmowa jest).
+- SPLOT 1161065410031669: Bambik Babik (rozmowa jest, brak odpowiedzi publicznej).
+- Pominięte celowo: spam pożyczkowy, Sebastian Ziaja (konkurencja), zaczepki pod postem w Grodzisku (Piotr Kowalczyk, Dariusz Mazurek), Jolanta Glapka (wpis do znajomej).
+- Ostatnia wiadomość na Messengerze jest od klienta: Sylwia Skarżyńska (nie mają gotówki na płatność), Mn Marcin („Ok”, 15.12).
