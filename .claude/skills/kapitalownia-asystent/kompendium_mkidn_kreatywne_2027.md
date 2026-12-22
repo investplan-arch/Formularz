@@ -38,7 +38,7 @@ Uwaga o numeracji: w PDF nagłówki „§” w zał. 2 nie są w warstwie teksto
 | Dotacja min / max | 25 000 – 400 000 zł | 25 000 – 400 000 zł | 25 000 – 400 000 zł | 25 000 – 400 000 zł |
 | Kwota ponad limit | NIE | NIE | NIE | NIE |
 | Preferowany max udział MKiDN | 80% | 80% | 80% | 80% |
-| Wkład własny | min. 20% budżetu, tylko finansowy (barter ujęty w księgach dopuszczony); można wnioskować o wyższy udział, do 100%, z uzasadnieniem | | | |
+| Wkład własny | zalecane 20% budżetu (nie warunek), tylko finansowy (barter ujęty w księgach dopuszczony); można wnioskować o wyższy udział, do 100%, z uzasadnieniem | | | |
 | Limit wniosków | 1 wniosek na wnioskodawcę w programie | 1 | 1 | 1 |
 | Okres realizacji | 1.01.2027 – 31.12.2027, tylko zadania roczne | to samo | to samo | to samo |
 | Wieloletnie | NIE | NIE | NIE | NIE |
@@ -315,7 +315,7 @@ Obserwacja: dotacje dostawały JDG, spółki, fundacje, stowarzyszenia, a także
 
 Dla wnioskodawcy:
 1. **Szanse.** Patrz sekcja 8. Nie obiecujemy przyznania środków.
-2. **Wkład własny 20% w gotówce.** Sprzęt, lokal, własna praca i wolontariat się nie liczą. Przy dotacji 400 000 zł to 100 000 zł własnych środków w budżecie 500 000 zł.
+2. **Wkład własny w gotówce, zalecane 20%.** O wyższy udział dotacji można wnioskować z uzasadnieniem. Sprzęt, lokal, własna praca i wolontariat się nie liczą. Przy dotacji 400 000 zł to 100 000 zł własnych środków w budżecie 500 000 zł.
 3. **JDG nie zapłaci sobie z dotacji** (D.1 pkt VII.2). Freelancer-projektant albo solo developer musi mieć koszty zewnętrzne (podwykonawcy, materiały, targi), inaczej nie ma na co wydać dotacji.
 4. **Zero środków trwałych i WNiP**, bez progu wartości. Komputer, maszyna do szycia, kamera, licencja wieczysta odpadają. Wynajem sprzętu i licencje „bieżące” (subskrypcje) są dopuszczone.
 5. **Kwota może być obcięta** nawet do 50% wnioskowanej, a zakres trzeba wtedy przeprojektować bez zwiększania % dotacji.

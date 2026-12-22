@@ -117,7 +117,7 @@ Limity (sprawdzasz każdy rachunkiem, `narzedzia/sumy_budzetu.py`):
 | Limit | Wartość | Skutek przekroczenia |
 |---|---|---|
 | Kwota dotacji | 25 000 – 400 000 zł | błąd formalny (niezgodność z limitami) |
-| Udział dotacji w budżecie | standard do 80%, wkład własny min. 20% | wyższy udział tylko z informacją i uzasadnieniem we wniosku; niespełnienie warunków to błąd formalny |
+| Udział dotacji w budżecie | standard do 80%, zalecany wkład własny 20% | wyższy udział tylko z informacją i uzasadnieniem we wniosku; niespełnienie warunków to błąd formalny |
 | Koszty dodatkowe V–VI (obsługa) | łącznie do 10% dotacji i nie więcej niż 30 000 zł | koszt niekwalifikowany |
 | Koszty spoza wykazu | powyżej 10% wnioskowanej dotacji | wniosek odrzucony jako błędny formalnie |
 | Działania główne | koszty z dotacji nie niższe od kosztów pozostałych działań | obniżenie oceny organizacyjnej albo żądanie zmian |
