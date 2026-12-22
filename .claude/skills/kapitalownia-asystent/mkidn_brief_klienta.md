@@ -41,7 +41,7 @@ Jak używać.
 20. Czy projekt przyniesie przychody w 2027 r. (bilety, sprzedaż, opłaty uczestników)? Wszystkie przychody z zadania trzeba wykazać i przeznaczyć na jego koszty.
 
 **Wkład własny**
-21. * Jaka kwota wkładu własnego jest dostępna w pieniądzu i z jakiego źródła (środki własne, sponsor, inna dotacja, przychody z projektu)? Standardowo to co najmniej 20% całego budżetu.
+21. * Jaka kwota wkładu własnego jest dostępna w pieniądzu i z jakiego źródła (środki własne, sponsor, inna dotacja, przychody z projektu)? Zalecany poziom to 20% całego budżetu, przy niższym trzeba uzasadnić wyższy udział dotacji.
 22. Czy sponsor albo inny dający pieniądze przeleje je na konto wnioskodawcy? Liczą się tylko środki, które przejdą przez jego księgi.
 
 **Pomoc de minimis (firmy i organizacje działające na rynku)**

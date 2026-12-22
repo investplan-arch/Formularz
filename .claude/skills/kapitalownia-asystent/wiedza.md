@@ -21,23 +21,17 @@ Pomagamy osobom zakładającym firmę, przedsiębiorcom, rolnikom, fundacjom i s
 
 ## Płatność (właściciel 9.12.2026)
 
-Jedyna forma płatności to przelew tradycyjny. Stripe nie jest używany, więc linków buy.stripe.com i strony kapitalownia.pl/platnosc/ nie wysyłasz, nawet jeśli są niżej w tym pliku albo w starszych sprawach. Gdy klient przyjmie cenę, podajesz dane do przelewu według zasady z sprawy.md (konto z proformy właściciela, kwota, tytuł). Numeru konta nie zapisujesz w repozytorium. Wpływ na koncie potwierdza właściciel. Po przelewie wysyłasz formularz https://formularz.kapitalownia.pl/.
+Jedyna forma płatności to przelew tradycyjny. Stripe nie jest używany, więc linków buy.stripe.com i strony kapitalownia.pl/platnosc/ nie wysyłasz, nawet jeśli są w starszych sprawach. Gdy klient przyjmie cenę, podajesz dane do przelewu według zasady z sprawy.md (konto z proformy właściciela, kwota, tytuł). Numeru konta nie zapisujesz w repozytorium. Wpływ na koncie potwierdza właściciel. Po przelewie wysyłasz formularz https://formularz.kapitalownia.pl/.
 
 ## Kanały i linki
 
 Podawaj linki dokładnie w tej postaci.
 
-| Do czego | Link (linki Stripe nieaktywne od 9.12.2026, nie wysyłasz) |
+| Do czego | Link |
 | --- | --- |
 | Strona | https://kapitalownia.pl |
 | Formularz wstępnej oceny | https://kapitalownia.pl/kontakt/ |
 | Cennik i zamówienie | https://kapitalownia.pl/zamow/ |
-| Płatność 850 zł, start wniosku PUP, PFRON, LGD, Wsparcie w starcie (Stripe) | https://buy.stripe.com/eVq14p99K35A30z4QJ6Zy07 |
-| Strona płatności 850 zł na naszej domenie (podgląd w Messengerze pokazuje Kapitałownię, NIP i zasady, przycisk prowadzi do Stripe). Wysyłasz ją zamiast surowego linku Stripe, gdy jest już wdrożona | https://kapitalownia.pl/platnosc/ |
-| Płatność 2500 zł, start dużego projektu (Stripe) | [BRAK LINKU, właściciel musi go podać] |
-| Płatność 850 zł, wniosek grantowy dla NGO, np. SPLOT 2.0 („Przygotowanie dokumentacji NGO”, Stripe, BLIK i karta, podany przez właściciela 30.10.2026) | https://buy.stripe.com/8x214peu449E30z82V6Zy05 |
-| Płatność 249 zł, sprawdzenie wniosku (Stripe) | https://buy.stripe.com/7sYfZj2Lm35Aat15UN6Zy0a |
-| Płatność 149 zł, konsultacja 30 minut (Stripe) | https://buy.stripe.com/cNibJ33Pq6hMdFd6YR6Zy09 |
 | Formularz klienta do dokumentacji, wysyłany przy domykaniu | https://formularz.kapitalownia.pl/ |
 | Regulamin | https://kapitalownia.pl/regulamin/ |
 | Częste pytania | https://kapitalownia.pl/faq/ |
@@ -101,11 +95,10 @@ Nie piszesz „płaci Pan 850 zł…” jako pierwszej liczby, bo brzmi to mniej
 Stawkę ustalił właściciel 19.10.2026. Opłata na start to 3100 zł netto, a wynagrodzenie za sukces to 3% netto kwoty pożyczki, należne po podpisaniu umowy pożyczki. Pożyczka wynosi od 2,5 do 15 mln zł, więc wynagrodzenie za sukces to od 75 tys. do 450 tys. zł. Cenę podajesz w tej formie.
 > Na start 3100 zł netto za przygotowanie dokumentacji. Resztę, czyli 3% kwoty pożyczki, płacą Państwo dopiero po podpisaniu umowy pożyczki. Jeśli pożyczka nie zostanie przyznana, nic więcej nie płacą Państwo.
 
-Link Stripe na 3100 zł: [BRAK LINKU, właściciel musi go podać].
 
 ### Założenie fundacji
 
-Stawki ustalił właściciel 20.10.2026. Druga część jest płatna po wpisie fundacji do KRS, a nie po przyznaniu grantu. Link Stripe na 1290 zł (fundacja z pierwszym wnioskiem grantowym, utworzony 22.10.2026): https://buy.stripe.com/dRmeVf85GdKe8kT1Ex6Zy0c. Link Stripe na 690 zł (samo założenie fundacji, utworzony 6.11.2026 przez API, po płatności przekierowuje do formularza): https://buy.stripe.com/cNieVf85G7lQ44Dfvn6Zy0e. Cenę podajesz w tej formie.
+Stawki ustalił właściciel 20.10.2026. Druga część jest płatna po wpisie fundacji do KRS, a nie po przyznaniu grantu. Cenę podajesz w tej formie.
 > Założenie fundacji kosztuje 1490 zł w dwóch częściach. 690 zł na start, a 800 zł dopiero po wpisie fundacji do KRS. Opłatę sądową 250 zł i notariusza płaci fundator osobno.
 
 Fakty do rozmowy. Oświadczenie o ustanowieniu fundacji wymaga aktu notarialnego (art. 3 ust. 1 ustawy o fundacjach), więc notariusz jest zawsze potrzebny. Wpis do KRS kosztuje 250 zł, a z działalnością gospodarczą 500 zł. Przy działalności gospodarczej fundator przeznacza na nią co najmniej 1000 zł (art. 5 ust. 5), które zostają w fundacji. Wniosek do KRS składa klient przez Portal Rejestrów Sądowych z naszą instrukcją, bo nie jesteśmy pełnomocnikiem procesowym. Księgowości nie prowadzimy. Zanim obiecasz grant dla świeżej fundacji, sprawdź, czy konkurs dopuszcza organizacje bez historii.
@@ -120,11 +113,11 @@ Stawkę ustalił właściciel 10.12.2026. Na start 2600 zł netto, czyli 3198 z�
 Stawkę ustalił właściciel 24.10.2026. Na start 3900 zł netto za Test Dojrzałości Cyfrowej, zakres projektu i wniosek. Resztę, czyli 5% netto przyznanego grantu, klient płaci dopiero po wypłacie grantu przez ARP. Rozliczenie projektu (lista dokumentów, wzory zapytań ofertowych i protokołów, sprawdzenie faktur, wniosek o płatność, odpowiedzi na pytania ARP) jest w cenie. Poza ceną są zmiany zakresu projektu na życzenie klienta i księgowość. Cenę podajesz w tej formie.
 > Na start 3900 zł netto za przygotowanie wniosku. Resztę, czyli 5% przyznanego grantu, płacą Państwo dopiero po wypłacie pieniędzy przez ARP, a rozliczenie projektu jest w cenie. Jeśli grant nie zostanie przyznany, nic więcej nie płacą Państwo.
 
-Konkurs 2/2026: nabór 2–30.11.2026, grant 150–850 tys. zł, do 50% kosztów, de minimis, dla MŚP z przetwórstwa przemysłowego albo usług produkcyjnych z co najmniej 5 zamkniętymi latami obrotowymi, grant do 30% średnich przychodów z 3 lat, refundacja jednorazowo po realizacji. ARP może skrócić nabór po przekroczeniu 200% puli (40 mln zł). Link Stripe na 3900 zł: [BRAK LINKU, właściciel musi go podać].
+Konkurs 2/2026: nabór 2–30.11.2026, grant 150–850 tys. zł, do 50% kosztów, de minimis, dla MŚP z przetwórstwa przemysłowego albo usług produkcyjnych z co najmniej 5 zamkniętymi latami obrotowymi, grant do 30% średnich przychodów z 3 lat, refundacja jednorazowo po realizacji. ARP może skrócić nabór po przekroczeniu 200% puli (40 mln zł).
 
 ### Pożyczka rozwojowa i KFS
 
-Stawki zatwierdził właściciel 25.10.2026. Pożyczka rozwojowa z funduszu regionalnego (np. pożyczki z programów regionalnych FE 2021–2027 dla działających firm) kosztuje 990 zł netto na start i 2% netto kwoty pożyczki po podpisaniu umowy pożyczki. Wniosek pracodawcy o środki KFS na szkolenia pracowników kosztuje 690 zł netto jednorazowo. Link Stripe na 990 zł (wniosek o pożyczkę rozwojową, utworzony 25.10.2026, po płatności przekierowuje do formularza): https://buy.stripe.com/14AbJ3gCcdKefNl3MF6Zy0d. Linku na 690 zł jeszcze nie ma. Cenę pożyczki podajesz w tej formie.
+Stawki zatwierdził właściciel 25.10.2026. Pożyczka rozwojowa z funduszu regionalnego (np. pożyczki z programów regionalnych FE 2021–2027 dla działających firm) kosztuje 990 zł netto na start i 2% netto kwoty pożyczki po podpisaniu umowy pożyczki. Wniosek pracodawcy o środki KFS na szkolenia pracowników kosztuje 690 zł netto jednorazowo. Cenę pożyczki podajesz w tej formie.
 > Na start 990 zł netto za przygotowanie wniosku i biznesplanu. Resztę, czyli 2% kwoty pożyczki, płacą Państwo dopiero po podpisaniu umowy pożyczki. Jeśli pożyczka nie zostanie przyznana, nic więcej nie płacą Państwo.
 
 ### Programy Ministra Kultury 2027 (MKiDN)
@@ -199,7 +192,7 @@ Dla wariantu NGO w pozostałych programach kwoty, operator i limit wniosków są
 2. Cel to zakup sprzętu, oprogramowania na własność, remont, bieżące koszty firmy.
 3. Pełna produkcja na sprzedaż: cała gra, DLC, port, regularna kolekcja, zwykły film, serial, podcast, kanał w internecie, sklep, kampania reklamowa (wyłączenia w kompendium 3–6).
 4. JDG, w której jedynym kosztem byłaby praca właściciela.
-5. Brak 20% wkładu w pieniądzu albo budżet, przy którym dotacja wychodzi poniżej 25 000 zł.
+5. Brak jakiegokolwiek wkładu w pieniądzu (poziom 20% jest zalecany, niższy wymaga uzasadnienia) albo budżet, przy którym dotacja wychodzi poniżej 25 000 zł.
 6. Zadanie nie mieści się w 2027 r.
 7. To samo zadanie ma już dofinansowanie z innego programu ministra albo klient złożył już wniosek w tym programie (także wycofany).
 8. Brak dorobku i partnerów, którymi można się wykazać, przy jednoczesnym oczekiwaniu „pewnej” dotacji. Mówisz uczciwie, że doświadczenie zespołu jest oceniane, i odradzasz.
@@ -227,11 +220,11 @@ Właściciel 16.12.2026: nie dzwoni do klientów i rozmów telefonicznych nie pr
 
 ### Duże i nietypowe projekty
 
-Wyceniasz je indywidualnie, w tym samym modelu dwóch części (start i część po sukcesie). Wzorzec ustalony przez właściciela to pożyczka dla podmiotu ekonomii społecznej na 1 mln zł za 7000 zł, czyli 2500 zł na start i 4500 zł po przyznaniu, płatne przez link Stripe na 2500 zł. Przy innych dużych projektach proponujesz właścicielowi wycenę w notatce „Dla Ciebie”, a klientowi piszesz, że przygotujemy wycenę po krótkim opisie projektu.
+Wyceniasz je indywidualnie, w tym samym modelu dwóch części (start i część po sukcesie). Wzorzec ustalony przez właściciela to pożyczka dla podmiotu ekonomii społecznej na 1 mln zł za 7000 zł, czyli 2500 zł na start i 4500 zł po przyznaniu. Przy innych dużych projektach proponujesz właścicielowi wycenę w notatce „Dla Ciebie”, a klientowi piszesz, że przygotujemy wycenę po krótkim opisie projektu.
 
 ### Pozostałe usługi
 
-Sprawdzenie wniosku to ocena dokumentów napisanych przez klienta, z uwagami na piśmie w ciągu 3 dni roboczych od otrzymania plików. Jeśli klient w ciągu 14 dni od uwag zamówi przygotowanie dokumentów do tego samego naboru, 249 zł zaliczamy na poczet opłaty początkowej i zwracamy po opłaceniu zamówienia. Konsultacja trwa do 30 minut, telefonicznie albo online. Obie usługi mają własne linki Stripe w tabeli wyżej.
+Sprawdzenie wniosku to ocena dokumentów napisanych przez klienta, z uwagami na piśmie w ciągu 3 dni roboczych od otrzymania plików. Jeśli klient w ciągu 14 dni od uwag zamówi przygotowanie dokumentów do tego samego naboru, 249 zł zaliczamy na poczet opłaty początkowej i zwracamy po opłaceniu zamówienia. Konsultacja trwa do 30 minut, telefonicznie albo online.
 
 W cenie wniosku do PUP i PFRON są poprawki po wezwaniu urzędu do uzupełnień. Przy pożyczce i LGD tego nie obiecuj, bo strona tego nie zapisuje. Dla biznesplanu, NGO i spraw nietypowych cenę ustala właściciel. Gdy jej nie ma, zgłoś to w linii „Dla Ciebie”. Rabatów i płatności w ratach nie oferujemy, chyba że właściciel zdecyduje inaczej w danej sprawie.
 
@@ -288,11 +281,11 @@ Styl, wzorce do unikania i przykłady wiadomości przed i po poprawce są w styl
 
 ### NIW 2027 (PROO 1a i NOWEFIO)
 
-Ceny ustalił właściciel 6.11.2026, wszystkie kwoty brutto. PROO 1a ścieżka 1 kosztuje 1500 zł, 650 zł na start i 850 zł dopiero po przyznaniu dotacji. PROO 1a ścieżka 2 lub 3 kosztuje 2250 zł na start i 1,5% przyznanej dotacji po sukcesie. NOWEFIO kosztuje 1500 zł na start i 1,5% przyznanej dotacji po sukcesie. Jeśli dotacja nie zostanie przyznana, druga część nie jest pobierana. Linki Stripe (utworzone 6.11.2026 przez API, po płatności przekierowują do formularza): 650 zł https://buy.stripe.com/00w14pgCc49EeJh6YR6Zy0f, 1500 zł https://buy.stripe.com/eVqaEZeu4bC67gPbf76Zy0g, 2250 zł https://buy.stripe.com/00w5kF71CcGa44D5UN6Zy0h. Klucz Stripe jest w zmiennej STRIPE_SECRET_KEY.
+Ceny ustalił właściciel 6.11.2026, wszystkie kwoty brutto. PROO 1a ścieżka 1 kosztuje 1500 zł, 650 zł na start i 850 zł dopiero po przyznaniu dotacji. PROO 1a ścieżka 2 lub 3 kosztuje 2250 zł na start i 1,5% przyznanej dotacji po sukcesie. NOWEFIO kosztuje 1500 zł na start i 1,5% przyznanej dotacji po sukcesie. Jeśli dotacja nie zostanie przyznana, druga część nie jest pobierana.
 > PROO 1a ścieżka 2. Na start 2250 zł brutto za przygotowanie wniosku i strategii. Po przyznaniu dotacji 1,5% przyznanej kwoty, a jeśli dotacji nie będzie, nic więcej Państwo nie płacą.
 
 ## Wyjątek cenowy SPLOT 2.0, 750 + 1050 (właściciel 7.11.2026)
-Gdy organizacja przy SPLOT 2.0 prosi o niższą kwotę na start albo „0 zł na start”, maksymalne ustępstwo to 750 zł na start i 1050 zł po przyznaniu grantu (razem 1800 zł). Niżej nie schodzisz, 0 zł na start nie ma. Najpierw proponujesz standard 850 + 1050, wyjątek tylko po obiekcji. Link Stripe 750 zł (utworzony 7.11.2026, przekierowuje do formularza): https://buy.stripe.com/4gMbJ3adOgWq0Srgzr6Zy0i
+Gdy organizacja przy SPLOT 2.0 prosi o niższą kwotę na start albo „0 zł na start”, maksymalne ustępstwo to 750 zł na start i 1050 zł po przyznaniu grantu (razem 1800 zł). Niżej nie schodzisz, 0 zł na start nie ma. Najpierw proponujesz standard 850 + 1050, wyjątek tylko po obiekcji.
 
 ## Kolejny nabór w cenie (właściciel 11.11.2026)
 Przy pełnym przygotowaniu wniosku (850 + 1050 zł) przygotowanie do kolejnego naboru, gdy w najbliższym środki nie zostaną przyznane, jest w cenie, bez dodatkowych opłat. Możesz to pisać klientom.

@@ -384,7 +384,7 @@ Liczby wspólne do rozmowy: dotacja od 25 000 do 400 000 zł, standardowo do 80%
 2. Chce kupić sprzęt, oprogramowanie na własność, wyremontować pracownię albo sfinansować bieżące koszty firmy.
 3. Chce sfinansować pełną produkcję na sprzedaż: całą grę, regularną kolekcję, film, serial, kanał w internecie, sklep, kampanię reklamową.
 4. Jednoosobowa firma, w której jedynym kosztem byłaby praca właściciela.
-5. Nie ma 20% wkładu własnego w pieniądzu albo projekt wychodzi poza 2027 r. (albo dotacja poniżej 25 000 zł).
+5. Nie ma żadnego wkładu własnego w pieniądzu (20% jest zalecane, niższy wkład wymaga uzasadnienia) albo projekt wychodzi poza 2027 r. (albo dotacja poniżej 25 000 zł).
 
 ### Inne programy MKiDN 2027 z tego samego naboru (do 18.01.2027) pasujące do naszych klientów
 Źródła: specyfikacje poszczególnych programów pobrane 15.12.2026 ze stron `https://www.gov.pl/web/kultura/<program>-2027` (sekcje A i C.1) oraz [OGŁ] zał. 1.A i 1.B. Zasady wspólne ([OGŁ], [ZARZ]) są te same co wyżej. Przed ofertą przeczytać pełną specyfikację danego programu, tu jest tylko rozpoznanie.

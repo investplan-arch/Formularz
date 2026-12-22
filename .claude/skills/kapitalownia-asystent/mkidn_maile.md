@@ -7,7 +7,7 @@ Zasady techniczne.
 - W mailu nie ma żadnego linku ani domeny (hook `blokada_maili.py`), także adresu SOP i adresów stron ministerstwa. Adres systemu SOP jest w załączonej instrukcji albo podaje go właściciel. Podpis to „Pozdrawiam” i „Kapitałownia”.
 - Oferty (A, B, H) robisz w HTML według `szablon_maila.html` z tym samym tekstem w `body`. Nagłówki sekcji wielkimi literami to etykiety, nie zdania.
 - „Dzień dobry” tylko w pierwszym mailu do danej osoby. Szablony C do G, gdy idą w tym samym wątku, zaczynasz od treści.
-- Nawiasy kwadratowe wypełniasz danymi klienta i nigdy ich nie wysyłasz. Liczby w nawiasach liczysz (wkład to 20% całego budżetu, czyli dotacja podzielona przez 4).
+- Nawiasy kwadratowe wypełniasz danymi klienta i nigdy ich nie wysyłasz. Liczby w nawiasach liczysz (zalecany wkład to 20% całego budżetu, czyli dotacja podzielona przez 4).
 - Pierwsza odpowiedź na formularz przy pozostałych usługach idzie bez ceny. Tu oferta z ceną idzie od razu po pozytywnej kwalifikacji, bo czasu jest mało, a klient z formularza podał już dane projektu (decyzja właściciela z 16.12.2026 o cenie; gdy właściciel woli pierwszy mail bez ceny, usuwasz sekcję KOSZT i kończysz pytaniem o brakujące dane).
 - Nie obiecujesz dotacji, terminu wyników ani złożenia do 4 stycznia, dopóki formularze w SOP nie działają.
 
@@ -26,7 +26,7 @@ Wniosek może złożyć firma z CEIDG albo KRS z aktywną działalnością, fund
 WARUNKI
 Dotacja od 25 000 do 400 000 zł
 Udział dotacji standardowo do 80% budżetu
-Wkład własny co najmniej 20% budżetu, wyłącznie w pieniądzu
+Zalecany wkład własny to 20% budżetu, wyłącznie w pieniądzu. O wyższy udział dotacji można wnioskować z uzasadnieniem
 Realizacja od 1 stycznia do 31 grudnia 2027 r.
 Nabór wnioski są przyjmowane w systemie SOP do 18 stycznia 2027 r.
 Przy dotacji [kwota] zł potrzebny wkład to [kwota] zł
@@ -64,7 +64,7 @@ DLA KOGO
 WARUNKI
 Dotacja [od–do ze specyfikacji]
 Udział dotacji standardowo do 80% budżetu
-Wkład własny co najmniej 20% budżetu, wyłącznie w pieniądzu
+Zalecany wkład własny to 20% budżetu, wyłącznie w pieniądzu. O wyższy udział dotacji można wnioskować z uzasadnieniem
 Realizacja [okres ze specyfikacji]
 Nabór wnioski są przyjmowane w systemie SOP do 18 stycznia 2027 r.
 Przy dotacji [kwota] zł potrzebny wkład to [kwota] zł
@@ -129,7 +129,7 @@ Powód jest jeden. [Wybierz właściwy akapit.]
 
 [JDG] W jednoosobowej działalności właściciel nie może wypłacić sobie wynagrodzenia z dotacji, a w projekcie nie ma innych kosztów, na które dałoby się ją wydać.
 
-[Wkład] Standardowo dotacja pokrywa do 80% budżetu, a pozostałe 20% musi być w pieniądzu. O wyższy udział można wnioskować z uzasadnieniem, ale bez żadnego wkładu ryzyko odrzucenia oceniamy jako zbyt duże.
+[Wkład] Standardowo dotacja pokrywa do 80% budżetu, a pozostałe 20% to zalecany wkład w pieniądzu. O wyższy udział można wnioskować z uzasadnieniem, ale bez żadnego wkładu ryzyko odrzucenia oceniamy jako zbyt duże.
 
 [Opcjonalnie] Jeśli [da się wydzielić z projektu grywalny prototyp do zrobienia w 2027 r. / w planach jest założenie firmy / organizacja ma projekt obywatelski], warto wrócić do rozmowy, bo wtedy pasuje [ten program / dotacja z urzędu pracy / SPLOT 2.0].
 
@@ -219,7 +219,7 @@ Kapitałownia
 
 ## H. Oferta łączona SPLOT 2.0 i program Ministra dla dotychczasowego klienta NGO
 
-Tylko dla organizacji, która jest już naszym klientem albo dostała od nas ofertę SPLOT. Wysyłka wyłącznie po zgodzie właściciela. Dopasowanie klientów do programów jest w `analizy/2026-12-16_mkidn_dopasowanie_klientow.md`. Zanim zaproponujesz program Ministra, czytasz jego specyfikację i sprawdzasz, czy organizacja ma realne zadanie kulturalne i 20% wkładu w pieniądzu. Każda usługa ma cenę podaną osobno (review 9.12.2026). Organizacja, która dostała wcześniej cenę SPLOT 850 + 1050, zostaje przy niej (wiedza.md). Termin SPLOT sprawdzasz w `nabory.md`.
+Tylko dla organizacji, która jest już naszym klientem albo dostała od nas ofertę SPLOT. Wysyłka wyłącznie po zgodzie właściciela. Dopasowanie klientów do programów jest w `analizy/2026-12-16_mkidn_dopasowanie_klientow.md`. Zanim zaproponujesz program Ministra, czytasz jego specyfikację i sprawdzasz, czy organizacja ma realne zadanie kulturalne i jaki wkład w pieniądzu (20% to poziom zalecany, nie warunek). Każda usługa ma cenę podaną osobno (review 9.12.2026). Organizacja, która dostała wcześniej cenę SPLOT 850 + 1050, zostaje przy niej (wiedza.md). Termin SPLOT sprawdzasz w `nabory.md`.
 
 Temat: Dwa nabory dla [nazwa organizacji], SPLOT 2.0 i program Ministra Kultury [nazwa]
 
@@ -238,7 +238,7 @@ Na start 1500 zł netto za przygotowanie całego wniosku z budżetem. Resztę, c
 
 DWA ZASTRZEŻENIA
 Po pierwsze, ten sam wydatek nie może być sfinansowany z obu źródeł. Dlatego każdy wniosek obejmie inne działania i inny budżet, a podział zaproponujemy sami.
-Po drugie, program Ministra wymaga wkładu własnego. Standardowo dotacja pokrywa do 80% budżetu, więc 20% trzeba mieć w pieniądzu. Przy dotacji [kwota] zł to [kwota] zł. Praca wolontariuszy i wkład rzeczowy się nie liczą. SPLOT 2.0 wkładu nie wymaga.
+Po drugie, w programie Ministra liczy się wkład własny. Standardowo dotacja pokrywa do 80% budżetu, a zalecany wkład w pieniądzu to 20%. Przy dotacji [kwota] zł to [kwota] zł. O wyższy udział dotacji można wnioskować z uzasadnieniem. Praca wolontariuszy i wkład rzeczowy się nie liczą. SPLOT 2.0 wkładu nie wymaga.
 
 Jeśli zostaną przyznane oba wsparcia, razem to 2450 zł za SPLOT oraz 1500 zł netto i 2,5% netto dotacji ministra. Jeśli żadne, 1100 zł i 1500 zł netto. Koszt przygotowania wniosku do programu Ministra pokrywa się z własnych środków, bo nie jest kosztem kwalifikowanym dotacji.
 

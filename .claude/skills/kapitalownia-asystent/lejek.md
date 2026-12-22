@@ -140,7 +140,7 @@ Programy Ministra Kultury 2027 mają własny, krótszy lejek, bo cena jest wyżs
 
 Etapy.
 1. **Wejście.** Komentarz GRY, MODA, DESIGN albo MEDIA pod postem, zgłoszenie z formularza albo dotychczasowy klient NGO. Komentarz dostaje priv z jednym pytaniem (E1), formularz od razu mail.
-2. **Kwalifikacja (3 do 4 wymian albo jeden mail C).** Podmiot i aktywna działalność, co ma powstać w 2027 r., budżet i 20% wkładu w pieniądzu, na co pójdą pieniądze, de minimis i dorobek. Bez ceny, chyba że klient o nią pyta.
+2. **Kwalifikacja (3 do 4 wymian albo jeden mail C).** Podmiot i aktywna działalność, co ma powstać w 2027 r., budżet i dostępny wkład w pieniądzu (zalecane 20%, nie warunek), na co pójdą pieniądze, de minimis i dorobek. Bez ceny, chyba że klient o nią pyta.
 3. **Werdykt.** Trzy możliwe wyniki, każdy jest poprawny: pasuje (oferta), do sprawdzenia (mail C albo pytanie do IPK przez właściciela), odmowa (E5 albo mail D). **Odmowa po kwalifikacji to dobry wynik**, nie stracona sprzedaż: przy limicie 10–12 wniosków i wynagrodzeniu zależnym od dotacji słaby projekt zabiera miejsce mocnemu. Odmowy liczysz w review sprzedaży osobno od „zamilkł”.
 4. **Oferta z ceną.** Mailem (A albo B), po zebraniu adresu e-mail na Messengerze. Cena w formie z wiedza.md, razem z informacją, że koszt wniosku nie jest kosztem kwalifikowanym.
 5. **Zamknięcie.** Po „zaczynamy” mail E: umowa, faktura na część startową, brief, instrukcja konta SOP. Umowa idzie zawsze. Wpływ potwierdza właściciel.

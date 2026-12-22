@@ -266,7 +266,7 @@
     "15-krotności",
     "24 miesięcy"
    ],
-   "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md:146",
+   "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md:139",
    "tagi": [
     "warunek"
    ],
@@ -303,7 +303,7 @@
     "2250 zł",
     "1,5%"
    ],
-   "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md:53",
+   "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md:47",
    "tagi": [
     "cena"
    ],
@@ -318,7 +318,7 @@
     "500 zł",
     "1000 zł"
    ],
-   "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md:95",
+   "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md:89",
    "tagi": [
     "warunek"
    ],
@@ -1000,7 +1000,7 @@
    "wartosci": [
     "750 zł,1050 zł"
    ],
-   "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md:186",
+   "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md:179",
    "tagi": [
     "SPLOT",
     "cena"
@@ -1033,7 +1033,7 @@
    "wartosci": [
     "1050 zł"
    ],
-   "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md:189",
+   "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md:182",
    "tagi": [
     "cena",
     "kolejny nabór"
@@ -1545,7 +1545,7 @@
     "3%",
     "3 %"
    ],
-   "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md:130",
+   "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md:123",
    "tagi": [
     "cena",
     "MKiDN"
@@ -1576,7 +1576,7 @@
     "1500 zł netto",
     "2,5% netto"
    ],
-   "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md:130",
+   "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md:123",
    "tagi": [
     "cena",
     "MKiDN"
@@ -1608,7 +1608,7 @@
     "23 grudnia",
     "23.12.2026"
    ],
-   "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md:130",
+   "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md:123",
    "tagi": [
     "warunek",
     "MKiDN"
@@ -1712,7 +1712,7 @@
     "1350 zł",
     "2450 zł"
    ],
-   "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md:69",
+   "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md:63",
    "tagi": [
     "cena"
    ],
