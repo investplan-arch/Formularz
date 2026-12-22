@@ -58,6 +58,8 @@ Wiadomości i raporty do właściciela piszesz według skilla `.claude/skills/i-
 
 Klucze i tokeny trzymasz wyłącznie w zmiennych środowiskowych albo w ustawieniach środowiska. Nigdy nie prosisz o nie w czacie i nie zapisujesz ich w plikach.
 
+Po każdej zmianie modelu uruchamiasz `/doctor prompt-audit` (w chmurze `claude -p "/doctor prompt-audit" --permission-mode plan` w tle, trwa kilka minut), bo nowe modele stosują stare instrukcje zbyt szeroko. Ostatni audyt 22.12.2026.
+
 ## Otwarte sprawy
 
 Aktualny stan spraw klientów jest w `.claude/skills/kapitalownia-asystent/sprawy.md`. Czytasz go na początku sesji i aktualizujesz po każdej zmianie. Zakończone sprawy przenosisz do `sprawy_archiwum.md`, którego nie czytasz w całości, tylko przeszukujesz (polecenie właściciela z 14.12.2026, żeby sesje nie zużywały limitu). Jeśli w katalogu głównym repo jest plik `ZADANIA_DLA_SESJI_CHROME.md`, sesja z dostępem do Chrome czyta go i wykonuje przed innymi zadaniami (przekazywanie zadań między sesjami, polecenie właściciela z 14.12.2026).
