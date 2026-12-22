@@ -123,8 +123,6 @@ def bledy(tekst, psid):
         b.append("ten sam początek wiadomości poszedł już do innego klienta; napisz do tej osoby jej słowami")
     if re.search(r"\w:\s", bez_linkow):
         b.append("dwukropek w tekście do klienta")
-    if re.search(r"(wyśl\w*|wysył\w*|prześl\w*|przesył\w*)\s+(\w+\s+)?formularz", t):
-        b.append("formularz nie jest wysyłany; po płatności strona od razu przenosi do formularza, na podstawie którego piszemy kompletną dokumentację")
     if re.search(r"[:;]-?[)D(P]|😊|🙂|😉|😀", tekst):
         b.append("emotka w wiadomości do klienta")
     if "—" in tekst or "–" in tekst:
@@ -145,7 +143,7 @@ def bledy(tekst, psid):
     if OPINIE.search(tekst):
         b.append("wymiana opinii, polubień albo obserwacji jest zakazana (CLAUDE.md, nieuczciwe praktyki rynkowe)")
     if FORMULARZ_PYTANIE.search(tekst) and "płatn" not in t:
-        b.append("pytanie o formularz do osoby, która nie zapłaciła; formularz otwiera się dopiero po płatności, "
+        b.append("pytanie o formularz do osoby, która nie zapłaciła; formularz wysyłamy dopiero po przelewie, "
                  "zapytaj o decyzję albo o to, co ją wstrzymuje")
     if re.search(r"(muszę sprostować|poprawiam się|przepraszam, umknęło)", t) and len(tekst) > 260:
         b.append("sprostowanie ma być jednym krótkim zdaniem z poprawnym faktem, bez długiego wywodu")

@@ -7,7 +7,7 @@ Ustalenie właściciela z 23.10.2026. Wzór wizualny i zasady pierwszego maila s
 - Bez imienia klienta w powitaniu i bez imienia i nazwiska właściciela w podpisie. Powitanie „Dzień dobry,”, podpis „Pozdrawiam / Kapitałownia / kontakt@kapitalownia.pl · kapitalownia.pl”. Po „Dzień dobry,” nowy akapit zaczynasz wielką literą. Każda linia podpisu też zaczyna się wielką literą (np. „Doradztwo w pozyskiwaniu…”). Polecenie właściciela z 9.12.2026.
 - Wysyłasz zawsze dwie wersje naraz, `htmlBody` i `body` (zwykły tekst z tymi samymi nagłówkami wielkimi literami).
 - Sekcje w tej kolejności, pomijasz te, które nie pasują: DLA KOGO? (ciemna ramka z wyróżnionym zdaniem „Pana/Pani sytuacja spełnia te warunki” albo neutralnie „Ta sytuacja spełnia warunki”), WARUNKI (tabela parametr i wartość), KTO CO ROBI, KOSZT (osobna jasna ramka), NASTĘPNY KROK.
-- Link do płatności musi być widoczny jako zwykły podkreślony link z pełnym adresem, a nie tylko przycisk. Gmail w trybie ciemnym usuwa tło przycisku i napis znika. Przycisk wolno dodać tylko z obramowaniem i kolorem tekstu, który działa na jasnym i ciemnym tle.
+- Linków i domen w mailach nie ma, bo connector Gmaila zamienia je na przekierowania (hook `blokada_maili.py`). Dane do przelewu piszesz zwykłym tekstem, w osobnych wierszach.
 - Styl treści jak w styl.md, bez dwukropków w zdaniach i bez myślników jako wtrąceń. Etykiety w tabelach i nagłówki sekcji to nie zdania.
 
 ## Szablon HTML
@@ -38,7 +38,7 @@ Ustalenie właściciela z 23.10.2026. Wzór wizualny i zasady pierwszego maila s
 
 <div style="font-size:13px;font-weight:bold;letter-spacing:1px;color:#123a2e;border-bottom:2px solid #b98a3e;padding-bottom:4px">NASTĘPNY KROK</div>
 <p>[co klient robi teraz]</p>
-<p style="margin:16px 0">Link do płatności<br><a href="[URL]" style="color:#1a6b52;font-weight:bold;text-decoration:underline;word-break:break-all">[URL]</a></p>
+<p style="margin:16px 0">Dane do przelewu<br>[ODBIORCA, NUMER KONTA, KWOTA, TYTUŁ, tylko w mailu, nigdy w repo]</p>
 
 <p style="margin-top:24px">Pozdrawiam<br><b>Kapitałownia</b><br><a href="mailto:kontakt@kapitalownia.pl" style="color:#1a6b52">kontakt@kapitalownia.pl</a> · <a href="https://kapitalownia.pl" style="color:#1a6b52">kapitalownia.pl</a></p>
 </div>

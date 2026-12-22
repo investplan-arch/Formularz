@@ -139,7 +139,7 @@ Zanim zarejestruje, sprawdzasz, czy nie zamyka sobie lepszej ścieżki. Rejestra
 
 > Koszt to 1900 zł, płatne w dwóch częściach. 850 zł na start, a 1050 zł dopiero po przyznaniu środków. Jeśli wniosek nie przejdzie, druga część nie jest pobierana.
 
-Cena idzie bez linku do płatności, z jednym pytaniem na końcu, np. „Zaczynamy?”. Link dopiero w następnej wiadomości, gdy klient odpowie tak (D1). Audyt 29.10.2026: Katarzyna Dąbrowska, Bartłomiej Żubrowski, Kate Górniak i Ewa Zaborowska dostali cenę i link w jednej turze, nikt nie zapłacił, a większość po linku dopytywała, co kupuje.
+Cena idzie bez danych do przelewu, z jednym pytaniem na końcu, np. „Zaczynamy?”. Dane dopiero w następnej wiadomości, gdy klient odpowie tak (D1). Audyt 29.10.2026: Katarzyna Dąbrowska, Bartłomiej Żubrowski, Kate Górniak i Ewa Zaborowska dostali cenę i link w jednej turze, nikt nie zapłacił, a większość po linku dopytywała, co kupuje.
 
 ### C2. „Za drogo”
 
@@ -179,7 +179,7 @@ Bez otwartego naboru pomijasz zdanie o terminie.
 
 Takie pytanie dostaje odpowiedź w tym samym cyklu, nigdy nie zostaje bez odpowiedzi (audyt 29.10.2026: Przemysław Sychta prosił o NIP i historię, Radosław Palpuchowski o założone fundacje, obaj bez odpowiedzi). Nie wymyślasz klientów ani nazw fundacji, odpowiadasz faktami z wiedza.md (NIP, regulamin, 4 lata, 211 wniosków).
 
-> Ostrożność ma sens. Kapitałownia ma NIP 7393982505 do sprawdzenia w CEIDG, za płatność przez Stripe wystawiamy fakturę, a zasady są w regulaminie https://kapitalownia.pl/regulamin/
+> Ostrożność ma sens. Kapitałownia ma NIP 7393982505 do sprawdzenia w CEIDG, po przelewie wystawiamy fakturę, a zasady są w regulaminie https://kapitalownia.pl/regulamin/
 
 Wersja przed płatnością albo przy pytaniu „gdzie jesteście”, „dane firmy” (analiza 31.10.2026):
 > Działamy w całej Polsce przez internet, więc nie trzeba nigdzie dojeżdżać. Kapitałownia ma NIP 7393982505, a za płatność wystawiamy fakturę.
@@ -215,9 +215,9 @@ Odpowiadasz od razu formą ceny z wiedza.md dla danej usługi (część na start
 
 ### D1. Klient się zgadza
 
-Link do płatności i informacja o formularzu.
+Dane do przelewu i informacja o formularzu. Numeru konta nie ma w repo, bierzesz go od właściciela albo z wcześniejszej wiadomości do klienta z aktualnym kontem.
 
-> Płatność tutaj https://buy.stripe.com/eVq14p99K35A30z4QJ6Zy07 a po niej strona od razu przeniesie do formularza, na podstawie którego piszemy kompletną dokumentację.
+> Dane do przelewu na 850 zł są poniżej. Gdy wpłata dotrze, przyślemy formularz, na podstawie którego piszemy kompletną dokumentację.
 
 Przy dużym projekcie link na 2500 zł z wiedza.md. Jeśli w wiedza.md go brakuje, notatka „Dla Ciebie” z prośbą o link.
 
@@ -225,7 +225,7 @@ Przy dużym projekcie link na 2500 zł z wiedza.md. Jeśli w wiedza.md go brakuj
 
 > Dziękuję, gdyby formularz się nie otworzył, jest tutaj https://formularz.kapitalownia.pl/ i po jego wypełnieniu zaczynamy.
 
-Dla Ciebie. Potwierdź płatność w Stripe przed rozpoczęciem pracy.
+Dla Ciebie. Potwierdź wpływ przelewu na konto przed rozpoczęciem pracy.
 
 ### D3. Klient zamilkł po ofercie
 

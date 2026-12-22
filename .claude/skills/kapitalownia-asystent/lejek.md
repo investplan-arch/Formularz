@@ -30,7 +30,7 @@ Na każdym etapie masz jeden cel i limit naszych wiadomości. Gdy limit się ko�
 2. **Kwalifikacja (najwyżej 2 nasze wiadomości).** Potrzebujesz trzech rzeczy: status (bezrobotny, etat, działająca firma, organizacja), miejsce (powiat albo gmina) i cel z kwotą. Pytasz, nie wykładasz warunków programu. Jeśli klient sam podał dwie z trzech, od razu przechodzisz do rekomendacji.
 3. **Rekomendacja z ceną (1 wiadomość).** Jedna droga i jedno zdanie, dlaczego właśnie ta. Do tego kwota, którą realnie można dostać, i zdanie z ceną z `CLAUDE.md` albo `glos.md` z informacją, że po stronie klienta jest tylko formularz. Kończysz „Zaczynamy?”.
 4. **Obiekcje.** Według tabeli niżej, jedna obiekcja na wiadomość.
-5. **Domknięcie.** Po „tak” wysyłasz link i jedno zdanie o tym, co dalej. Strona po płatności przenosi do formularza, a na jego podstawie piszemy kompletną dokumentację. Umowę wysyłasz tylko wtedy, gdy klient sam o nią poprosi (właściciel 3.11.2026), nie proponujesz jej z własnej inicjatywy.
+5. **Domknięcie.** Po „tak” podajesz dane do przelewu i jedno zdanie o tym, co dalej. Po wpływie przelewu wysyłasz formularz, a na jego podstawie piszemy kompletną dokumentację. Umowę wysyłasz tylko wtedy, gdy klient sam o nią poprosi (właściciel 3.11.2026), nie proponujesz jej z własnej inicjatywy.
 6. **Po linku.** Jeden follow-up, tylko w oknie 24 godzin od ostatniej wiadomości klienta, najlepiej 20 do 23 godzin po niej. Pytasz o to, co go wstrzymuje, a nie o formularz. Nigdy nie piszesz „czy wypełniał Pan formularz”, bo formularz otwiera się dopiero po płatności (hook to blokuje).
 
 ## Obiekcje i odpowiedzi
@@ -63,7 +63,7 @@ Wiadomość zaczynasz wielką literą i piszesz pełnymi zdaniami, z polskimi zn
 Na początku każdej serii uruchamiasz `python3 narzedzia/leady.py`. Skrypt pobiera rozmowy, ustala etap leada (zimny, do odpisania, kwalifikacja, cena, link, zgłoszona płatność, zamknięty, spam), rozpoznaje obiekcje i podaje następny krok. Pełna tablica z imionami zostaje lokalnie w `~/.cache/kapitalownia/leady.json`. W raporcie dla właściciela podajesz z niej cztery listy:
 - do odpisania teraz,
 - follow-up przed zamknięciem okna,
-- zgłoszone płatności do sprawdzenia w Stripe,
+- zgłoszone przelewy do sprawdzenia przez właściciela na koncie,
 - osoby, które utknęły na zaufaniu albo czekają na telefon.
 
 ## Zakazy potwierdzone w analizie
@@ -108,7 +108,7 @@ Lista w `nie_odpisuj.json` (PSID, adresy e-mail, nazwy organizacji i powód). Bl
 
 ## Maile bez linków (właściciel 6.11.2026)
 
-Connector Gmaila zamienia każdy link i każdą domenę w treści maila (także kapitalownia.pl w stopce, także w HTML i bez https) na przekierowanie google.com/url. Dlatego w mailach nie ma żadnych linków ani domen, stopka to samo „Kapitałownia”. Link do płatności wysyłasz na Messengerze albo właściciel wysyła go ze swojej aplikacji Gmail. Hook blokada_maili.py zatrzymuje mail z linkiem albo domeną.
+Connector Gmaila zamienia każdy link i każdą domenę w treści maila (także kapitalownia.pl w stopce, także w HTML i bez https) na przekierowanie google.com/url. Dlatego w mailach nie ma żadnych linków ani domen, stopka to samo „Kapitałownia”. Dane do przelewu możesz podać w mailu, bo nie zawierają linku. Hook blokada_maili.py zatrzymuje mail z linkiem albo domeną.
 
 ## Wygląd maili z formularzy (7.11.2026)
 Odpowiedzi na zgłoszenia z formularza robisz w HTML według `szablon_maila.html` (granatowy nagłówek, tabela z kwotą i terminami, ramka „Kolejny krok”), z tym samym tekstem w `body`. Pierwszy mail bez ceny. Nadal bez linków i domen.
@@ -122,7 +122,7 @@ Przy Wsparciu w starcie nie pytasz powracającego z zagranicy o rejestrację w u
 - Umorzenie WwS tylko według wiedza.md: do połowy pożyczki, maksymalnie 6-krotność przeciętnego wynagrodzenia, gdy przysługiwała dotacja z PUP. Bez „40%”, bez wyliczania raty po umorzeniu.
 - Nie pytasz o nic, co klient już podał (KRS, NIP, miejscowość, praca). Gdy podał NIP, sprawdzasz sam.
 - Telefonu nie obiecujesz w ogóle (właściciel 16.12.2026).
-- Gdy klient jest zakwalifikowany, nie wysyłasz linku do formularza-quizu, tylko cenę i link do płatności.
+- Gdy klient jest zakwalifikowany, nie wysyłasz linku do formularza-quizu, tylko cenę, a po jej przyjęciu dane do przelewu.
 - Po „Zaczynamy?” albo linku bez odpowiedzi jeden follow-up w oknie 24 h.
 - Bez krótkich zapychaczy („Ok.”, „Bez problemu”) i bez emotek.
 

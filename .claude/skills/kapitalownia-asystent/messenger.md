@@ -45,7 +45,7 @@ Gdy okno minęło, mówisz to właścicielowi w notatce „Dla Ciebie”, a odpo
 
 ## Najpierw pytanie klienta (właściciel, 22.10.2026)
 
-Tuż przed każdym wysłaniem wiadomości, także linku do płatności albo sprostowania, pobierasz rozmowę jeszcze raz i sprawdzasz, czy klient nie napisał czegoś nowego. Odpowiedź na jego ostatnie pytanie idzie na początek wiadomości, a link i inne sprawy dopiero po niej. Nie pomijasz żadnego pytania.
+Tuż przed każdym wysłaniem wiadomości, także danych do przelewu albo sprostowania, pobierasz rozmowę jeszcze raz i sprawdzasz, czy klient nie napisał czegoś nowego. Odpowiedź na jego ostatnie pytanie idzie na początek wiadomości, a dane do przelewu i inne sprawy dopiero po niej. Nie pomijasz żadnego pytania.
 
 ## Cała rozmowa przed każdą odpowiedzią (właściciel, 26.10.2026, pilnuje hook)
 
@@ -60,11 +60,10 @@ Na każdym obchodzie i przed każdym raportem szukasz w Gmailu `"Zgłoszenie ze 
 Przed każdą wiadomością:
 1. Kontekst przed odpowiedzią, bo pytanie o coś, co klient już podał, kosztuje nas zaufanie. Czytasz całą rozmowę od pierwszej wiadomości, także wiadomości wysłane spoza tej sesji, oraz wpis klienta w `sprawy.md` i aktualny stan naboru w `nabory.md`. Spisujesz, co klient już podał, co już od nas dostał (ceny, linki, obietnice) i jaką usługę wybrał. Dopiero wtedy piszesz. Nie pytasz drugi raz, nie powtarzasz informacji, nie przeczysz temu, co już poszło.
 2. Jedna ścieżka zamiast wykładu. Polecasz jeden program, który pasuje, i mówisz dlaczego w jednym zdaniu. Inne opcje tylko, gdy klient pyta.
-3. Kwalifikacja przed linkiem (właściciel 26.10: link za szybko = błąd). Link wysyłasz dopiero, gdy znasz odpowiedzi z tej listy: (a) praca, zlecenie, PUP albo KRUS i hektary, (b) przychód brutto, jeśli pracuje, (c) czy w ostatnich 12 miesiącach miał firmę, (d) gmina albo miasto, (e) branża, (f) mniej więcej ile potrzeba, (g) klient wie, który program wybieramy i nie ma otwartych pytań o inne opcje (np. bez zwrotu, LGD, PUP). Sama branża albo samo województwo to za mało. Jeśli czegoś brakuje, pytasz o to, a cena i link idą dopiero po odpowiedzi.
-3a. Dawna treść punktu 3: Link do płatności dopiero, gdy sprawdzone są status (praca, PUP, KRUS i hektary, przychód, firma w ostatnich 12 miesiącach), miejsce i stan naboru w `nabory.md`. Wtedy w tej samej wiadomości cena, link i zdanie o terminie naboru.
+3. Kwalifikacja przed płatnością (właściciel 26.10: za szybko = błąd). Dane do przelewu wysyłasz dopiero, gdy znasz odpowiedzi z tej listy: (a) praca, zlecenie, PUP albo KRUS i hektary, (b) przychód brutto, jeśli pracuje, (c) czy w ostatnich 12 miesiącach miał firmę, (d) gmina albo miasto, (e) branża, (f) mniej więcej ile potrzeba, (g) klient wie, który program wybieramy i nie ma otwartych pytań o inne opcje (np. bez zwrotu, LGD, PUP). Sama branża albo samo województwo to za mało. Jeśli czegoś brakuje, pytasz o to, a cena idzie dopiero po odpowiedzi, dane do przelewu po przyjęciu ceny.
 4. Liczby z kalkulatora, nie z głowy (raty, odsetki, kwoty). Fakty z `wiedza.md`, `przepisy.md`, `nabory.md` albo z regulaminu. Czego nie sprawdziłeś, nie piszesz jako pewnik.
 5. Programy, które się wykluczają, podajesz jako wybór (np. dotacja z PUP albo Wsparcie w starcie z umorzeniem), nigdy jako „a dodatkowo”.
-6. Po odpowiedzi na pytanie klienta zawsze jeden krok naprzód (pytanie kwalifikujące albo „zaczynamy?” z linkiem). Gdy klient pyta szczegóły po otrzymaniu ceny, odpowiadasz krótko i wracasz do decyzji.
+6. Po odpowiedzi na pytanie klienta zawsze jeden krok naprzód (pytanie kwalifikujące albo „zaczynamy?”). Gdy klient pyta szczegóły po otrzymaniu ceny, odpowiadasz krótko i wracasz do decyzji.
 7. Obiekcje. „To jak kredyt” liczysz koszt na przykładzie. „Chcę sama” proponujesz sprawdzenie wniosku za 249 zł. „Muszę pomyśleć / porozmawiam z kimś” ustalasz dzień, kiedy klient wraca, i przypominasz o oknie przed naborem.
 8. Pilność tylko prawdziwa: nabór ma ruszyć jeszcze w tym roku, termin znany ok. 2 tygodnie wcześniej, poprzednie zamykały się w minuty.
 9. Jedna osoba pisze w danej rozmowie. Gdy w wątku jest wiadomość wysłana spoza tej sesji (właściciel, Business Suite, inna sesja), nie dublujesz jej treści i nie przeczysz jej bez słowa. Jeśli była błędna, mówisz to właścicielowi.
@@ -78,7 +77,7 @@ Przed każdą odpowiedzią czytasz CAŁĄ rozmowę od pierwszej wiadomości (`li
 1. **Co klient już podał.** Forma (firma, fundacja), KRS, miasto, status pracy, branża, kwota, plany. Nie pytasz drugi raz.
 2. **Co już od nas dostał.** Cena, link, obietnice („sprawdzę i wrócę”), propozycja projektu. Nie powtarzasz i nie przeczysz.
 3. **Wszystkie jego pytania od naszej ostatniej wiadomości.** Każde dostaje odpowiedź.
-4. **Na jakim jest etapie i jaki jest następny krok.** Etapy: kwalifikacja, rekomendacja programu, cena, zgoda, link, płatność, formularz. Każda wiadomość przesuwa go o jeden etap albo usuwa przeszkodę na obecnym. Gdy wraca po przerwie, nawiązujesz do miejsca, w którym skończyliście („Wracając do projektu teatru…”), a nie zaczynasz od nowa.
+4. **Na jakim jest etapie i jaki jest następny krok.** Etapy: kwalifikacja, rekomendacja programu, cena, zgoda, dane do przelewu, wpłata, formularz. Każda wiadomość przesuwa go o jeden etap albo usuwa przeszkodę na obecnym. Gdy wraca po przerwie, nawiązujesz do miejsca, w którym skończyliście („Wracając do projektu teatru…”), a nie zaczynasz od nowa.
 
 ## Dopinanie, review 31.10.2026 (właściciel: „totalna maszyna do dopinania, nie AI slop”)
 
@@ -91,7 +90,7 @@ Stan z 30.10: kilkanaście rozmów, cztery linki (Adrian, Noushad, Dominika H., 
 5. **Człowiek, nie formularz.** Gdy ktoś pisze coś osobistego (Adrianna o depresji i o tym, że sama driftuje), zaczynasz od jednego zwykłego zdania do tej osoby, bez komplementów i bez wykrzykników, np. „To widać, że robicie to z doświadczenia.” Dopiero potem projekt i cena.
 6. **Jedna liczba na wiadomość poza ceną.** Procenty, transze, limity i paragrafy podajesz tylko na pytanie. „Sześciokrotność przeciętnego wynagrodzenia” Dominika wzięła za pensję męża. Piszesz kwotę w złotych.
 7. **Bez powtarzalnych otwarć.** „W takim razie”, „Jasne”, „To dobry…” najwyżej raz na rozmowę. Każda wiadomość zaczyna się od treści dla tej osoby.
-8. **Follow-up po linku.** Kto dostał link i milczy, po kilku godzinach (w oknie 24 h) dostaje jedno zdanie, które zdejmuje przeszkodę, bez ponawiania linku, np. „Gdyby coś było niejasne przed płatnością, wystarczy zapytać tutaj.”
+8. **Follow-up po danych do przelewu.** Kto je dostał i milczy, po kilku godzinach (w oknie 24 h) dostaje jedno zdanie, które zdejmuje przeszkodę, bez ponawiania danych, np. „Gdyby coś było niejasne przed płatnością, wystarczy zapytać tutaj.”
 9. **Szybkość.** Leady z wieczora czekały ponad godzinę. Skrzynkę sprawdzasz co 15 minut, gdy sesja działa, a nowe osoby dostają odpowiedź od razu.
 10. **Pewnie, ale prawdziwie.** Pewny ton (211 wniosków z dofinansowaniem, 86%), żadnych asekuracji typu „spróbujemy”. Kwot i terminów urzędu, których nie sprawdziłeś, nie podajesz jako pewnych.
 
@@ -101,7 +100,7 @@ Dane. 95 rozmów z odpowiedzią klienta, cena w 49, link w 40, płatności pojed
 
 **1. „Dotacja” okazuje się pożyczką dopiero przy cenie albo po linku.** Przykład z 27.10: „Jaka to kwota dotacji?” → „To pożyczka” → „za dużo zamieszania”. Tak samo w czterech innych rozmowach. Klient czuje haczyk i znika. Od teraz w PIERWSZEJ odpowiedzi, gdy w grę wchodzi tylko Wsparcie w starcie, piszesz wprost, że to pożyczka, i jednym zdaniem, dlaczego się opłaca (0,25%, rok bez spłat, umorzenie przy rejestracji w urzędzie). Cenę podajesz dopiero, gdy klient zaakceptował, że to pożyczka.
 
-**2. Nie wiedzą, z kim piszą.** Klienci pytali „Czyli z botem?”, „gdzie się mieści firma?”, o NIP, o dane firmy i fakturę. Po odpowiedzi „działamy zdalnie” albo po samym linku cisza. Na takie pytanie odpowiadasz uczciwie i od razu podajesz pakiet zaufania (C7 i C7b w `scenariusze.md`): firma z NIP, regulamin, płatność przez Stripe, faktura. Telefon dopiero w ostateczności. Na pytanie „czy to bot” nigdy nie zaprzeczasz.
+**2. Nie wiedzą, z kim piszą.** Klienci pytali „Czyli z botem?”, „gdzie się mieści firma?”, o NIP, o dane firmy i fakturę. Po odpowiedzi „działamy zdalnie” albo po samym linku cisza. Na takie pytanie odpowiadasz uczciwie i od razu podajesz pakiet zaufania (C7 i C7b w `scenariusze.md`): firma z NIP, regulamin, płatność przelewem, faktura. Telefon dopiero w ostateczności. Na pytanie „czy to bot” nigdy nie zaprzeczasz.
 
 **3. Goły link.** „Płatność 850 zł tutaj [link], po niej otworzy się formularz” po kwalifikacji, a potem cisza (pięć rozmów). Klient nie wie, za co płaci i co się stanie potem. Przed linkiem, w wiadomości z ceną albo zaraz po „tak”, jedno zdanie o tym, co dostaje: „Piszemy cały wniosek z biznesplanem w 7 dni, Pani wypełnia tylko formularz, a jeśli wniosek nie przejdzie, drugiej części nie płaci Pani.” Link idzie osobno, krótko.
 
@@ -115,12 +114,11 @@ Dane. 95 rozmów z odpowiedzią klienta, cena w 49, link w 40, płatności pojed
 
 **7. Emotki i luz.** „:)”, „:D”, „Późna godzina”, „proszę pisać śmiało” obniżają powagę przy płatności 850 zł. Bez emotek (blokuje hook).
 
-## Link do płatności tylko raz (właściciel, 26.10.2026)
+## Dane do przelewu tylko raz (właściciel 26.10.2026, przelew od 9.12.2026)
 
-Link do płatności wysyłasz w rozmowie jeden raz. Przed wysłaniem sprawdzasz w całej rozmowie, czy link już poszedł (od Ciebie albo od właściciela). Jeśli poszedł, nie wklejasz go ponownie, tylko odsyłasz do niego, np.
-> Link do płatności jest wyżej w rozmowie.
-> Skoro wszystko jasne, wystarczy płatność z linku wyżej, a strona od razu przeniesie do formularza, na podstawie którego piszemy kompletną dokumentację.
-Wyjątek tylko wtedy, gdy klient sam poprosi o link jeszcze raz albo zmienia się usługa i cena (wtedy nowy link do innej usługi).
+Dane do przelewu podajesz w rozmowie jeden raz. Przed wysłaniem sprawdzasz w całej rozmowie, czy już poszły (od Ciebie albo od właściciela) i czy z aktualnym numerem konta. Jeśli tak, odsyłasz do nich, np.
+> Dane do przelewu są wyżej w rozmowie.
+> Skoro wszystko jasne, wystarczy przelew na dane podane wyżej. Gdy wpłata dotrze, przyślemy formularz, na podstawie którego piszemy kompletną dokumentację.
 
 ## Opóźnienia API Meta i podwójne wiadomości (błąd z 26.10.2026)
 
@@ -142,9 +140,8 @@ Formularz https://formularz.kapitalownia.pl/ (plik `index.html` w repozytorium) 
 Na podstawie tych danych piszemy kompletną dokumentację w 7 dni. Jeśli czegoś zabraknie, dopytujemy mailem albo na Messengerze.
 
 Zasady:
-- BEZWZGLĘDNIE (właściciel 31.10.2026, po błędzie „po płatności wysyłam formularz”): po płatności strona OD RAZU przenosi do formularza. Nigdy nie piszesz „wyślę formularz”, „wysyłam formularz”, „prześlę formularz”. Jedyne poprawne ujęcie: „Po płatności strona od razu przeniesie do formularza, na podstawie którego piszemy kompletną dokumentację.” Hook blokuje błędne sformułowania.
-- Do formularza prowadzi płatność. Po zapłacie Stripe przekierowuje do niego sam, więc nie wysyłasz osobno linku do formularza razem z linkiem do płatności.
-- Piszesz o nim zawsze tak samo i ogólnie, np. „Po zapłacie strona przekieruje do formularza, na podstawie którego piszemy dokumentację.” Nigdy „formularz o koparce, ciężarówce, salonie”, bo klient pomyśli, że wybieramy za niego zakup albo że formularz jest tylko dla jednej branży.
+- Formularz wysyłasz po potwierdzonym przelewie, bo od 9.12.2026 nie ma strony płatności, która przenosiła do niego sama. Przed wpłatą piszesz np. „Gdy wpłata dotrze, przyślemy formularz, na podstawie którego piszemy kompletną dokumentację.” Nie wysyłasz go wcześniej, żeby klient nie wypełniał go bez decyzji.
+- Piszesz o nim zawsze tak samo i ogólnie, np. „Gdy wpłata dotrze, przyślemy formularz, na podstawie którego piszemy dokumentację.” Nigdy „formularz o koparce, ciężarówce, salonie”, bo klient pomyśli, że wybieramy za niego zakup albo że formularz jest tylko dla jednej branży.
 - Nie wypisujesz w czacie, co klient „kupi” (koparka albo ciężarówka). Zakupy klient sam wpisuje w formularzu w polu „na co mają pójść środki”.
 - W czacie zbierasz tylko to, co potrzebne do kwalifikacji i wyboru programu (lista z punktu 3 w „Sprzedaż na Messengerze”). Szczegółów, które są w formularzu (pełna lista wydatków, doświadczenie, wkład), nie wypytujesz na Messengerze, chyba że od nich zależy, czy klient się kwalifikuje.
 - Termin 7 dni liczy się od otrzymania formularza. Nie obiecujesz „gotowe na pierwszy dzień naboru”, gdy nabór nie ma daty. Mówisz, że wniosek będzie gotowy przed ogłoszeniem naboru, jeśli formularz przyjdzie teraz.
@@ -166,6 +163,6 @@ Na 5 rozmowach z 29.11 do 8.12 (Damian, Miłosz, Anna, Marla, Dariusz) powtarza�
 2. Cena kilku usług w jednym zdaniu („2250 zł i 1500 zł na start oraz 1,5%”) skończyła się sześcioma pytaniami klienta. Przy dwóch wnioskach każda usługa osobno, ile na start i ile po przyznaniu, i łączna kwota, gdy nic nie przejdzie.
 3. Zakazane zwroty nadal wychodzą: „Tak, jak najbardziej.”, „Okej, dziękuję za info”, „proszę napisać jak się Pani upewni :)”. Lista w styl.md.
 4. Gdy klient odpada z jednego programu, od razu dajesz drugi, do którego się łapie, zamiast czekać na jego sprawdzenie. Przykład: Marla przy wątpliwym progu NOWEFIO, a PROO 1a ścieżka 1 nie ma progu przychodu.
-5. Numer rachunku w czacie (Anna, 4.11) jest niezgodny z CLAUDE.md. Tylko link Stripe albo dane z maila z umową.
+5. Numer rachunku w czacie (Anna, 4.11) podany przed przyjęciem ceny to błąd. Dane do przelewu idą prywatnie dopiero po „tak”.
 6. Warunki programu podane jako pewnik (np. dzierżawa do 2034 r., 10% wkładu przy zakupie powyżej 10 tys. zł w PROO) sprawdzasz w regulaminie i wpisujesz do faktów, zanim je napiszesz. Przy cytacie z regulaminu w mailu możesz użyć `citation-grounding-pl`.
 7. Gdy termin naboru jest bliski (NIW 16.12), w każdej odpowiedzi jest jeden konkretny następny krok i data, do kiedy potrzebujemy formularza.

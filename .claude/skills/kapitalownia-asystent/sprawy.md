@@ -551,3 +551,4 @@ NIEOBSŁUŻONE, czeka na decyzję właściciela (stare komentarze, bez przycisku
 - SPLOT 1161065410031669: Bambik Babik (rozmowa jest, brak odpowiedzi publicznej).
 - Pominięte celowo: spam pożyczkowy, Sebastian Ziaja (konkurencja), zaczepki pod postem w Grodzisku (Piotr Kowalczyk, Dariusz Mazurek), Jolanta Glapka (wpis do znajomej).
 - Ostatnia wiadomość na Messengerze jest od klienta: Sylwia Skarżyńska (nie mają gotówki na płatność), Mn Marcin („Ok”, 15.12).
+- 22.12 **Audyt instrukcji (`/doctor prompt-audit`) na polecenie właściciela, 14 poprawek i 5 spraw do decyzji.** Wprowadzone w naszych plikach: Stripe i linki do płatności zamienione na przelew (SKILL, scenariusze, messenger, lejek, styl, maile), formularz idzie po potwierdzonym przelewie (hook już tego nie blokuje), krótszy opis głównej sesji w CLAUDE.md, zasady bez wersalików, hook na numer konta. Skille zewnętrzne NIE ruszane. Pełny raport tylko w czacie.
