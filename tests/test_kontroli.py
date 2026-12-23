@@ -70,7 +70,13 @@ class Kontrola(unittest.TestCase):
 
     def test_procent_ze_splotu_nie_przechodzi_w_innym_programie(self):
         self.assertEqual(self.mail("W SPLOT 2.0 do 20% grantu to koszty administracyjne.")[0], 0)
-        self.stoi(self.mail("W programie Film do 20% kwoty to koszty administracyjne."), "20 %")
+        self.stoi(self.mail("W programie PFRON do 20% kwoty to koszty administracyjne."), "20 %")
+
+    def test_ministra_to_nie_administracyjne(self):
+        sys.path.insert(0, str(REPO / "narzedzia"))
+        import fakty_lib as fl
+        self.assertFalse(fl.ma_slowo("Ministra", "koszty administracyjne"))
+        self.assertTrue(fl.ma_slowo("Ministra", "programy Ministra Kultury"))
 
     def test_data_cyframi_i_euro_skrotem(self):
         self.stoi(self.mail("Wniosek składamy do 17.02.2027."), "17 lutego")

@@ -102,6 +102,11 @@ def _klucze(psid):
     return {str(k).lower() for k in (psid if isinstance(psid, (list, tuple, set)) else [psid])}
 
 
+def ma_slowo(slowo, tekst):
+    """Słowo od początku wyrazu: „Ministra” nie siedzi w „administracyjne”."""
+    return re.search(r"(?<!\w)" + re.escape(slowo), tekst, re.I) is not None
+
+
 def _na_temat(f, kontekst):
     """Czy trwały fakt dotyczy tego, o czym jest rozmowa."""
     if f["rodzaj"] == "sesja" or kontekst is None:
@@ -109,7 +114,7 @@ def _na_temat(f, kontekst):
     k = kontekst.lower()
     slowa = f.get("slowa") or []
     nazwy = [s for s in slowa if s != s.lower()]  # nazwa programu waży więcej niż „20%” czy „wkład”
-    return not slowa or any(s.lower() in k for s in nazwy or slowa)
+    return not slowa or any(ma_slowo(s, k) for s in nazwy or slowa)
 
 
 def fakty(psid=None, teraz=None):
@@ -149,13 +154,13 @@ def sprawdz(tekst, psid=None, klient_teksty=(), teraz=None, kontekst=None):
     t = tekst.lower()
     if NABOR.search(tekst):
         ok = any("nabor" in f.get("tagi", []) and (
-            f["rodzaj"] == "sesja" or any(s.lower() in t for s in f.get("slowa", []))) for f in zbior)
+            f["rodzaj"] == "sesja" or any(ma_slowo(s, t) for s in f.get("slowa", []))) for f in zbior)
         if not ok:
             braki.append("twierdzenie o naborze („" + NABOR.search(tekst).group(0) + "”) bez sprawdzenia aktualnego "
                          "ogłoszenia w ostatnich dniach")
     if WARUNEK.search(tekst):
         ok = any(f["rodzaj"] == "sesja" and str(f.get("psid", "")).lower() in _klucze(psid) for f in zbior) or any(
-            f["rodzaj"] == "trwały" and "warunek" in f.get("tagi", []) and any(s.lower() in t for s in f.get("slowa", []))
+            f["rodzaj"] == "trwały" and "warunek" in f.get("tagi", []) and any(ma_slowo(s, t) for s in f.get("slowa", []))
             for f in zbior)
         if not ok:
             braki.append("warunek programu („" + WARUNEK.search(tekst).group(0) + "”) bez sprawdzenia w regulaminie "
