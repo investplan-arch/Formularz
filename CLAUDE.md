@@ -49,7 +49,7 @@ Wiadomości i raporty do właściciela piszesz według skilla `.claude/skills/i-
 - Chrome: Facebook, grupy, Meta Business Suite. Pracujesz w nowej karcie, nie zamykasz kart właściciela.
 - Gmail: konto kapitalownia@gmail.com, wysyłka jako kontakt@kapitalownia.pl.
 - Głosówki z Messengera: pobierasz plik z `file_url` i przepisujesz `faster-whisper` (model `medium`, język polski). Plik konwertujesz najpierw do wav 16 kHz przez `ffmpeg`.
-- Fakty: `python3 narzedzia/fakt.py dodaj|sprawdz|lista`. Hook nie wypuści wiadomości z liczbą, datą, stanem naboru ani warunkiem bez źródła (`fakty.json` w skillu albo wpis z tej sprawy).
+- Kontrola faktów i pomyłek (polecenie właściciela z 23.12.2026): `.claude/skills/kapitalownia-asystent/system_kontroli.md`. Czytasz go przed pierwszym tekstem do klienta, wnioskiem, postem albo komentarzem w sesji. Hooki zatrzymują maile, wiadomości i komentarze z liczbą, datą, stanem naboru albo warunkiem bez źródła (`narzedzia/fakt.py`), a wniosek musi najpierw przejść `narzedzia/kontrola_wniosku.py`. Czego nie wiesz, sprawdzasz u źródła albo robisz deep research. Każdą pomyłkę dopisujesz przez `narzedzia/blad.py`. Wersję roboczą pokazywaną w czacie sprawdzasz przez `fakt.py sprawdz`, bo hook jej nie widzi.
 - Tablica leadów: `python3 narzedzia/leady.py` na początku każdej serii (etap, obiekcje, kto czeka, follow-up w oknie 24 h). Zasady lejka w `.claude/skills/kapitalownia-asystent/lejek.md`.
 - Sprawdzanie firm: `.claude/skills/kapitalownia-asystent/skrypty/firma.py` (CEIDG wymaga `CEIDG_TOKEN`).
 - Strona: źródła w `site/`, opis w `README.md`. Testy `npm test`, budowa `node site/build.mjs`. Wdrożenie rusza samo po scaleniu do `main`.

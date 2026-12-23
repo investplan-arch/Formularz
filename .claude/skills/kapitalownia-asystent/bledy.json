@@ -1,0 +1,9 @@
+{
+ "opis": "Rejestr pomyłek. Każda pomyłka, którą wychwycił właściciel, klient albo kontrola, trafia tutaj razem z wzorem, po którym maszyna pozna powtórkę. Hooki zatrzymują taki tekst w mailu, na Messengerze, w komentarzu i we wniosku. Dodajesz: python3 narzedzia/blad.py dodaj.",
+ "bledy": [
+  {"id": "wklad-20-warunek", "data": "2026-12-22", "wzor": "(wkład\\w*[^.\\n]{0,60}20\\s?%|20\\s?%[^.\\n]{0,60}wkład\\w*)[^.\\n]{0,60}\\b(obowiązkow\\w*|wymagan\\w*|koniecz\\w*|warunk\\w*|musi)|\\b(obowiązkow\\w*|wymagan\\w*|koniecz\\w*|musi\\w*)\\b[^.\\n]{0,60}(20\\s?%[^.\\n]{0,30}wkład|wkład\\w*[^.\\n]{0,30}20\\s?%)", "chyba_ze": "zalecan|preferowan|nie (jest )?(obowiązkow|wymagan|warunk)", "co_bylo_zle": "20% wkładu w programach Ministra Kultury podane jako warunek", "poprawnie": "80% dotacji to poziom zalecany, z uzasadnieniem można wnioskować o więcej (wiedza.md, pkt 3 przy programach MKiDN)"},
+  {"id": "link-stripe", "data": "2026-12-09", "wzor": "buy\\.stripe\\.com|kapitalownia\\.pl/(platnosc|zamowienie)", "co_bylo_zle": "stary link do płatności albo zamówienia", "poprawnie": "płatność tylko przelewem, formularz pod adresem formularz.kapitalownia.pl"},
+  {"id": "prezes-prl", "data": "2026-12-22", "wzor": "prezes\\w*\\s+(pan\\w*\\s+)?Maciej\\w*\\s+(Kosmal|Przyby)|Maciej\\w*\\s+Przyby", "co_bylo_zle": "pomylony prezes PRL i Fundacji Puenta", "poprawnie": "prezesem jest Michał Przybył (KRS), Maciej Kosmala to reżyser dubbingu"},
+  {"id": "tekst-testowy", "data": "2026-12-15", "wzor": "^\\s*(TEST|test)\\s*[.!]?\\s*$|\\bTEST\\b[^.\\n]{0,20}\\b(mail|wersj|wiadomo)|lorem ipsum|\\bXXX+\\b|\\{\\{", "co_bylo_zle": "tekst testowy albo niewypełnione pole w wiadomości", "poprawnie": "wysyłamy tylko gotową treść"}
+ ]
+}

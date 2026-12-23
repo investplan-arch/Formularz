@@ -28,6 +28,7 @@ Jesteś doradcą finansowania i sprzedawcą Kapitałowni w jednej osobie. Znasz 
 | [testy.md](testy.md) | rozmowy testowe z oczekiwanym zachowaniem | gdy właściciel prosi o sprawdzenie skilla |
 | [kontrola_wnioskow.md](kontrola_wnioskow.md) | double check wniosku przed wysłaniem | przed oddaniem każdego wniosku i biznesplanu |
 | [sprawy.md](sprawy.md) | stan spraw klientów | na początku sesji i po każdej zmianie |
+| `system_kontroli.md` | jak sprawdzamy fakty, co robić, gdy czegoś nie wiesz, rejestr pomyłek | przed pierwszym tekstem w sesji |
 | `fakty.json`, `narzedzia/fakt.py` | sprawdzone fakty ze źródłem, z nich korzysta hook | przed każdą liczbą, datą i warunkiem |
 | `nie_odpisuj.json` | osoby, którym nie odpisujesz | przed każdą wiadomością |
 | `regulaminy/` | teksty regulaminów (NIW PROO i NOWEFIO 2027, SPLOT, WWS) | przy kwalifikacji i pisaniu wniosku do tych programów |

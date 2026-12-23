@@ -1,0 +1,61 @@
+{
+ "opis": "Oficjalne strony, na których pojawiają się zmiany w programach, z których korzystają klienci. narzedzia/aktualnosc.py porównuje je z poprzednim odczytem.",
+ "strony": [
+  {
+   "nazwa": "Programy Ministra Kultury 2027",
+   "url": "https://www.gov.pl/web/kultura/programy-2027"
+  },
+  {
+   "nazwa": "FEnIKS POZ, trzeci nabór",
+   "url": "https://feniks.nfz.gov.pl/index.php/2026/11/26/ogloszenie-o-trzecim-naborze-wnioskow/"
+  },
+  {
+   "nazwa": "FEnIKS POZ, strona główna",
+   "url": "https://feniks.nfz.gov.pl"
+  },
+  {
+   "nazwa": "SPLOT Wartości 2.0, aktualności",
+   "url": "https://siecsplot.pl/aktualnosci-2/"
+  },
+  {
+   "nazwa": "MKiDN 2027, Film",
+   "url": "https://www.gov.pl/web/kultura/film-2027"
+  },
+  {
+   "nazwa": "MKiDN 2027, Edukacja kulturalna",
+   "url": "https://www.gov.pl/web/kultura/edukacja-kulturalna-2027"
+  },
+  {
+   "nazwa": "MKiDN 2027, Taniec",
+   "url": "https://www.gov.pl/web/kultura/taniec-2027"
+  },
+  {
+   "nazwa": "MKiDN 2027, Teatr",
+   "url": "https://www.gov.pl/web/kultura/teatr-2027"
+  },
+  {
+   "nazwa": "MKiDN 2027, Promocja kultury polskiej za granicą",
+   "url": "https://www.gov.pl/web/kultura/promocja-kultury-polskiej-za-granica-2027"
+  },
+  {
+   "nazwa": "MKiDN 2027, Kultura dostępna",
+   "url": "https://www.gov.pl/web/kultura/kultura-dostepna-2027"
+  },
+  {
+   "nazwa": "MKiDN 2027, Design",
+   "url": "https://www.gov.pl/web/kultura/design-2027"
+  },
+  {
+   "nazwa": "MKiDN 2027, Moda",
+   "url": "https://www.gov.pl/web/kultura/moda-2027"
+  },
+  {
+   "nazwa": "MKiDN 2027, Gry wideo",
+   "url": "https://www.gov.pl/web/kultura/gry-wideo-2027"
+  },
+  {
+   "nazwa": "MKiDN 2027, Nowe media",
+   "url": "https://www.gov.pl/web/kultura/nowe-media-2027"
+  }
+ ]
+}

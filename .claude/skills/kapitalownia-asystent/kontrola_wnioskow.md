@@ -53,3 +53,6 @@ Każdy wniosek dla klienta ma układ 1:1 z polami generatora, z tymi samymi nazw
 - NOWEFIO: `regulaminy/nowefio_2027_oferta_pola_generatora.txt` (tytuł do 25 znaków, syntetyczny opis do 1000, opis potrzeby do 10 000, dostępność do 5000).
 - SPLOT: `regulaminy/splot_4_GD_2026_wzor_wniosku.txt` (pola 1 do 23c).
 - Oświadczenia NIW nr 12 (AI) i nr 13 (wsparcie zewnętrznego podmiotu przygotowującego oferty odpłatnie): klient zaznacza zgodnie z prawdą.
+
+## 7. Bramka (polecenie właściciela z 23.12.2026)
+Na końcu uruchamiasz `python3 narzedzia/kontrola_wniosku.py wniosek.md wniosek.docx --zrodla zrodla.md --ocena ocena.md`. Bez zaliczonej kontroli hook nie wypuści maila z tym plikiem. W `zrodla.md` każda liczba z diagnozy ma wiersz ze źródłem i datą. Opis: `system_kontroli.md`.

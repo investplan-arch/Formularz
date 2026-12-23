@@ -64,6 +64,15 @@
             "command": "python3 \"$CLAUDE_PROJECT_DIR/narzedzia/hooks/numer_konta.py\""
           }
         ]
+      },
+      {
+        "matcher": "mcp__claude-in-chrome__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/narzedzia/hooks/chrome_tekst.py\""
+          }
+        ]
       }
     ],
     "PostToolUse": [

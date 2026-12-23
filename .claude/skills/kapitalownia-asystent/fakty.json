@@ -1139,7 +1139,9 @@
    "tagi": [
     "cena",
     "SPLOT"
-   ]
+   ],
+   "sprawdzono": "2026-12-15T12:00",
+   "waznosc_dni": 365
   },
   {
    "tekst": "Programy Ministra KiDN 2027 Gry wideo, Moda, Design, Nowe media: nabór w systemie SOP do 18 stycznia 2027 r., możliwość złożenia wniosku wyłącza się 19 stycznia 2027 o godz. 00:00; operator Instytut Przemysłów Kreatywnych",
@@ -1510,12 +1512,10 @@
    "waznosc_dni": 365
   },
   {
-   "tekst": "Stan 15.12.2026: nabór do programów MKiDN 2027 Gry wideo, Moda, Design, Nowe media ogłoszony, wnioski w SOP do 18.01.2027, formularze w SOP jeszcze nieuruchomione (MKiDN poinformuje o uruchomieniu)",
+   "tekst": "Programy MKiDN 2027 (sprawdzone 23.12.2026 na stronie ministerstwa): wnioski w SOP do 18.01.2027, wyjątek Ochrona zabytków archeologicznych do 13.01.2027. SOP działa od 9 grudnia 2026. Korekta regulaminów z 18.12.2026 zmieniła tylko odsyłacze do ustępów",
    "wartosci": [
-    "18.01.2027",
-    "18 stycznia 2027",
     "18 stycznia",
-    "15.12.2026"
+    "9 grudnia"
    ],
    "zrodlo": "https://www.gov.pl/web/kultura/programy-2027",
    "tagi": [
@@ -1532,10 +1532,17 @@
     "mody",
     "design",
     "nowe media",
-    "sektor kreatywn"
+    "sektor kreatywn",
+    "Edukacja kulturalna",
+    "Film",
+    "Teatr",
+    "Taniec",
+    "Ministerstw",
+    "Ministra"
    ],
-   "sprawdzono": "2026-12-15T23:53",
-   "waznosc_dni": 3
+   "sprawdzono": "2026-12-23T14:30",
+   "waznosc_dni": 3,
+   "wazne_do": "2027-01-18"
   },
   {
    "tekst": "Cena Kapitałowni (właściciel 16.12.2026): wniosek do programów Ministra Kultury 2027 Gry wideo, Moda, Design, Nowe media dla firm: 3500 zł netto na start i 3% netto przyznanej dotacji po podpisaniu umowy z operatorem; bez dotacji część procentowa nie jest pobierana",
@@ -1796,6 +1803,51 @@
    ],
    "sprawdzono": "2026-12-16T09:43",
    "waznosc_dni": 365
+  },
+  {
+   "tekst": "Programy MKiDN 2027, wszystkie: kto złoży wniosek do 4 stycznia 2027 r., dostaje mailem informację o błędach formalnych i może poprawić wniosek w trakcie naboru",
+   "wartosci": [
+    "4 stycznia"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/regulaminy/mkidn_2027_design_regulamin.txt:582",
+   "tagi": [
+    "nabor",
+    "warunek"
+   ],
+   "slowa": [
+    "MKiDN",
+    "Ministra",
+    "Ministerstw",
+    "Edukacja kulturalna",
+    "Film",
+    "Teatr",
+    "Taniec"
+   ],
+   "sprawdzono": "2026-12-23T14:30",
+   "wazne_do": "2027-01-04"
+  },
+  {
+   "tekst": "Programy MKiDN 2027: dotacja 80% budżetu to poziom zalecany, wkład 20% wyłącznie pieniężny, z uzasadnieniem można wnioskować o więcej, nawet 100%",
+   "wartosci": [
+    "80%",
+    "20%",
+    "100%"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/wiedza.md:170",
+   "tagi": [
+    "warunek"
+   ],
+   "slowa": [
+    "MKiDN",
+    "Ministra",
+    "Ministerstw",
+    "Edukacja kulturalna",
+    "Film",
+    "Teatr",
+    "Taniec"
+   ],
+   "sprawdzono": "2026-12-23T14:30",
+   "wazne_do": "2027-01-18"
   }
  ]
 }

@@ -226,6 +226,16 @@ def main():
     CACHE.parent.mkdir(parents=True, exist_ok=True)
     CACHE.write_text(json.dumps({"czas": teraz.isoformat(), "leady": leady}, ensure_ascii=False, indent=1))
     print(json.dumps(leady, ensure_ascii=False, indent=1) if a.json else raport(leady))
+    if not a.json:
+        # Raz na dobę przy pierwszym obchodzie: wygasłe fakty i zmiany na stronach programów.
+        try:
+            sys.path.insert(0, str(Path(__file__).resolve().parent))
+            import aktualnosc
+            wiedza = aktualnosc.dzienny()
+            if wiedza:
+                print("\nAktualność wiedzy, do sprawdzenia dziś\n- " + "\n- ".join(wiedza))
+        except Exception as e:
+            print(f"\nAktualność wiedzy: kontrola nie zadziałała ({e})")
     return 0
 
 

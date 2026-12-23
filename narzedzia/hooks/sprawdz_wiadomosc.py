@@ -18,11 +18,16 @@ try:
     import fakty_lib  # noqa: E402  (właściciel 4.11.2026: każdy fakt ze źródłem)
 except Exception:  # brak biblioteki nie może wyłączyć pozostałych kontroli
     fakty_lib = None
+try:
+    import kontrola_lib  # noqa: E402  (rejestr pomyłek, bledy.json)
+except Exception:
+    kontrola_lib = None
 
 DZIENNIK = Path.home() / ".cache" / "kapitalownia" / "wyslane.jsonl"
 ODCZYTY = Path.home() / ".cache" / "kapitalownia" / "odczyty.jsonl"
 WATEK = None
 KLIENT_TEKSTY = []
+CALOSC = []
 OSTATNIA_KLIENTA = None
 ILE = 0
 NASZE_PO = []
@@ -75,7 +80,8 @@ def rozmowa(psid):
     wiad = watek.get("messages", {}).get("data", [])
     nasze = [m.get("message", "") for m in wiad if m["from"]["id"] == page]
     klienta = [m.get("created_time") for m in wiad if m["from"]["id"] != page]
-    global WATEK, OSTATNIA_KLIENTA, ILE, KLIENT_TEKSTY
+    global WATEK, OSTATNIA_KLIENTA, ILE, KLIENT_TEKSTY, CALOSC
+    CALOSC = [m.get("message", "") for m in wiad]
     KLIENT_TEKSTY = [m.get("message", "") for m in wiad if m["from"]["id"] != page]
     WATEK = watek.get("id")
     # Liczymy wiadomości do ostatniej wiadomości klienta włącznie; nasze późniejsze
@@ -148,6 +154,9 @@ def bledy(tekst, psid):
     if re.search(r"(muszę sprostować|poprawiam się|przepraszam, umknęło)", t) and len(tekst) > 260:
         b.append("sprostowanie ma być jednym krótkim zdaniem z poprawnym faktem, bez długiego wywodu")
 
+    if kontrola_lib is not None:
+        b += kontrola_lib.powtorki(tekst)
+
     imie, nasze = rozmowa(psid)
     # Właściciel 1.11.2026: odpowiedź tylko po przeczytaniu całego wątku (list_messages),
     # nigdy na podstawie podglądu z listy rozmów.
@@ -181,7 +190,7 @@ def bledy(tekst, psid):
     # Właściciel 4.11.2026: „nie sprawdzasz informacji”. Liczba, data, stan naboru i warunek
     # programu przechodzą tylko ze źródłem (fakty.json, fakt.py dodaj) albo z ust klienta.
     if fakty_lib is not None:
-        braki = fakty_lib.sprawdz(tekst, psid, KLIENT_TEKSTY)
+        braki = fakty_lib.sprawdz(tekst, psid, KLIENT_TEKSTY, kontekst="\n".join([tekst, *CALOSC]))
         if braki:
             b.append("FAKTY BEZ ŹRÓDŁA: " + "; ".join(braki) + ". Sprawdź w regulaminie albo w aktualnym ogłoszeniu "
                      f"i zapisz: python3 narzedzia/fakt.py dodaj --psid {psid} --tekst \"…\" --zrodlo <URL albo plik:linia>, "
@@ -229,8 +238,12 @@ def komentarz(tekst, narzedzie):
     b = []
     if narzedzie != "private_reply" and (CENA.search(tekst) or STRIPE.search(tekst) or re.search(r"\bkoszt\w*|\bcen[aęy]\b|opłat", tekst, re.I)):
         b.append("w komentarzu publicznym nie piszemy o cenie ani opłatach (posty.md); przenieś to na priv")
+    if kontrola_lib is not None:
+        b += kontrola_lib.powtorki(tekst)
+    if "—" in tekst or "–" in tekst:
+        b.append("długi myślnik albo półpauza")
     if fakty_lib is not None:
-        braki = fakty_lib.sprawdz(tekst, None, ())
+        braki = fakty_lib.sprawdz(tekst, None, (), kontekst=tekst)
         if braki:
             b.append("FAKTY BEZ ŹRÓDŁA: " + "; ".join(braki) + ". Sprawdź w regulaminie albo ogłoszeniu i zapisz "
                      "python3 narzedzia/fakt.py dodaj --tekst \"…\" --zrodlo <URL>, albo usuń ten fakt")

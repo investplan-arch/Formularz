@@ -31,21 +31,21 @@ def main():
     d.add_argument("--tekst", required=True, help="fakt jednym zdaniem")
     d.add_argument("--zrodlo", required=True, help="URL albo ścieżka pliku w repo (z :linią)")
     d.add_argument("--wartosci", default="", help="liczby i daty z faktu, rozdzielone ;")
-    d.add_argument("--psid", help="klient, którego dotyczy sprawdzenie")
+    d.add_argument("--psid", "--mail", help="klient, którego dotyczy sprawdzenie (psid albo adres e-mail)")
     d.add_argument("--tagi", default="", help="np. nabor, warunek, cena")
     d.add_argument("--slowa", default="", help="słowa, po których rozpoznać temat (trwałe fakty)")
     d.add_argument("--waznosc", type=int, help="ile dni fakt jest ważny (nabór 3, warunek 30)")
     d.add_argument("--trwale", action="store_true")
     s = sub.add_parser("sprawdz")
     s.add_argument("tekst")
-    s.add_argument("--psid")
+    s.add_argument("--psid", "--mail")
     l = sub.add_parser("lista")
-    l.add_argument("--psid")
+    l.add_argument("--psid", "--mail")
     a = ap.parse_args()
 
     if a.cmd == "dodaj":
         if not fl.poprawne_zrodlo(a.zrodlo):
-            print("Źródło musi być adresem URL albo istniejącym plikiem w repozytorium.", file=sys.stderr)
+            print("Źródło musi być adresem URL, istniejącym plikiem w repozytorium wiadomością klienta (poczta:ID, messenger:ID), poprawnym działaniem (wyliczenie:25000+20000=45000) albo naszym terminem (plan:opis).", file=sys.stderr)
             return 1
         tagi = [t.strip() for t in a.tagi.split(",") if t.strip()]
         wartosci = [w.strip() for w in a.wartosci.split(";") if w.strip()] or sorted(fl.tokeny(a.tekst))
@@ -65,7 +65,7 @@ def main():
                 plik.write(json.dumps(f, ensure_ascii=False) + "\n")
         print("Zapisano:", f["tekst"], "| wartości:", ", ".join(wartosci) or "brak", "| ważne dni:", waznosc)
     elif a.cmd == "sprawdz":
-        braki = fl.sprawdz(a.tekst, a.psid)
+        braki = fl.sprawdz(a.tekst, a.psid, kontekst=a.tekst)
         print("\n".join(braki) if braki else "OK, każdy fakt ma źródło.")
         return 1 if braki else 0
     else:
