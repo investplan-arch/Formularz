@@ -442,3 +442,4 @@ NIEOBSŁUŻONE, czeka na decyzję właściciela (stare komentarze, bez przycisku
 - 28.12 ok. 14.43 czasu lokalnego **Rajd samochodowy**: właściciel wysłał omyłkowo pierwszą wersję maila (pula 35 000 zł, cena 1900 zł, 2 pytania, odpowiedź do 30.12). Szkic uzupełnienia gotowy: średnia 12 500 zł, „Poznaj Podkarpackie”, MSiT i partner ze stażem 2 lat. Czeka na wysłanie, nic nie powtarzać z pierwszego maila.
 - 28.12 15.15 **Rajd samochodowy**: uzupełnienie WYSŁANE za zgodą właściciela (bez nowych kwot). Pytania do klienta z terminem 30.12, w tym o partnera ze stażem 2 lat. Ceny Podkarpackie i MSiT tylko zaproponowane właścicielowi, niezatwierdzone.
 - 28.12 14.23 **SPLOT, szkoła włączająca (Szczecinek)**: mail z potwierdzeniem złożenia wysłał właściciel.
+- 28.12 ok. 16.10 **Nowa osoba na Messengerze**: pierwsza wiadomość to sam numer telefonu z prośbą o kontakt. Odpisane, że sprawy prowadzimy na piśmie, z pytaniem, o jakie dofinansowanie chodzi. Czekamy na odpowiedź.
