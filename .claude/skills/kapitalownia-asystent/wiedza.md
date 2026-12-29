@@ -76,6 +76,7 @@ SPLOT 2.0 (sprawdzone w regulaminie 4/SPLOT/GD/2026, 2.11.2026): 850 zł na star
 | Wniosek pracodawcy o środki z Krajowego Funduszu Szkoleniowego (KFS) | 690 zł netto | nie dotyczy | 690 zł |
 | Wniosek do Programów Ministra Kultury 2027 dla sektorów kreatywnych: Gry wideo, Moda, Design, Nowe media, dla firm (właściciel 16.12.2026) | 3500 zł netto | 3% netto przyznanej dotacji, po podpisaniu umowy z operatorem | 3500 zł netto plus 3% dotacji |
 | Wniosek do pozostałych Programów Ministra Kultury 2027 dla fundacji i stowarzyszeń, np. Muzyka, Taniec, Edukacja kulturalna (właściciel 16.12.2026, kwoty netto) | 1500 zł netto | 2,5% netto przyznanej dotacji, po podpisaniu umowy z operatorem | 1500 zł netto plus 2,5% netto dotacji |
+| Wniosek do pozostałych Programów Ministra Kultury 2027 dla zwykłych firm i domów kultury (właściciel 29.12.2026, kwota startowa brutto) | 1800 zł brutto | 2,5% przyznanej dotacji, po podpisaniu umowy z operatorem | 1800 zł brutto plus 2,5% dotacji |
 | Wniosek NIW PROO 1a ścieżka 1, 30 do 50 tys. zł (właściciel 6.11.2026, kwoty brutto) | 650 zł | 850 zł po przyznaniu dotacji | 1500 zł |
 | Wniosek NIW PROO 1a ścieżka 2 lub 3, 150 do 500 tys. zł (właściciel 6.11.2026, kwoty brutto) | 2250 zł | 1,5% przyznanej dotacji | 2250 zł plus 1,5% dotacji |
 | Wniosek NIW NOWEFIO 2027, 100 do 300 tys. zł (właściciel 6.11.2026, kwoty brutto) | 1500 zł | 1,5% przyznanej dotacji | 1500 zł plus 1,5% dotacji |
