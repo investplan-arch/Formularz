@@ -157,6 +157,8 @@ Te programy nie są w ofercie Kapitałowni, ale warto o nich wspomnieć klientow
 ## Wsparcie w starcie, stan na 26.10.2026 (strony pośredników, część stron niespójna)
 
 **NOWY NABÓR, małopolskie i podkarpackie: od 11.01.2027 godz. 8.00** (Fundacja Rozwoju Regionu Rabka i Rzeszowska Agencja Rozwoju Regionalnego, po 4 440 000 zł, do wyczerpania środków; status bezrobotnego daje umorzenie; sprawdzone 25.12.2026 na https://frrr.pl/projekty/wsparcie-w-starcie-3.html, kopia w regulaminy/wws3_frrr_2027/). W pozostałych regionach stan z 26.10, sprawdź przed odpowiedzią. Wtedy: żaden pośrednik nie miał otwartego naboru. Nabory w 2026 zamykały się w kilkanaście minut do jednego dnia.
+- **Śląskie i opolskie (Fundusz Górnośląski), sprawdzone 29.12.2026:** na stronie fgsa.pl formularz wniosku ma być dostępny od 11.01.2027 godz. 8.00, a w innym miejscu tej samej strony wisi stary komunikat o wstrzymaniu naboru. Przed podaniem klientowi sprawdź jeszcze raz.
+- **Świętokrzyskie, sprawdzone 29.12.2026:** ostatni nabór uzupełniający od 28.09.2026, zakończony po najwyżej dwóch dniach, nowego terminu brak (farr.pl).
 - Południe (śląskie, małopolskie, opolskie, podkarpackie, świętokrzyskie, łódzkie, FARR i partnerzy): nabór 28.09.2026 zamknięty 29.09. Fundusz Górnośląski (śląskie, opolskie) wstrzymany od 9.06.2026.
 - Lubelskie, mazowieckie, podlaskie (Lubelska Fundacja Rozwoju): 29.09.2026 od 8:30, wstrzymany o 9:20.
 - Łódzkie i mazowieckie (KSWP): nabór od 1.12.2025, wstrzymany tego samego dnia, brak nowych dat.
