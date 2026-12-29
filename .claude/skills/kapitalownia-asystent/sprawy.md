@@ -481,3 +481,4 @@ NIEOBSŁUŻONE, czeka na decyzję właściciela (stare komentarze, bez przycisku
 - 29.12 **CENA (właściciel)**: pozostałe programy Ministra Kultury dla zwykłych firm i domów kultury 1800 zł brutto na start + 2,5%. Wpisane do wiedza.md.
 - 29.12 Wpłata 850 zł z Acelatusa (SPLOT) potwierdzona na Messengerze 15.12, brakuje tylko faktury.
 - 29.12 ok. 15.00 **Fundacja taneczna z Katowic (Messenger)**: za zgodą właściciela WYSŁANA odmowa pracy za samą prowizję i cena 1800 zł brutto na start + 2,5% po podpisaniu umowy. Czekamy na decyzję, sami już nie piszemy.
+- 29.12 ok. 15.20 **Facebook, komentarze (polecenie właściciela)**: pod postami na naszej stronie brak komentarzy (sprawdzone 11 postów). Grupy i cudze strony wymagają Chrome, zadanie z faktami, smaczkami i wzorami jest na górze `ZADANIA_DLA_SESJI_CHROME.md`. Odpowiedzi bez „Dzień dobry”, publikacja bez pytania, najwyżej 12 dziennie.

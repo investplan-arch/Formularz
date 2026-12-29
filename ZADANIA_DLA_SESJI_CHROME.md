@@ -1,3 +1,57 @@
+# NAJPIERW TO (29.12.2026): odpowiedzi w grupach na Facebooku, polecenie właściciela, PUBLIKUJESZ BEZ PYTANIA
+
+Właściciel 29.12: „popracuj trochę na facebooku, poodpisuj na posty, komentarze odnośnie dotacji. odpowiedź musi być zawsze poprawna, zawsze nie ajajowa, tylko profesjonalna. bez dzień dobry na samym początku, tylko od razu odpowiedź. check twice fakty i to, jak piszesz.” To nie dotyczy listy z 20.12 (tamta jest zamknięta, nie wracać).
+
+**Kolejność**
+1. Nowe komentarze pod naszymi postami: https://www.facebook.com/groups/434338129371071/posts/1171964625608414/ (Edukacja kulturalna) i nowsze posty Kapitałowni w grupach. Każdemu, komu jeszcze nie odpisaliśmy, wysyłasz jedną pierwszą wiadomość na priv, a pod komentarzem piszesz „Napisaliśmy na priv, wiadomość może być w prośbach o wiadomość.”
+2. Cudze posty i komentarze z ostatnich 14 dni, w grupach i na publicznych stronach (portale o dotacjach, organizacje, domy kultury, izby, gminy). Właściciel: „masz odpisywać na komentarze w grupach, stronkach, odnośnie dotacji, tam gdzie można klienta zdobyć albo wykazać się wiedzą, smaczkami”. Dwa rodzaje:
+   a) ktoś szuka pieniędzy, pyta o warunki albo potrzebuje pomocy z wnioskiem, także w komentarzu pod cudzym postem,
+   b) trwa rozmowa o programie z tabeli i możemy dodać jeden smaczek z regulaminu, którego nikt nie podał.
+   Najwyżej 12 komentarzy dziennie, najnowsze najpierw, 5–10 minut odstępu, najwyżej 2 w jednej grupie.
+3. Pomijasz własne reklamy firm doradczych, grupy zakazujące reklam i dyskusje, w których Kapitałownia już pisała. Prostujesz fakt, nigdy osobę.
+
+**Zasady pisania**
+- Od razu odpowiedź, bez „Dzień dobry” i bez „dziękujemy za komentarz”. 2–3 krótkie zdania, język jak w `styl.md`.
+- Pierwsze zdanie odpowiada na pytanie tej osoby. Potem jeden warunek, na którym ludzie tracą wniosek. Na końcu jedno pytanie albo zaproszenie na priv.
+- Każdy komentarz inny, pod konkretny post. Teksty niżej to wzory, nie do wklejania bez zmian.
+- Bez cen, bez obietnic, bez dwukropków, myślników i emoji. Bez „chętnie pomożemy”, „śmiało”, „proszę dać znać”, „warto pamiętać”, „zwykle”.
+- Pod cudzym postem na końcu link do pasującej podstrony (zasada z `posty.md`), o ile regulamin grupy pozwala na linki.
+- Zawsze jako strona Kapitałownia, nigdy z prywatnego profilu. Na priv tylko do osób, które skomentowały NASZ post.
+
+**Sprawdzenie dwa razy przed każdym komentarzem**
+1. Fakt: porównaj z tabelą niżej i z plikiem źródłowym. Inny program, urząd albo gmina oznacza, że sprawdzasz u źródła. Gdy się nie da, piszesz bez liczb.
+2. Tekst: przeczytaj na głos. Czy odpowiada na to pytanie i czy brzmi jak człowiek? Potem `python3 narzedzia/fakt.py sprawdz --mail grupa "tekst"`.
+
+**Fakty sprawdzone 29.12.2026**
+
+| Program | Co wolno napisać | Źródło w skillu |
+|---|---|---|
+| Edukacja kulturalna 2027 | 50 000–300 000 zł, do 18.01.2027, fundacje, stowarzyszenia, firmy z CEIDG albo KRS, samorządowe instytucje kultury. Osoba prywatna bez firmy nie. Właściciel JDG nie zapłaci sobie z dotacji. Kultura ludowa wyłączona. Zalecane do 80% budżetu, to nie jest warunek | `regulaminy/mkidn_2027_edukacja_kulturalna_regulamin.txt` |
+| Kultura ludowa i tradycyjna 2027 | 25 000–300 000 zł, do 18.01.2027 | `regulaminy/mkidn_2027_kultura_ludowa*` |
+| FEnIKS dla POZ | do 300 tys. zł przy maks. 5 000 pacjentów, do 450 tys. zł przy 5 001–10 000, do 600 tys. zł powyżej, do 7.01.2027 godz. 23.59, bez wkładu własnego | `kompendium_feniks_poz.md` |
+| Wsparcie w starcie | pożyczka 0,25%, spłata do 7 lat. Małopolskie i podkarpackie od 11.01.2027 godz. 8.00. Inne regiony sprawdzić | `przepisy.md`, `nabory.md` |
+| Dotacja z urzędu pracy | dla bezrobotnych, etat i zlecenie wykluczają status, bez firmy (także zawieszonej) w ostatnich 12 miesiącach. Kwotę ustala urząd | `przepisy.md` |
+| SPLOT 2.0, PROO, NOWEFIO | nabory zamknięte, nie polecać | `nabory.md` |
+
+**Smaczki, każdy sprawdzony w regulaminie**
+- Programy Ministra Kultury: kto złoży wniosek do 4 stycznia, dostanie listę błędów formalnych i może je poprawić przed końcem naboru 18 stycznia (ogłoszenie, `regulaminy/mkidn_2027_design_regulamin.txt:582`).
+- Edukacja kulturalna: szkoła tańca na JDG nie wpisze honorarium właściciela do dotacji (`mkidn_2027_edukacja_kulturalna_regulamin.txt:494`).
+- Edukacja kulturalna: z dotacji nie kupi się środków trwałych, bez względu na cenę (ten sam plik, 517).
+- Infrastruktura kultury wyłącza domy i ośrodki kultury, mają osobny program Infrastruktura domów kultury (`mkidn_2027_infrastruktura_kultury_regulamin.txt:84`).
+- Mistrz tradycji (Kultura ludowa): zalecana dotacja sięga 100% budżetu, od 20 000 do 30 000 zł (`mkidn_2027_kultura_ludowa*`, sekcja C.1.2).
+- FEnIKS dla POZ: sam sprzęt IT z oprogramowaniem nie przejdzie, nie może to być 100% wydatków (`kompendium_feniks_poz.md:40`). Na uzupełnienia są 3 dni robocze, także w święta (tamże, 204).
+- Wsparcie w starcie: zawieszona firma w ostatnich 12 miesiącach też blokuje wniosek (`wws_regulamin_nr3_FERS.txt:436`).
+
+**Wzory**
+- Etat i własna firma: „Przy umowie o pracę dotacja z urzędu pracy odpada, bo trzeba mieć status osoby bezrobotnej. Zostaje pożyczka Wsparcie w starcie na 0,25%, o ile średni przychód z trzech miesięcy nie przekracza przeciętnego wynagrodzenia. W jakim województwie ma działać firma?”
+- Firma zawieszona, pytanie o dotację na start: „Zawieszona działalność też blokuje dotację z urzędu pracy. Od jej zamknięcia musi minąć 12 miesięcy. Od kiedy firma jest zawieszona i czego dotyczy nowy pomysł?”
+- Małopolska albo Podkarpacie, start firmy: „W Małopolsce i na Podkarpaciu nabór na pożyczkę Wsparcie w starcie rusza 11 stycznia o 8.00 i trwa do wyczerpania pieniędzy. Biznesplan trzeba więc mieć gotowy wcześniej. Na co miałaby pójść pożyczka?”
+- Zajęcia taneczne, teatralne, muzyczne: „Takie zajęcia mogą dostać dotację z Edukacji kulturalnej, od 50 000 do 300 000 zł, jeśli uczestnicy sami tworzą, a nie tylko oglądają. Wnioski są przyjmowane do 18 stycznia. Prowadzi to fundacja, stowarzyszenie czy firma?”
+- Rękodzieło ludowe, folklor: „Edukacja kulturalna wyklucza kulturę ludową, dlatego lepszy będzie program Kultura ludowa i tradycyjna. Daje od 25 000 do 300 000 zł, a nabór trwa do 18 stycznia. Kto składałby wniosek?”
+- Przychodnia POZ: „Limit zależy od listy aktywnej, a do 5 000 pacjentów to 300 tys. zł. Wnioski NFZ przyjmuje do 7 stycznia do 23.59, wkład własny nie jest wymagany. Ilu pacjentów ma przychodnia?”
+
+**Po pracy:** dopisz w `sprawy.md` link do posta, treść i godzinę, bez nazwisk, oznacz to zadanie jako ZROBIONE i wypchnij na `koordynacja-grupy`. Dalsze rozmowy na Messengerze prowadzi tylko sesja session_01CZYHfPgv9UusvTnPrbwP29.
+
 # NAJPIERW TO (20.12.2026 ok. 16.30): ok. 10 komentarzy z pazurem pod postami o MKiDN 2027, FEnIKS POZ i SPLOT, NAJPIERW DO AKCEPTACJI
 
 **ZAMKNIĘTE 26.12.2026 ok. 22.50: właściciel wybrał „Nic nie publikuj”. Żaden z 10 komentarzy z `marketing/komentarze-2012/lista.md` nie został i nie będzie opublikowany. Nie wracać do tej listy bez nowego polecenia.**
