@@ -480,3 +480,4 @@ NIEOBSŁUŻONE, czeka na decyzję właściciela (stare komentarze, bez przycisku
 - 29.12 ok. 15.10 **Edukacja kulturalna, fundacja z Długołęki (seniorzy i dzieci, umowa z 22.12)**: WYSŁANE przypomnienie mailem na polecenie właściciela: umowa, wpłata, odpowiedzi, komplet do 8.01. Sprostowane, że wkład 12 500 zł jest zalecany, nie konieczny. Kwoty opłaty w mailu nie ma, umowa mówi 1845 zł brutto. Do potwierdzenia, czy nowe 1800 zł brutto dotyczy też tej fundacji.
 - 29.12 **CENA (właściciel)**: pozostałe programy Ministra Kultury dla zwykłych firm i domów kultury 1800 zł brutto na start + 2,5%. Wpisane do wiedza.md.
 - 29.12 Wpłata 850 zł z Acelatusa (SPLOT) potwierdzona na Messengerze 15.12, brakuje tylko faktury.
+- 29.12 ok. 15.00 **Fundacja taneczna z Katowic (Messenger)**: za zgodą właściciela WYSŁANA odmowa pracy za samą prowizję i cena 1800 zł brutto na start + 2,5% po podpisaniu umowy. Czekamy na decyzję, sami już nie piszemy.
