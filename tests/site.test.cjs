@@ -272,6 +272,9 @@ test('zgłoszenie z formularza MKiDN 2027 ma w temacie program i wynik', async (
   assert.equal(m.subject, '[TEST] MKiDN 2027, Gry wideo, kwalifikuje się: Firma lub spółka, mazowieckie');
   assert.match(m.body, /Program MKiDN 2027: Gry wideo/);
   assert.match(m.body, /Źródło zgłoszenia: mkidn-strona-mkidn/);
+  r = await post({ ...wspolne, rodzaj: 'ngo', ngo_forma: 'Fundacja albo stowarzyszenie', ngo_staz: 'Działalność: Tak, aktywna', ngo_obszar: 'MKiDN 2027, Edukacja kulturalna', mkidn_program: 'Edukacja kulturalna', mkidn_wynik: 'do sprawdzenia' });
+  assert.equal(r.status, 200);
+  assert.equal(lastMail().subject, '[TEST] MKiDN 2027, Edukacja kulturalna, do sprawdzenia: Fundacja lub stowarzyszenie, mazowieckie');
   // wartości spoza listy nie trafiają do tematu
   r = await post({ ...wspolne, mkidn_program: 'Cokolwiek', mkidn_wynik: 'wygrana' });
   assert.equal(r.status, 200);

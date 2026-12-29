@@ -141,7 +141,7 @@ if (($_POST['powiadomienia'] ?? '') === 'tak') $rows['Zgoda na e-maile o naborac
 // Formularz kwalifikacyjny MKiDN 2027 (formularz.kapitalownia.pl/mkidn/): program i wynik trafiają do tematu maila.
 // Pola są opcjonalne i przyjmują tylko wartości z list, więc zwykłe zgłoszenia działają bez zmian.
 $mkidnProgram = oneLine(clean('mkidn_program', 40));
-if (!in_array($mkidnProgram, ['Gry wideo', 'Moda', 'Design', 'Nowe media', 'inny program'], true)) $mkidnProgram = '';
+if (!in_array($mkidnProgram, ['Gry wideo', 'Moda', 'Design', 'Nowe media', 'Edukacja kulturalna', 'inny program'], true)) $mkidnProgram = '';
 $mkidnWynik = oneLine(clean('mkidn_wynik', 40));
 if (!in_array($mkidnWynik, ['kwalifikuje się', 'do sprawdzenia', 'nie kwalifikuje się'], true)) $mkidnWynik = '';
 if ($mkidnProgram !== '') {
