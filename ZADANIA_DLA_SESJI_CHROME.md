@@ -1,4 +1,6 @@
-# NAJPIERW TO (29.12.2026): odpowiedzi w grupach na Facebooku, polecenie właściciela, PUBLIKUJESZ BEZ PYTANIA
+# ZROBIONE 29.12.2026 ok. 17.40: odpowiedzi w grupach na Facebooku (polecenie właściciela)
+
+**ZROBIONE (sesja z Chrome na Macu).** 9 odpowiedzi pod naszym postem i 8 komentarzy pod cudzymi postami, linki i treść w `sprawy.md`. Nie wykonywać drugi raz.
 
 Właściciel 29.12: „popracuj trochę na facebooku, poodpisuj na posty, komentarze odnośnie dotacji. odpowiedź musi być zawsze poprawna, zawsze nie ajajowa, tylko profesjonalna. bez dzień dobry na samym początku, tylko od razu odpowiedź. check twice fakty i to, jak piszesz.” To nie dotyczy listy z 20.12 (tamta jest zamknięta, nie wracać).
 
