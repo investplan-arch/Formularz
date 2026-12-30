@@ -197,3 +197,7 @@ Formularz „Powiadom mnie” na stronach /nabory/ wysyła mail z tematem „Ale
 ## FEWM 11.01 Infrastruktura kultury, Schemat A (warmińsko-mazurskie), sprawdzone 30.12.2026
 
 Nabór FEWM.11.01-IZ.00-001/27 od 18.01.2027 do 26.02.2027, pula 16 mln zł, wyniki lipiec 2027. Samorządy, samorządowe instytucje kultury i NGO działające w kulturze według statutu. Firmy nie mogą być wnioskodawcą ani partnerem. Minimalna wartość projektu 1 000 000 zł, dofinansowanie do 85%, wkład co najmniej 15%. Wyposażenie pracowni fotograficznych, filmowych, multimedialnych, sal wystawowych i teatralnych, przebudowa i remont istniejących obiektów. Bez wynagrodzeń, kosztów pośrednich, pojazdów i kosztów przygotowania wniosku (biznesplan do 10 000 zł). Technologie cyfrowe, monitoring i teren razem do 50% kosztów. Co najmniej 80% czasu lub powierzchni na kulturę, trwałość 5 lat (MŚP 3 lata), prawo do nieruchomości na ten czas. Możliwe zaliczki. Regulamin i kryteria: `regulaminy/fewm_11_01_*`, strona https://funduszeeuropejskie.warmia.mazury.pl/nabory/370
+
+## Kultura dostępna MKiDN 2027, uzupełnienie 30.12.2026
+
+Wstęp na działanie może być płatny, ale najwyżej 15 zł za osobę. Wkładu rzeczowego i pracy wolontariuszy nie wlicza się do wkładu, barter tylko ujęty w księgach. Wystarczy jeden rodzaj zadania, wyjazdy albo dostosowanie oferty. Spektakl musi być wyprodukowany przed rozpoczęciem zadania. Źródło: `regulaminy/mkidn_2027_kultura_dostepna_regulamin.txt`, linie 95–143, 368–389 i 563–574.
