@@ -1,3 +1,46 @@
+# DO ZROBIENIA 30.12.2026: komentarze w grupach na Facebooku (polecenie właściciela)
+
+Właściciel 30.12: „teraz komentarze i osoby, którym nie odpisaliśmy z naszych postów na grupach, przy okazji znowu popublikujesz komentarze pod postami, prompt jak wczoraj. Stosuj się do wszystkich zasad, zawsze check twice.” Zgoda na publikację bez pytania o każdy komentarz i na jedną pierwszą wiadomość na priv do osób, które skomentowały NASZ post. Wykonuje tylko sesja z rozszerzeniem Chrome.
+
+**Zasady pisania, sprawdzenie dwa razy, tabela faktów, smaczki i wzory** są niżej, w zadaniu z 29.12. Obowiązują wszystkie, z poprawkami z tej sekcji. Zadania z 29.12 i z 20.12 są zamknięte, nie wykonuj ich ponownie.
+
+**Krok 1. Nasze posty w grupach, najpierw to**
+1. Jako strona Kapitałownia otwórz https://www.facebook.com/groups/434338129371071/posts/1171964625608414/ i każdy inny nasz post w grupach. Ustaw „Wszystkie komentarze” i rozwiń odpowiedzi.
+2. Spisz osoby, pod których komentarzem nie ma naszej odpowiedzi, oraz te, które odpisały na naszą odpowiedź.
+3. Każdą osobę sprawdź w Messengerze strony po imieniu i nazwisku. Jest wątek z naszą wiadomością, to nie piszesz drugi raz na priv.
+4. Nie ma wątku, to wysyłasz jedną pierwszą wiadomość do 220 znaków i 2 zdań. Zaczyna się od „Dzień dobry”, odpowiada na jej komentarz, kończy jednym pytaniem, bez ceny.
+5. Pod komentarzem piszesz jedno zdanie, że napisaliśmy na priv i wiadomość może być w prośbach o wiadomość. Za każdym razem innymi słowami.
+6. Gdy Facebook nie pozwala wysłać privu, odpowiadasz merytorycznie pod komentarzem i prosisz o wiadomość przez profil Kapitałownia.
+
+Czeka na pewno komentarz stowarzyszenia z młodzieżową orkiestrą dętą (warsztaty w Bułgarii i festiwal). Gotowy priv, jeśli nadal nie ma wątku:
+> Dzień dobry, tydzień warsztatów orkiestry z koncertem na koniec pasuje do Edukacji kulturalnej, jeśli odbędzie się w Polsce. Czy taki wariant wchodzi w grę, bo wyjazdu do Bułgarii ten program nie obejmie?
+
+**Krok 2. Odpowiedzi na nasze wczorajsze komentarze.** Otwórz 8 cudzych postów z listy w `sprawy.md` (wpis „29.12 15.20–17.40 Facebook”). Gdy ktoś odpisał, odpowiadasz publicznie w tym samym wątku. Gdy nikt nie odpisał, nic nie dodajesz.
+
+**Krok 3. Nowe komentarze pod cudzymi postami.** Posty z ostatnich 14 dni, najnowsze najpierw, inne niż wczoraj. Najwyżej 12 dziennie, najwyżej 2 w jednej grupie, 5–10 minut odstępu między komentarzami. Pomijasz reklamy firm doradczych, grupy z zakazem reklam i posty, pod którymi Kapitałownia już pisała. Pod cudzym postem nie piszesz do nikogo na priv.
+Pomijasz też grupę „Dotacje z Urzędu Pracy i UE” (limit treści czekających na zatwierdzenie).
+
+**Fakty sprawdzone 30.12.2026, uzupełnienie tabeli z 29.12**
+
+| Program | Co wolno napisać | Źródło w skillu |
+|---|---|---|
+| Aktywne Ligi Amatorskie (Ministerstwo Sportu) | do 100 000 zł, do 20.01.2027 godz. 16.15. Organizacja pożytku z kulturą fizyczną i sportem w statucie. Jedna dyscyplina, osoby powyżej 18 lat, liga prowadzona już w roku poprzednim. Zawodnicy z licencją najwyżej 1/3. Wkład min. 5% | `regulaminy/msit_aktywni_2027_2028_program.txt:84-88`, `nabory.md` |
+| Aktywny Senior i Aktywni Lokalnie | nabór jeszcze nieotwarty, bez daty | `nabory.md` |
+| Aktywni Seniorzy, Priorytet I | do 12.01.2027, od 100 000 do 250 000 zł na rok, seniorzy w statucie, pilotaż w co najmniej 3 województwach | `nabory.md` |
+| Start firmy, LGD Ziemia Chełmońskiego | do 100 000 zł, 30.12.2026–10.02.2027, tylko mieszkańcy wiejskiego obszaru tej LGD, bez firmy przez ostatni rok | `nabory.md` |
+| Wsparcie w starcie | datę 11.01.2027 podajesz tylko dla małopolskiego i podkarpackiego. Śląskie i opolskie „w styczniu, dokładny termin trzeba sprawdzić”. Reszta bez daty | `nabory.md:169-170` |
+| Fundacja PZU | nabór kończy się 31.12.2026, nie polecać | `nabory.md` |
+| Lista błędów po złożeniu do 4 stycznia | dotyczy wszystkich programów ministra, ale zostało kilka dni. Podajesz tylko komuś, kto ma już gotowy wniosek | `regulaminy/mkidn_2027_design_regulamin.txt:582` |
+
+Inny program, gmina albo urząd to nowe sprawdzenie u źródła tego samego dnia. Gdy się nie da, piszesz bez liczb i bez dat.
+
+**Przed każdym komentarzem i privem**
+1. Fakt sprawdzasz w tabeli i w pliku źródłowym.
+2. Tekst sprawdzasz przez `python3 narzedzia/fakt.py sprawdz --mail grupa "tekst"`, potem czytasz całość jeszcze raz. Od razu odpowiedź, bez ceny, dwukropków, myślników i emoji. „Dzień dobry” tylko na priv.
+3. Upewniasz się, że piszesz jako Kapitałownia, a nie z prywatnego profilu.
+
+**Po pracy:** w `sprawy.md` dopisz linki, treść i godziny bez nazwisk, oznacz to zadanie jako ZROBIONE, wypchnij na `koordynacja-grupy`. Właścicielowi podaj linki i treść oraz listę osób, do których poszedł priv. Dalsze rozmowy na Messengerze prowadzi tylko session_01CZYHfPgv9UusvTnPrbwP29.
+
 # ZROBIONE 29.12.2026 ok. 17.40: odpowiedzi w grupach na Facebooku (polecenie właściciela)
 
 **ZROBIONE (sesja z Chrome na Macu).** 9 odpowiedzi pod naszym postem i 8 komentarzy pod cudzymi postami, linki i treść w `sprawy.md`. Nie wykonywać drugi raz.
