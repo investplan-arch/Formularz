@@ -1,0 +1,2454 @@
+ REGULAMIN OTWARTEGO KONKURSU OFERT
+w ramach programu wieloletniego na rzecz Osób Starszych „Aktywni Seniorzy – ASY" na
+ lata 2026-2030
+ PRIORYTET I
+ Rozwój strategicznych koncepcji w zakresie polityki senioralnej
+ Edycje 2027-2028
+ Warszawa, 2026 r.
+ Spis treści
+Definicje i skróty ..........................................................................................................................5
+ CZĘŚĆ A - ZASADY PRZYZNAWANIA DOTACJI....................................................................................7
+I. Informacje ogólne .....................................................................................................................7
+ 1. Cel konkursu............................................................................................................................7
+ 2. Adresaci (beneficjenci ostateczni)...........................................................................................8
+ 3. Podmioty uprawnione do udziału w Konkursie (Oferenci) .....................................................8
+ 4. Partnerstwo...........................................................................................................................10
+ 5. Oferta wspólna......................................................................................................................12
+II. Zasady finansowania i realizacji zadań publicznych ................................................................13
+ 1. Budżet i źródła finansowania – Priorytet I.................................................................................13
+ 2. Wysokość dotacji i rachunek bankowy......................................................................................14
+ 3. Przeznaczenie środków Programu.............................................................................................15
+ 4. Terminy realizacji zadania publicznego .....................................................................................16
+ 5. Wkład własny ........................................................................................................................17
+ 6. Wydatki kwalifikowalne ........................................................................................................23
+ 7. Wydatki niekwalifikowalne ...................................................................................................28
+ 8. Podatek od towarów i usług (VAT)........................................................................................29
+III. Zasady ubiegania się o dotację ..............................................................................................30
+ 1. Ogłoszenie konkursu .................................................................................................................30
+ 2. Sposób składania Oferty........................................................................................................30
+ 3. Zakres Oferty.........................................................................................................................31
+ 4. Załączniki i oświadczenia do Ofert ........................................................................................32
+IV. Postępowanie kwalifikacyjne oraz kryteria wyboru Ofert......................................................34
+ 1. Kryteria oceny formalnej ...........................................................................................................34
+ 2. Kryteria oceny merytorycznej....................................................................................................34
+ 3. Kryteria dodatkowe ...................................................................................................................39
+ 4. Punktacja Oferty........................................................................................................................40
+V. Procedura wyboru Ofert i termin wyboru ..............................................................................41
+ 1. Ocena formalna Ofert................................................................................................................41
+ 2. Ocena merytoryczna..................................................................................................................41
+ 3. Rekomendacje i tryb stosowany przy wyborze Ofert ................................................................41
+ 4. Ogłoszenie wyników ..................................................................................................................43
+ 5. Brak trybu odwoławczego.....................................................................................................44
+VI. Dofinansowanie zadania .......................................................................................................44
+ 1. Analiza kalkulacji przewidywanych kosztów i harmonogramu oraz zalecenia dotyczące
+ ustalenia ostatecznej wersji załączników do Umowy ...........................................................44
+ 2. Zmiany w zakresie danych Oferenta oraz części merytorycznej Oferty ....................................45
+ 3. Złożenie projektu Umowy wraz z załącznikami .........................................................................46
+ 4. Zawarcie Umowy .......................................................................................................................47
+ 5. Przekazanie środków dotacji na realizację zadania publicznego...........................................48
+VII. Realizacja dofinansowanych projektów ...............................................................................49
+ 1. Przetwarzanie danych osobowych beneficjentów oraz osób zaangażowanych w realizację
+ projektów ..............................................................................................................................49
+ 2. Promocja Programu w ramach uzyskanego wsparcia ...............................................................49
+ 3. Zapewnienie dostępności osobom ze szczególnymi potrzebami ..............................................50
+ 4. Dopuszczalność zmian w kalkulacji przewidywanych kosztów podczas realizacji projektu ......50
+ 5. Zasady zmiany treści Umowy i załączników ..........................................................................51
+ 6. Zakres i metody monitoringów projektów............................................................................51
+VIII. Środki uwolnione ................................................................................................................51
+IX. Informacje końcowe..............................................................................................................52
+ CZĘŚĆ B – SPRAWOZDAWCZOŚĆ I ROZLICZENIE DOTACJI ..............................................................53
+I. Zasady rozliczania dotacji ........................................................................................................53
+ 1. Ogólne zasady rozliczania dotacji ..............................................................................................53
+ 2. Termin rozliczenia przyznanej dotacji .......................................................................................53
+ 3. Dokumentacja finansowo-księgowa i zasady jej przechowywania...........................................54
+ 4. Rozliczenie przychodów uzyskanych podczas realizacji zadania publicznego ...........................56
+ 5. Sprawozdanie z wykonania zadania publicznego..................................................................56
+II. Kontrola realizacji zadania publicznego ..................................................................................57
+ 1. Zatwierdzenie sprawozdania .....................................................................................................57
+ 2. Konsekwencje stwierdzonych uchybień i nieprawidłowości.................................................57
+ 3. Rodzaje kontroli ....................................................................................................................58
+III. Klauzula RODO......................................................................................................................58
+ CZĘŚĆ C – ZAŁĄCZNIKI.....................................................................................................................61
+Załącznik nr 1 - Ramowy wzór umowy o partnerstwo.................................................................61
+Załącznik nr 2 - Ramowy wzór umowy ws. oferty wspólnej ........................................................65
+Załącznik nr 3 - Wzór karty oceny formalnej ...............................................................................69
+Załącznik nr 4 - Wzór karty oceny merytorycznej........................................................................70
+Załącznik nr 5 - Ramowy wzór porozumienia o wykonywaniu świadczeń wolontariackich..........78
+Załącznik nr 6 - Karta ewidencji czasu pracy wolontariusza.........................................................82
+Załącznik nr 7 - Lista obecności...................................................................................................83
+Definicje i skróty
+Ilekroć w Regulaminie jest mowa o:
+1. Programie ASY (Programie) – rozumie się przez to program wieloletni na rzecz Osób
+ Starszych „Aktywni Seniorzy – ASY" na lata 2026-2030 ustanowiony uchwałą nr 176
+ Rady Ministrów z dnia 12 grudnia 2025 r. (M. P. z 2025 r. poz. 1255, z 2026 r. poz.
+ 1233);
+2. Beneficjencie – rozumie się przez to Zleceniobiorcę, który otrzymał dofinansowanie
+ na realizację zadania publicznego zleconego w ramach Programu na podstawie
+ Umowy;
+3. Beneficjentach ostatecznych – rozumie się przez to osoby starsze, zgodnie z definicją
+ z ustawy z dnia 11 czerwca 2026 r. o osobach starszych i koordynacji opieki
+ długoterminowej (Dz.U. poz. 986) czyli osoby w wieku 60 i więcej lat objęte
+ działaniami przy realizacji zleconego zadania publicznego w ramach Priorytetu
+ I Programu. Beneficjentami ostatecznymi są osoby, które w dniu przystępowania do
+ projektu ukończyły 60 rok życia;
+4. Generatorze Ofert (GO) – rozumie się przez to narzędzie teleinformatyczne
+ umożliwiające Oferentowi utworzenie indywidualnego profilu w systemie
+ informatycznym właściwym dla składania i gromadzenia Ofert w ramach Programu
+ (dostępnym w Internecie https://generator.senior.gov.pl oraz przygotowanie,
+ złożenie i obsługę Oferty w ramach Konkursu;
+5. Instytucji Zarządzającej (IZ) – rozumie się przez to Kancelarię Prezesa Rady Ministrów
+ (KPRM) - Departament Polityki Senioralnej;
+6. Komisji - rozumie się przez to komisję konkursową do opiniowania Ofert w Konkursie,
+ o której mowa w art. 15 ust. 2a ustawy o działalności pożytku publicznego i o
+ wolontariacie;
+7. Konkursie - rozumie się przez to otwarty konkurs ofert realizacji zadania publicznego
+ w ramach Programu wieloletniego na rzecz Osób Starszych „Aktywni Seniorzy – ASY"
+ na lata 2026-2030, Edycje 2027-2028;
+8. Ofercie - rozumie się przez to ofertę realizacji zadania publicznego, złożonej
+ w odpowiedzi na ogłoszenie Konkursu w wersji elektronicznej za pośrednictwem GO
+ i w formie pisemnej na wezwanie IZ pod rygorem odrzucenia; wzór oferty realizacji
+ zadania publicznego zamieszczono w GO;
+9. Zaktualizowanej Ofercie - rozumie się przez to Ofertę zmodyfikowaną w związku
+ z opinią sformułowaną przez Komisję i w jej zakresie, złożoną w wersji elektronicznej
+ za pośrednictwem GO i w formie pisemnej na wezwanie IZ przed zawarciem Umowy,
+ pod rygorem odmowy zawarcia Umowy;
+10. Oferencie – rozumie się przez to organizację pozarządową oraz podmiot wymieniony
+ w art. 3 ust. 3 ustawy o działalności pożytku publicznego i o wolontariacie składającą
+ bądź składający Ofertę w Konkursie w ramach Priorytetu I Programu;
+11. Opiekunie – rozumie się przez to pracownika IZ, który jest odpowiedzialny za
+ przygotowanie projektu Umowy, monitoring i rozliczenie Projektu;
+12. Osobach starszych - rozumie się przez to osoby starsze w rozumieniu art. 2 pkt 7
+ ustawy z dnia 11 czerwca 2026 r. i koordynacji opieki długoterminowej;
+13. Projekcie – rozumie się przez to zadanie publiczne zlecone w ramach Programu na
+ podstawie Umowy wskazane w Ofercie z uwzględnieniem Zaktualizowanej Oferty;
+14. Regulaminie – rozumie się przez to niniejszy Regulamin otwartego konkursu ofert
+ w ramach programu wieloletniego na rzecz Osób Starszych „Aktywni Seniorzy-ASY”
+ na lata 2026-2030, Priorytet I Rozwój strategicznych koncepcji w zakresie polityki
+ senioralnej, Edycje 2027-2028;
+15. Terminie realizacji zadania publicznego – rozumie się przez to okres, w którym
+ realizowane są działania przewidziane w harmonogramie ujętym w Ofercie oraz
+ zaciągane są zobowiązania związane z realizacją zadania publicznego.
+16. Umowie – rozumie się przez to umowę o realizację zadania publicznego zleconego
+ w ramach Programu, zawartą pomiędzy Skarbem Państwa - Kancelarią Prezesa Rady
+ Ministrów realizującą zadania z zakresu obsługi Pełnomocnika Rządu do spraw
+ Polityki Senioralnej a Oferentem (Zleceniobiorcą), którego Oferta realizacji zadania
+ publicznego została przyjęta do realizacji z uwzględnieniem Zaktualizowanej Oferty;
+17. Ustawie o działalności pożytku publicznego i o wolontariacie – rozumie się przez to
+ ustawę z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego
+ i o wolontariacie (Dz. U. z 2025 r. poz. 1338, z późn. zm.);
+18. Ustawie o finansach publicznych – rozumie się przez to ustawę z dnia 27 sierpnia
+ 2009 r. o finansach publicznych (Dz. U. z 2026 r. poz. 1447);
+19. Zleceniobiorcy – rozumie się przez to organizację pozarządową oraz podmiot
+ wymieniony w art. 3 ust. 3 ustawy o działalności pożytku publicznego
+ i o wolontariacie, z którym została zawarta Umowa;
+20. Zleceniodawcy – rozumie się przez to Skarb Państwa reprezentowany przez
+ Kancelarię Prezesa Rady Ministrów w imieniu której działa dysponent części 16
+ budżetu państwa – Szef Kancelarii Prezesa Rady Ministrów, który zgodnie
+ z Programem zawarł Umowę ze Zleceniobiorcą.
+CZĘŚĆ A - ZASADY PRZYZNAWANIA DOTACJI
+ I. Informacje ogólne
+Złożenie Oferty w ramach Priorytetu I Programu w odpowiedzi na ogłoszenie Konkursu
+oznacza akceptację Regulaminu. Dotyczy to również akceptacji wymogu wypełnienia
+i przesłania elektronicznej wersji Oferty w Generatorze Ofert dostępnym na stronie
+internetowej generator.senior.gov.pl.
+Celem strategicznym Programu jest poprawa jakości i poziomu życia osób starszych przez
+ich aktywne uczestnictwo w życiu społecznym i edukację.
+1. Cel konkursu
+Celem Priorytetu I jest wspieranie projektowania, opracowywania i rozwoju
+innowacyjnych koncepcji oraz rozwiązań w obszarze polityki senioralnej, które
+odpowiadają na aktualne i przyszłe potrzeby osób starszych oraz mogą znaleźć
+zastosowanie w skali ogólnopolskiej.
+Priorytet I służy wypracowywaniu nowych, uniwersalnych rozwiązań, opartych na
+innowacyjnych koncepcjach, wspierających aktywne starzenie się społeczeństwa,
+poprawę jakości życia osób starszych oraz zwiększenie ich uczestnictwa w życiu
+społecznym. Szczególne znaczenie mają przedsięwzięcia uwzględniające zmieniającą się
+sytuację demograficzną i prognozy demograficzne. Projekt powinien uwzględniać z tym
+związane zróżnicowane potrzeby osób starszych oraz wyzwania w zapewnianiu
+warunków godnego i zdrowego starzenia się.
+W ramach Priorytetu I zakłada się wspieranie przedsięwzięć, których rezultaty będą
+mogły zostać wykorzystane w kształtowaniu i realizacji polityki senioralnej,
+w szczególności przez administrację publiczną, organizacje pozarządowe oraz inne
+podmioty działające na rzecz osób starszych.
+Ogłaszany konkurs ma na celu dofinansowanie 2-letnich projektów uwzględniających:
+1) opracowanie co najmniej dwóch innowacyjnych koncepcji wraz z uniwersalnymi
+ rozwiązaniami wdrożeniowymi w zakresie polityki senioralnej,
+2) potencjał realizacji koncepcji w skali ogólnopolskiej,
+3) przeprowadzenie weryfikacji innowacyjnych koncepcji przez pilotaż każdego
+ z uniwersalnych rozwiązań w co najmniej 3 województwach,
+4) opracowanie dokumentu dla każdego uniwersalnego rozwiązania realizującego
+ innowacyjną koncepcję, określającego w szczególności sposób jego wdrażania i oceny
+ skutków,
+5) udział osób w wieku 60 lat i więcej w procesie tworzenia uniwersalnych rozwiązań
+ realizujących innowacyjne koncepcje oraz w ich pilotażu i procesie ewaluacji.
+Realizacja zadania publicznego powinna prowadzić do stworzenia co najmniej jednej
+strategicznej koncepcji w zakresie polityki senioralnej dla każdego roku realizacji
+zadania.
+2. Adresaci (beneficjenci ostateczni)
+Ostatecznymi beneficjentami dofinansowanych projektów będą osoby starsze, zgodnie
+z definicją z ustawy z dnia 11 czerwca 2026 r. o osobach starszych i koordynacji opieki
+długoterminowej (Dz. U. poz. 986), czyli osoby w wieku 60 i więcej lat. Program będzie
+także oddziaływał na opiekunów osób starszych.
+3. Podmioty uprawnione do udziału w Konkursie (Oferenci)
+Uprawnionymi do złożenia Oferty w ramach Konkursu, są organizacje pozarządowe,
+w rozumieniu art. 3 ust. 2 ustawy o działalności pożytku publicznego i o wolontariacie,
+oraz podmioty wskazane w art. 3 ust. 3 ustawy o działalności pożytku publicznego
+i o wolontariacie, które w ramach celów statutowych prowadzą działalność na rzecz osób
+starszych. Prowadzenie działalności we wskazanym obszarze będzie weryfikowane
+wyłącznie na podstawie dokumentów załączonych do Oferty.
+1) Oddziały terenowe:
+ a) Oddziały terenowe organizacji nieposiadające osobowości prawnej nie mogą
+ składać wniosków samodzielnie. Wniosek w takim przypadku składa właściwy
+ organ organizacji uprawniony do jej reprezentowania, nie zaś jej oddział
+ terenowy.
+ b) Organizacja posiadająca oddziały terenowe nieposiadające osobowości
+ prawnej może złożyć w konkursie nie więcej niż jeden wniosek, niezależnie od
+ liczby posiadanych oddziałów terenowych.
+ c) Złożenie wniosku przez organizację lub jej właściwy organ (faktycznie na rzecz
+ oddziału terenowego) traktuje się jako złożenie wniosku przez tę organizację.
+2) W przypadku jednostek innych niż fundacje i stowarzyszenia rejestrowe
+ (zarejestrowane w odpowiednim rejestrze Krajowego Rejestru Sądowego) weryfikacji
+ zostanie poddany także ich status non profit, zgodnie z wymaganiami określonymi w
+ art. 3 ust. 2 i 3 ustawy o działalności pożytku publicznego i o wolontariacie, z
+ uwzględnieniem formy prawnej danego podmiotu1.
+ 3) Podmiotami nieuprawnionymi do składania Ofert zgodnie z Programem są
+ w szczególności:
+ a) podmioty wskazane w art. 3 ust. 4 ustawy o działalności pożytku publicznego
+ i o wolontariacie, w tym związki zawodowe, organizacje pracodawców lub
+ samorząd zawodowy,
+ b) spółki prawa handlowego ze 100% udziałem Skarbu Państwa lub spółki
+ z udziałem samorządu terytorialnego.
+ 4) W ramach oceny formalnej dokonana zostanie weryfikacja statusu Oferentów na
+ podstawie analizy przedstawionych dokumentów, w tym kopii statutów,
+ regulaminów lub umów. Odwzorowania cyfrowe tych kopii należy załączyć do Oferty
+ składanej w wersji elektronicznej w GO.
+ 5) Zleceniodawca nie zawrze Umowy z Oferentem, w którego dokumentach
+ statutowych, regulaminach lub innych dokumentach statutowych (w tym np.
+ umowie, na podstawie której działa Oferent) wskazano, że jest on związkiem
+ zawodowym, organizacją pracodawców lub samorządem zawodowym.
+ 6) W przypadku zawarcia Umowy ze Zleceniobiorcą będącym organizacją pracodawców,
+ samorządem zawodowym albo innym podmiotem nieuprawnionym do złożenia
+ Oferty:
+ a) całość dotacji uznaje się za udzieloną bez podstawy prawnej;
+ b) dotacja udzielona bez podstawy prawnej podlega zwrotowi do budżetu
+ państwa wraz z odsetkami w wysokości określonej jak dla zaległości
+ podatkowych;
+ c) wydatki poniesione ze środków takiej dotacji uznaje się za niekwalifikowalne.
+ Powyższe nie powoduje odpowiedzialności odszkodowawczej Skarbu Państwa.
+ Od Oferentów nie jest wymagane posiadanie statusu organizacji pożytku publicznego.
+1 tj. czy spełnia warunki z definicji organizacji pozarządowej, z art. 3 ust 2 ustawy o działalności pożytku
+publicznego i o wolontariacie, czy spełnia przesłanki, o których mowa np. w art. 3 ust. 3 pkt 4 tej ustawy w
+odniesieniu choćby do spółek z ograniczoną odpowiedzialnością.
+4. Partnerstwo
+1) Dopuszczalną formą partnerstwa jest:
+a) partnerstwo publiczno-społeczne - współpraca podmiotów uprawnionych
+ z jednostkami sektora finansów publicznych,
+b) partnerstwo społeczno-prywatne – współpraca podmiotów uprawnionych
+ z podmiotami prywatnymi.
+ Partnerem formalnym/nieformalnym nie może być podmiot uprawniony do udziału
+ w Konkursie.
+2) Partnerstwo może zostać zawarte jako:
+ a) partnerstwo formalne
+Współpraca Oferenta z Partnerem formalnym odbywa się na podstawie zawartej
+pomiędzy nimi umowy o partnerstwo, której wzór stanowi załącznik nr 1 do Regulaminu.
+Partner formalny może wnieść wkład własny osobowy do realizacji zadania
+publicznego. Faktyczne wniesienie wkładu własnego osobowego przez Partnera
+formalnego jest równoznaczne z wniesieniem wkładu własnego osobowego przez
+Oferenta – dalej w pkt II.5 Regulaminu.
+Partner formalny może wykonywać określoną część zadania publicznego, jeżeli
+możliwość taka została przewidziana w Ofercie i Umowie, zgodnie z art. 16 ust. 4 ustawy
+o działalności pożytku publicznego i o wolontariacie.
+W przypadku zamiaru realizacji zadania publicznego w ramach partnerstwa formalnego
+Oferent jest zobowiązany dołączyć do elektronicznej wersji Oferty składanej w GO skan
+zawartej umowy o partnerstwo.
+W przypadku otrzymania informacji o przyznaniu dofinansowania Oferent, przed
+zawarciem Umowy ze Zleceniodawcą, przekazuje IZ oryginał umowy o partnerstwo
+zawartej w formie pisemnej pomiędzy Oferentem a Partnerem (Partnerami). Kopia
+umowy o partnerstwo stanowi załącznik do Umowy zawieranej ze Zleceniodawcą i jej
+integralną część.
+Zakres działań oraz podział zadań i obowiązków pomiędzy Oferentem a Partnerem
+(Partnerami), określone w umowie o partnerstwo, muszą być zgodne z informacjami
+zawartymi w Ofercie.
+W przypadku zmiany danych lub ustaleń zawartych w umowie o partnerstwo, mających
+wpływ na treść Oferty lub warunki realizacji zadania publicznego, w okresie od dnia
+zawarcia umowy o partnerstwo do dnia zawarcia Umowy ze Zleceniodawcą, Oferent jest
+zobowiązany do odpowiedniej zmiany umowy o partnerstwo i przekazania IZ jej
+aktualnej wersji przed zawarciem Umowy.
+Umowa o partnerstwo musi być podpisana przez osoby uprawnione do reprezentowania
+Oferenta oraz Partnera (Partnerów).
+ Partnerów formalnych należy wymienić w części IV.3 Oferty „Partnerstwo formalne”
+ b) partnerstwo nieformalne
+Współpraca Oferenta z partnerem nieformalnym, nie wymaga zawarcia odrębnej umowy
+lub porozumienia o partnerstwie.
+Partner nieformalny może wykonywać określoną część zadania publicznego, jeżeli
+możliwość taka została przewidziana w Ofercie i Umowie, zgodnie z art. 16 ust. 4 ustawy
+o działalności pożytku publicznego i o wolontariacie.
+Partner nieformalny nie może wnosić wkładu własnego osobowego do realizacji
+zadania publicznego i nie jest wykazywany w części IV.3 Oferty „Partnerstwo formalne
+(jeśli dotyczy) – Nazwa Partnera / adres / forma prawna”.
+ Współpracę z partnerami nieformalnymi należy opisać w części VI.1 Oferty „Inne
+ działania, które mogą mieć znaczenie przy ocenie Oferty, w tym odnoszące się do
+ kalkulacji przewidywanych kosztów oraz oświadczeń zawartych w sekcji VII”.
+ Zarówno Partner formalny, jak i nieformalny, nie jest stroną Umowy zawieranej ze
+ Zleceniodawcą.
+ Jeżeli Partner formalny, jak i nieformalny, będzie wykonywał określoną część zadania
+ publicznego, w części III.4 Oferty „Plan i harmonogram działań na lata 2027-2028”,
+ w polu „zakres działania realizowany przez podmiot niebędący stroną umowy”, należy
+ wskazać zakres zadania realizowany przez tego Partnera, zgodnie z art. 16 ust. 4
+ ustawy o działalności pożytku publicznego i o wolontariacie.
+ Za prawidłową realizację całości zadania publicznego, w tym części zadania
+ wykonywanej przez Partnera, odpowiada Zleceniobiorca.
+5. Oferta wspólna
+Ofertę wspólną, której wzór stanowi załącznik nr 2 do Regulaminu, mogą złożyć co
+najmniej dwie organizacje pozarządowe lub inne podmioty uprawnione do udziału
+w Konkursie.
+1) Oferta wspólna, poza informacjami wymaganymi od Oferenta, powinna wskazywać:
+ a) działania w ramach zadania publicznego, które będą wykonywane przez
+ każdego z Oferentów;
+ b) sposób reprezentacji Oferentów wobec Zleceniodawcy;
+ c) sposób współpracy Oferentów przy realizacji zadania publicznego.
+2) Umowa zawierana ze Zleceniodawcą na podstawie Oferty wspólnej określa prawa
+ i obowiązki każdego z Oferentów związane z realizacją zadania publicznego,
+ w szczególności:
+ a) dane Oferentów będących stronami Umowy;
+ b) termin realizacji zadania publicznego;
+ c) zakres działań wykonywanych przez każdego z Oferentów, zgodny z Ofertą;
+ d) podział środków finansowych przeznaczonych na realizację zadania
+ publicznego pomiędzy poszczególnych Oferentów;
+ e) zasady współpracy przy realizacji zadania publicznego, w tym sposób
+ zarządzania zadaniem, przepływu informacji, dokumentowania realizowanych
+ działań oraz przygotowania sprawozdania z wykonania zadania publicznego
+ (wzór sprawozdania z wykonania zadania publicznego zostanie zamieszczony
+ w GO);
+ f) prawa i obowiązki poszczególnych Oferentów związane z realizacją zadania
+ publicznego;
+ g) zasady odpowiedzialności Oferentów za realizację zadania publicznego,
+ z uwzględnieniem solidarnej odpowiedzialności za zobowiązania wynikające
+ z Umowy, zgodnie z art. 14 ust. 5 ustawy o działalności pożytku publicznego
+ i o wolontariacie;
+ h) zasady dotyczące autorskich praw majątkowych, jeżeli w związku z realizacją
+ zadania publicznego powstaną utwory w rozumieniu przepisów prawa
+ autorskiego.
+3) Obligatoryjnym załącznikiem do Umowy zawieranej ze Zleceniodawcą na podstawie
+ Oferty wspólnej jest umowa zawarta między Oferentami, określająca zakres ich
+ świadczeń składających się na realizację zadania publicznego.
+4) Każdy z Oferentów składających Ofertę wspólną musi spełniać wymagania dotyczące
+ Oferenta określone w Regulaminie.
+5) Oferenci składający Ofertę wspólną ponoszą solidarną odpowiedzialność za
+ zobowiązania wynikające z Umowy.
+6) Do Oferty wspólnej stosuje się odpowiednio pozostałe postanowienia Regulaminu
+ dotyczące Oferty i Oferenta, o ile Regulamin nie stanowi inaczej.
+ Niedozwolone są przepływy finansowe między Oferentami realizującymi zadanie
+ publiczne na podstawie Oferty wspólnej.
+ Limit jednej Oferty w ramach Priorytetu I dotyczy łącznie Ofert składanych
+ samodzielnie oraz Ofert wspólnych. Udział Oferenta w Ofercie wspólnej jest
+ traktowany jako złożenie Oferty na potrzeby ustalenia limitu Ofert.
+ W przypadku wycofania się jednego ze współoferentów realizacja zadania publicznego
+ nie jest możliwa i Umowa nie zostanie zawarta. W przypadku rezygnacji po zawarciu
+ Umowy tj. w trakcie realizacji projektu taka Umowa zostanie rozwiązana a środki
+ podlegają zwrotowi do budżetu państwa na zasadach wynikających z Umowy.
+II. Zasady finansowania i realizacji zadań publicznych
+1. Budżet i źródła finansowania – Priorytet I
+Środki finansowe na realizację Programu w latach 2027–2028 pochodzą ze środków
+budżetu państwa ujętych w części 16.
+Pełnomocnik Rządu do spraw Polityki Senioralnej dokonuje ostatecznego podziału
+środków finansowych przeznaczonych na realizację zadań publicznych w ramach
+Konkursu.
+Dysponentem ww. środków jest Szef Kancelarii Prezesa Rady Ministrów (dysponent
+części 16 budżetu państwa), który przekaże środki pieniężne Zleceniobiorcom zadań
+publicznych zleconych w ramach Programu (Beneficjentom) na podstawie Umów.
+Na realizację Priorytetu I Programu przeznacza się:
+ w 2027 r. – 5 000 000 zł, w tym:
+  4 750 000 zł (95%) – na dotacje na realizację zadań publicznych,
+  250 000 zł (5%) – na obsługę techniczną Programu;
+ w 2028 r. – 5 000 000 zł, w tym:
+  4 750 000 zł (95%) – na dotacje na realizację zadań publicznych,
+  250 000 zł (5%) – na obsługę techniczną Programu.
+ Łączna kwota środków przeznaczonych na realizację Priorytetu I w latach 2027–2028
+ wynosi 10 000 000 zł, w tym 9 500 000 zł na dotacje na realizację zadań publicznych oraz
+ 500 000 zł na obsługę techniczną Programu.
+ Środki techniczne w ramach Priorytetu I Programu zostaną przeznaczone na obsługę
+ Programu, w tym na działania promocyjne, kampanie społeczne oraz wymianę dobrych
+ praktyk. Mogą być wykorzystane w zakresie wynikającym z Programu.
+ Po dokonaniu oceny merytorycznej Ofert, w przypadku dużego zróżnicowania punktacji
+ Ofert wskazanych do dofinansowania wyczerpujących alokację w ramach ww. priorytetu,
+ Pełnomocnik Rządu do spraw Polityki Senioralnej2, z zachowaniem zasady równego
+ traktowania Oferentów, może podjąć decyzję o przesunięciu środków technicznych,
+ w celu dofinansowania Projektów najwyższej jakości.
+ 2. Wysokość dotacji i rachunek bankowy
+ W ramach Konkursu Oferenci mogą ubiegać się o przyznanie w ramach Programu dotacji
+ na realizację zadania publicznego w kwocie od 100 000 zł do 250 000 zł na każdy rok
+ realizacji zadania.
+ Oferent określa w Ofercie wysokość wnioskowanej dotacji na rok 2027 i na rok 2028
+ odrębnie dla każdego roku budżetowego, zgodnie z zakresem działań zaplanowanych w
+ Ofercie do realizacji w danym roku.
+ W wyniku oceny merytorycznej odrzucone zostaną Oferty, w których wartość
+ wnioskowanej dotacji na realizację zadania publicznego po zaopiniowaniu przez Komisję
+ zmniejszona zostanie poniżej minimalnego progu dofinansowania.
+ Środki dotacji na realizację zadania publicznego są przekazywane zgodnie
+ z harmonogramem płatności określonym w Umowie odrębnie na każdy rok budżetowy,
+ zgodnie z wysokością środków przewidzianych na realizację zadania w danym roku.
+ Istnieje obowiązek posiadania wyodrębnionego rachunku bankowego (lub subkonta),
+ na które Oferent otrzyma środki pochodzące z dotacji udzielonej i przekazanej przez
+ Kancelarię Prezesa Rady Ministrów. Oświadczenie Oferenta o wyodrębnionym
+ rachunku bankowym będzie wymagane przed zawarciem Umowy.
+2 Organ, o którym mowa w art. 3 ustawy z dnia 11 czerwca 2026 r. o osobach starszych i koordynacji opieki
+długoterminowej, Wykonawca Programu zgodnie z § 2 Uchwały Nr 176 Rady Ministrów z dnia 12 grudnia 2025 r.
+w sprawie ustanowienia Programu wieloletniego na rzecz Osób Starszych „AKTYWNI SENIORZY – ASY” na lata 2026-2030
+(M.P. z 2025 r. poz. 1255).
+3. Przeznaczenie środków Programu
+Ze środków dotacji mogą być finansowane wyłącznie działania mieszczące się w zakresie
+prowadzonej przez Oferenta nieodpłatnej lub odpłatnej działalności pożytku
+publicznego, zgodnie z przepisami ustawy o działalności pożytku publicznego
+i o wolontariacie.
+Środki dotacji nie mogą być przeznaczone na finansowanie działalności gospodarczej
+Oferenta. Odpłatna działalność pożytku publicznego prowadzona w ramach realizacji
+zadania publicznego nie może spełniać przesłanek uznania jej za działalność
+gospodarczą, określonych w art. 9 ust. 1 ustawy o działalności pożytku publicznego
+i o wolontariacie.
+Ze środków dotacji mogą być finansowane wyłącznie wydatki bieżące.
+Wydatki bieżące stanowią w szczególności wydatki na zakupy towarów i usług, inne niż
+wydatki majątkowe, o których mowa poniżej.
+Na potrzeby Regulaminu, przez wydatek majątkowy rozumie się wydatek poniesiony na
+nabycie lub wytworzenie składnika majątku, którego jednostkowa wartość początkowa
+wynosi powyżej 10 000 zł, a przewidywany okres ekonomicznej użyteczności jest dłuższy
+niż rok.
+Na podstawie art. 10 ust. 1 ustawy o działalności pożytku publicznego i o wolontariacie
+prowadzenie przez organizacje pozarządowe i podmioty wymienione w art. 3 ust. 3 pkt
+2-4 tej ustawy:
+1) nieodpłatnej działalności pożytku publicznego,
+2) odpłatnej działalności pożytku publicznego lub
+3) działalności gospodarczej
+- wymaga rachunkowego wyodrębnienia tych form działalności w stopniu
+umożliwiającym określenie przychodów, kosztów i wyników każdej z tych działalności,
+z zastrzeżeniem przepisów o rachunkowości.
+Zakres prowadzonej działalności nieodpłatnej lub odpłatnej pożytku publicznego
+organizacje pozarządowe oraz podmioty, o których mowa w art. 3 ust. 3 ustawy
+o działalności pożytku publicznego i o wolontariacie, określają w statucie lub w innym
+akcie wewnętrznym, zgodnie z art. 10 ust. 3 tej ustawy.
+W ramach oceny formalnej weryfikacji podlegać będzie status Oferenta oraz zgodność
+zakresu planowanego zadania publicznego z zakresem prowadzonej przez Oferenta
+działalności nieodpłatnej lub odpłatnej pożytku publicznego. Weryfikacja zostanie
+przeprowadzona na podstawie dokumentów załączonych do Oferty, w szczególności
+statutu, regulaminu lub innego aktu wewnętrznego określającego zakres prowadzonej
+działalności.
+Odwzorowania cyfrowe dokumentów niezbędnych do przeprowadzenia powyższej
+weryfikacji należy załączyć do Oferty składanej w GO.
+Odrzuceniu na etapie oceny formalnej podlega Oferta, jeżeli z treści Oferty oraz
+dokumentów Oferenta wynika, że zadanie publiczne objęte Ofertą miałoby być
+realizowane w ramach działalności gospodarczej Oferenta.
+Dotyczy to również sytuacji, w której w wyniku zmian w Ofercie dokonywanych przed
+zawarciem Umowy zadanie publiczne lub jego część miałoby być realizowane w ramach
+działalności gospodarczej Oferenta. W takim przypadku Umowa nie zostanie zawarta.
+W przypadku stwierdzenia na etapie realizacji lub rozliczenia zadania publicznego, że
+środki dotacji zostały wykorzystane na finansowanie działalności gospodarczej
+Zleceniobiorcy:
+1) wydatki sfinansowane ze środków dotacji w ramach działalności gospodarczej uznaje
+ się za niekwalifikowalne;
+2) środki dotacji wykorzystane na finansowanie działalności gospodarczej uznaje się
+ w tej części za wykorzystane niezgodnie z przeznaczeniem;
+3) dotacja wykorzystana niezgodnie z przeznaczeniem podlega zwrotowi do budżetu
+ państwa wraz z odsetkami w wysokości określonej jak dla zaległości podatkowych, na
+ zasadach określonych w przepisach ustawy o finansach publicznych.
+4. Terminy realizacji zadania publicznego
+Zasady i terminy ponoszenia wydatków ze środków przeznaczonych na realizację zadania
+publicznego określa Umowa.
+Zadanie publiczne w ramach Konkursu może być realizowane w okresie od 1 lutego 2027
+r. do 31 grudnia 2028 r. Kwestia finansowania zadania została szczegółowo omówiona
+w dalszej części Regulaminu (str. 21).
+Oferent samodzielnie określa w Ofercie termin rozpoczęcia i zakończenia realizacji
+zadania publicznego, odpowiednio do charakteru, zakresu i harmonogramu
+planowanych działań, z zastrzeżeniem, że realizacja zadania nie może rozpocząć się przed
+1 lutego 2027 r. ani zakończyć po 31 grudnia 2028 r.
+5. Wkład własny
+Oferent jest zobowiązany do zapewnienia wkładu własnego osobowego lub wkładu
+własnego rzeczowego o wartości co najmniej 20% wartości wnioskowanej dotacji.
+1) Za wkład własny osobowy uważa się nieodpłatną pracę świadczoną na rzecz realizacji
+ zadania publicznego, której wniesienie nie powoduje powstania wydatku
+ pieniężnego po stronie Oferenta, a na etapie realizacji zadania publicznego –
+ Zleceniobiorcy.
+a) Wkład własny osobowy może obejmować:
+ świadczenia wykonywane przez wolontariuszy;
+ nieodpłatną pracę społeczną członków organizacji pozarządowej - praca
+ wnoszona jako wkład własny osobowy musi mieć charakter nieodpłatny i być
+ bezpośrednio związana z realizacją zadania publicznego.
+b) Wartość wkładu własnego osobowego należy wykazać w Ofercie w złotych.
+ Wartość pracy wnoszonej w ramach wkładu własnego osobowego należy
+ skalkulować według następujących stawek:
+ 80 zł za godzinę zegarową (60 minut) nieskomplikowanych prac
+ administracyjnych lub pomocniczych;
+ 160 zł za godzinę zegarową pracy osób wykorzystujących wiedzę
+ specjalistyczną, potwierdzoną dokumentacją.
+c) Rodzaj i zakres zadań wykonywanych w ramach wkładu własnego osobowego
+ należy opisać w Ofercie w sposób umożliwiający ocenę zasadności
+ zastosowanej stawki godzinowej oraz liczby godzin przewidzianych na ich
+ wykonanie.
+d) Prace wykonywane przez wolontariuszy dokumentuje się na podstawie
+ porozumień zawartych w formie pisemnej pomiędzy Zleceniobiorcą
+ a wolontariuszem oraz ewidencjach czasu wykonywania świadczeń.
+e) Wzór porozumienia o wykonywaniu świadczeń wolontariackich oraz Karty
+ Ewidencji Czasu Pracy Wolontariusza stanowią odpowiednio załączniki nr 5
+ i nr 6 do Regulaminu. Korzystanie z wzoru stanowiącego załącznik nr 5 jest
+ rekomendowane, zaś korzystanie z wzoru stanowiącego załącznik nr 6 jest
+ obligatoryjne.
+f) Liczbę godzin wykazanych w karcie ewidencji czasu wykonywania świadczeń
+ zatwierdza koordynator Projektu (czytelnym podpisem), a ostatecznej
+ akceptacji dokonuje osoba uprawniona lub upoważniona do działania
+ w imieniu Zleceniobiorcy (czytelnym podpisem).
+g) Wkład własny osobowy może być wnoszony również przez Partnera
+ formalnego na zasadach określonych w Regulaminie i umowie o partnerstwo.
+h) Za prawidłowe skalkulowanie, udokumentowanie i rozliczenie wkładu
+ własnego osobowego, w tym wkładu wnoszonego przez Partnera
+ (Partnerów), odpowiada Oferent, a po zawarciu Umowy – Zleceniobiorca.
+i) Dopuszczalne jest oświadczenie o pracy społecznej członka danej organizacji
+ pozarządowej typu korporacyjnego przy realizacji zadania publicznego.
+ Oświadczenie takie powinno zawierać:
+  imię i nazwisko członka organizacji pozarządowej wykonującej pracę
+ społeczną,
+  nazwę organizacji pozarządowej, na rzecz, której praca jest
+ wykonywana,
+  okres wykonywania pracy społecznej,
+  liczbę przepracowanych godzin, stawkę godzinową oraz łączną wartość
+ pracy3,
+  przedmiot i miejsce wykonywania pracy,
+  czytelny podpis osoby wykonującej pracę.
+ Jeżeli w wyniku nieuznania całości lub części zadeklarowanej wartości wkładu
+ osobowego łączna wartość wkładu własnego Oferenta będzie niższa niż wymagane
+ 20% wartości wnioskowanej dotacji, Oferta podlega odrzuceniu z powodu
+ niespełnienia wymaganego minimalnego poziomu wkładu własnego.
+ 2) Za wkład własny rzeczowy uważa się wkład niefinansowy polegający na
+ wykorzystaniu na potrzeby realizacji zadania publicznego zasobów materialnych
+ będących własnością Oferenta lub udostępnionych mu nieodpłatnie przez inne
+ podmioty, bez ponoszenia wydatków pieniężnych.
+ a) Nieodpłatne udostępnienie nieruchomości i pomieszczeń - za wkład
+ rzeczowy można uznać udostępnienie nieruchomości, pomieszczeń lub ich
+ części, wykorzystywanych bezpośrednio do realizacji zadania publicznego,
+ tj.:
+  sal szkoleniowych, wykładowych, konferencyjnych
+ i warsztatowych,
+  pomieszczeń przeznaczonych bezpośrednio do organizacji spotkań,
+ konsultacji, szkoleń i innych działań projektowych niezbędnych do
+ realizacji zadania,
+  świetlic, klubów seniora, domów kultury i innych przestrzeni
+ przeznaczonych bezpośrednio do prowadzenia działań na rzecz
+ osób starszych,
+3 zgodnie ze stawkami zawartymi w ppkt. b.
+  innych nieruchomości lub ich części, jeżeli ich wykorzystanie jest
+ niezbędne do realizacji zadania.
+ Wartość wkładu własnego rzeczowego ustala się na podstawie rynkowych stawek najmu
+ pomieszczeń o porównywalnym charakterze, standardzie i lokalizacji, proporcjonalnie do
+ czasu oraz zakresu ich faktycznego wykorzystania na potrzeby zadania publicznego.
+ W przypadku pomieszczeń wykorzystywanych również do innych celów do wkładu
+ własnego rzeczowego można zaliczyć wyłącznie wartość odpowiadającą wykorzystaniu
+ na potrzeby realizowanego zadania.
+ b) Wykorzystanie sprzętu, urządzeń oraz wyposażenia - za wkład rzeczowy
+ można uznać nieodpłatne wykorzystanie sprzętu, urządzeń i wyposażenia
+ niezbędnych do realizacji zadania publicznego, tj.:
+  książek i czasopism fachowych4,
+  komputerów, laptopów, tabletów,
+  projektorów, tablic multimedialnych oraz sprzętu
+ audiowizualnego,
+  drukarek, skanerów, urządzeń wielofunkcyjnych i innego sprzętu
+ biurowego,
+  aparatów fotograficznych, kamer, mikrofonów, nagłośnienia oraz
+ sprzętu służącego do rejestracji i prezentacji materiałów,
+  sprzętu sportowego, rekreacyjnego i edukacyjnego, jeżeli jego
+ wykorzystanie jest niezbędne do realizacji zadania.
+ Wartość wkładu własnego rzeczowego powinna odpowiadać rynkowej wartości
+ korzystania z danego sprzętu lub wyposażenia, z uwzględnieniem okresu i zakresu jego
+ faktycznego wykorzystania na potrzeby zadania publicznego.
+ Nie dopuszcza się zaliczania pełnej wartości zakupu sprzętu lub wyposażenia wyłącznie
+ z tytułu jego czasowego wykorzystania w zadaniu publicznym.
+ c) Nieodpłatne udostępnienie zasobów rzeczowych przez inne podmioty -
+ za wkład rzeczowy można uznać zasoby materialne udostępnione
+ nieodpłatnie przez podmioty trzecie, w szczególności jednostki
+4 zgodnie z rynkowymi stawkami zakupu.
+ samorządu terytorialnego, instytucje kultury, organizacje pozarządowe
+ oraz przedsiębiorców, tj.:
+  nieodpłatne udostępnienie sal, pomieszczeń i innych przestrzeni,
+  użyczenie sprzętu komputerowego, audiowizualnego, biurowego
+ lub specjalistycznego,
+  udostępnienie środków transportu,
+  przekazanie materiałów edukacyjnych, szkoleniowych, biurowych
+ lub warsztatowych,
+  udostępnienie wyposażenia niezbędnego do przeprowadzenia
+ zaplanowanych działań.
+Warunkiem uznania wskazanych zasobów za wkład rzeczowy jest możliwość
+potwierdzenia ich nieodpłatnego udostępnienia oraz faktycznego wykorzystania na
+potrzeby realizacji zadania publicznego.
+Wartość wkładu własnego rzeczowego ustala się na podstawie cen rynkowych,
+z uwzględnieniem rodzaju, ilości oraz zakresu wykorzystania udostępnionych zasobów.
+Zasady wyceny i dokumentowania wkładu własnego rzeczowego
+  wkład rzeczowy musi być bezpośrednio związany z realizacją
+ zadania publicznego i uzasadniony jego zakresem,
+  wartość wkładu własnego rzeczowego powinna być ustalana
+ w sposób racjonalny, przejrzysty i możliwy do zweryfikowania, na
+ podstawie aktualnych cen rynkowych,
+  w przypadku zasobów wykorzystywanych czasowo wartość wkładu
+ własnego rzeczowego powinna odpowiadać wyłącznie okresowi
+ i zakresowi ich faktycznego wykorzystania na potrzeby zadania,
+  oferent zobowiązany jest do przedstawienia w ofercie rodzaju
+ wkładu własnego rzeczowego, jego wartości, sposobu wyceny oraz
+ planowanego wykorzystania,
+  wniesienie wkładu własnego rzeczowego powinno być
+ potwierdzone dokumentami umożliwiającymi weryfikację jego
+ rodzaju, wartości oraz faktycznego wykorzystania, w szczególności
+ umowami użyczenia, oświadczeniami, protokołami przekazania lub
+ innymi dokumentami odpowiednimi do charakteru wkładu,
+  w przypadku wykorzystania zasobów własnych Oferenta
+ dokumentacja powinna umożliwiać potwierdzenie dysponowania
+ danym zasobem oraz zakres jego wykorzystania w zadaniu,
+  niedopuszczalne jest wykazywanie tej samej wartości zasobu
+ jednocześnie jako wkładu własnego rzeczowego i wydatku
+ finansowanego ze środków dotacji,
+  nie dopuszcza się zaliczania do wkładu własnego rzeczowego
+ zasobów, których wykorzystanie nie pozostaje w bezpośrednim
+ związku z realizacją zadania publicznego,
+  wkład rzeczowy podlega weryfikacji na etapie oceny Oferty oraz
+ kontroli i rozliczenia zadania publicznego.
+Wartość wkładu własnego rzeczowego określa Oferent na podstawie własnej wyceny,
+uwzględniającej ceny rynkowe oraz faktyczny zakres wykorzystania zasobów na potrzeby
+realizacji zadania publicznego. Oferent odpowiada za prawidłowość i rzetelność
+dokonanej wyceny, jak i za udokumentowanie jej przeprowadzenia.
+Na etapie składania Oferty Oferent zobowiązany jest do wskazania, w Ofercie rodzaju i
+wartości planowanego wkładu własnego rzeczowego oraz w części VII Oferty „Inne
+informacje” - szczegółowego sposobu ustalenia jego wartości oraz zakresu wykorzystania
+na potrzeby realizacji zadania publicznego. Na tym etapie nie wymaga się przedkładania
+dokumentów potwierdzających przyjętą wycenę, z wyjątkiem przedłożenia na żądanie
+Komisji konkursowej lub Pełnomocnika Rządu ds. Polityki Senioralnej.
+Zleceniobiorca zobowiązany jest do posiadania i przechowywania dokumentacji
+potwierdzającej faktyczne wniesienie wkładu własnego rzeczowego, jego wartość oraz
+zakres wykorzystania na potrzeby realizacji zadania publicznego. Dokumentacja ta
+podlega weryfikacji na etapie rozliczenia i kontroli realizacji zadania publicznego oraz
+powinna zostać udostępniona na żądanie Zleceniodawcy.
+Komisja konkursowa może zakwestionować całość lub część zadeklarowanej wartości
+wkładu własnego rzeczowego w przypadku stwierdzenia, że przyjęta wycena jest
+nieuzasadniona, zawyżona, nieadekwatna do zakresu realizowanego zadania publicznego
+lub nie została należycie uzasadniona w Ofercie.
+W przypadku zakwestionowania wartości wkładu własnego rzeczowego komisja
+konkursowa wskazuje kwotę nieuznanego wkładu wraz z uzasadnieniem w karcie oceny
+Oferty.
+Brak obowiązku przedkładania dokumentów na etapie składania Oferty nie wyłącza
+możliwości zakwestionowania przez komisję konkursową zadeklarowanej wartości
+wkładu własnego rzeczowego, na zasadach określonych w Regulaminie.
+ Jeżeli w wyniku nieuznania całości lub części zadeklarowanej wartości wkładu
+ własnego rzeczowego łączna wartość wkładu własnego Oferenta będzie niższa niż
+ wymagane 20% wartości wnioskowanej dotacji, Oferta podlega odrzuceniu z powodu
+ niespełnienia wymaganego minimalnego poziomu wkładu własnego.
+3) Dopuszcza się możliwość zastąpienia całości lub części wymaganego wkładu
+ własnego osobowego lub wkładu własnego rzeczowego środkami finansowymi
+ własnymi Oferenta lub środkami finansowymi pochodzącymi z innych źródeł
+ finansowania, zgodnie z art. 5 ust. 4a ustawy o działalności pożytku publicznego
+ i o wolontariacie, w tym z innych dotacji niż udzielona i przekazana przez Kancelarię
+ Prezesa Rady Ministrów, o ile przepisy powszechnie obowiązujące i warunki
+ wynikające z finansowania danego wydatku z tych źródeł na to pozwalają oraz nie
+ dochodzi do podwójnego finansowania wydatków.
+ Za podwójne finansowanie uznaje się całkowite lub częściowe rozliczenie tego
+ samego wydatku wykazujące jego choćby częściowe sfinansowanie z więcej niż
+ jednego źródła finansowania.
+W przypadku skorzystania z możliwości zastąpienia wkładu własnego osobowego lub
+wkładu własnego rzeczowego środkami finansowymi Oferent jest zobowiązany do
+wskazania tego w Ofercie oraz określenia wysokości i źródła środków finansowych
+zastępujących wkład własny osobowy.
+ Określenie źródła środków finansowych Oferent zobowiązany jest wpisać w sekcji VII
+ Oferty - Inne informacje pkt. 1 Inne działania, które mogą mieć znaczenie przy ocenie
+ Oferty w tym odnoszące się do kalkulacji przewidywanych kosztów oraz oświadczeń
+ zawartych w sekcji VII.
+6. Wydatki kwalifikowalne
+1) Wydatki poniesione podczas realizacji zadania publicznego są kwalifikowalne, jeśli
+ spełniają następujące kryteria:
+ a) są niezbędne do realizacji zadania publicznego i osiągnięcia jego
+ rezultatów,
+ b) zostały faktycznie poniesione w okresie między pierwszym a ostatnim
+ dniem realizacji zadania publicznego – z zastrzeżeniem określonych
+ w Umowie postanowień dotyczących terminu płatności – i są właściwie
+ udokumentowane,
+ c) spełniają wymogi mającego zastosowanie prawa podatkowego i prawa
+ właściwego dla zabezpieczenia społecznego oraz są zgodne z wytycznymi
+ określonymi w Regulaminie,
+ d) są identyfikowalne i weryfikowalne, a zwłaszcza zaewidencjonowane
+ w zapisach księgowych Zleceniobiorcy i określone zgodnie z zasadami
+ rachunkowości,
+ e) spełniają wymogi efektywnego zarządzania finansami, w szczególności
+ osiągania najlepszych efektów za daną cenę,
+ f) zostaną udokumentowane w sposób umożliwiający ocenę realizacji
+ zadania publicznego pod względem merytorycznym i finansowym,
+ g) są możliwe do przyporządkowania do rodzaju kosztu określonego
+ w Ofercie z uwzględnieniem Zaktualizowanej Oferty.
+W ramach Konkursu kwalifikowalne są wydatki poniesione w okresie realizacji zadania
+publicznego, jednak nie wcześniej niż od dnia zawarcia Umowy, z zastrzeżeniem, że:
+1) niedopuszczalne jest finansowanie ze środków dotacji udzielonej i przekazanej
+ przez Kancelarię Prezesa Rady Ministrów wydatków poniesionych przed dniem
+ zawarcia umowy o realizację zadania publicznego, w tym zwracanie
+ (refinansowanie) ze środków tej dotacji wydatków uprzednio pokrytych ze
+ środków własnych Zleceniobiorcy lub innych źródeł;
+2) wydatki finansowane ze środków dotacji przekazanych na rok 2027 mogą być
+ ponoszone nie wcześniej niż od dnia zawarcia Umowy i nie później niż do dnia 31
+ grudnia 2027 r.;
+3) zawarcie Umowy może nastąpić po dniu 1 lutego 2027 r.
+4) wydatki finansowane ze środków dotacji przekazanych na rok 2028 mogą być
+ ponoszone nie wcześniej niż od dnia 1 stycznia 2028 r. i nie później niż do dnia 31
+ grudnia 2028 r. (zasada kasowości);
+5) wydatki ponoszone ze środków pochodzących z wkładu własnego finansowego
+ Oferenta bądź innych źródeł niż dotacja mogą być ponoszone w okresie realizacji
+ zadania publicznego, nie wcześniej niż od dnia 1 lutego 2027 r. i nie później niż do
+ dnia 31 grudnia 2028 r.
+Wydatki dotyczące danego roku budżetowego powinny zostać opłacone nie później
+niż do dnia 31 grudnia tego roku. W przypadku zakończenia realizacji zadania przed
+końcem danego roku budżetowego zapłaty za zobowiązania powstałe w okresie
+realizacji zadania należy dokonać w terminie 14 dni od dnia zakończenia realizacji
+zadania, jednak nie później niż do dnia 31 grudnia danego roku budżetowego.
+Kwoty wydatkowane po zakończeniu terminu realizacji zadania publicznego w danym
+roku budżetowym, jednak nie później niż do dnia 31 grudnia 2027/2028 r., mogą
+dotyczyć jedynie wydatków poniesionych przed upływem tego terminu.
+ Wydatki uważa się za poniesione wówczas, gdy faktura (lub inny dokument księgowy
+ o równoważnej wartości dowodowej) została wystawiona i zapłacona
+ w przewidzianym Umową terminie, a przedmiot świadczenia został
+ dostarczony/usługa została wykonana.
+2) Przedmiotem dofinansowania ze środków dotacji na realizację zadania publicznego
+ mogą być jedynie koszty:
+a) merytoryczne oraz koszty promocji, w tym m.in.:
+  materiały szkoleniowe,
+  wynajem sali,
+  wynajem niezbędnego sprzętu,
+  zakwaterowanie uczestników projektu,
+  transport uczestników projektu,
+  koszty zatrudnienia ekspertów lub specjalistów realizujących zadania,
+  ekspertyzy i opracowanie naukowe, badawcze lub wdrożeniowe,
+  koszty ewaluacji Projektu.
+b) administracyjne –w części finansowanej ze środków dotacji na realizację zadania
+ publicznego – mogą stanowić łącznie do 20% wartości dotacji.
+ na koszty administracyjne składają się:
+  koszty obsługi zadania publicznego, w tym koszty obsługi finansowo-
+ księgowej,
+  koszty koordynacji działań projektowych wraz z kosztami wykonywania zadań
+ administracyjnych – w części odpowiadającej zaangażowaniu danej osoby
+ w realizację zadania publicznego (Projektu),
+  koszty osób zatrudnionych specjalnie na potrzeby Projektu,
+  koszty podróży służbowych dotyczących realizacji Projektu,
+  koszty funkcjonowania Zleceniobiorcy związane z realizacją zadania
+ publicznego - w odpowiedniej części, przypadającej na dany Projekt (w tym
+ np. opłaty za przelewy bankowe, opłaty za telefon, Internet, opłaty pocztowe,
+ czynsz, media itp.),
+  zakup / odnowienie kwalifikowanego podpisu elektronicznego dla osób
+ uprawnionych do reprezentowania Zleceniobiorcy.
+3) W przypadku realizacji w ramach zadania publicznego działań projektowych, np.
+ szkoleń, konferencji, wykładów, warsztatów, każdorazowo w celu potwierdzenia
+ kwalifikowalności poniesionych wydatków Zleceniobiorca sporządza listy obecności,
+ zawierające wszystkie elementy wskazane we wzorze stanowiącym załącznik nr 7
+ do Regulaminu.
+4) W przypadku przejazdów związanych z realizacją zadania publicznego
+ kwalifikowalne są wydatki związane z przejazdem publicznymi lub prywatnymi
+ środkami transportu (bilety kolejowe II klasą, bilety autobusowe PKS, komunikacji
+ miejskiej lub komunikacji prywatnej).
+Wydatki poniesione przez Zleceniobiorcę w związku z przejazdem samochodem
+prywatnym są kwalifikowalne, gdy:
+  dokument rozliczający przejazd związany z realizacją zadania publicznego
+ zawiera wszystkie dane określające cel i koszty dotyczące podróży, a po jej
+ zakończeniu został zaakceptowany przez osobę upoważnioną;
+  jeżeli przejazd odbywa się komunikacją publiczną kwalifikowalny jest wydatek
+ w wysokości ceny biletu transportu publicznego na danej trasie,
+  jeżeli przejazd odbywa się pojazdem należącym do Zleceniobiorcy albo
+ podróż odbywa się pojazdem nienależącym do Zleceniobiorcy i została
+ zawarta umowa użyczenia samochodu prywatnego do celów służbowych.
+ W takim przypadku kwalifikowalny jest wydatek poniesiony tytułem kosztów
+ przejazdu w wysokości stanowiącej iloczyn przejechanych kilometrów przez
+ stawkę za jeden kilometr przebiegu wg. poniższych stawek:
+ Pojemność silnika Kwota
+ samochód o poj. do 900 cm3 0,89 zł/km
+ samochód o poj. pow. 900 cm3 1,15 zł/km
+ motocykl 0,69 zł/km
+ motorower 0,42 zł/km
+Dodatkowo dokument rozliczający przejazd związany z realizacją zadania publicznego
+musi zawierać co najmniej informacje:
+  nazwisko, imię i adres zamieszkania osoby używającej pojazdu oraz rodzaj
+ pełnionej przez tę osobę funkcji w projekcie;
+  opis trasy (skąd – dokąd);
+  opis celu trasy;
+  stawkę za jeden kilometr przebiegu i sposób jej przyjęcia;
+  liczbę pokonanych kilometrów;
+  kwotę wynikającą z przemnożenia liczby kilometrów przez przyjętą stawkę za
+ kilometr;
+  numer rejestracyjny samochodu własnego lub użytkowanego;
+  czytelny podpis osoby upoważnionej.
+ Rekomendowane jednostki miar stosowane w kalkulacji przewidywanych kosztów to:
+ komplet – dla biletów komunikacji zbiorowej i kilometr – dla przejazdów samochodem,
+ motocyklem, motorowerem.
+W uzasadnionych przypadkach, dla realizacji działań merytorycznych w ramach
+realizowanego zadania publicznego dopuszczalny jest zakup środków trwałych ze środków
+własnych beneficjenta.
+Dozwolone jest pełnienie roli koordynatora w maksymalnie jednym zadaniu publicznym
+(projekcie) realizowanym w ramach Priorytetu I programu Aktywni Seniorzy – ASY w tym
+samym okresie. Przed podpisaniem Umowy koordynator składa oświadczenie
+potwierdzające, że nie będzie pełnił tej funkcji w więcej niż jednym projekcie
+realizowanym w ramach Priorytetu I programu Aktywni Seniorzy – ASY w tym samym
+okresie.
+Rola koordynatora nie może łączyć się z inną odpłatną funkcją wykonywaną w ramach
+realizacji zadania pod rygorem uznania poniesionych wydatków w tym zakresie za dotację
+wykorzystaną niezgodnie z przeznaczeniem.
+ W przypadku pełnienia przez tę samą osobę więcej niż jednej funkcji w Projekcie
+ (w konfiguracji funkcji płatnej i nieodpłatnej – wolontariat/praca społeczna członka
+ organizacji), wymagana będzie dodatkowa dokumentacja. Dokumentacja ta będzie
+ musiała zawierać szczegółowe informacje dotyczące terminów i godzin
+ z wyszczególnieniem wykonywanych czynności w ramach obu pełnionych funkcji
+ w Projekcie;
+ 5) Koszty wynagrodzenia personelu Projektu.
+ a) kwalifikowalne są wynagrodzenia oraz pochodne od wynagrodzeń:
+  wynagrodzenie netto,
+  składki na ubezpieczenia społeczne i zdrowotne,
+  zaliczka na podatek dochodowy,
+  składki na Fundusz Pracy oraz Fundusz Solidarnościowy,
+  składki na Pracownicze Plany Kapitałowe,
+  odpisy na rzecz Zakładowego Funduszu Świadczeń Socjalnych,
+ b) płace nie mogą przekraczać wydatków normalnie ponoszonych przez Zleceniobiorcę
+ w ramach prowadzonej przez niego działalności i stawek rynkowych. Koszty umów
+ zlecenia oraz umów o dzieło są zaliczane do kwalifikowalnych kosztów osobowych.
+ Należy pamiętać, iż minimalna stawka godzinowa, o której mowa w ustawie5 dotyczy
+ także określonych umów cywilnoprawnych. Obowiązkiem zapewnienia minimalnej
+ stawki godzinowej6 objęte zostały określone umowy zlecenia7 oraz umowy o świadczenie
+ usług, do których stosuje się przepisy o zleceniu8, wykonywane przez przyjmującego
+ zlecenie lub świadczącego usługi na rzecz przedsiębiorcy albo na rzecz innej jednostki
+ organizacyjnej, w ramach prowadzonej przez te podmioty działalności.
+ Rekomendowane jednostki miar stosowane w kalkulacji przewidywanych kosztów to:
+ godzina, miesiąc, sztuka, dzieło, usługa, kilometr, komplet.
+W ramach Priorytetu I Programu niedozwolone jest podwójne finansowanie wydatku,
+czyli zrefundowanie całkowite lub częściowe danego wydatku dwa razy ze środków
+publicznych, zarówno krajowych, jak i zagranicznych. Ponadto, wszystkie wydatki z dotacji
+muszą być poniesione i zrealizowane na terenie Polski.
+ 7. Wydatki niekwalifikowalne
+ Do wydatków, które w ramach Programu nie mogą być finansowane, należą koszty
+ niezwiązane z realizacją zadania publicznego lub niezgodne z przepisami powszechnie
+ obowiązującego prawa.
+ 1) Za wydatki niekwalifikowalne uważa się w szczególności koszty z tytułu:
+ a) zadłużenia i kosztów obsługi zadłużenia;
+ b) kar i grzywien;
+ c) rezerw na straty i ewentualne przyszłe zobowiązania;
+ d) odsetek od zadłużenia;
+ e) strat związanych z wymianą walut;
+5 z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (Dz. U. z 2024 r. poz. 1773).
+6 w przypadku umów objętych obowiązkiem stosowania minimalnej stawki godzinowej wysokość wynagrodzenia nie może
+być niższa od minimalnej stawki godzinowej obowiązującej w okresie wykonywania umowy, ustalonej na podstawie ustawy
+z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę.
+7 art. 734 Kodeksu cywilnego
+8 art. 750 Kodeksu cywilnego
+ f) zakupu nieruchomości (grunty, budynki);
+ g) inwestycji związanych z budową nowych obiektów;
+ h) podatku od towarów i usług (VAT), jeżeli może zostać odliczony w oparciu
+ o ustawę z dnia 11 marca 2004 r. o podatku od towarów i usług9;
+ i) podatków i opłat, z wyłączeniem podatku dochodowego od osób fizycznych,
+ składek na ubezpieczenie społeczne i zdrowotne, składek na Fundusz Pracy,
+ Fundusz Solidarnościowy oraz Fundusz Gwarantowanych Świadczeń
+ Pracowniczych;
+ j) nagród, premii i innych form bonifikaty rzeczowej lub finansowej dla osób
+ związanych z obsługą zadania publicznego i jego zarządzaniem;
+ k) kosztów leczenia indywidualnych osób bądź pracowników Zleceniobiorcy;
+ l) kosztów wydatkowanych niezgodnie z warunkami Umowy;
+ m) kosztów zakupu/wynajmu sprzętu medycznego i rehabilitacyjnego oraz usług
+ medycznych i rehabilitacyjnych10;
+ n) zakup napojów alkoholowych i wyrobów tytoniowych (jest to niezgodne z art. 4
+ ust. 1 pkt 32 ustawy o działalności pożytku publicznego i o wolontariacie);
+ o) koszty napraw, remontów i inwestycji.
+Niedozwolone jest:
+ a) finansowanie wynajmu lokalu, biura, sal szkoleniowych lub sprzętu przez podmioty
+ uczestniczące w projekcie, od osób, które jednocześnie prowadzą własną
+ działalność gospodarczą i reprezentują/pracują na rzecz Zleceniobiorcy (w tym
+ członków organizacji) lub z którymi zawarcie umowy naruszałoby zasadę
+ bezstronności;
+ b) ponoszenie wydatków inwestycyjno-budowlanych, na remont oraz kosztów,
+ których jedynym celem jest rozwój instytucjonalny Oferenta;
+ c) przeznaczanie środków Programu na finansowanie działalności gospodarczej
+ Zleceniobiorcy;
+ d) ponoszenie kosztów regrantingu, rozumianego jako przekazywanie środków na
+ rzecz osób trzecich w ramach odrębnej procedury grantowej, ze środków dotacji
+ na realizację zadania publicznego lub wkładu własnego finansowego.
+9 Dz. U. z 2026 r. poz. 1263, z późn. zm.
+10 z wyłączeniem działań stricte profilaktycznych, np. wykładów lub pokazów realizowanych przez lekarzy lub rehabilitantów.
+ 8. Podatek od towarów i usług (VAT)
+ Oferentów, którzy mają możliwość odzyskania podatku VAT obowiązuje zasada ujęcia
+ w ofercie realizacji zadania publicznego kalkulacji przewidywanych kosztów wyłącznie
+ w kwotach netto, tzn. podatek VAT jest dla tych podmiotów kosztem
+ niekwalifikowalnym. Pozostałych Oferentów obowiązuje zasada prezentacji w ofercie
+ realizacji zadania publicznego kalkulacji przewidywanych kosztów w kwotach brutto.
+ W przypadku stwierdzenia, że Oferent ma możliwość odzyskania podatku VAT
+ z wydatków poniesionych w ramach realizacji zadania publicznego, Zleceniodawca uzna
+ odpowiednią część poniesionych wydatków za niekwalifikowalne. W konsekwencji część
+ albo całość dotacji przekazanej na realizację zadania publicznego może zostać określona
+ jako wykorzystana niezgodnie z przeznaczeniem.
+ 1. Zamówienia publiczne
+ Przekazanie środków publicznych w postaci dotacji na realizację zadania publicznego nie
+ stanowi samodzielnej przesłanki do zakwalifikowania Zleceniobiorcy do kategorii
+ zamawiających zobowiązanych do stosowania Prawa zamówień publicznych11.
+ Zleceniobiorca, który nie jest obowiązany do stosowania ustawy Prawo zamówień
+ publicznych, jest zobowiązany do poprzedzenia poniesienia kosztu kwalifikowanego
+ w ramach Projektu choćby częściowo ze środków dotacji przekazanej na realizację
+ zadania publicznego, o wartości powyżej 5 000,00 złotych netto:
+ 1) udokumentowanym rozeznaniem rynku wykazującym rynkową wartość tego kosztu
+ lub
+ 2) przesłania zapytania ofertowego do co najmniej 3 podmiotów prowadzących
+ działalność gospodarczą lub zawodową w obszarze, które dotyczyć ma poniesienia
+ danego kosztu i uzyskania co najmniej dwóch ofert
+ - przed poniesieniem danego kosztu.
+ III. Zasady ubiegania się o dotację
+ 1. Ogłoszenie konkursu
+ Ogłoszenie o Konkursie jest publikowane:
+ 1) w siedzibie Kancelarii Prezesa Rady Ministrów,
+11 ustawy z dnia 11 września 2019 - Prawo zamówień publicznych (Dz.U. z 2026 r. poz. 793, z późn. zm.).
+ 2) na stronie internetowej KPRM w zakładce Komunikaty i ogłoszenia - Kancelaria
+ Prezesa Rady Ministrów - Portal Gov.pl oraz
+ 3) w Biuletynie Informacji Publicznej KPRM.
+ 2. Sposób składania Oferty
+ 1) Ofertę należy wypełnić i złożyć w GO dostępnym na stronie internetowej
+ generator.senior.gov.pl.
+  Ofertę należy złożyć wyłącznie w GO. Oferty przekazane w inny sposób niż
+ ten przewidziany w Regulaminie nie zostaną rozpatrzone. Oferty
+ niespełniające wymogów formalnych lub takie, które wpłynęły po terminie
+ wskazanym w Ogłoszeniu o Konkursie (decyduje data złożenia w GO), nie
+ zostaną rozpatrzone.
+  Składanie Oferty przez GO z technicznego punktu widzenia podzielone jest na kilka
+ etapów.
+  Przejście do kolejnego etapu jest uwarunkowane prawidłowym wypełnieniem
+ bieżącego etapu.
+  Aby zapobiec utracie danych, informacje wprowadzone w danym etapie są
+ zapisywane w momencie przejścia do kolejnego etapu wypełniania Oferty.
+  Oferent ma możliwość zapisania wprowadzonych danych w dowolnym momencie
+ i powrotu do edycji w innym czasie.
+  Oferent ma możliwość wydruku Oferty zapisanej w wersji roboczej.
+  Złożenie Oferty nie jest równoznaczne z przyznaniem dotacji ani z przyznaniem
+ dotacji we wnioskowanej wysokości.
+ Po uzupełnieniu formularza Oferty realizacji zadania publicznego, jej weryfikacji oraz
+ wysłaniu przez Oferenta (za pomocą przycisku „złóż ofertę”) system GO zapisuje Ofertę
+ w bazie ofert, a użytkownik otrzymuje możliwość jej zapisania w formacie PDF
+ i wydrukowania.
+ Złożona Oferta (za pomocą przycisku „złóż ofertę”) automatycznie otrzymuje unikalny
+ numer, którym należy się posługiwać w kontaktach z IZ.
+W ramach Konkursu uprawniony może złożyć tylko jedną Ofertę realizacji zadania
+publicznego (w tym Ofertę wspólną).
+Każda kolejna Oferta realizacji zadania publicznego złożona przez tę samą jednostkę,
+niezależnie od tego czy samodzielnie, czy jako Oferta wspólna bądź w partnerstwie, będzie
+traktowana jako Oferta złożona przez nieuprawnionego do udziału w Konkursie
+i odrzucona.
+ 3. Zakres Oferty
+ Oferent może zawrzeć partnerstwo z jednym bądź kilkoma Partnerami. Oferent czy też
+ jednostka spełniająca kryteria określone dla Oferenta nie może pełnić funkcji Partnera.
+ Oferta składana w odpowiedzi na Konkurs może dotyczyć wyłącznie realizacji zadań
+ objętych Priorytetem I Programu – Rozwój strategicznych koncepcji w zakresie polityki
+ senioralnej.
+Niedozwolone są przepływy finansowe od Oferenta do Partnera.
+Partner nie może otrzymać żadnych środków w ramach realizowanego zadania
+publicznego.
+ 4. Załączniki i oświadczenia do Ofert
+ Wraz z Ofertą należy przesłać przez GO również następujące załączniki dotyczące
+ Oferenta (Oferentów):
+ 1) aktualny pod względem danych wydruk informacji aktualnej z rejestru stowarzyszeń,
+ innych organizacji społecznych i zawodowych, fundacji oraz samodzielnych
+ publicznych zakładów opieki zdrowotnej Krajowego Rejestru Sądowego lub innego
+ właściwego dla Zleceniobiorcy rejestru, czy też zaświadczenia z właściwej ewidencji;
+ 2) aktualny statut / regulamin organizacji pozarządowej lub podmiotu, o którym mowa
+ w art. 3 ust. 3 ustawy o działalności pożytku publicznego i o wolontariacie,
+ potwierdzający, że Oferent w ramach celów statutowych prowadzi działalność na
+ rzecz osób starszych12, oraz potwierdzający uprawnienie do złożenia Oferty realizacji
+ zadania publicznego w Konkursie, pod rygorem odrzucenia złożonej Oferty;
+ 3) w przypadku wyboru innego sposobu reprezentacji organizacji pozarządowej lub
+ podmiotu, o którym mowa w art. 3 ust. 3 ustawy o działalności pożytku publicznego
+ i o wolontariacie, składających Ofertę wspólną, niż ten wynikający z Krajowego
+ Rejestru Sądowego lub innego właściwego rejestru czy ewidencji – dokument
+ potwierdzający upoważnienie do działania w imieniu Oferenta(-ów) w oryginale lub
+ kopii poświadczonej za zgodność z oryginałem przez osoby uprawnione do
+ reprezentowania Oferenta, pod rygorem odrzucenia złożonej Oferty;
+12 za działalność na rzecz osób starszych uznaje się również działalność określoną w dokumentach statutowych jako
+działalność na rzecz seniorów, osób w wieku senioralnym, osób w wieku emerytalnym, osób w podeszłym wieku, osób
+w jesieni życia lub przy użyciu innych określeń, z których jednoznacznie wynika, że działalność Oferenta obejmuje osoby
+starsze.
+ 4) w przypadku, gdy Oferent jest spółką prawa handlowego, o której mowa w art. 3 ust.
+ 3 pkt 4 ustawy o działalności pożytku publicznego i o wolontariacie – potwierdzoną
+ za zgodność z oryginałem przez osoby uprawnione do reprezentowania Oferenta
+ kopię umowy lub statutu tej spółki; z dokumentów powinno wynikać, że spółka
+ spełnia kryteria wskazane w ustawie o działalności pożytku publicznego
+ i o wolontariacie, pod rygorem odrzucenia złożonej Oferty;
+ 5) w przypadku jednostek innych niż fundacje i stowarzyszenia rejestrowe –
+ dokumenty, z których będzie wynikać ich status non profit, a zarazem brak
+ przesłanek do ich wykluczenia na podstawie art. 3 ust. 4 ustawy o działalności
+ pożytku publicznego i o wolontariacie, pod rygorem odrzucenia złożonej Oferty;
+ w przypadku stowarzyszeń zwykłych w rozumieniu ustawy Prawo o stowarzyszeniach
+ – oprócz zaświadczenia z właściwej ewidencji13, dodatkowo wymagane są skany:
+ a) imiennej listy wszystkich członków stowarzyszenia zwykłego, podpisanej przez
+ jego przedstawiciela albo członków zarządu, jeżeli regulamin działalności
+ przewiduje zarząd,
+ oraz
+ b) uchwały stowarzyszenia zwykłego, podpisanej przez wszystkich jego
+ członków, wyrażającej zgodę na złożenie Oferty, zawarcie Umowy oraz
+ udzielenie pełnomocnictwa do dokonania tych czynności
+ – pod rygorem odrzucenia złożonej Oferty;
+ 6) w przypadku osób prawnych typu korporacyjnego – oświadczenie, że nie stanowią
+ związku zawodowego, organizacji pracodawców, ani samorządu zawodowego, pod
+ rygorem odrzucenia złożonej Oferty;
+ 7) w przypadku składania Oferty realizacji zadania publicznego w partnerstwie z innym
+ podmiotem – skan zawartej umowy o partnerstwo pomiędzy Oferentem
+ a Partnerem/Partnerami oraz dokumenty potwierdzające status Partnera i sposób
+ umocowania osób reprezentujących Partnera, pod rygorem odrzucenia Oferty;
+ 8) w przypadku składania Oferty wspólnej – umowę oferty wspólnej zawartej pomiędzy
+ Oferentami, pod rygorem odrzucenia złożonej Oferty.
+Jeśli oświadczenia złożone przez Oferenta, którego Oferta została zakwalifikowana do
+dofinansowania, są niezgodne ze stanem faktycznym, Umowa nie zostanie zawarta.
+ Dofinansowana Oferta realizacji zadania publicznego, Umowa, załączniki do Umowy oraz
+ dokumentacja związana z realizacją zadania publicznego podlegają udostępnieniu na
+ zasadach
+13 i wnazwę
+ wskazującego zakresie określonych
+ stowarzyszenia w przepisach
+ zwykłego, o dostępie
+ jego cel lub cele, teren i środkido informacji
+ działania publicznej
+ oraz adres
+ 14.
+ siedziby, a także imię
+i nazwisko przedstawiciela reprezentującego stowarzyszenie zwykłe albo członków zarządu oraz sposób reprezentowania
+stowarzyszenia zwykłego przez zarząd, o ile regulamin działalności przewiduje ten organ.
+14 w rozumieniu art. 2 ust. 1 ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej (Dz. U. z 2022 r. poz. 902,
+z późn.zm.).
+ IV. Postępowanie kwalifikacyjne oraz kryteria wyboru Ofert
+ 1. Kryteria oceny formalnej
+ Ocena formalna polega na weryfikacji kompletności i prawidłowości Oferty oraz jej
+ zgodności z wymaganiami określonymi w Regulaminie, w tym w zakresie wymaganych
+ załączników.
+ Oferty niespełniające wymogów formalnych zostaną odrzucone i nie będą podlegały
+ ocenie merytorycznej.
+ Wzór karty oceny formalnej stanowi załącznik nr 3 do Regulaminu.
+Nr Kryteria formalne
+1 Złożenie Oferty przez Oferenta/Oferentów uprawnionych do aplikowania w Konkursie.
+2 Oferent/Oferenci w ramach działalności statutowej prowadzi/-ą działalność na rzecz osób
+ starszych, w rozumieniu przyjętym w Regulaminie.
+3 Wypełnienie i złożenie kompletnej, uzupełnionej o załączniki Oferty realizacji zadania
+ publicznego w wersji elektronicznej za pomocą GO, w terminie wskazanym w ogłoszeniu
+ Konkursu.
+4 Nieprzekroczenie limitu Ofert realizacji zadania publicznego (jedna Oferta złożona
+ w Konkursie).
+ ).
+ 2. Kryteria oceny merytorycznej
+ Oferty, które pozytywnie przeszły ocenę formalną, zostaną poddane ocenie
+ merytorycznej.
+ Wzór karty oceny merytorycznej stanowi załącznik nr 4 do Regulaminu.
+ Kryterium Max. Oceniany obszar Punktacja
+ merytoryczne Liczba
+ punktów
+Zgodność Oferty 10 pkt Czy złożona Oferta realizacji zadania 0 lub 8 pkt
+realizacji zadania publicznego jest zgodna z celem Konkursu
+publicznego z celem i uwzględnia:
+Konkursu.
+ 1) opracowanie co najmniej dwóch
+ innowacyjnych koncepcji wraz
+ z uniwersalnymi rozwiązaniami
+ wdrożeniowymi w zakresie
+ polityki senioralnej,
+ 2) potencjał realizacji koncepcji
+ w skali ogólnopolskiej,
+ 3) przeprowadzenie weryfikacji
+ innowacyjnych koncepcji przez
+ pilotaż każdego z uniwersalnych
+ rozwiązań w co najmniej 3
+ województwach,
+ 4) opracowanie dokumentu dla
+ każdego uniwersalnego
+ rozwiązania realizującego
+ innowacyjną koncepcję,
+ określającego w szczególności
+ sposób jego wdrażania i oceny
+ skutków,
+ 5) udział osób w wieku 60 lat
+ i więcej w procesie tworzenia
+ uniwersalnych rozwiązań
+ realizujących innowacyjne
+ koncepcje oraz w ich pilotażu
+ i procesie ewaluacji.
+Wniesienie przez Wykazanie w przedstawionej w Ofercie 0 lub 2 pkt
+Oferenta kalkulacji kosztów wniesienia 20% wkładu
+minimalnego własnego.
+procentu wkładu
+własnego na
+poziomie 20%
+Jeżeli w wyniku oceny Oferty zostanie stwierdzone, że Oferta nie jest zgodna z celem
+Priorytetu I Programu lub Oferent nie wykazał wymaganego wkładu własnego na
+poziomie co najmniej 20%, Oferta nie podlega dalszej ocenie merytorycznej.
+Możliwość realizacji 10 pkt Doświadczenie Oferenta w realizacji 0-10 pkt
+zadania publicznego podobnych działań na rzecz osób
+przez organizację starszych. (Czy posiada doświadczenie
+pozarządową lub w realizacji podobnych projektów / zadań
+podmiot publicznych na rzecz osób starszych?)
+wymieniony w art. 3
+ust. 3 ustawy
+o działalności
+pożytku publicznego
+i o wolontariacie
+Proponowana jakość 40 pkt Identyfikacja problemu oraz grupy 0-10 pkt
+wykonania zadania docelowej Projektu (Czy zaplanowane
+i kwalifikacje osób, działania wynikają z odpowiednio
+przy udziale których przeprowadzonej diagnozy potrzeb? Czy
+organizacja Oferta jest adekwatna i zgodna
+pozarządowa lub z oczekiwaniami potencjalnych
+podmiot określony odbiorców proponowanych rozwiązań
+w art. 3 ust. 3 (osób starszych)? Czy uwzględniono
+ustawy o działalności dotychczasowe doświadczenia w danym
+pożytku publicznego obszarze?)
+i o wolontariacie
+będą realizować Ocena potencjału projektu do 0-10 pkt
+zadanie publiczne odpowiadania na wyzwania wynikające ze
+ zmian demograficznych, w szczególności
+ starzenia się społeczeństwa,
+ w perspektywie 5, 10, 15, 20 i 25 lat,
+ z uwzględnieniem możliwości
+ długoterminowego wykorzystania,
+ rozwoju i dostosowywania
+ wypracowanych rozwiązań do
+ zmieniających się potrzeb osób starszych.
+ Prawidłowość określonych celów i ich 0-5 pkt
+ adekwatność w stosunku do
+ zidentyfikowanego problemu. (Czy cel
+ główny i cele szczegółowe zostały
+ prawidłowo i precyzyjnie sformułowane
+ i czy są realistyczne oraz możliwe do
+ osiągnięcia? Czy cele są weryfikowalne
+ i mierzalne?).
+ Ocena planu działań w ofercie realizacji 0-5 pkt
+ zadania publicznego oraz sposób jego
+ realizacji. (Opis planu działań, spójność
+ i adekwatność planu do
+ zidentyfikowanych problemów,
+ przejrzystość harmonogramu Projektu,
+ adekwatność terminów realizacji działań,
+ trafność analizy ryzyka i odpowiedź na
+ najbardziej prawdopodobne zagrożenia,
+ adekwatność metod minimalizacji ryzyka
+ do zidentyfikowanych zagrożeń).
+ Kwalifikacje, kompetencje 0-10 pkt
+ i doświadczenie osób zaangażowanych
+ w realizację zadania publicznego, w tym
+ w pracy na rzecz osób starszych.
+Kalkulację kosztów 15 pkt Przejrzystość i szczegółowość konstrukcji 0-5 pkt
+realizacji zadania budżetu - ocenie podlega czytelność,
+publicznego, w tym kompletność i odpowiedni poziom
+w odniesieniu do szczegółowości zestawienia kosztów oraz
+zakresu rzeczowego możliwość powiązania poszczególnych
+zadania publicznego kosztów z planowanymi działaniami.
+ Adekwatność i realność kosztów - ocenie 0-5 pkt
+ podlega adekwatność i ekonomiczne
+ uzasadnienie stawek jednostkowych,
+ prawidłowość kalkulacji oraz
+ występowanie kosztów
+ niekwalifikowalnych.
+ Efektywność wykorzystania środków 0-5 pkt
+ finansowych - ocenie podlega zasadność
+ planowanych wydatków w odniesieniu do
+ zakresu zadania, planowanych działań
+ i zakładanych rezultatów oraz
+ racjonalność relacji pomiędzy wysokością
+ kosztów a przewidywanymi efektami.
+Planowany przez 10 pkt Jakość i adekwatność wkładu osobowego 0-5 pkt
+organizację - ocenie podlegają kwalifikacje,
+pozarządową lub kompetencje i doświadczenie
+podmiot wolontariuszy oraz innych osób
+wymieniony w art. 3 wykonujących nieodpłatnie działania
+ust. 3 ustawy w ramach Projektu, a także adekwatność
+o działalności ich zaangażowania do zakresu
+pożytku publicznego powierzonych zadań.
+i o wolontariacie
+wkład osobowy, Jakość i adekwatność wkładu własnego 0-5 pkt
+w tym świadczenia rzeczowego – ocenie podlegają zasoby
+wolontariuszy własne Oferenta / Partnera
+i praca społeczna w szczególności infrastruktury,
+członków, zasoby wyposażenia oraz specjalistycznych
+własne organizacji narzędzi wspierających realizację działań
+lub środków na rzecz osób starszych.
+pochodzących
+z innych źródeł na
+realizację zadania
+publicznego
+Analiza i ocena 5 pkt Analiza zadań publicznych realizowanych 0 lub 5 pkt
+dotychczas przez Oferenta w latach 2022–2026,
+zrealizowanych z uwzględnieniem rzetelności
+zleconych zadań i terminowości ich realizacji oraz
+publicznych, biorąc prawidłowości rozliczenia otrzymanych
+pod uwagę środków.
+rzetelność
+i terminowość oraz
+sposób rozliczenia
+otrzymanych na ten
+cel środków
+Wpływ planowanych 20 pkt Wpływ planowanych rozwiązań na osoby 0-5 pkt
+działań na Osoby starsze – ocenie podlega adekwatność
+starsze oraz proponowanych rozwiązań do potrzeb
+prawidłowość osób starszych oraz przewidywana skala
+osiąganych i znaczenie ich wpływu na sytuację osób
+rezultatów starszych.
+ Prawidłowość planowanych rezultatów – 0-5 pkt
+ ocenie podlega adekwatność rezultatów
+ do założeń Oferty i celu Priorytetu
+ I Programu, ich realność i mierzalność
+ oraz sposób monitorowania i weryfikacji
+ osiągnięcia rezultatów.
+ Trwałość i potencjał wykorzystania 0-10 pkt
+ wypracowanych koncepcji lub rozwiązań
+ – ocenie podlega możliwość
+ wykorzystania rezultatów po zakończeniu
+ realizacji Projektu, ich trwałość oraz
+ potencjał do dalszego stosowania,
+ upowszechniania lub wykorzystania
+ w szerszej skali.
+ 3. Kryteria dodatkowe
+ Kryteria dodatkowe zostały określone w celu zapewnienia realizacji istotnych celów
+ polityki społecznej wobec osób starszych. Ich spełnienie jest weryfikowane na etapie
+ oceny merytorycznej.
+ Spełnienie kryteriów dodatkowych nie jest obowiązkowe do zakwalifikowania zadania
+ publicznego do dofinansowania ze środków Programu.
+L.p. Kryterium dodatkowe Punktacja
+1. Proponowana koncepcja lub rozwiązanie 0 pkt – nie uwzględnia potrzeb osób
+ uwzględnia potrzeby osób starszych starszych z gmin wiejskich;
+ z obszarów wiejskich. 10 pkt – uwzględnia potrzeby osób
+ starszych z gmin wiejskich.
+2. Udokumentowane co najmniej 3-letnie 0 pkt – nie wykazano wymaganego
+ doświadczenie Oferenta w realizacji doświadczenia;
+ ogólnopolskich działań/projektów na 5 pkt – wykazano i udokumentowano co
+ rzecz osób starszych. * najmniej 3-letnie doświadczenie.
+3. Oparcie koncepcji lub rozwiązania na 0 pkt – nie wykazano oparcia koncepcji
+ wynikach badań naukowych. lub rozwiązania na wynikach badań
+ naukowych;
+ 5 pkt – wykazano, że koncepcja lub
+ rozwiązanie wynika z wniosków
+ zawartych w publicznie dostępnych
+ publikacjach naukowych.
+4. Liczba beneficjentów ostatecznych min. 0 pkt – nie wykazano zaangażowania
+ 100 osób starszych 100 beneficjentów ostatecznych
+ w projekcie;
+ 10 pkt – wykazano zaangażowanie 100
+ beneficjentów ostatecznych w projekcie.
+ Treść Oferty powinna pozwalać na szczegółową weryfikację spełniania ww. kryteriów
+ dodatkowych.
+W celu udokumentowania co najmniej 3-letniego doświadczenia w realizacji
+ogólnopolskich działań/projektów na rzecz osób starszych Oferent załącza do Oferty
+dokumenty potwierdzające to doświadczenie, w szczególności kopie umów,
+zatwierdzonych sprawozdań z realizacji zadań/projektów ogólnopolskich, referencje,
+zaświadczenia lub inne dokumenty pozwalające na jednoznaczne ustalenie przedmiotu,
+okresu oraz ogólnopolskiego zakresu zrealizowanych działań/projektów.
+ 4. Punktacja Oferty
+ Oferta może otrzymać następującą liczbę punktów:
+ 1) spełnienie kryteriów oceny merytorycznych maksymalnie: 110 pkt;
+ 2) spełnienie kryteriów dodatkowych w ramach oceny merytorycznej maksymalnie: 30
+ pkt.
+ Łączna maksymalna liczba punktów, jaką może otrzymać Oferta realizacji zadania
+ publicznego na etapie oceny merytorycznej to 140 punktów.
+ Warunkiem uzyskania dofinansowania jest uzyskanie co najmniej 80 punktów w ramach
+ oceny merytorycznej, w tym za spełnienie kryteriów dodatkowych oraz dostępność
+ środków finansowych.
+V. Procedura wyboru Ofert i termin wyboru
+1. Ocena formalna Ofert
+a) Każda Oferta musi spełnić kryteria formalne, które zostały wymienione w tabeli
+ Kryteria formalne, w rozdziale IV.1 Regulaminu.
+b) W przypadku złożenia przez uprawnionego do udziału w Konkursie kilku Ofert
+ realizacji zadania publicznego, samodzielnie albo wspólnie z innymi uprawnionymi,
+ ocenie zostanie poddana ta Oferta realizacji zadania publicznego, która została
+ zarejestrowana jako pierwsza w GO.
+2. Ocena merytoryczna
+1) Każda Oferta, która przeszła pozytywnie ocenę formalną, będzie opiniowana przez
+ Komisję konkursową na podstawie kryteriów zawartych w karcie oceny
+ merytorycznej, w oparciu o system punktów przyporządkowanych poszczególnym
+ kryteriom wraz z uzasadnieniem tej oceny.
+2) Ostateczna maksymalna liczba punktów przyznanych ofercie przez Komisję
+ konkursową to 140 punktów ze wszystkich kryteriów merytorycznych, w tym
+ kryteriów dodatkowych.
+3. Rekomendacje i tryb stosowany przy wyborze Ofert
+1) Komisja konkursowa powołana decyzją Pełnomocnika Rządu do spraw Polityki
+ Senioralnej weryfikuje spełnienie kryteriów oceny formalnej;
+2) Komisja konkursowa opiniuje pod względem merytorycznym Oferty realizacji zadania
+ publicznego złożone w odpowiedzi na Konkurs uwzględniając kryteria oceny, o
+ których mowa w art. 15 ust. 1 ustawy o działalności pożytku publicznego i o
+ wolontariacie, tj.:
+ a) możliwość realizacji zadania publicznego przez organizację pozarządową
+ lub podmiot wymieniony w art. 3 ust. 3 ustawy
+ o działalności pożytku publicznego i o wolontariacie,
+ b) przedstawionej kalkulację kosztów realizacji zadania publicznego,
+ w tym w odniesieniu do zakresu rzeczowego zadania,
+ c) proponowanej jakości wykonania zadania i kwalifikacji osób, przy udziale
+ których organizacja pozarządowa lub podmiot określony w art. 3 ust. 3
+ ustawy o działalności pożytku publicznego i o wolontariacie będą realizować
+ zadanie publiczne,
+ d) zapewniany przez organizację pozarządową lub podmiot wymieniony w art.
+ 3 ust. 3 ustawy o działalności pożytku publicznego i o wolontariacie udział
+ środków finansowych własnych lub środków pochodzących
+ z innych źródeł, służących realizacji zadania publicznego – dodatkowo
+ zapewniając porównywalność wyników swoich opinii w tym zakresie,
+ e) zapewniany przez organizację pozarządową lub podmiot wymieniony w art.
+ 3 ust. 3 ustawy o działalności pożytku publicznego i o wolontariacie wkłady
+ rzeczowe lub osobowe służące realizacji zadania publicznego,
+ f) uwzględnia analizę i ocenę realizacji zleconych zadań publicznych
+ w przypadku organizacji pozarządowej lub podmiotu wymienionego w art. 3
+ ust. 3 ustawy o działalności pożytku publicznego
+ i o wolontariacie, które w latach poprzednich realizowały zlecone w trybie
+ konkursowym zadania publiczne, biorąc pod uwagę rzetelność i terminowość
+ oraz sposób rozliczenia otrzymanych na ten cel środków,
+ o ile dysponuje informacjami w tym zakresie;
+3) Komisja konkursowa przedkłada Pełnomocnikowi Rządu do spraw Polityki
+ Senioralnej rekomendację dotyczącą rozstrzygnięcia Konkursu;
+4) Komisja konkursowa przygotowuje protokół końcowy z przebiegu prac Komisji.
+ Protokół zawiera m.in.:
+ a) listę Ofert, które nie spełniły wymogów formalnych,
+ b) listę Ofert rekomendowanych do dofinansowania wraz z punktacją
+ i proponowaną kwotą dotacji na realizację zadania publicznego,
+ c) listę Ofert, które uzyskały co najmniej 80 punktów w wyniku oceny
+ merytorycznej, ale nie uzyskały rekomendacji do dofinansowania z powodu
+ braku dostępnych środków (lista rezerwowa),
+ d) listę Ofert, które w wyniku oceny merytorycznej uzyskały mniej niż 80
+ punktów,
+ e) listę wszystkich Ofert ocenionych merytorycznie.
+Uzupełnienie, zmiana lub sprostowanie protokołu po jego podpisaniu przez
+przewodniczącego komisji konkursowej wymaga uzasadnienia.
+Ostatecznego rozstrzygnięcia Konkursu dokonuje Pełnomocnik Rządu do spraw Polityki
+Senioralnej, uwzględniając ocenę merytoryczną i rekomendację Komisji konkursowej.
+Rozstrzygnięcie to uwzględnia kryteria oceny, o których mowa
+w art. 15 ust. 1 ustawy o działalności pożytku publicznego i o wolontariacie.
+Pełnomocnik Rządu do spraw Polityki Senioralnej może, w szczególności na podstawie
+rekomendacji Komisji konkursowej, przyznać dotację w kwocie niższej niż wnioskowana,
+nie niższej jednak niż 100 000 zł.
+Pełnomocnik Rządu do spraw Polityki Senioralnej może przeznaczyć oszczędności ze
+środków technicznych na dofinansowanie kolejnych zadań publicznych, które uzyskały
+najwyższą punktację, nie niższą niż 80 punktów.
+ W przypadku wprowadzenia stanu nadzwyczajnego, stanu epidemii, stanu zagrożenia
+ epidemicznego lub wystąpienia innego zdarzenia nadzwyczajnego Pełnomocnik Rządu do
+ spraw Polityki Senioralnej może zwrócić się do Komisji konkursowej o ponowną
+ rekomendację Ofert uprawnionych do dofinansowania, z uwzględnieniem dodatkowego
+ kryterium wynikającego z zaistniałych okoliczności.
+ Przy podejmowaniu decyzji o przyznaniu dofinansowania Pełnomocnik uwzględnia
+ również gotowość Oferenta do realizacji zadania w zmienionych warunkach, w tym
+ możliwość jego realizacji w terminie krótszym niż określony w Ofercie.
+ 4. Ogłoszenie wyników
+ Wyniki Konkursu zostaną ogłoszone w terminie wskazanym w ogłoszeniu, przy czym
+ zawarcie Umowy może nastąpić po dniu 1 lutego 2027 r.
+ 1) w siedzibie KPRM,
+ 2) na stronie internetowej KPRM w zakładce Komunikaty i ogłoszenia - Kancelaria
+ Prezesa Rady Ministrów - Portal Gov.pl,
+ 3) w Biuletynie Informacji Publicznej KPRM.
+ Uzupełnienie, zmianę lub sprostowanie ogłoszenia o wynikach Konkursu publikuje się
+ w tych samych miejscach.
+ 5. Brak trybu odwoławczego
+ Decyzja o przyznaniu bądź nieprzyznaniu dofinansowania nie jest decyzją
+ administracyjną15 i nie przysługuje od niej odwołanie.
+ Zgodnie z art. 15 ust. 2i ustawy o działalności pożytku publicznego i o wolontariacie
+ każdy, w terminie 30 dni od dnia ogłoszenia wyników Konkursu, może żądać
+ uzasadnienia wyboru lub odrzucenia Oferty.
+ Uzasadnienie może zostać przedstawione poprzez udostępnienie kart oceny Oferty,
+ jeżeli ich treść pozwala na ustalenie przyczyn jej wyboru lub odrzucenia.
+ VI. Dofinansowanie zadania
+ Szczegółowe warunki realizacji, finansowania i rozliczania zadania publicznego określa
+ Umowa.
+15 w rozumieniu ustawy z dnia z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz.
+1691).
+Przedstawienie Oferentom wybranym w ramach otwartego konkursu ofert projektów
+umów o realizację zadania publicznego do zawarcia nie stanowi dla Oferenta
+zobowiązania do jej zawarcia. W przypadku odstąpienia od jej zawarcia, Oferent składa
+oświadczenie o odstąpieniu od zawarcia Umowy i zrzeczeniu się jakichkolwiek roszczeń
+względem Organizatora Konkursu. Brak złożenia oświadczenia woli w przedmiocie
+zawarcia Umowy w terminie 7 dni od dnia otrzymania jej projektu stanowi rezygnację z
+zawarcia Umowy. W takich przypadkach w miejsce Oferenta, który nie zawarł Umowy,
+wchodzi Oferent z listy rezerwowej z najwyższą liczbą punktów.
+1. Analiza kalkulacji przewidywanych kosztów i harmonogramu oraz
+zalecenia dotyczące ustalenia ostatecznej wersji załączników do Umowy
+1) Informacja o przyznaniu dofinansowania jest przekazywana Oferentowi za
+ pośrednictwem poczty elektronicznej, na adres e-mail wskazany w Ofercie. Oferent
+ jest zobowiązany do podania aktualnych i prawidłowych danych kontaktowych,
+ w tym adresu e-mail i numeru telefonu osoby wskazanej do kontaktu.
+2) W terminie 7 dni od dnia otrzymania informacji o przyznaniu dofinansowania
+ Oferent przekazuje IZ, drogą elektroniczną, informację o przyjęciu albo rezygnacji
+ z przyznanej dotacji.
+3) Przyznanie dotacji i przyjęcie Oferty do realizacji nie oznacza ostatecznej akceptacji
+ jej warunków, w szczególności kalkulacji przewidywanych kosztów, harmonogramu
+ oraz zaplanowanych rezultatów.
+4) Jeżeli konieczne jest obniżenie kwoty dotacji lub wprowadzenie zmian w Ofercie,
+ Oferent:
+ a) uzgadnia z opiekunem propozycję zmian w Ofercie, w szczególności
+ w zakresie kalkulacji przewidywanych kosztów, harmonogramu lub
+ zaplanowanych rezultatów;
+ b) po uzyskaniu akceptacji opiekuna wprowadza uzgodnione zmiany w GO.
+5) Zawarcie Umowy jest możliwe po zaakceptowaniu przez IZ Zaktualizowanej Oferty,
+ w tym kalkulacji przewidywanych kosztów, harmonogramu i zaplanowanych
+ rezultatów.
+ Oferent jest zobowiązany do dokonania zaakceptowanych przez opiekuna zmian
+ w kalkulacji przewidywanych kosztów, harmonogramie i zaplanowanych rezultatach
+ wskazanych przez IZ. Niedostosowanie się do przedmiotowych zaleceń powoduje brak
+ możliwości zawarcia Umowy.
+2. Zmiany w zakresie danych Oferenta oraz części merytorycznej Oferty
+1) Zmiany w GO dotyczące danych Oferenta, w stosunku do danych wskazanych
+ w Ofercie, wprowadza IZ na pisemny wniosek Oferenta. Wniosek może zostać
+ przesłany pocztą elektroniczną do opiekuna projektu.
+2) Termin rozpoczęcia pierwszego działania oraz zakończenia ostatniego działania
+ wskazanego w harmonogramie musi być zgodny odpowiednio z terminem
+ rozpoczęcia i zakończenia realizacji zadania.
+3) Wszelkie zmiany dotyczące części merytorycznej Oferty, w szczególności:
+ a) wartości zakładanych wskaźników,
+ b) miejsca realizacji działań,
+ c) terminu realizacji zadania
+- wymagają zgody IZ.
+4) W celu uzyskania zgody na zmianę Oferent:
+ a) informuje opiekuna projektu o proponowanej zmianie;
+ b) przedstawia zakres i uzasadnienie proponowanej zmiany;
+ c) po uzgodnieniu zmiany z opiekunem projektu przekazuje do IZ oficjalne pismo
+ wraz z projektem Oferty uwzględniającym proponowane zmiany.
+5) W przypadku zmiany terminu realizacji zadania Oferent wskazuje nową datę
+ rozpoczęcia i zakończenia zadania.
+6) Informację o wprowadzonych zmianach wraz z ich uzasadnieniem Oferent
+ zamieszcza również w sprawozdaniu końcowym z wykonania zadania publicznego.
+3. Złożenie projektu Umowy wraz z załącznikami
+1) Po uzgodnieniu i zaakceptowaniu przez IZ ostatecznej wersji Zaktualizowanej Oferty,
+ w tym harmonogramu, kalkulacji przewidywanych kosztów i zaplanowanych
+ rezultatów, Oferent składa Zaktualizowaną Ofertę w GO. Obowiązek ten nie dotyczy
+ Oferentów, których Oferta nie ulega zmianie.
+2) Przed przygotowaniem projektu Umowy IZ zwraca się do Oferenta o przekazanie
+ danych niezbędnych do jej zawarcia. Oferent przekazuje wymagane dane w terminie
+ 3 dni od dnia otrzymania wezwania.
+3) Po otrzymaniu wymaganych danych, po akceptacji projektu Umowy przez właściwe
+ komórki organizacyjne KPRM, zgodnie z procedurami wewnętrznymi obowiązującymi
+ w KPRM, IZ przesyła Oferentowi projekt Umowy wraz z załącznikami na adres poczty
+ elektronicznej wskazany przez Oferenta do kontaktu.
+4) Oferent, w terminie 7 dni od dnia otrzymania projektu Umowy:
+ a) podpisuje Umowę wraz z wymaganymi załącznikami oraz
+ b) przekazuje je do Departamentu Polityki Senioralnej KPRM.
+5) Umowa może zostać zawarta:
+ a) w formie pisemnej – w dwóch egzemplarzach, po jednym dla Zleceniodawcy
+ i Oferenta; w przypadku Oferty wspólnej liczba egzemplarzy odpowiada
+ liczbie Oferentów powiększonej o jeden egzemplarz dla Zleceniodawcy, albo
+ b) w formie elektronicznej – z wykorzystaniem kwalifikowanego podpisu
+ elektronicznego.
+6) Umowę oraz załączniki podpisują osoby uprawnione do reprezentowania Oferenta,
+ zgodnie z KRS, innym właściwym rejestrem lub udzielonym pełnomocnictwem.
+ W przypadku Umowy zawieranej w formie pisemnej podpis powinien być czytelny
+ albo opatrzony pieczęcią imienną.
+7) Koszt zakupu lub odnowienia kwalifikowanego podpisu elektronicznego dla osób
+ uprawnionych do reprezentowania Oferenta może zostać wykazany jako koszt
+ administracyjny zadania, zgodnie z zasadami kwalifikowalności kosztów określonymi
+ w Regulaminie.
+8) Podpis zaufany nie jest kwalifikowanym podpisem elektronicznym i nie może zostać
+ wykorzystany do zawarcia Umowy w formie elektronicznej.
+9) Niedotrzymanie terminu, o którym mowa w pkt 4, lub nieprzekazanie kompletu
+ dokumentów niezbędnych do zawarcia Umowy może skutkować odstąpieniem przez
+ IZ od jej zawarcia.
+4. Zawarcie Umowy
+Umowę o realizację zadania publicznego w ramach Programu podpisuje Szef Kancelarii
+Prezesa Rady Ministrów jako dysponent środków lub osoba przez niego upoważniona.
+Umowa nie zostanie zawarta z Oferentem, jeżeli:
+1) Oferent nie złożył wymaganego sprawozdania z realizacji zadania dofinansowanego
+ w ramach:
+ a) Rządowego Programu na rzecz Aktywności Społecznej Osób Starszych na lata
+ 2014–2020,
+ b) Programu wieloletniego na rzecz Osób Starszych „Aktywni+” na lata 2021–
+ 2025,
+ c) Programu wieloletniego na rzecz Osób Starszych „Aktywni Seniorzy – ASY” na
+ lata 2026–2030
+– lub sprawozdanie to nie zostało zaakceptowane przez Zleceniodawcę;
+2) wobec Oferenta została wydana ostateczna decyzja administracyjna nakładająca
+ obowiązek zwrotu dotacji wykorzystanej niezgodnie z przeznaczeniem, pobranej
+ nienależnie lub w nadmiernej wysokości, a Oferent nie dokonał jej zwrotu;
+3) zostało wydane prawomocne orzeczenie sądu administracyjnego oddalające skargę
+ Oferenta na decyzję w sprawie zwrotu dotacji, a Oferent nie dokonał jej zwrotu;
+4) przeciwko Oferentowi toczy się postępowanie egzekucyjne;
+5) Oferent wpisany do KRS przewiduje realizację zadania przez oddział terenowy,
+ którego istnienie nie znajduje potwierdzenia w KRS;
+6) wobec Oferenta złożono wniosek o ogłoszenie upadłości lub Oferent znajduje się
+ w stanie likwidacji, podlega zarządowi komisarycznemu, zawiesił działalność lub jest
+ objęty postępowaniem o podobnym charakterze;
+7) Oferent zalega z płatnością zobowiązań publicznoprawnych wobec urzędu
+ skarbowego lub Zakładu Ubezpieczeń Społecznych.
+Umowa może nie zostać zawarta z Oferentem, jeżeli:
+1) wobec Oferenta toczy się postępowanie administracyjne lub sądowo-administracyjne
+ w sprawie zwrotu dotacji wykorzystanej niezgodnie z przeznaczeniem, pobranej
+ nienależnie lub w nadmiernej wysokości;
+2) Oferent nie dostarczy IZ, w terminie określonym w Regulaminie, Umowy wraz
+ z wymaganymi załącznikami;
+3) Oferent nie zrealizował zadania publicznego dofinansowanego w ramach Rządowego
+ Programu na rzecz Aktywności Społecznej Osób Starszych na lata 2014–2020 lub
+ Programu wieloletniego na rzecz Osób Starszych „Aktywni+” na lata 2021–2025,
+ Programu wieloletniego na rzecz Osób Starszych „Aktywni Seniorzy- ASY” na lata
+ 2026-2030 i dokonał zwrotu otrzymanej dotacji.
+5. Przekazanie środków dotacji na realizację zadania publicznego
+ 1) Uzgodniony projekt Umowy podlega weryfikacji przez właściwe komórki
+ organizacyjne KPRM, zgodnie z procedurami wewnętrznymi obowiązującymi
+ w KPRM.
+ 2) W przypadku konieczności uzupełnienia lub korekty Umowy albo jej załączników
+ Oferent dokonuje wymaganych zmian w terminie 7 dni od dnia otrzymania
+ informacji od IZ. Niedotrzymanie tego terminu może skutkować odstąpieniem
+ przez IZ od zawarcia Umowy.
+ 3) Dotacja jest przekazywana na rachunek bankowy Zleceniobiorcy wskazany
+ w Umowie, w dwóch transzach:
+ a) I transza, przeznaczona na realizację zadania w 2027 r. – w terminie do 30 dni
+ od dnia zawarcia Umowy, przy czym nie wcześniej niż 1 lutego 2027 r.;
+ b) II transza, w wysokości 50% środków dotacji przeznaczonych na realizację
+ zadania w 2028 r. – w terminie do 30 dni od dnia złożenia przez
+ Zleceniobiorcę sprawozdania częściowego z realizacji zadania za 2027 r., o ile
+ Zleceniodawca nie odmówił w tym terminie akceptacji tego sprawozdania;
+ c) III transza, w wysokości 50% środków dotacji przeznaczonych na realizację
+ zadania w 2028 r. – w terminie do 30 dni od dnia zatwierdzenia sprawozdania
+ częściowego z realizacji zadania za 2027 r., o ile Zleceniodawca nie odmówił w
+ tym terminie akceptacji tego sprawozdania. Pod warunkiem dokonania
+ ewentualnego zwrotu zakwestionowanej kwoty dotacji wynikającej z
+ rozliczenie częściowego za 2027 r.
+ VII. Realizacja dofinansowanych projektów
+ 1. Przetwarzanie danych osobowych beneficjentów oraz osób
+ zaangażowanych w realizację projektów
+ Przetwarzanie danych osobowych w związku z realizacją zadania publicznego odbywa się
+ zgodnie z rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27
+ kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych
+ osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy
+ 95/46/WE (ogólne rozporządzenie o ochronie danych)16 oraz innymi obowiązującymi
+ przepisami dotyczącymi ochrony danych osobowych.
+ Zleceniobiorca jest administratorem danych osobowych osób zaangażowanych
+ w realizację zadania publicznego i odpowiada za ich przetwarzanie zgodnie
+ z obowiązującymi przepisami.
+ 2. Promocja Programu w ramach uzyskanego wsparcia
+ Zleceniobiorca jest zobowiązany do upowszechniania informacji o realizowanym zadaniu
+ wśród możliwie szerokiego grona odbiorców.
+ Materiały, artykuły i wyposażenie zakupione ze środków Programu oraz materiały
+ powstałe w związku z realizacją zadania, w szczególności publikacje, ulotki, materiały
+16 RODO; Dz. Urz. UE L Nr 119 z 4.5.2016, str. 1, z późn. zm.
+ informacyjne, listy obecności i formularze zgłoszeniowe, należy oznaczyć w widocznym
+ miejscu:
+ 1) informacją: „Projekt dofinansowany ze środków Rządowego Programu wieloletniego
+ na rzecz Osób Starszych „Aktywni Seniorzy – ASY” na lata 2026–2030”;
+ 2) logo Programu, zgodnie ze wzorem zamieszczonym poniżej. Logo może być
+ stosowane w wersji kolorowej lub czarno-białej.
+ Brak wymaganego oznakowania może skutkować uznaniem za niekwalifikowalne
+ kosztów poniesionych ze środków dotacji na zakup lub wytworzenie nieprawidłowo
+ oznaczonych materiałów, artykułów lub wyposażenia.
+ Wzór logo programu
+ Zleceniobiorca jest również zobowiązany do przestrzegania obowiązków informacyjnych
+ określonych w rozporządzeniu Rady Ministrów z dnia 7 maja 2021 r. w sprawie
+ określenia działań informacyjnych podejmowanych przez podmioty realizujące zadania
+ finansowane lub dofinansowane z budżetu państwa lub z państwowych funduszy
+ celowych17.
+ Treść Rozporządzenia oraz wzory materiałów informacyjnych dostępne są na stronie
+ https://www.gov.pl/web/premier/dzialania-informacyjne
+ 3. Zapewnienie dostępności osobom ze szczególnymi potrzebami
+ Zadanie powinno być zaprojektowane i realizowane w sposób zapewniający osobom ze
+ szczególnymi potrzebami możliwość udziału na równi z innymi osobami.
+ Zleceniobiorca jest zobowiązany do zapewnienia dostępności w zakresie realizowanego
+ zadania, zgodnie z ustawą z dnia 19 lipca 2019 r. o zapewnianiu dostępności osobom ze
+ szczególnymi potrzebami18, z uwzględnieniem określonych w niej minimalnych wymagań
+ służących zapewnieniu dostępności.
+17 Dz. U. poz. 953, z późn. zm.
+18 Dz.U. z 2024 r. poz. 1411, z późn. zm.
+4. Dopuszczalność zmian w kalkulacji przewidywanych kosztów podczas
+realizacji projektu
+1) Dopuszcza się zwiększenie poszczególnych pozycji kosztowych o nie więcej niż 10%
+ ich wartości określonej w kalkulacji przewidywanych kosztów realizacji zadania
+ publicznego, pod warunkiem odpowiedniego zmniejszenia innych pozycji
+ finansowanych ze środków przekazanych przez Zleceniodawcę oraz zachowania
+ wymaganego udziału procentowego środków własnych w stosunku do
+ wydatkowanej kwoty dotacji.
+2) Przesunięcia środków:
+ a) pomiędzy pozycjami kosztów merytorycznych są dopuszczalne w granicach
+ określonych w ppkt. 1);
+ b) pomiędzy pozycjami kosztów administracyjnych są dopuszczalne w granicach
+ określonych w ppkt. 1);
+ c) z kosztów administracyjnych do kosztów merytorycznych są dopuszczalne;
+ d) z kosztów merytorycznych do kosztów administracyjnych są niedopuszczalne.
+3) Zmiany w kalkulacji przewidywanych kosztów przekraczające limity określone
+ powyżej wymagają uprzedniej zgody Zleceniodawcy oraz odpowiedniej zmiany
+ Umowy. Zleceniobiorca przedstawia uzasadnienie proponowanych zmian co najmniej
+ w formie dokumentowej.
+5. Zasady zmiany treści Umowy i załączników
+Zmiany wymagające zawarcia aneksu do Umowy, w szczególności zmiana terminu
+realizacji zadania, wprowadzenie nowej pozycji do kalkulacji przewidywanych kosztów
+lub zwiększenie wartości pozycji kosztowej powyżej limitu określonego w Umowie,
+wymagają uprzedniej zgody Zleceniodawcy. Zleceniobiorca zgłasza proponowane zmiany
+przed ich wprowadzeniem i poniesieniem związanych z nimi wydatków, nie później niż
+30 dni przed zakończeniem realizacji zadania.
+Szczegółowe zasady dokonywania zmian w Umowie i jej załącznikach, w tym rodzaje
+zmian wymagających zawarcia aneksu oraz sposób zgłaszania i dokonywania pozostałych
+zmian, określa Umowa.
+6. Zakres i metody monitoringów projektów
+W trakcie realizacji zadania IZ może prowadzić monitoring jego realizacji u wybranych
+Zleceniobiorców w celu weryfikacji zgodności realizowanych działań z postanowieniami
+Umowy. Monitoring może być prowadzony w miejscu realizacji zadania lub w formie
+online.
+VIII. Środki uwolnione
+Pełnomocnik Rządu do spraw Polityki Senioralnej może przeznaczyć uwolnione środki na
+dofinansowanie Ofert, które uzyskały co najmniej 80 punktów w ocenie merytorycznej,
+lecz nie otrzymały dofinansowania z powodu wyczerpania dostępnych środków.
+Dofinansowanie przyznawane jest zgodnie z kolejnością na liście rankingowej, do
+wysokości dostępnych środków, z zachowaniem zasady równego traktowania
+Oferentów.
+Środki mogą zostać uwolnione w szczególności w wyniku:
+1) rezygnacji z realizacji zadania przez Oferenta, któremu przyznano dofinansowanie;
+2) rezygnacji z części przyznanego dofinansowania;
+3) powstania oszczędności w ramach środków technicznych;
+4) niewykorzystania części środków przeznaczonych na Konkurs;
+5) wystąpienia przesłanki uniemożliwiającej zawarcie Umowy, o której mowa
+ w Rozdziale VI pkt 4.
+Przy przyznawaniu dofinansowania ze środków uwolnionych Pełnomocnik uwzględnia
+gotowość Oferenta do realizacji zadania w zmienionym terminie oraz możliwość jego
+realizacji w okresie krótszym niż określony w Ofercie.
+IX. Informacje końcowe
+1) Zmiany w Regulaminie
+IZ zastrzega sobie prawo do zmiany Regulaminu w trakcie trwania Konkursu, pod
+warunkiem zachowania zasady równego traktowania Oferentów. Ograniczenie to nie
+dotyczy zmian wynikających z przepisów powszechnie obowiązującego prawa.
+CZĘŚĆ B – SPRAWOZDAWCZOŚĆ I ROZLICZENIE
+DOTACJI
+I. Zasady rozliczania dotacji
+1. Ogólne zasady rozliczania dotacji
+Zleceniobiorca jest zobowiązany do wykorzystania środków zgodnie z celem, na jaki
+zostały przyznane oraz na warunkach określonych w Umowie, w szczególności zgodnie
+z Ofertą lub Zaktualizowaną Ofertą stanowiącą integralną część Umowy, w tym
+z harmonogramem, kalkulacją przewidywanych kosztów oraz zakładanymi rezultatami.
+Rozliczenie dotacji oraz sprawozdawczość z realizacji zadania odbywają się na zasadach
+określonych w przepisach ustawy o finansach publicznych, Umowie oraz Regulaminie.
+2. Termin rozliczenia przyznanej dotacji
+1) Okres kwalifikowalności wydatków przez właściwe komórki organizacyjne KPRM,
+ zgodnie z procedurami wewnętrznymi obowiązującymi w KPRM.
+ Za kwalifikowalne uznaje się wyłącznie wydatki poniesione w okresie realizacji
+ zadania, nie wcześniej niż od dnia 1 lutego 2027 r. i nie później niż do dnia 31 grudnia
+ 2028 r., przy czym wydatki ponoszone ze środków dotacji udzielonej i przekazanej
+ przez Kancelarię Prezesa Rady Ministrów kwalifikowalne są nie wcześniej niż od
+ dnia zawarcia Umowy.
+ Środki przekazane na dany rok budżetowy mogą być wydatkowane wyłącznie do dnia
+ 31 grudnia tego roku.
+2) Sprawozdawczość
+ Zleceniobiorca składa:
+ a) sprawozdanie częściowe za 2027 r. – w terminie 30 dni od dnia zakończenia
+ okresu realizacji zadania przypadającego na 2027 r., nie później jednak niż do
+ dnia 30 stycznia 2028 r., chyba że Umowa stanowi inaczej;
+ b) sprawozdanie końcowe – w terminie 30 dni od dnia zakończenia realizacji
+ zadania, zgodnie z Umową.
+3) Zwrot niewykorzystanych środków
+a) Niewykorzystaną część dotacji Zleceniobiorca zwraca w terminie określonym
+ w Umowie, nie dłuższym niż 15 dni od dnia:
+ zakończenia części zadania realizowanej w 2027 r. – w odniesieniu do środków
+ przekazanych na 2027 r.;
+ zakończenia części zadania realizowanej w 2028 r. – w odniesieniu do środków
+ przekazanych na 2028 r.
+Zwrotu dokonuje się na rachunek bankowy wskazany w Umowie.
+4) Dokonywanie płatności
+Zleceniobiorca dokonuje płatności co do zasady w formie bezgotówkowej. Płatność
+gotówkowa jest dopuszczalna, jeżeli dokonanie płatności bezgotówkowej nie jest
+możliwe.
+5) Dokumentowanie płatności gotówkowych
+Płatność gotówkową należy udokumentować:
+  dokumentem finansowym potwierdzającym dokonanie płatności gotówką
+ lub dowodem KW z kasy Zleceniobiorcy
+ oraz
+  oświadczeniem Zleceniobiorcy o dokonaniu płatności gotówkowej.
+6) Podatki i składki
+ a) Podatek dochodowy od osób fizycznych od wynagrodzeń finansowanych
+ w ramach zadania należy opłacić nie później niż do dnia zakończenia
+ realizacji zadania.
+ b) Składki na ubezpieczenia społeczne należne za dany miesiąc muszą zostać
+ opłacone w miesiącu, którego dotyczą, jeżeli jest to niezbędne do ich
+ rozliczenia w okresie realizacji zadania.
+3. Dokumentacja finansowo-księgowa i zasady jej przechowywania
+Zleceniobiorca jest zobowiązany do prowadzenia wyodrębnionej dokumentacji
+finansowo-księgowej i ewidencji dotyczącej realizacji zadania publicznego, zgodnie
+z ustawą o rachunkowości albo – w przypadku podmiotów uprawnionych do
+prowadzenia uproszczonej ewidencji przychodów i kosztów – zgodnie z art. 10a ustawy
+o działalności pożytku publicznego i o wolontariacie oraz przepisami wydanymi na jego
+podstawie.
+Ewidencja powinna umożliwiać identyfikację operacji związanych z realizacją zadania
+oraz źródeł ich finansowania, w tym środków pochodzących z dotacji i wkładu własnego.
+Rozliczenie dotacji i finansowego wkładu własnego następuje na podstawie
+prawidłowych dowodów księgowych dokumentujących dokonane operacje gospodarcze
+oraz dokumentów potwierdzających wydatek z wyciągiem bankowym z konta
+dotacyjnego.
+Dowody księgowe powinny być rzetelne, kompletne i wolne od błędów rachunkowych
+oraz spełniać wymagania określone w art. 21 ustawy o rachunkowości.
+Podstawę rozliczenia mogą stanowić w szczególności:
+1) dowody zewnętrzne obce – m.in. faktury, rachunki, bilety dokumentujące zakup
+ usług transportowych oraz umowy cywilnoprawne wraz z dokumentami
+ potwierdzającymi należne wynagrodzenie;
+2) dowody wewnętrzne – m.in. listy płac, dowody wypłaty wynagrodzeń, polecenia
+ księgowania, zestawienia kosztów oraz rozliczenia przejazdów związanych z realizacją
+ zadania publicznego.
+Niedopuszczalne jest dokumentowanie wykonania części zadania na podstawie faktury,
+rachunku lub innego dokumentu wystawionego przez Zleceniobiorcę na samego siebie,
+finansowanie wynajmu lokalu, biura, sal szkoleniowych lub sprzętu przez podmioty
+uczestniczące w projekcie, od osób, które jednocześnie prowadzą własną działalność
+gospodarczą i reprezentują/pracują na rzecz Zleceniobiorcy (w tym członków organizacji)
+lub z którymi zawarcie umowy naruszałoby zasadę bezstronności.
+Dowody księgowe dotyczące wydatków finansowanych z dotacji lub finansowego wkładu
+własnego należy opisać w sposób trwały, umożliwiający ich jednoznaczne przypisanie do
+realizowanego zadania.
+Podmioty prowadzące uproszczoną ewidencję przychodów i kosztów są zobowiązane do
+wyodrębnienia w niej operacji związanych z realizacją zadania w sposób umożliwiający
+identyfikację poszczególnych przychodów i kosztów oraz źródeł ich finansowania.
+4. Rozliczenie przychodów uzyskanych podczas realizacji zadania
+publicznego
+ Zleceniobiorca jest zobowiązany do wykazania w sprawozdaniu końcowym
+ przychodów uzyskanych w związku z realizacją zadania publicznego.
+1) Przychody uzyskane w związku z realizacją zadania:
+ podlegają zwrotowi na rachunek bankowy Zleceniodawcy wskazany w Umowie.
+ mogą zostać przeznaczone na realizację zadania wyłącznie na zasadach określonych
+ w Umowie i zgodnie z kalkulacją przewidywanych kosztów stanowiącą załącznik do
+ Umowy,
+ wykorzystanie przychodów na wydatki nieujęte w kalkulacji przewidywanych kosztów
+ może skutkować obowiązkiem zwrotu odpowiedniej części dotacji na zasadach
+ określonych w Umowie i obowiązujących przepisach.
+2) Osiągnięcie rezultatów
+ Jeżeli średni poziom osiągnięcia wszystkich wskaźników rezultatu określonych
+ w Ofercie stanowiącej załącznik do Umowy wynosi mniej niż 90%, Zleceniobiorca jest
+ zobowiązany do przedstawienia szczegółowych wyjaśnień.
+3) Wydatki poniesione z naruszeniem warunków lub limitów określonych w Umowie
+ mogą zostać uznane za niekwalifikowalne i podlegać zwrotowi na zasadach
+ określonych w Umowie i obowiązujących przepisach.
+5. Sprawozdanie z wykonania zadania publicznego
+ Zleceniobiorca jest zobowiązany do złożenia:
+ 1. sprawozdania częściowego za 2027 r. – w terminie 30 dni od dnia zakończenia
+ okresu realizacji zadania przypadającego na 2027 r., nie później jednak niż do dnia
+ 30 stycznia 2028 r., chyba że Umowa stanowi inaczej;
+ 2. sprawozdania końcowego – w terminie 30 dni od dnia zakończenia realizacji
+ zadania, zgodnie z Umową.
+Do sprawozdania należy dołączyć dokumenty wskazane w Umowie.
+Sprawozdanie częściowe i sprawozdanie końcowe wraz z wymaganymi załącznikami
+należy złożyć:
+1) w Generatorze Ofert (GO) oraz
+2) do KPRM:
+ w postaci papierowej – na albo w formie elektronicznej (wymagany
+ adres: kwalifikowany podpis elektroniczny
+ osoby / osób działających za
+ Kancelaria Prezesa Rady
+ Zleceniobiorcę) – na adres do e-
+ Ministrów
+ Departament Polityki Doręczeń:
+ Senioralnej AE:PL-91425-98565-UBWCH-28
+ Al. Ujazdowskie 1/3
+ 00-583 Warszawa
+Sprawozdanie składane za pośrednictwem e-Doręczeń powinno być wygenerowane z GO
+i podpisane kwalifikowanym podpisem elektronicznym przez osoby uprawnione do
+reprezentowania Zleceniobiorcy, zgodnie z KRS, innym właściwym rejestrem lub
+pełnomocnictwem.
+Wypełnienie sprawozdania w GO nie jest równoznaczne z jego złożeniem.
+II. Kontrola realizacji zadania publicznego
+1. Zatwierdzenie sprawozdania
+Sprawozdania złożone do IZ podlegają weryfikacji. W przypadku braku uchybień
+i nieprawidłowości IZ akceptuje sprawozdanie.
+Akceptacja sprawozdania, wykonania zadania publicznego oraz rozliczenia dotacji jest
+potwierdzana pismem skierowanym do Zleceniobiorcy.
+2. Konsekwencje stwierdzonych uchybień i nieprawidłowości
+W przypadku stwierdzenia nieprawidłowości lub uchybień IZ wzywa Zleceniobiorcę do
+złożenia wyjaśnień lub uzupełnienia sprawozdania, na zasadach i w terminie określonych
+w Umowie.
+Stwierdzone nieprawidłowości mogą skutkować obowiązkiem zwrotu części lub całości
+dotacji, na zasadach określonych w obowiązujących przepisach i Umowie.
+Niezłożenie sprawozdania w wymaganym terminie może skutkować konsekwencjami
+określonymi w Umowie oraz obowiązujących przepisach, w tym przepisach dotyczących
+odpowiedzialności za naruszenie dyscypliny finansów publicznych.
+3. Rodzaje kontroli
+W trakcie realizacji Umowy oraz po jej zakończeniu osoby upoważnione przez Szefa
+Kancelarii Prezesa Rady Ministrów mogą przeprowadzić kontrolę realizacji zadania
+i wykorzystania dotacji, w tym osiągnięcia wskaźników określonych w Ofercie.
+Kontrola może być przeprowadzona w siedzibie Zleceniobiorcy lub Partnera, a także
+w miejscu realizacji zadania. W ramach kontroli osoby upoważnione mogą przetwarzać
+dane osobowe w zakresie niezbędnym do jej przeprowadzenia, zgodnie z art. 22 ustawy
+o działalności pożytku publicznego i o wolontariacie.
+Kontrola jest przeprowadzana zgodnie z przepisami ustawy z dnia 15 lipca 2011 r.
+o kontroli w administracji rządowej.
+Zleceniobiorca jest zobowiązany do przechowywania dokumentacji związanej z realizacją
+zadania przez okres wskazany w Umowie i obowiązujących przepisach.
+III. Klauzula RODO
+Klauzula informacyjna w związku z przetwarzaniem danych w zakresie rozpatrywania
+ofert realizacji zadania publicznego składanych w otwartym konkursie ofert w ramach
+programu wieloletniego na rzecz Osób Starszych „Aktywni Seniorzy – ASY" na lata 2026-
+2030. Edycje 2027-2028 ogłaszanego na podstawie art. 13 ustawy o działalności pożytku
+publicznego
+i o wolontariacie.
+Informacje i dane do kontaktów w sprawie danych osobowych
+Administrator Danych, Kancelaria Prezesa Rady Ministrów (KPRM), Aleje Ujazdowskie
+1/3, 00-583, Warszawa, e-mail: AD@kprm.gov.pl.
+Dane kontaktowe do Inspektora Ochrony Danych: Inspektor Ochrony Danych, Kancelaria
+Prezesa Rady Ministrów, Aleje Ujazdowskie 1/3, 00-583, Warszawa, e-mail:
+IOD@kprm.gov.pl.
+Informacje dotyczące przetwarzanych danych osobowych
+Celem przetwarzania danych jest:
+ ocena i opiniowanie Ofert realizacji zadania publicznego składanych w otwartym
+ konkursie ofert w ramach Priorytetu I Programu wieloletniego na rzecz Osób
+ Starszych „Aktywni Seniorzy – ASY" na lata 2026-2030. Edycje 2027-2028,
+ ogłoszonego na podstawie art. 13 ustawy o działalności pożytku publicznego
+ i o wolontariacie;
+ wypełnienie obowiązku prawnego ciążącego na administratorze danych
+ wynikającego z ustawy z dnia 14 lipca 1983 r. o narodowym zasobie archiwalnym
+ i archiwach (Dz. U. z 2026 r. poz. 1519).
+Podstawą prawną przetwarzania danych jest:
+ art. 6 ust. 1 lit. e RODO - wykonanie zadania realizowanego w interesie publicznym
+ lub w ramach sprawowania władzy publicznej powierzonej administratorowi,
+ w zakresie oceny i opiniowania ofert realizacji zadania publicznego, na podstawie art.
+ 13 ustawy
+ o działalności pożytku publicznego i o wolontariacie;
+ art. 6 ust. 1 lit. c RODO - przetwarzanie jest niezbędne do wypełnienia obowiązków
+ prawnych ciążących na administratorze, w zakresie wypełnienia obowiązku
+ archiwalnego oraz innych obowiązków nałożonych na administratora przepisami
+ prawa.
+Dane osobowe będą przetwarzane przez okres niezbędny do rozpatrzenia oferty, do
+czasu ogłoszenia wyników konkursu ofert, jednak nie dłużej niż 5 lat od przekazania
+informacji o udzieleniu dotacji lub nieudzieleniu dotacji na realizację zadania publicznego
+(licząc od 1 stycznia roku następnego, w którym nastąpiło zdarzenie), a następnie przez
+okres niezbędny do zrealizowania obowiązku archiwalnego zgodnie z przepisami ustawy
+z dnia 14 lipca 1983 r. o narodowym zasobie archiwalnym i archiwach oraz innymi
+przepisami prawa powszechnie obowiązującego.
+Podanie danych osobowych jest dobrowolne, ale niezbędne do rozpatrzenia oferty
+składanej w otwartym konkursie ofert w ramach programu wieloletniego na rzecz Osób
+Starszych „Aktywni Seniorzy - ASY" na lata 2026-2030. Edycje 2027-2028, ogłaszanego na
+podstawie art. 13 ustawy o działalności pożytku publicznego i o wolontariacie.
+Kategorie odnośnych danych:
+1. dane osoby upoważnionej do składania wyjaśnień dotyczących oferty (imię
+ i nazwisko, numer telefonu, adres poczty elektronicznej),
+2. dane osób przy udziale których oferent będzie realizował zadanie publiczne (imię
+ i nazwisko oraz kwalifikacje).
+Niepodanie danych osobowych może skutkować nieudzieleniem dotacji z powodu braku
+możliwości właściwej oceny oferty w oparciu o kryteria wynikające z ustawy
+o działalności pożytku publicznego i o wolontariacie.
+Odbiorcy danych osobowych
+Dane osobowe mogą być przekazywane do organów publicznych i urzędów
+państwowych lub innych podmiotów upoważnionych na podstawie przepisów prawa lub
+wykonujących zadania realizowane w interesie publicznym lub w ramach sprawowania
+władzy publicznej.
+Dane osobowe są przekazywane do podmiotów przetwarzających dane w imieniu
+administratora danych osobowych, posiadających uprawnienia do ich przetwarzania,
+w szczególności świadczących na podstawie zawartych z KPRM umów, usług odnoszących
+się do opiniowania Ofert oraz obsługi informatycznej, tj.:
+1. HOSTLAB OLCZAK I WSPÓLNICY SPÓŁKA KOMANDYTOWA z siedzibą w Warszawie,
+ adres przy ul. Chełmskiej 21, 00-724 Warszawa, w zakresie danych wskazanych
+ w Ofercie oraz załącznikach do Oferty oraz Zaktualizowanej Ofercie, wprowadzonych
+ do Generatora, za pomocą którego składane są Oferty w Konkursie,
+2. Centrum Obsługi Administracyjnej Rządowej Instytucja Gospodarki Budżetowej
+ z siedzibą w Warszawie, adres przy ul. Powsińskiej 69/71, 02-903 Warszawa,
+ w zakresie obsługi Kancelarii Prezesa Rady Ministrów.
+Dane osobowe nie będą przekazane do państwa trzeciego/organizacji międzynarodowej.
+Prawa osoby, której dane dotyczą
+Przysługuje Pani/Panu prawo do:
+ żądania od Administratora Danych dostępu do swoich danych osobowych,
+ ich sprostowania,
+ ograniczenia ich przetwarzania,
+ wniesienia sprzeciwu wobec przetwarzania danych osobowych na podstawie art. 6
+ ust. 1 lit. e RODO.
+Żądanie realizacji wyżej wymienionych praw proszę przesłać w formie pisemnej do
+Administratora Danych (adres podany na wstępie, z dopiskiem „Ochrona danych
+osobowych”).
+Przysługuje Pani/Panu prawo do wniesienia skargi do Prezesa Urzędu Ochrony Danych
+Osobowych.
+Informacje o zautomatyzowanym podejmowaniu decyzji, w tym profilowaniu.
+Dane osobowe nie będą podlegały zautomatyzowanemu podejmowaniu decyzji, w tym
+profilowaniu.
+CZĘŚĆ C – ZAŁĄCZNIKI
+Załącznik nr 1 - Ramowy wzór umowy o partnerstwo
+RAMOWY WZÓR - UMOWA O PARTNERSTWO
+przy realizacji Zadania publicznego pod nazwą: ……………………… dofinansowanego ze środków
+programu wieloletniego na rzecz Osób Starszych „Aktywni Seniorzy - ASY” na lata 2026-
+2030, edycje 2027-2028
+zawarta w dniu …………………………………… w ……………………………………………………
+pomiędzy:
+……………………………………………………………………………………………………………………….
+(nazwa, adres siedziby, nr KRS, nr REGON)
+reprezentowanym przez: ……………………………………………………………………………..,
+zwanym dalej „Partnerem Wiodącym”,
+a
+……………………………………………………………………………………………………………………….
+(nazwa, adres, nr KRS, nr REGON)
+reprezentowanym przez: ……………………………………………………………………………..,
+zwanym dalej „Partnerem”.
+ § 1.
+Przedmiot Umowy
+1. Przedmiotem niniejszej umowy, zwanej dalej „Umową”, jest uregulowanie wzajemnych
+praw i obowiązków Stron, w związku z realizacją zadania publicznego pod nazwą (tytuł),
+ Program dofinansowano w ramach rządowego programu wieloletniego na rzecz Osób
+ Starszych „Aktywni Seniorzy - ASY” na lata 2026–2030, edycje 2027-2028
+zwanego dalej „Zadaniem”. Umowa określa zasady funkcjonowania współpracy między
+Stronami przy realizacji Zadania.
+2. Strony stwierdzają zgodnie, że Partnerstwo zawiązane zostało w celu realizacji Zadania.
+3. Strony stwierdzają zgodnie, że Partnerstwo zawiązane zostało na okres od dnia zawarcia
+Umowy do dnia …………….. .
+ § 2.
+Warunki Umowy
+Ogólne warunki Umowy, instytucje oraz dokumenty, o których mowa w Umowie są
+rozumiane zgodnie z postanowieniami Regulaminu Otwartego Konkursu Ofert w ramach
+programu wieloletniego na rzecz Osób Starszych „Aktywni Seniorzy - ASY” na lata 2026-2030
+Edycje 2027-2028, zwanego dalej „Regulaminem”.
+ § 3.
+Obowiązki i uprawnienia Stron
+1. Na mocy Umowy Strony zobowiązują się do współpracy przy realizacji i osiąganiu celów
+Zadania, w szczególności:…………………………………………………………...;
+2. Partner Wiodący zobowiązuje się do wykonania następujących działań:
+…………………………………………………………………………………………………………………………………...;
+Ze strony Partnera Wiodącego osobą do kontaktów w sprawie realizacji Zadania jest
+…………………………………………………………………………………………………………………………………..;
+3. Partner obowiązuje się do wykonania następujących działań:
+1) ……………………………………………………………………………………………………………………………;
+2) …………………………………………………………………………………………………………………………....;
+Ze strony Partnera osobą do kontaktów w sprawie realizacji Zadania jest
+………………………………………………………………………………………………………………………………….;
+4. W ramach realizacji Zadania, Partner jest zobowiązany do:
+1) realizowania Zadania, zgodnie z Regulaminem;
+ Program dofinansowano w ramach rządowego programu wieloletniego na rzecz Osób
+ Starszych „Aktywni Seniorzy - ASY” na lata 2026–2030, edycje 2027-2028
+2) zapewnienia promocji Zadania, zgodnie z Regulaminem, przy czym Partner Wiodący
+dokona wszelkich starań, aby informować Partnera o obowiązkach wynikających z tego
+dokumentu i zmianach w tym zakresie;
+3) przedstawienia na pisemne wezwanie Kancelarii Prezesa Rady Ministrów informacji
+i wyjaśnień związanych z realizacją Zadania;
+4) poddania się kontroli przez przedstawicieli KPRM w zakresie prawidłowości wykonywania
+Zadania.
+ § 4.
+Sprawozdawczość
+Partner zobowiązany jest do przekazywania Partnerowi Wiodącemu informacji na temat
+realizacji Zadania niezbędnych do sporządzenia sprawozdań z realizacji zadania, o których
+mowa w Regulaminie.
+ § 5.
+Monitoring i kontrola
+1. Partner Wiodący zobowiązuje się na bieżąco monitorować prawidłowość realizacji
+Zadania.
+2. W sytuacji przeprowadzania przez KPRM monitoringu lub kontroli Strony umożliwią
+bezzwłocznie pełny i niezakłócony dostęp do wszelkich informacji, dokumentów, związanych
+z realizacją Zadania. KPRM zastrzega prawo do wypowiedzenia umowy o realizacji Zadania,
+w przypadku, gdy ten obowiązek nie zostanie lub będzie nieprawidłowo wykonany.
+ § 6.
+Zmiana Umowy
+Wszelkie zmiany Umowy wymagają formy pisemnej pod rygorem nieważności.
+ § 7.
+Rozwiązywanie sporów
+Strony będą dążyły do polubownego rozwiązywania sporów powstałych w związku
+z realizacją Umowy.
+ § 8.
+Rozwiązanie Umowy
+ Program dofinansowano w ramach rządowego programu wieloletniego na rzecz Osób
+ Starszych „Aktywni Seniorzy - ASY” na lata 2026–2030, edycje 2027-2028
+1. Umowa może zostać wypowiedziana przez każdą ze Stron, w terminie …………………..,
+w przypadku:
+1) nie zawarcia przez dysponenta środków - Szefa Kancelarii Prezesa Rady Ministrów umowy
+o realizację zadania publicznego z Partnerem Wiodącym;
+2) rozwiązania lub wypowiedzenia umowy o realizację zadania publicznego zawartej między
+Partnerem Wiodącym a dysponentem środków - Szefem Kancelarii Prezesa Rady Ministrów.
+2. Partnerzy nie mogą przenosić na inne podmioty praw i obowiązków wynikających
+z niniejszej Umowy, chyba, że wyrazi na to zgodę dysponent środków - Szef Kancelarii
+Prezesa Rady Ministrów.
+ § 9.
+Postanowienia końcowe
+Umowa została sporządzona w jednobrzmiących egzemplarzach, po jednym dla każdej ze
+Stron.
+ Partner wiodący Partner
+ …………………………………… ……………………………………
+ Program dofinansowano w ramach rządowego programu wieloletniego na rzecz Osób
+ Starszych „Aktywni Seniorzy - ASY” na lata 2026–2030, edycje 2027-2028
+Załącznik nr 2 - Ramowy wzór umowy ws. oferty wspólnej
+ RAMOWY WZÓR UMOWY OFERTY WSPÓLNEJ
+przy realizacji Zadania publicznego pod nazwą:
+……………………………………………………………………………………………………………………………………
+dofinansowanego ze środków programu wieloletniego na rzecz Osób Starszych „Aktywni
+Seniorzy - ASY” na lata 2026-2030, edycje 2027-2028
+zawarta w dniu …………………………………………………………. w ………………………………………
+pomiędzy:
+……………………………………………………………………………………………………………
+(nazwa, adres siedziby, nr KRS, nr REGON)
+reprezentowanym przez ……………………………………………………………………
+zwanym dalej „Oferentem 1”,
+a:
+……………………………………………………………………………………………………………
+(nazwa, adres siedziby, nr KRS, nr REGON)
+reprezentowanym przez ……………………………………………………………………
+zwanym dalej „Oferentem 2”
+- zwanych dalej łącznie „Stronami” bądź „Oferentami”.
+ § 1.
+Przedmiot umowy
+ Program dofinansowano w ramach rządowego programu wieloletniego na rzecz Osób
+ Starszych „Aktywni Seniorzy - ASY” na lata 2026–2030, edycje 2027-2028
+1. Przedmiotem niniejszej umowy, zwanej dalej „Umową”, jest uregulowanie wzajemnych
+praw i obowiązków Oferentów, w związku z realizacją zadania publicznego pod nazwą
+………………………………………………………………………………………………., zwanego dalej „Zadaniem”.
+Umowa określa zasady współpracy między Oferentami przy realizacji zadania,
+w szczególności zakres świadczeń składających się na jego realizację.
+2. Oferenci stwierdzają zgodnie, iż współpraca została nawiązana w celu realizacji Zadania.
+3. Oferenci stwierdzają zgodnie, iż współpraca zawiązana została na okres realizacji Zadania
+tj. ……………………………………………………………………………………………………………………
+ § 2.
+Warunki umowy
+Ogólne warunki Umowy, instytucje oraz dokumenty, o których mowa w niniejszej Umowie
+są rozumiane zgodnie z postanowieniami Regulaminu Otwartego Konkursu Ofert w ramach
+programu wieloletniego na rzecz Osób Starszych „Aktywni Seniorzy - ASY”
+na lata 2026-2030, Edycje 2027-2028, zwanego dalej „Regulaminem”.
+ § 3.
+Zakres zadań Oferentów
+1. Na mocy Umowy Oferenci zobowiązują się do współpracy przy przygotowaniu oferty
+wspólnej oraz realizacji i osiąganiu celów Zadania, w szczególności w:
+2. Oferenci ustalają następujący podział zadań:
+ 1) Oferent 1 jest odpowiedzialny za realizację następujących działań:
+a. ………………………………………………………………………………………………………………………
+b. …………………………………………………………………………………………………………………………
+c. ………………………………………………………………………………………………………………………
+ 2) Oferent 2 jest odpowiedzialny za realizację następujących działań:
+a. …………………………………………………………………………………………………………………………
+b. ………………………………………………………………………………………………………………………
+c. ………………………………………………………………………………………………………………………
+3. Szczegółowy harmonogram oraz kalkulacja przewidywanych kosztów w podziale na
+Oferentów stanowią załączniki do Umowy.
+ Program dofinansowano w ramach rządowego programu wieloletniego na rzecz Osób
+ Starszych „Aktywni Seniorzy - ASY” na lata 2026–2030, edycje 2027-2028
+4. W ramach realizacji Zadania, każdy z Oferentów jest zobowiązany do:
+1) realizowania Zadania zgodnie z Regulaminem;
+2) zapewnienia promocji Zadania zgodnie z Regulaminem;
+3) przedstawienia na pisemne wezwanie KPRM informacji i wyjaśnień związanych
+z realizacją Zadania;
+4) poddania się kontroli KPRM w zakresie prawidłowości realizacji Zadania.
+ § 4.
+Sprawozdawczość
+Oferenci zobowiązują się do przekazywania sobie wzajemnie informacji na temat realizacji
+Zadania, niezbędnych do sporządzenia sprawozdań z realizacji Zadania, o których mowa
+w Regulaminie.
+ § 5.
+Monitoring i kontrola
+1. Oferenci zobowiązują się na bieżąco monitorować prawidłowość realizacji Zadania.
+2. W sytuacji przeprowadzenia przez KPRM monitoringu lub kontroli Oferenci umożliwią
+bezzwłocznie pełny i niezakłócony dostęp do wszystkich informacji, dokumentów,
+związanych z realizacją Zadania. KPRM zastrzega prawo do wypowiedzenia umowy
+o realizacji Zadania, w przypadku, gdy ten obowiązek nie zostanie lub będzie nieprawidłowo
+wykonany.
+ § 6.
+Sposób zarządzania
+Oferenci ustalają następujący sposób zarządzania:
+ § 7.
+Zmiana umowy
+Wszelkie zmiany Umowy wymagają formy pisemnej pod rygorem nieważności.
+ § 8.
+Rozwiązanie sporów
+Oferenci będą dążyli do polubownego rozwiązania sporów powstałych w związku z realizacją
+Umowy.
+ Program dofinansowano w ramach rządowego programu wieloletniego na rzecz Osób
+ Starszych „Aktywni Seniorzy - ASY” na lata 2026–2030, edycje 2027-2028
+ § 9.
+Rozwiązanie Umowy
+Zakaz przenoszenia praw i obowiązków
+1. Umowa ulega rozwiązaniu w przypadku rozwiązania lub wypowiedzenia umowy
+o realizację Zadania pomiędzy Oferentami a dysponentem środków - Szefem Kancelarii
+Prezesa Rady Ministrów.
+2. Oferenci nie mogą przenosić na inne podmioty praw i obowiązków wynikających
+z Umowy, chyba że wyrazi na to zgodę dysponent środków - Szef Kancelarii Prezesa Rady
+Ministrów.
+ § 10.
+Obowiązywanie Umowy
+1. Umowa obowiązuje od dnia zawarcia.
+2. Umowa pozostaje w mocy do dnia upływu okresu obowiązywania Umowy
+o dofinansowanie realizacji zadania między Oferentami a dysponentem środków - Szefem
+Kancelarii Prezesa Rady Ministrów.
+3. Umowa przestaje wiązać Oferentów w przypadku nieprzyznania przez Ministra do spraw
+Polityki Senioralnej środków na dofinansowanie realizacji Zadania.
+ § 11.
+Postanowienia końcowe
+1. W sprawach nieuregulowanych Umową stosuje się przepisy Kodeksu cywilnego i ustawy
+o działalności pożytku publicznego i o wolontariacie.
+2. Umowa została sporządzona w …………. jednobrzmiących egzemplarzach, po jednym dla
+każdej ze Stron oraz jednym dla dysponenta środków - Szefa Kancelarii Prezesa Rady
+Ministrów.
+ Podpis Podpis
+ …………………………………………………. ………………………………………………….
+ Program dofinansowano w ramach rządowego programu wieloletniego na rzecz Osób
+ Starszych „Aktywni Seniorzy - ASY” na lata 2026–2030, edycje 2027-2028
+Załącznik: Szczegółowy harmonogram oraz kalkulacja przewidywanych kosztów realizacji
+zadania publicznego w podziale na Oferenta 1 i Oferenta 2.
+ Program dofinansowano w ramach rządowego programu wieloletniego na rzecz Osób
+ Starszych „Aktywni Seniorzy - ASY” na lata 2026–2030, edycje 2027-2028
+ Załącznik nr 3 - Wzór karty oceny formalnej
+ KARTA OCENY FORMALNEJ
+ Edycje 2027-2028 otwartego konkursu ofert w ramach programu wieloletniego na rzecz
+ Osób Starszych „Aktywni Seniorzy - ASY” na lata 2026-2030,
+Numer oferty:
+Nazwa Oferenta (ów):
+Priorytet:
+Tytuł zadania:
+ KRYTERIA FORMALNE
+ Nr Kryteria formalne
+ 1 Złożenie Oferty przez Oferenta/Oferentów uprawnionych do aplikowania TAK NIE
+ w Konkursie.
+ 2 Oferent/Oferenci w ramach działalności statutowej prowadzi/-ą działalność na TAK NIE
+ rzecz osób starszych, w rozumieniu przyjętym w Regulaminie.
+ 3 Wypełnienie i złożenie kompletnej, uzupełnionej o załączniki Oferty realizacji TAK NIE
+ zadania publicznego w wersji elektronicznej za pomocą GO, w terminie wskazanym
+ w ogłoszeniu Konkursu.
+ 4 Nieprzekroczenie limitu Ofert realizacji zadania publicznego (jedna Oferta złożona TAK NIE
+ w Konkursie).
+ UWAGI DOTYCZĄCE OCENY FORMALNEJ
+ Oferta spełnia wszystkie wymagane kryteria formalne i podlega ocenie merytorycznej TAK NIE
+ Ocenę sporządził
+ Data oceny
+ Program dofinansowano w ramach rządowego programu wieloletniego na rzecz Osób
+ Starszych „Aktywni Seniorzy - ASY” na lata 2026–2030, edycje 2027-2028
+ Załącznik nr 4 - Wzór karty oceny merytorycznej
+ KARTA OCENY MERYTORYCZNEJ
+ Edycje 2027-2028 otwartego konkursu ofert w ramach programu wieloletniego na rzecz
+ Osób Starszych „Aktywni Seniorzy - ASY” na lata 2026-2030,
+ Numer oferty:
+ Nazwa Oferenta
+ (ów):
+ Tytuł zadania:
+ KRYTERIA MERYTORYCZNE
+Kryterium Max. Oceniany obszar Punktacja
+merytoryczne Liczba
+ punktów
+Zgodność Oferty 10 pkt Czy złożona Oferta realizacji zadania 0 lub 8 pkt
+realizacji zadania publicznego jest zgodna z celem Konkursu
+publicznego z celem i uwzględnia:
+Konkursu.
+ 1) opracowanie co najmniej dwóch
+ innowacyjnych koncepcji wraz
+ z uniwersalnymi rozwiązaniami
+ wdrożeniowymi w zakresie polityki
+ senioralnej,
+ 2) potencjał realizacji
+ koncepcji/rozwiązania w skali
+ ogólnopolskiej,
+ 3) przeprowadzenie weryfikacji
+ innowacyjnych koncepcji przez
+ pilotaż każdego z uniwersalnych
+ rozwiązań w co najmniej 3
+ województwach,
+ Program dofinansowano w ramach rządowego programu wieloletniego na rzecz Osób
+ Starszych „Aktywni Seniorzy - ASY” na lata 2026–2030, edycje 2027-2028
+ 4) opracowanie dokumentu dla
+ każdego uniwersalnego
+ rozwiązania realizującego
+ innowacyjną koncepcję,
+ określającego w szczególności
+ sposób jego wdrażania i oceny
+ skutków,
+ 5) udział osób w wieku 60 lat i więcej
+ w procesie tworzenia
+ uniwersalnych rozwiązań
+ realizujących innowacyjne
+ koncepcje oraz w ich pilotażu
+ i procesie ewaluacji.
+Wniesienie przez Wykazanie w przedstawionej w Ofercie 0 lub 2 pkt
+Oferenta minimalnego kalkulacji kosztów wniesienia 20% wkładu
+procentu wkładu własnego.
+własnego na poziomie
+20%
+Jeżeli w wyniku oceny Oferty zostanie stwierdzone, że Oferta nie jest zgodna z celem
+Priorytetu I Programu lub Oferent nie wykazał wymaganego wkładu własnego na poziomie co
+najmniej 20%, Oferta nie podlega dalszej ocenie merytorycznej.
+Możliwość realizacji 10 pkt Doświadczenie Oferenta w realizacji 0-10 pkt
+zadania publicznego podobnych działań na rzecz osób
+przez organizację starszych. (Czy posiada doświadczenie
+pozarządową lub w realizacji podobnych projektów / zadań
+podmiot wymieniony publicznych na rzecz osób starszych?)
+w art. 3 ust. 3 ustawy
+o działalności pożytku
+publicznego
+i o wolontariacie
+ Program dofinansowano w ramach rządowego programu wieloletniego na rzecz Osób
+ Starszych „Aktywni Seniorzy - ASY” na lata 2026–2030, edycje 2027-2028
+Proponowana jakość 40 pkt Identyfikacja problemu oraz grupy 0-10 pkt
+wykonania zadania docelowej Projektu (Czy zaplanowane
+i kwalifikacje osób, przy działania wynikają z odpowiednio
+udziale których przeprowadzonej diagnozy potrzeb? Czy
+organizacja Oferta jest adekwatna i zgodna
+pozarządowa lub z oczekiwaniami potencjalnych odbiorców
+podmiot określony proponowanych rozwiązań (osób
+w art. 3 ust. 3 ustawy starszych)? Czy uwzględniono
+o działalności pożytku dotychczasowe doświadczenia w danym
+publicznego obszarze?)
+i o wolontariacie będą
+realizować zadanie Ocena potencjału projektu do 0-10 pkt
+publiczne odpowiadania na wyzwania wynikające ze
+ zmian demograficznych, w szczególności
+ starzenia się społeczeństwa,
+ w perspektywie 5, 10, 15, 20 i 25 lat,
+ z uwzględnieniem możliwości
+ długoterminowego wykorzystania,
+ rozwoju i dostosowywania
+ wypracowanych rozwiązań do
+ zmieniających się potrzeb osób starszych.
+ Prawidłowość określonych celów i ich 0-5 pkt
+ adekwatność w stosunku do
+ zidentyfikowanego problemu. (Czy cel
+ główny i cele szczegółowe zostały
+ prawidłowo i precyzyjnie sformułowane
+ i czy są realistyczne oraz możliwe do
+ osiągnięcia? Czy cele są weryfikowalne
+ i mierzalne?).
+ Ocena planu działań w ofercie realizacji 0-5 pkt
+ zadania publicznego oraz sposób jego
+ realizacji. (Opis planu działań, spójność
+ Program dofinansowano w ramach rządowego programu wieloletniego na rzecz Osób
+ Starszych „Aktywni Seniorzy - ASY” na lata 2026–2030, edycje 2027-2028
+ i adekwatność planu do
+ zidentyfikowanych problemów,
+ przejrzystość harmonogramu Projektu,
+ adekwatność terminów realizacji działań,
+ trafność analizy ryzyka i odpowiedź na
+ najbardziej prawdopodobne zagrożenia,
+ adekwatność metod minimalizacji ryzyka
+ do zidentyfikowanych zagrożeń).
+ Kwalifikacje, kompetencje i doświadczenie 0-10 pkt
+ osób zaangażowanych w realizację
+ zadania publicznego, w tym w pracy na
+ rzecz osób starszych.
+Kalkulację kosztów 15 pkt Przejrzystość i szczegółowość konstrukcji 0-5 pkt
+realizacji zadania budżetu - ocenie podlega czytelność,
+publicznego, w tym kompletność i odpowiedni poziom
+w odniesieniu do szczegółowości zestawienia kosztów oraz
+zakresu rzeczowego możliwość powiązania poszczególnych
+zadania publicznego kosztów z planowanymi działaniami.
+ Adekwatność i realność kosztów - ocenie 0-5 pkt
+ podlega adekwatność i ekonomiczne
+ uzasadnienie stawek jednostkowych,
+ prawidłowość kalkulacji oraz
+ występowanie kosztów
+ niekwalifikowalnych.
+ Efektywność wykorzystania środków 0-5 pkt
+ finansowych - ocenie podlega zasadność
+ planowanych wydatków w odniesieniu do
+ zakresu zadania, planowanych działań
+ i zakładanych rezultatów oraz racjonalność
+ relacji pomiędzy wysokością kosztów
+ a przewidywanymi efektami.
+ Program dofinansowano w ramach rządowego programu wieloletniego na rzecz Osób
+ Starszych „Aktywni Seniorzy - ASY” na lata 2026–2030, edycje 2027-2028
+Planowany przez 10 pkt Jakość i adekwatność wkładu osobowego - 0-5 pkt
+organizację ocenie podlegają kwalifikacje,
+pozarządową lub kompetencje i doświadczenie
+podmiot wymieniony wolontariuszy oraz innych osób
+w art. 3 ust. 3 ustawy wykonujących nieodpłatnie działania
+o działalności pożytku w ramach Projektu, a także adekwatność
+publicznego ich zaangażowania do zakresu
+i o wolontariacie wkład powierzonych zadań.
+osobowy, w tym
+świadczenia Jakość i adekwatność wkładu własnego 0-5 pkt
+wolontariuszy i praca rzeczowego – ocenie podlegają zasoby
+społeczna członków, własne Oferenta / Partnera
+zasoby własne w szczególności infrastruktury,
+organizacji lub środków wyposażenia oraz specjalistycznych
+pochodzących z innych narzędzi wspierających realizację działań
+źródeł na realizację na rzecz osób starszych.
+zadania publicznego
+Analiza i ocena 5 pkt Analiza zadań publicznych realizowanych 0 lub 5 pkt
+dotychczas przez Oferenta w latach 2022–2026,
+zrealizowanych z uwzględnieniem rzetelności
+zleconych zadań i terminowości ich realizacji oraz
+publicznych, biorąc pod prawidłowości rozliczenia otrzymanych
+uwagę rzetelność środków.
+i terminowość oraz
+sposób rozliczenia
+otrzymanych na ten cel
+środków
+Wpływ planowanych 20 pkt Wpływ planowanych rozwiązań na osoby 0-5 pkt
+działań na Osoby starsze – ocenie podlega adekwatność
+starsze oraz proponowanych rozwiązań do potrzeb
+prawidłowość osób starszych oraz przewidywana skala
+osiąganych rezultatów i znaczenie ich wpływu na sytuację osób
+ starszych.
+ Program dofinansowano w ramach rządowego programu wieloletniego na rzecz Osób
+ Starszych „Aktywni Seniorzy - ASY” na lata 2026–2030, edycje 2027-2028
+ Prawidłowość planowanych rezultatów – 0-5 pkt
+ ocenie podlega adekwatność rezultatów
+ do założeń Oferty i celu Priorytetu
+ I Programu, ich realność i mierzalność oraz
+ sposób monitorowania i weryfikacji
+ osiągnięcia rezultatów.
+ Trwałość i potencjał wykorzystania 0-10 pkt
+ wypracowanych koncepcji lub rozwiązań –
+ ocenie podlega możliwość wykorzystania
+ rezultatów po zakończeniu realizacji
+ Projektu, ich trwałość oraz potencjał do
+ dalszego stosowania, upowszechniania lub
+ wykorzystania w szerszej skali.
+ŁĄCZNIE OCENA MAX. 110 Suma pkt
+MERYTORYCZNA pkt
+ KRYTERIA DODATKOWE
+L.p. Kryterium Punktacja Przyznana Uzasadnienie
+ dodatkowe punktacja
+1. Proponowana 0 pkt – nie
+ koncepcja lub uwzględnia potrzeb
+ rozwiązanie osób starszych z gmin
+ uwzględnia potrzeby wiejskich;
+ osób starszych 10 pkt – uwzględnia
+ z obszarów wiejskich. potrzeby osób
+ starszych z gmin
+ wiejskich.
+ Program dofinansowano w ramach rządowego programu wieloletniego na rzecz Osób
+ Starszych „Aktywni Seniorzy - ASY” na lata 2026–2030, edycje 2027-2028
+2. Udokumentowane co 0 pkt. – nie wykazano
+ najmniej 3-letnie wymaganego
+ doświadczenie doświadczenia;
+ Oferenta w realizacji 5 pkt – wykazano
+ ogólnopolskich i udokumentowano
+ działań/projektów na co najmniej 3-letnie
+ rzecz osób starszych. doświadczenie.
+3. Oparcie koncepcji lub 0 pkt – nie wykazano
+ rozwiązania na oparcia koncepcji lub
+ wynikach badań rozwiązania na
+ naukowych. wynikach badań
+ naukowych; 5 pkt –
+ wykazano, że
+ koncepcja lub
+ rozwiązanie wynika
+ z wniosków
+ zawartych
+ w publicznie
+ dostępnych
+ publikacjach
+ naukowych.
+4. Liczba beneficjentów 0 pkt – nie wykazano
+ ostatecznych min. zaangażowania 100
+ 100 osób starszych beneficjentów
+ ostatecznych
+ w projekcie;
+ 10 pkt – wykazano
+ zaangażowanie 100
+ beneficjentów
+ ostatecznych
+ w projekcie.
+ Program dofinansowano w ramach rządowego programu wieloletniego na rzecz Osób
+ Starszych „Aktywni Seniorzy - ASY” na lata 2026–2030, edycje 2027-2028
+ŁĄCZNIE KRYTERIA MAX. 30 pkt Suma pkt:
+DODATKOWE
+ŁĄCZNIE OCENA MAX 140 pkt Suma pkt:
+MERYTORYCZNA + KRYTERIA
+DODATKOWE
+ Weryfikacja budżetu
+ Kwestionowane pozycje wydatków jako niekwalifikowalnych oraz wysokości kosztów
+ jednostkowych wydatków wraz z uzasadnieniem i rekomendowaną kwotą.
+Lp. Pozycja w kosztorysie Kwota kwestionowana Kwota rekomendowana Uzasadnienie
+ Rekomendowana kwota dofinansowania:
+ Data oceny komisji konkursowej:
+ Załącznik nr 5 - Ramowy wzór porozumienia o wykonywaniu świadczeń
+ wolontariackich
+ Program dofinansowano w ramach rządowego programu wieloletniego na rzecz Osób
+ Starszych „Aktywni Seniorzy - ASY” na lata 2026–2030, edycje 2027-2028
+ WZÓR – POROZUMIENIA
+ O WYKONYWANIU ŚWIADCZEŃ WOLONTARIACKICH
+Edycje 2027-2028 otwartego konkursu ofert w ramach programu wieloletniego na rzecz Osób Starszych
+„Aktywni Seniorzy - ASY” na lata 2026-2030,
+Zawarte w dniu…………………………………………………w ………………………………………………….
+pomiędzy:
+z siedzibą w …………………………………………, KRS nr…………….
+reprezentowanym przez ………………………………………………………………….
+zwanym dalej „Korzystającym”,
+a………………………………………………………………………….
+legitymującym się dowodem osobistym nr ………………….………..,
+PESEL …………………………., zamieszkałym……………………………………………………………………..
+zwanym dalej „Wolontariuszem.”
+ Wstęp
+Korzystający oświadcza, że jest podmiotem, na rzecz którego, zgodnie z art. 42 ust. 1 ustawy
+z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie
+(Dz. U. z 2025 r. poz. 1338, z późn. zm.), zwanej dalej „ustawą o działalności pożytku publicznego
+i o wolontariacie”, mogą być wykonywane świadczenia przez wolontariuszy.
+Wolontariusz oświadcza, że posiada kwalifikacje i spełnia wymagania niezbędne do
+wykonywania powierzonych niżej czynności.
+Mając na względzie ideę wolontariatu, u podstaw której stoi dobrowolne, bezpłatne
+wykonywanie czynności, a także biorąc pod uwagę charytatywny, pomocniczy i uzupełniający
+charakter wykonywanych przez wolontariuszy świadczeń, Strony porozumienia uzgadniają, co
+następuje:
+ § 1.
+1. Korzystający powierza wykonywanie Wolontariuszowi, a Wolontariusz dobrowolnie
+podejmuje się wykonania na rzecz Korzystającego następujących czynności.
+2. Czynności, o których mowa w ust. 1 będą wykonywane w obecności w następujący sposób:
+ § 2.
+1. Strony Porozumienia uzgadniają, że czynności określone w § 1 ust. 1 będą wykonywane
+w okresie od ……………… do ……………… .
+ Program dofinansowano w ramach rządowego programu wieloletniego na rzecz Osób
+ Starszych „Aktywni Seniorzy - ASY” na lata 2026–2030, edycje 2027-2028
+Miejscem wykonywania czynności będzie ………………………………………………………………
+2. Wycena pracy wynosi:
+ w przypadku prac administracyjnych i pomocniczych godzina pracy wyceniona jest na 80 zł;
+ w przypadku prac wymagających specjalistycznej wiedzy godzina pracy wyceniona jest na
+ 160 zł.
+3. W ramach wskazanych stawek wolontariusz przepracuje ………. (liczba godz.)
+według stawki ……… zł za godzinę.
+ § 3.
+Z uwagi na charakter i ideę wolontariatu:
+1. Wolontariusz jest obowiązany wykonywać uzgodnione czynności osobiście;
+2. Wolontariusz za swoje czynności nie otrzyma wynagrodzenia.
+ § 4.
+1. Korzystający zobowiązuje się zapewnić Wolontariuszowi bezpieczne i higieniczne warunki
+wykonywania przez niego świadczeń.
+2. Korzystający na czas wykonywania świadczeń przekazuje Wolontariuszowi następujące
+środki ochrony indywidualnej:
+ § 5.
+Korzystający zobowiązuje się pokrywać niezbędne koszty ponoszone przez Wolontariusza,
+związane z wykonywaniem świadczeń na rzecz Korzystającego w następujący sposób:
+………………………………………………………………………………………
+ § 6.
+Korzystający zapewnia Wolontariuszowi ubezpieczenie od następstw nieszczęśliwych wypadków
+(NNW) w przypadkach i na zasadach określonych w ustawie o działalności pożytku publicznego
+i o wolontariacie. W szczególności, jeżeli okres wykonywania świadczeń przez Wolontariusza nie
+przekracza 30 dni, Korzystający zobowiązuje się do zawarcia na rzecz Wolontariusza umowy
+ubezpieczenia NNW.
+ § 7.
+Jeżeli Wolontariusz nie podlega ubezpieczeniu zdrowotnemu z innego tytułu, Korzystający zgłosi
+Wolontariusza do ubezpieczenia zdrowotnego w terminie 7 dni od dnia zawarcia Porozumienia.
+W przypadku posiadania przez Wolontariusza ubezpieczenia zdrowotnego z innego tytułu,
+postanowienie to nie ma zastosowania.
+ Program dofinansowano w ramach rządowego programu wieloletniego na rzecz Osób
+ Starszych „Aktywni Seniorzy - ASY” na lata 2026–2030, edycje 2027-2028
+ § 8.
+Korzystający pokrywa koszty podróży służbowych i diet Wolontariusza, na zasadach dotyczących
+pracowników określonych w odrębnych przepisach.
+ § 9.
+Wolontariusz zobowiązuje się do zachowania w tajemnicy informacji, które uzyskał w związku
+w wykonywaniem świadczeń na rzecz Korzystającego, a które stanowią tajemnicę
+Korzystającego. Dotyczy to w szczególności informacji związanych z:
+1) …………………………………………………………………………….
+2) …………………………………………………………………………….
+3) …………………………………………………………………………….
+ § 10.
+1. Porozumienie może być rozwiązane przez każdą ze Stron z zachowaniem …… dniowego
+ terminu wypowiedzenia.
+2. Porozumienie może być rozwiązane przez każdą ze Stron bez wypowiedzenia z ważnych
+ przyczyn.
+3. Za ważne przyczyny Strony uznają w szczególności:
+1) …………………………………………………………………………….
+2) …………………………………………………………………………….
+ § 11.
+Za wyrządzone szkody Strony odpowiadają na zasadach określonych w Kodeksie cywilnym.
+ § 12.
+W sprawach nieuregulowanych przepisami ustawy o działalności pożytku publicznego
+i o wolontariacie lub niniejszym Porozumieniem zastosowanie będą miały odpowiednio przepisy
+Kodeksu cywilnego.
+ § 13.
+Wszelkie zmiany Porozumienia będą dokonywane w formie pisemnej pod rygorem nieważności.
+ § 14.
+Spory mogące powstać w związku z realizacją niniejszego Porozumienia strony zobowiązują się
+rozstrzygać w drodze negocjacji, a w przypadku ich niepowodzenia przed sądem powszechnym
+właściwym miejscowo dla siedziby Korzystającego.
+ Program dofinansowano w ramach rządowego programu wieloletniego na rzecz Osób
+ Starszych „Aktywni Seniorzy - ASY” na lata 2026–2030, edycje 2027-2028
+ § 15.
+ 1. Porozumienie sporządzono w dwóch jednobrzmiących egzemplarzach, po jednym dla każdej
+ ze Stron.
+ 2. Wolontariusz może w każdym czasie domagać się wydania przez Korzystającego pisemnego
+ zaświadczenia o wykonaniu świadczeń przez Wolontariusza. Zaświadczenie powinno zawierać
+ informację o zakresie wykonywanych świadczeń.
+ Korzystający Wolontariusz
+ ……………………………………….. ………………………………………..
+Załącznik nr 6 - Karta ewidencji czasu pracy wolontariusza
+„Projekt dofinansowany ze środków rządowego programu wieloletniego na rzecz Osób Starszych
+„Aktywni Seniorzy - ASY” na lata 2026-2030”
+Karta ewidencji czasu pracy wolontariusza
+Umowa o realizację zadania publicznego nr: ……………………………………………………………
+ Program dofinansowano w ramach rządowego programu wieloletniego na rzecz Osób
+ Starszych „Aktywni Seniorzy - ASY” na lata 2026–2030, edycje 2027-2028
+ Tytuł zadania publicznego: ………………………………………………………………………
+ Nazwa organizacji………………………………………………………..
+ Termin realizacji zadania publicznego: ………………………………………………………………………
+ Imię i nazwisko: …………………………………………………………………………………………………………
+ Miesiąc: …………………………
+DATA ZAKRES LICZBA STAWKA ZA SUMA PODPIS
+ WYKONYWNYCH GODZIN GODZINĘ
+ (liczba godzin
+ CZYNNOŚCI
+ x stawka)
+SUMA - -
+ Zatwierdzono: …………………………………………………………………………….
+ (czytelny podpis koordynatora projektu/ osoby upoważnionej do reprezentowania organizacji).
+ Załącznik nr 7 - Lista obecności
+ Lista obecności
+ Tytuł projektu……………………………………………..
+ Numer oferty…………………………….
+ Nazwa organizacji……………………………………….
+ Nazwa zajęć/działania……………………………………………….
+ Program dofinansowano w ramach rządowego programu wieloletniego na rzecz Osób
+ Starszych „Aktywni Seniorzy - ASY” na lata 2026–2030, edycje 2027-2028
+ Imię i nazwisko prowadzącego zajęcia ……………………………………
+ Czytelny podpis prowadzącego zajęcia………………
+ Data ………………………..
+ Miejsce …………………………………………… czas trwania zajęć od godz. ……….….do godz. ……………..
+Lp. Imię i nazwisko uczestnika Wiek uczestnika Czytelny podpis
+ (drukowanymi literami)
+ Program dofinansowano w ramach rządowego programu wieloletniego na rzecz Osób
+ Starszych „Aktywni Seniorzy - ASY” na lata 2026–2030, edycje 2027-2028
