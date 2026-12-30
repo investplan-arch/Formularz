@@ -192,4 +192,4 @@ Formularz „Powiadom mnie” na stronach /nabory/ wysyła mail z tematem „Ale
 - **Aktywni Międzynarodowo, OTWARTE do 20.01.2027 godz. 16.15**, pula 2 mln zł, wkład min. 5%.
 - **Aktywny Senior**, nabór ogłosi operator Fundacja LOTTO, jeszcze NIEOTWARTY. Do 200 000 zł, uczestnicy 55+, wkład min. 5%, także praca wolontariuszy. Trener do 80 zł brutto za 60 minut.
 - **Aktywni Lokalnie**, nabór ogłosi operator Fundacja Orły Sportu, jeszcze NIEOTWARTY. Zajęcia i imprezy lokalne razem do 50 000 zł, duże imprezy z reprezentantami do 200 000 zł, wszystko do 250 000 zł. Wkład min. 5%. Nie dla projektów wyłącznie 55+.
-- Ceny za te wnioski właściciel jeszcze nie ustalił. Nie oferować przed decyzją.
+- Cena za ligi amatorskie dla stowarzyszenia szermierzy 1500 zł + 1,5% (właściciel 30.12.2026). Dla pozostałych klientów i programów ceny nie ma, pytać właściciela. Fundacji z Prudnika nie proponować (decyzja właściciela 30.12.2026).
