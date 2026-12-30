@@ -185,3 +185,11 @@ Formularz „Powiadom mnie” na stronach /nabory/ wysyła mail z tematem „Ale
 2. `python3 narzedzia/alerty.py sprawdz --zapisy ~/.cache/kapitalownia/alerty_zapisy.json` pokazuje nowe pasujące nabory i gotowy temat i treść maila. „Powiat nierozpoznany” znaczy, że wpisane miejsce nie jest siedzibą urzędu pracy, ustal powiat ręcznie i popraw `miejsce`.
 3. Przed wersją roboczą otwórz ogłoszenie i potwierdź termin. Wersja robocza jako odpowiedź w wątku zapisu (kontakt@kapitalownia.pl).
 4. Po utworzeniu wersji roboczej `python3 narzedzia/alerty.py wyslane --email ... --slug ...`. Dziennik `alerty_wyslane.json` trzyma tylko skróty adresów, bez e-maili.
+
+### MSiT „Aktywni na lata 2027–2028” (sprawdzone 30.12.2026 w oficjalnym dokumencie)
+Źródło: https://www.gov.pl/web/sport/ogloszenie-programu-aktywni-na-lata-2027-2029, pełny tekst w `regulaminy/msit_aktywni_2027_2028_program.txt`. Pula na 2027 r. 90 mln zł. Wnioskodawca prowadzi działalność pożytku publicznego (status OPP niepotrzebny) i ma w statucie kulturę fizyczną i sport. Tylko projekty niekomercyjne.
+- **Aktywne Ligi Amatorskie, OTWARTE do 20.01.2027 godz. 16.15**, system AMODIT. Do 100 000 zł, wkład min. 5% wnioskowanych kosztów bezpośrednich, pula 10 mln zł. Liga dla osób powyżej 18 lat w jednej dyscyplinie, z harmonogramem i klasyfikacją końcową w tym samym roku. Wnioskodawca musiał prowadzić tę ligę w roku poprzednim (bez wcześniejszej dotacji wystarczą zdjęcia, strona, publikacje) i mieć doświadczenie z zadaniami ze środków publicznych. Zawodnicy z aktualną licencją najwyżej 1/3 uczestników, niepełnoletni najwyżej 1/3. Od uczestników tylko opłaty startowe. Zakaz nagród finansowych i rzeczowych z dotacji.
+- **Aktywni Międzynarodowo, OTWARTE do 20.01.2027 godz. 16.15**, pula 2 mln zł, wkład min. 5%.
+- **Aktywny Senior**, nabór ogłosi operator Fundacja LOTTO, jeszcze NIEOTWARTY. Do 200 000 zł, uczestnicy 55+, wkład min. 5%, także praca wolontariuszy. Trener do 80 zł brutto za 60 minut.
+- **Aktywni Lokalnie**, nabór ogłosi operator Fundacja Orły Sportu, jeszcze NIEOTWARTY. Zajęcia i imprezy lokalne razem do 50 000 zł, duże imprezy z reprezentantami do 200 000 zł, wszystko do 250 000 zł. Wkład min. 5%. Nie dla projektów wyłącznie 55+.
+- Ceny za te wnioski właściciel jeszcze nie ustalił. Nie oferować przed decyzją.
