@@ -77,6 +77,13 @@ def ma_konto(tekst):
     return False
 
 
+def oplacona(tekst):
+    """Faktura zapłacona w całości: jest wpłata, a do zapłaty zostało zero. Numer konta jest wtedy zbędny."""
+    t = re.sub(r"\s+", " ", tekst or "")
+    zostalo = re.findall(r"Do zapłaty:? (\d[\d ]*,\d\d)", t, re.I)
+    return bool(zostalo) and all(re.fullmatch(r"0,00", z) for z in zostalo) and bool(re.search(r"Kwota opłacona:? [1-9]", t, re.I))
+
+
 def zla_wersja(nazwa, tekst):
     """Wersja w nazwie pliku musi być tą samą, która stoi na początku dokumentu."""
     n = re.search(r"wersja[_ -]*(?:robocza[_ -]*)?(\d+)", nazwa, re.I)
@@ -110,7 +117,7 @@ def mail(adresy, temat, tresc, zalaczniki):
         if FAKTURA.search(nazwa):
             if tekst is None:
                 b.append(f"faktury „{nazwa}” nie da się odczytać, sprawdź ją ręcznie")
-            elif not ma_konto(tekst):
+            elif not ma_konto(tekst) and not oplacona(tekst):
                 b.append(f"na fakturze „{nazwa}” nie ma poprawnego numeru konta")
         elif nazwa.lower().endswith(".docx") and DOKUMENT.search(nazwa) and "umowa" not in nazwa.lower():
             if zla_wersja(nazwa, tekst):
