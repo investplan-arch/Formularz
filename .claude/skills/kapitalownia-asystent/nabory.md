@@ -245,3 +245,9 @@ Nabór FEWM.11.01-IZ.00-001/27 od 18.01.2027 do 26.02.2027, pula 16 mln zł, wyn
 ## Kultura dostępna MKiDN 2027, uzupełnienie 30.12.2026
 
 Wstęp na działanie może być płatny, ale najwyżej 15 zł za osobę. Wkładu rzeczowego i pracy wolontariuszy nie wlicza się do wkładu, barter tylko ujęty w księgach. Wystarczy jeden rodzaj zadania, wyjazdy albo dostosowanie oferty. Spektakl musi być wyprodukowany przed rozpoczęciem zadania. Źródło: `regulaminy/mkidn_2027_kultura_dostepna_regulamin.txt`, linie 95–143, 368–389 i 563–574.
+
+## Pożyczka dla działających firm, łódzkie (sprawdzone 31.12.2026 u pośrednika)
+- **Pożyczka na inwestycje w MŚP II, Polska Fundacja Przedsiębiorczości, nabór trwa od 22.05.2026** (https://www.pfp.com.pl/pozyczki/pozyczka-na-inwestycje-w-msp-ii/, regulamin w `regulaminy/pozyczka_msp2_lodzkie_pfp_regulamin.txt`). Mikro, małe i średnie firmy z siedzibą, stałym miejscem działalności albo (gdy CEIDG go nie pokazuje) zamieszkaniem właściciela w łódzkim. Do 3 mln zł, 2% rocznie, bez prowizji i wkładu własnego. Do 100 000 zł spłata do 60 miesięcy i karencja do 6, powyżej do 84 i 12 miesięcy. Kapitał obrotowy do 30%, bez wynagrodzeń i ZUS (§6). Zabezpieczenie na co najmniej 100% kwoty (§9). Inwestycja w łódzkim.
+- 1% i 40% na obrotowe: firmy z Kutna, Łasku, Opoczna, Ozorkowa, Radomska, Sieradza, Tomaszowa Mazowieckiego, Wielunia i Zduńskiej Woli albo projekt w regionalnej inteligentnej specjalizacji (§7).
+- Ten sam instrument mają też Łódzka Agencja Rozwoju Regionalnego, ARR Starachowice i Fundacja Rozwoju Gminy Zelów (lodzkie.pl, 22.05.2026). Ich stanu naboru nie sprawdzano. Poprzednia edycja w PFP zamknięta 15.11.2026.
+- PFP pomaga we wniosku bezpłatnie, więc przy cenie mówimy, co robimy ponad to (biznesplan, dane finansowe, komplet dokumentów).
