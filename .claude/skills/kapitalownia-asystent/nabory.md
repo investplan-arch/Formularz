@@ -21,6 +21,17 @@ Sprawdzone 31.12.2026 bezpośrednio na stronach urzędów i pośredników. Termi
 
 Sosnowiec (17.12.2026) i Zakopane piszą, że nabory będą, bez dat. Staszów od 1.01.2027 przyjmuje wnioski tylko w ogłaszanych naborach, terminy na stronie. Ząbkowice Śląskie wstrzymały nabór z dniem 31.12.2026.
 
+**LGD, premia na start firmy (przegląd 31.12.2026):** trwają 4 nabory, wszystkie z dokumentów LGD.
+
+| LGD | Do kiedy | Kwota | Pula |
+|---|---|---|---|
+| PROWENT (Borowa, Czermin, Gawłuszowice, Padew Narodowa, Przecław, Radomyśl Wielki, Wadowice Górne) | 12.01.2027 | do 80 000 zł według harmonogramu | 893 560 zł |
+| Gryflandia (Gryfice, Trzebiatów, Płoty, Karnice, Rewal, Brojce) | 12.01.2027 | 100 000 do 120 000 zł | 700 000 zł |
+| Wrzosowa Kraina (Bolesławiec, Chocianów, Chojnów, Gromadka, Kunice, Lubin, Miłkowice, Przemków) | 13.01.2027 | 50 000 do 90 614,19 zł, najwyżej 65% kosztów | 453 070,99 zł |
+| Ziemia Chełmońskiego (Baranów, Grodzisk Maz., Jaktorów, Mszczonów, Nowa Sucha, Radziejowice, Rybno, Sochaczew, Teresin, Żabia Wola) | 10.02.2027 | 50 000 do 100 000 zł | 289 444 euro |
+
+Plany 26 kolejnych LGD do czerwca 2027 (najwięcej marzec i kwiecień) są w `analizy/2026-12-31_lgd_start_dg_2027.md`. Lista jest niepełna.
+
 **KFS 2027 (pracodawcy), terminy podane przez urzędy:** Nowy Tomyśl 18 do 24.01, Leszno 25.01 do 2.02, Elbląg 8 do 19.02, Kielce 15 do 19.02, Zabrze 1 do 5.03, Międzychód 1 do 5.03. Bez dokładnych dat: Łuków ogłosi w drugiej połowie stycznia, Staszów na przełomie stycznia i lutego, Oborniki, Rawicz, Szamotuły i Kamień Pomorski luty, Bydgoszcz luty albo marzec, Chojnice i Ryki I kwartał.
 
 **Kiedy urzędy ruszają (dane z 2026):** w próbie 54 urzędów (losowo po 4 na województwo, te z pełnym archiwum aktualności) dało się odczytać pierwszy nabór na start w 36. Luty 7, marzec 14, kwiecień 9, maj 5, czerwiec 1, styczeń 0. Szczegóły w `analizy/2026-12-31_start_firmy_rynek.md`.
@@ -188,7 +199,7 @@ Te programy nie są w ofercie Kapitałowni, ale warto o nich wspomnieć klientow
 ## Wsparcie w starcie, stan na 26.10.2026 (strony pośredników, część stron niespójna)
 
 **NOWY NABÓR, małopolskie i podkarpackie: od 11.01.2027 godz. 8.00** (Fundacja Rozwoju Regionu Rabka i Rzeszowska Agencja Rozwoju Regionalnego, po 4 440 000 zł, do wyczerpania środków; status bezrobotnego daje umorzenie; sprawdzone 25.12.2026 na https://frrr.pl/projekty/wsparcie-w-starcie-3.html, kopia w regulaminy/wws3_frrr_2027/). W pozostałych regionach stan z 26.10, sprawdź przed odpowiedzią. Wtedy: żaden pośrednik nie miał otwartego naboru. Nabory w 2026 zamykały się w kilkanaście minut do jednego dnia.
-- **Śląskie i opolskie (Fundusz Górnośląski), sprawdzone 31.12.2026:** nabór planowany od 11.01.2027 godz. 8.00. Strona fgsa.pl podaje „W związku z uzyskaniem kolejnych środków, planujemy przeprowadzić nabór wniosków” i formularz w generatorze od 8.00 tego dnia. Komunikat o wstrzymaniu na tej samej stronie dotyczy naboru z czerwca 2026.
+- **Śląskie i opolskie (Fundusz Górnośląski i Fundacja Rozwoju Śląska), regulamin naboru sprawdzony 31.12.2026:** nabór od 11.01.2027 godz. 8.00, pula 7 320 000 zł, przyjmują co najmniej do ok. 150% puli (10 980 000 zł), reszta na listę rezerwową. Konto w generatorze Fundacji Rozwoju Śląska można założyć wcześniej, formularz otwiera się o 8.00. Papierowo najwyżej 10 wniosków w Katowicach i 10 w Opolu. 10.12.2025 pula tej samej wielkości skończyła się między 8.00 a ok. 9.50. Źródło: fgsa.pl/uslugi/pozyczki/wsparcie-w-starcie-ii/ (strona pierwszy-biznes-wsparcie-w-starcie w dziale „pożyczki zakończone” dotyczy starego naboru).
 - **Świętokrzyskie, sprawdzone 29.12.2026:** ostatni nabór uzupełniający od 28.09.2026, zakończony po najwyżej dwóch dniach, nowego terminu brak (farr.pl).
 - Południe (śląskie, małopolskie, opolskie, podkarpackie, świętokrzyskie, łódzkie, FARR i partnerzy): nabór 28.09.2026 zamknięty 29.09. Fundusz Górnośląski (śląskie, opolskie) wstrzymany od 9.06.2026.
 - Lubelskie, mazowieckie, podlaskie (Lubelska Fundacja Rozwoju): 29.09.2026 od 8:30, wstrzymany o 9:20.

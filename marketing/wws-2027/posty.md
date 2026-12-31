@@ -1,0 +1,58 @@
+# Posty „Wsparcie w starcie”, nabór od 11.01.2027 godz. 8.00
+
+Sprawdzone 31.12.2026: regulamin naboru fgsa.pl (śląskie, opolskie), frrr.pl i rarr.rzeszow.pl (małopolskie, podkarpackie), Regulamin nr 3. Każda grupa dostaje inną wersję. Po 11.01 posty są nieaktualne.
+
+## 1. Grupy ogólnopolskie o dotacjach i starcie firmy
+
+Chcesz otworzyć firmę w nowym roku, a brakuje Ci pieniędzy na start?
+
+11 stycznia o 8.00 rusza nabór na pożyczkę „Wsparcie w starcie” w Śląskiem, Opolskiem, Małopolsce i na Podkarpaciu. Trzeba ją spłacić, ale na takich warunkach
+💰 do 186 340 zł na sprzęt, towar albo remont lokalu
+📉 0,25% rocznie, bez prowizji
+🗓️ do 7 lat na spłatę, a przez pierwszy rok możesz płacić same odsetki
+✂️ jeśli jesteś osobą bezrobotną, po roku prowadzenia firmy możesz umorzyć do 55 902 zł, najwyżej połowę pożyczki
+
+Nie musisz być w urzędzie pracy. Na etacie albo zleceniu też się załapiesz, jeśli z października, listopada i grudnia wychodzi Ci średnio do 9317 zł brutto miesięcznie. Każdego obowiązuje jeden warunek, czyli brak firmy w ostatnich 12 miesiącach, także zawieszonej.
+
+Decyduje kolejność zgłoszeń. W grudniu 2025 w Śląskiem i Opolskiem wnioski przekroczyły całą pulę w niecałe dwie godziny, dlatego biznesplan i dokumenty trzeba mieć gotowe przed 11 stycznia. Przygotowujemy je w całości.
+
+📩 SPRAWDŹ, CZY SIĘ KWALIFIKUJESZ
+Sześć krótkich pytań i od razu widzisz wynik. Zostaw pod nim maila, a odpiszemy, co dalej
+👉 https://kapitalownia.pl/ocena-szans/
+
+Jaką firmę chcesz otworzyć i w jakim województwie? Napisz w komentarzu, podpowiemy, czy pożyczka to obejmie.
+
+## 2. Grupy śląskie i opolskie
+
+Planujesz własną firmę w Śląskiem albo Opolskiem? 11 stycznia o 8.00 otwiera się nabór na pożyczki „Wsparcie w starcie”, do 186 340 zł na 0,25% rocznie.
+
+Do podziału jest 7,32 mln zł i liczy się kolejność. W grudniu 2025 przy takiej samej puli wnioski przekroczyły ją w niecałe dwie godziny.
+
+Co zrobić już teraz
+1️⃣ Załóż konto w generatorze Fundacji Rozwoju Śląska. Można to zrobić przed startem, a na papierze przyjmą tylko po 10 wniosków w Katowicach i Opolu
+2️⃣ Pomyśl o zabezpieczeniu, bo sam weksel nie wystarczy. Może to być na przykład poręczyciel albo hipoteka
+3️⃣ Przygotuj biznesplan i listę zakupów, bo formularz otworzy się dopiero 11 stycznia o 8.00
+
+Biznesplan i komplet dokumentów możemy przygotować za Ciebie.
+
+📩 SPRAWDŹ, CZY SIĘ KWALIFIKUJESZ
+👉 https://kapitalownia.pl/ocena-szans/
+
+Jaka firma chodzi Ci po głowie?
+
+## 3. Grupy małopolskie i podkarpackie, osoby na etacie
+
+Masz etat i chcesz otworzyć własną firmę w Małopolsce albo na Podkarpaciu?
+
+Dotacja z urzędu pracy odpada, bo trzeba mieć status osoby bezrobotnej. Możesz za to starać się o pożyczkę „Wsparcie w starcie” i nie musisz rezygnować z pracy. To do 186 340 zł na 0,25% rocznie, ze spłatą do 7 lat.
+
+Są dwa warunki. Z października, listopada i grudnia wychodzi średnio do 9317 zł brutto miesięcznie, a przez ostatnie 12 miesięcy nie było firmy, także zawieszonej. Przy etacie nie ma umorzenia, więc spłaca się całość.
+
+Nabór rusza 11 stycznia o 8.00 w Fundacji Rozwoju Regionu Rabka i w Rzeszowskiej Agencji Rozwoju Regionalnego. Każda ma po 4,44 mln zł, a możesz złożyć tylko jeden wniosek, więc trzeba z góry wybrać, do której.
+
+Pomagamy wybrać i przygotowujemy biznesplan z całym wnioskiem.
+
+📩 SPRAWDŹ, CZY SIĘ KWALIFIKUJESZ
+👉 https://kapitalownia.pl/ocena-szans/
+
+Na co poszłyby pieniądze w Twojej firmie?

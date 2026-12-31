@@ -28,7 +28,7 @@ Pomijasz też grupę „Dotacje z Urzędu Pracy i UE” (limit treści czekając
 | Aktywny Senior i Aktywni Lokalnie | nabór jeszcze nieotwarty, bez daty | `nabory.md` |
 | Aktywni Seniorzy, Priorytet I | do 12.01.2027, od 100 000 do 250 000 zł na rok, seniorzy w statucie, pilotaż w co najmniej 3 województwach | `nabory.md` |
 | Start firmy, LGD Ziemia Chełmońskiego | do 100 000 zł, 30.12.2026–10.02.2027, tylko mieszkańcy wiejskiego obszaru tej LGD, bez firmy przez ostatni rok | `nabory.md` |
-| Wsparcie w starcie | datę 11.01.2027 podajesz tylko dla małopolskiego i podkarpackiego. Śląskie i opolskie „w styczniu, dokładny termin trzeba sprawdzić”. Reszta bez daty | `nabory.md:169-170` |
+| Wsparcie w starcie | nabór od 11.01.2027 godz. 8.00 w małopolskim, podkarpackim, śląskim i opolskim (sprawdzone 31.12 w regulaminach naboru). Reszta bez daty | `nabory.md:169-170` |
 | Fundacja PZU | nabór kończy się 31.12.2026, nie polecać | `nabory.md` |
 | Lista błędów po złożeniu do 4 stycznia | dotyczy wszystkich programów ministra, ale zostało kilka dni. Podajesz tylko komuś, kto ma już gotowy wniosek | `regulaminy/mkidn_2027_design_regulamin.txt:582` |
 
@@ -74,7 +74,7 @@ Właściciel 29.12: „popracuj trochę na facebooku, poodpisuj na posty, koment
 | Edukacja kulturalna 2027 | 50 000–300 000 zł, do 18.01.2027, fundacje, stowarzyszenia, firmy z CEIDG albo KRS, samorządowe instytucje kultury. Osoba prywatna bez firmy nie. Właściciel JDG nie zapłaci sobie z dotacji. Kultura ludowa wyłączona. Zalecane do 80% budżetu, to nie jest warunek | `regulaminy/mkidn_2027_edukacja_kulturalna_regulamin.txt` |
 | Kultura ludowa i tradycyjna 2027 | 25 000–300 000 zł, do 18.01.2027 | `regulaminy/mkidn_2027_kultura_ludowa*` |
 | FEnIKS dla POZ | do 300 tys. zł przy maks. 5 000 pacjentów, do 450 tys. zł przy 5 001–10 000, do 600 tys. zł powyżej, do 7.01.2027 godz. 23.59, bez wkładu własnego | `kompendium_feniks_poz.md` |
-| Wsparcie w starcie | pożyczka 0,25%, spłata do 7 lat. Małopolskie i podkarpackie od 11.01.2027 godz. 8.00. Inne regiony sprawdzić | `przepisy.md`, `nabory.md` |
+| Wsparcie w starcie | pożyczka 0,25%, spłata do 7 lat. Małopolskie, podkarpackie, śląskie i opolskie od 11.01.2027 godz. 8.00. Inne regiony sprawdzić | `przepisy.md`, `nabory.md` |
 | Dotacja z urzędu pracy | dla bezrobotnych, etat i zlecenie wykluczają status, bez firmy (także zawieszonej) w ostatnich 12 miesiącach. Kwotę ustala urząd | `przepisy.md` |
 | SPLOT 2.0, PROO, NOWEFIO | nabory zamknięte, nie polecać | `nabory.md` |
 
