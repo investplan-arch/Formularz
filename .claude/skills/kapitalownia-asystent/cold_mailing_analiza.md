@@ -19,7 +19,7 @@
 ## 4. Porównanie z zasadami skilla cold-email
 | Zasada skilla | U nas | Ocena |
 |---|---|---|
-| Osobna domena, rozgrzana 3–4 tygodnie | główna kapitalownia.pl przez Gmail „Wyślij jako” | źle, stąd blokada Gmaila; „Wyślij jako” znika w 01.2027 |
+| Osobna domena, rozgrzana 3–4 tygodnie | główna kapitalownia.pl przez Gmail „Wyślij jako” | źle, stąd blokada Gmaila; „Wyślij jako” zostaje (Google, 16.12.2026) |
 | 20–30 maili dziennie na skrzynkę | plan 200–300 dziennie, 202 maile w UDW jednego dnia | źle, 10× za dużo |
 | Zwykły tekst, bez obrazków i HTML | v1 HTML z tabelami i ramkami; v2 tekst, ale z obrazkiem w stopce | v1 źle, v2 częściowo |
 | Do 80 słów | v1 ok. 370 słów, v2 80–96 słów | v1 źle, v2 dobrze |
@@ -89,7 +89,7 @@ Follow-upy B: jak w A, w pierwszym zamiast „poprawność” zdanie o progach g
 4. Najpierw adresy w domenach własnych przychodni (np. @przychodnia.pl), potem darmowe skrzynki. Adresy gmail.com na końcu i w mniejszych partiach, bo to Gmail dał 421.
 5. Każde „nie”, odbicie i autoodpowiedź o zmianie adresu od razu do `nie_odpisuj`, nowy adres tylko wtedy, gdy podany w autoodpowiedzi.
 6. Stop całej wysyłki na 48 h po każdym 421 albo 550 od Gmaila i przy odbiciach powyżej 2% w partii.
-7. Docelowo cold maile z osobnej domeny (np. kapitalownia-dotacje.pl) i osobnej skrzynki, rozgrzewanej 4 tygodnie, a kapitalownia.pl tylko do klientów. „Wyślij jako” w Gmailu i tak kończy się w styczniu 2027.
+7. Docelowo cold maile z osobnej domeny (np. kapitalownia-dotacje.pl) i osobnej skrzynki, rozgrzewanej 4 tygodnie, a kapitalownia.pl tylko do klientów.
 
 ## 9. Osobna domena do cold maili
 - 14.12.2026 właściciel zamówił w home.pl **kapitalownia-dotacje.pl** (status „Rejestrowanie”). Do zrobienia po aktywacji: przypisać do serwer2612522 (ten sam hosting co kapitalownia.pl), skrzynka `dotacje@kapitalownia-dotacje.pl`, rekordy SPF, DKIM (z panelu home.pl), DMARC `p=none` z raportami, rejestracja w Postmaster Tools, rozgrzewanie 4 tygodnie (tydzień 1: 5–10 maili dziennie do osób, które odpiszą, potem stopniowo do 30–50). Nie zdąży na FEnIKS do 7.01, służy do kampanii od stycznia (NIW 2027, SPLOT, PUP). Od tej domeny nie wysyłamy nic do płacących klientów.

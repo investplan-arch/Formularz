@@ -4,7 +4,7 @@ Ten plik zawiera sprawy w toku. Wpisy do 16.12 (nabór NIW, sprawy zakończone) 
 
 Przed odpowiedzią czytasz całą rozmowę na Messengerze albo cały wątek, bo stan mógł się zmienić. Po każdej zmianie aktualizujesz ten plik.
 
-> **DECYZJA WŁAŚCICIELA: Gmail wyłącza „Wyślij jako” dla adresów spoza Gmaila w styczniu 2027** (support.google.com/mail/answer/17101213). Wysyłka z kapitalownia@gmail.com jako kontakt@kapitalownia.pl przestanie działać. Opcje: Google Workspace albo poczta hostingu. Szczegóły w radar_narzedzi.md.
+> **Gmail, stan z 31.12.2026: „Wyślij jako” ZOSTAJE**, także dla kontakt@kapitalownia.pl (Google zmieniło decyzję, strona pomocy z 16.12.2026, support.google.com/mail/answer/17101213). Workspace nie jest do tego potrzebny. W styczniu 2027 znika tylko Gmailify i pobieranie poczty przez POP w przeglądarce. DO SPRAWDZENIA PRZEZ WŁAŚCICIELA: Gmail, Ustawienia, Konta i importowanie, „Sprawdź pocztę z innych kont”. Jeśli jest tam kontakt@kapitalownia.pl, trzeba włączyć przekierowanie w hostingu, inaczej maile klientów przestaną wpadać do Gmaila.
 
 > Zadania dla sesji z Chrome są w `ZADANIA_DLA_SESJI_CHROME.md` w katalogu głównym repo.
 

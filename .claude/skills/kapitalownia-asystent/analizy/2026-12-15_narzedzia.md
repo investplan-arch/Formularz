@@ -109,6 +109,8 @@ Jedna ze stron aktorów ostrzega, że TikTok wyłączył część punktów Creat
 - Rekomendacja: pierwsze 4 tygodnie rozgrzewać ręcznie według planu z `cold_mailing_analiza.md` (0 zł). Płatne rozgrzewanie dopiero, gdy kampania styczniowa pokaże odpowiedzi powyżej 1%.
 
 ### 11. Gmail „Wyślij jako”
+
+**NIEAKTUALNE, 31.12.2026: Google zostawia „Wyślij jako”, znika tylko POP i Gmailify. Workspace nie jest do tego potrzebny.**
 - Potwierdzone na support.google.com/mail/answer/17101213: od stycznia 2027 znika „Wyślij jako” dla kont spoza Google, Gmailify i pobieranie POP. Zostaje „Wyślij jako” dla adresów Gmail i Google Workspace oraz obce konta w aplikacji Gmail na telefonie.
 - Poczta hostingu z własnym konektorem IMAP/SMTP w chmurze nie zadziała: z tej sesji porty 993, 587 i 465 do `post.pl` są zablokowane (sprawdzone, „Connection refused”). Zostałaby poczta home.pl przez Chrome, czyli wolno i ręcznie.
 - Google Workspace Business Starter: konektor Gmail działa dalej, tyle że na koncie kontakt@kapitalownia.pl. Cena na polskiej stronie Google jest podawana niespójnie (22,05, 31,50 i 37,80 zł za użytkownika miesięcznie), w dokumentacji 7 USD rocznie albo 8,40 USD elastycznie. 14 dni próbnych.
