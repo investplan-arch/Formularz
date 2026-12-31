@@ -44,6 +44,20 @@
    "wzor": "PWST[^.]{0,20}fili\\w+ w Krakowie",
    "co_bylo_zle": "PWST, filia w Krakowie (szkoła miała siedzibę w Krakowie, a filię we Wrocławiu)",
    "poprawnie": "PWST im. Ludwika Solskiego w Krakowie, filia we Wrocławiu; uczelnię w notce sprawdzać w dwóch źródłach"
+  },
+  {
+   "id": "parp_zielony_biznes_prog",
+   "data": "2026-12-31",
+   "wzor": "najmniejsza dotacja[^.]{0,40}300 (tys\\.?|000) euro",
+   "co_bylo_zle": "Najmniejsza dotacja w programie Zielony biznes i innowacje to 300 tys. euro",
+   "poprawnie": "Próg 300 tys. euro dotyczy naboru głównego, firmy prowadzone przez kobiety mają osobny nabór od 50 tys. do 300 tys. euro"
+  },
+  {
+   "id": "wws_11_01_tylko_dwa_woj",
+   "data": "2026-12-31",
+   "wzor": "obejmuje tylko Małopolskę i Podkarpacie",
+   "co_bylo_zle": "Nabór WwS od 11 stycznia obejmuje tylko Małopolskę i Podkarpacie",
+   "poprawnie": "Nabór 11.01.2027 o 8.00 obejmuje śląskie, opolskie, małopolskie i podkarpackie"
   }
  ]
 }

@@ -1848,6 +1848,124 @@
    ],
    "sprawdzono": "2026-12-23T14:30",
    "wazne_do": "2027-01-18"
+  },
+  {
+   "tekst": "Pierwszy nabór na start firmy w 2026 roku w 36 urzędach pracy z próby: luty 7, marzec 14, kwiecień 9, maj 5, czerwiec 1, styczeń 0",
+   "wartosci": [
+    "2026 lat",
+    "2026",
+    "36"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/analizy/2026-12-31_start_firmy_rynek.md",
+   "tagi": [
+    "nabor"
+   ],
+   "slowa": [
+    "urząd",
+    "urzędach",
+    "start firmy"
+   ],
+   "sprawdzono": "2026-12-31T17:34",
+   "waznosc_dni": 30
+  },
+  {
+   "tekst": "Wsparcie w starcie: nabór 11 stycznia 2027 o 8.00 w śląskim, opolskim, małopolskim i podkarpackim; w śląskim i opolskim 10.12.2025 pula tej samej wielkości skończyła się między 8.00 a ok. 9.50",
+   "wartosci": [
+    "11 stycznia",
+    "2025 lat",
+    "2025"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/nabory.md:214",
+   "tagi": [
+    "nabor"
+   ],
+   "slowa": [
+    "Wsparcie w starcie",
+    "śląskie",
+    "opolskie"
+   ],
+   "sprawdzono": "2026-12-31T17:34",
+   "waznosc_dni": 11
+  },
+  {
+   "tekst": "Zielony biznes i innowacje (PARP): wnioski od 30 grudnia 2026 do 31 marca 2027 godz. 16.00; nabór główny 300 tys. do 2 mln euro, firmy prowadzone przez kobiety 50 tys. do 300 tys. euro, dwa pełne lata obrotowe",
+   "wartosci": [
+    "31 marca",
+    "30 grudnia",
+    "300 tys. euro",
+    "50 tys. euro",
+    "2 mln euro"
+   ],
+   "zrodlo": "https://grsc.pl/zielony-biznes-innowacje-firmy-kobiet-parp-fundusze-norweskie-pl-biznes-01/",
+   "tagi": [
+    "nabor"
+   ],
+   "slowa": [
+    "PARP",
+    "Zielony biznes",
+    "norweskie",
+    "euro"
+   ],
+   "sprawdzono": "2026-12-31T17:34",
+   "waznosc_dni": 30
+  },
+  {
+   "tekst": "FEnIKS POZ: uzupełnienia w 3 dni robocze, sam sprzęt IT z oprogramowaniem nie może stanowić 100% wydatków",
+   "wartosci": [
+    "3 dni",
+    "3 dni robocze"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/kompendium_feniks_poz.md:204",
+   "tagi": [
+    "warunek"
+   ],
+   "slowa": [
+    "NFZ",
+    "POZ",
+    "FEnIKS",
+    "przychodnia"
+   ],
+   "sprawdzono": "2026-12-31T17:34",
+   "waznosc_dni": 8
+  },
+  {
+   "tekst": "MKiDN Kultura ludowa i tradycyjna 2027: od 25 000 do 300 000 zł, Mistrz tradycji od 20 000 do 30 000 zł, wnioski do 18 stycznia 2027",
+   "wartosci": [
+    "25 000 zł",
+    "300 000 zł",
+    "20 000 zł",
+    "30 000 zł",
+    "18 stycznia"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/regulaminy/mkidn_2027_kultura_ludowa_i_tradycyjna_regulamin.txt:239",
+   "tagi": [
+    "nabor"
+   ],
+   "slowa": [
+    "Kultura ludowa",
+    "folklor",
+    "Mistrz tradycji"
+   ],
+   "sprawdzono": "2026-12-31T17:34",
+   "waznosc_dni": 19
+  },
+  {
+   "tekst": "Aktywne Ligi Amatorskie (MSiT): do 100 000 zł, wnioski do 20 stycznia 2027 godz. 16.15, zadanie tylko dla organizatora ligi prowadzonej już w poprzednim roku",
+   "wartosci": [
+    "100 000 zł",
+    "20 stycznia"
+   ],
+   "zrodlo": ".claude/skills/kapitalownia-asystent/regulaminy/msit_aktywni_2027_2028_program.txt:84",
+   "tagi": [
+    "nabor"
+   ],
+   "slowa": [
+    "liga",
+    "ligi",
+    "sport"
+   ],
+   "sprawdzono": "2026-12-31T17:34",
+   "waznosc_dni": 21
   }
  ]
 }

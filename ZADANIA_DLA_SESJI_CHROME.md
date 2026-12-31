@@ -1,4 +1,126 @@
-# DO ZROBIENIA 30.12.2026: komentarze w grupach na Facebooku (polecenie właściciela)
+# DO ZROBIENIA 31.12.2026 wieczór – 1.01.2027 godz. 12.00: komentarze o dotacjach na Facebooku (polecenie właściciela)
+
+Właściciel 31.12: „masz komentować różne posty związane z dotacjami. Czasami krótko, czasami długo, jak trzeba się wykazać wiedzą. Komentujesz na grupach, posty polskich agencji, pod postami o dotacjach. Zawsze sprawdzasz fakty 2 razy minimum, wszystko musi być potwierdzone. Przez komentarze zwiększmy naszą sprzedaż i popyt klientów na nasze usługi. Ma pracować ciągiem do 12.00, dodać tyle komentarzy i odpowiedzi na komentarze, aby nie przekroczyć limitu.”
+
+Zgoda na publikację bez pytania o każdy komentarz. Wykonuje tylko sesja z rozszerzeniem Chrome. **Koniec pracy: 1.01.2027 godz. 12.00.** Gdy właściciel poda w czacie inną godzinę, obowiązuje jego godzina.
+
+## Start
+1. `git fetch origin koordynacja-grupy && git merge --no-edit FETCH_HEAD`, potem `date`.
+2. Przeczytaj skill `kapitalownia-asystent`: `styl.md`, `posty.md`, `nabory.md` (aktualizacja 31.12.2026), `system_kontroli.md`.
+3. Otwórz Facebooka w nowej karcie. Sprawdź, że piszesz jako strona Kapitałownia, nie z prywatnego profilu. Kart właściciela nie zamykasz.
+
+## Limit i tempo
+Facebook nie podaje, ile komentarzy wolno dodać. Blokuje za tempo i za powtarzalne teksty, dlatego trzymasz się tego:
+
+| Kiedy | Ile publikujesz |
+|---|---|
+| 31.12 do 23.00 | najwyżej 12 |
+| 23.00–6.00 | nic, w tym czasie szukasz postów, sprawdzasz fakty i piszesz teksty na rano |
+| 1.01 od 6.00 do 12.00 | najwyżej 18 |
+
+- Liczą się wszystkie wpisy, także odpowiedzi pod naszymi postami. Razem najwyżej 30, najwyżej 3 na godzinę.
+- Odstęp od 12 do 25 minut, za każdym razem inny. Najwyżej 2 komentarze w jednej grupie i 1 pod postem jednej agencji. Odpowiedź komuś, kto nam odpisał, nie wlicza się do tych dwóch.
+- Dwa teksty nigdy nie są takie same ani podobne. Nie zaczynasz dwóch kolejnych komentarzy tym samym zdaniem.
+- Liczba to sufit, a nie plan. Gdy brakuje dobrych postów, publikujesz mniej.
+
+**Stop.** Komunikat o zbyt szybkim działaniu, ograniczeniu, captcha albo prośba o potwierdzenie tożsamości kończy publikowanie do końca zadania. Nie zmieniasz profilu ani przeglądarki, piszesz o tym w raporcie. Gdy komentarz zniknie albo czeka na zatwierdzenie, tę grupę pomijasz. Drugi taki przypadek z rzędu też kończy publikowanie.
+
+## Kolejność
+1. **Dwa uzupełnienia naszych odpowiedzi z 29.12.** Piszesz je w tym samym wątku pod naszym komentarzem.
+   - https://www.facebook.com/groups/382500297954236/posts/1187912304079694/?comment_id=1188129220724669
+     > Uzupełnienie do naszej odpowiedzi. Nabór 11 stycznia o 8.00 obejmuje także śląskie i opolskie. Dla świętokrzyskiego terminu nadal nie ma.
+   - https://www.facebook.com/groups/329157923561846/posts/1062213403589624/?comment_id=1062437966900501 (najpierw potwierdź kwoty na parp.gov.pl w przeglądarce)
+     > Uzupełnienie do naszej odpowiedzi. Próg 300 tys. euro dotyczy naboru głównego. Dla firm prowadzonych przez kobiety PARP ma w tym programie osobny nabór, od 50 tys. do 300 tys. euro, też do 31 marca.
+2. **Nasze posty w grupach.** https://www.facebook.com/groups/434338129371071/posts/1171964625608414/ i nowsze, w tym posty o Wsparciu w starcie, jeśli właściciel je wkleił. Ustaw „Wszystkie komentarze”, rozwiń odpowiedzi, sprawdź też powiadomienia strony. Odpowiadasz każdemu, kto nie ma naszej odpowiedzi.
+   - Najpierw sprawdź osobę w Messengerze strony po imieniu i nazwisku. Jest wątek, to nie piszesz drugi raz.
+   - Nie ma wątku, to wysyłasz jedną wiadomość do 220 znaków i 2 zdań. Zaczyna się od „Dzień dobry”, odpowiada na komentarz, kończy jednym pytaniem, bez ceny. Pod komentarzem jedno zdanie, że napisaliśmy na priv, za każdym razem inne.
+   - Nie da się napisać na priv, to odpowiadasz pod komentarzem.
+3. **Odpowiedzi na nasze komentarze** pod 8 cudzymi postami z 29.12 (linki w `sprawy.md`, wpis „29.12 15.20–17.40 Facebook”). Ktoś odpisał, to odpowiadasz w tym samym wątku. Nikt nie odpisał, to nic nie dodajesz.
+4. **Ludzie, którzy szukają pieniędzy**, w grupach z `posty.md` i w wyszukiwarce Facebooka, posty z ostatnich 14 dni, najnowsze najpierw. Hasła: „dotacja na start”, „dofinansowanie z urzędu pracy”, „wsparcie w starcie”, „kto pisze wnioski”, „biznesplan”, „dotacja dla fundacji”, „dotacja dla stowarzyszenia”, „edukacja kulturalna”, „ministerstwo kultury 2027”, „LGD premia”, „przychodnia grant”, „KFS 2027”.
+5. **Posty polskich agencji i urzędów**: PARP, BGK, ARiMR, NIW, PFRON, NFZ, ministerstwa (kultury, sportu, pracy, funduszy), Fundusze Europejskie, Narodowe Centrum Kultury, Instytut Przemysłów Kreatywnych, PISF, urzędy marszałkowskie, WUP, PUP i LGD. Najpierw odpowiadasz ludziom, których pytanie pod postem zostało bez odpowiedzi. Gdy takich nie ma, dodajesz jeden szczegół z regulaminu, którego w poście brakuje.
+6. **Dyskusje o dotacjach**, w których ktoś podał błędną kwotę, termin albo warunek. Prostujesz fakt, nigdy osobę.
+
+Co godzinę wracasz do punktów 2 i 3 i patrzysz, czy ktoś odpisał. Potem szukasz dalej. Nie kończysz pracy przed 12.00 dlatego, że lista się skończyła.
+
+**Pomijasz:** reklamy firm doradczych, grupy z zakazem reklam, posty, pod którymi Kapitałownia już pisała, grupy „Dotacje z Urzędu Pracy i UE” (limit treści czekających na zatwierdzenie), „Dotacje 2021-2027” i 747883670512211 (komentarze strony tam znikają). Pod cudzym postem nie piszesz do nikogo na priv.
+
+## Krótko czy długo
+| Długość | Kiedy |
+|---|---|
+| Krótko, 1–2 zdania | proste pytanie, szczegół pod postem agencji, odpowiedź na odpowiedź |
+| Długo, 4–7 zdań | ktoś opisał swoją sytuację, pyta o kilka rzeczy, nie wie, od czego zacząć, albo w dyskusji krąży błąd |
+
+Długi komentarz ma odpowiedź w pierwszym zdaniu, potem dwa albo trzy warunki, na których ludzie tracą pieniądze, i jedno pytanie na końcu. Więcej krótkich niż długich.
+
+## Jak komentarz ma sprzedawać
+- Pierwsze zdanie rozwiązuje problem tej osoby. Drugie pokazuje warunek, o którym nie wiedziała. Dopiero to budzi zaufanie.
+- Kończysz pytaniem, na które da się odpowiedzieć jednym słowem, np. o powiat, liczbę pacjentów albo formę organizacji.
+- Pod pytaniem człowieka w grupie na końcu jest link do pasującego formularza, o ile regulamin grupy pozwala. Pod postem agencji nie ma linku.
+
+| O co chodzi | Link |
+|---|---|
+| start firmy, urząd pracy, LGD, Wsparcie w starcie | https://kapitalownia.pl/ocena-szans/ |
+| Edukacja kulturalna | https://formularz.kapitalownia.pl/edukacja-kulturalna/?zrodlo=grupa-fb |
+| gry, moda, design, nowe media | https://formularz.kapitalownia.pl/mkidn/ |
+| inne sprawy fundacji i stowarzyszeń | https://kapitalownia.pl/fundacje-i-stowarzyszenia/ |
+
+## Styl
+Od razu odpowiedź, bez „Dzień dobry”. Bez cen i opłat, bez obietnic, bez dwukropków, myślników i emoji. Bez „chętnie pomożemy”, „śmiało”, „proszę dać znać”, „warto pamiętać”, „zwykle”. Zdania zrozumiałe dla kogoś, kto o programie słyszy pierwszy raz. Nie udajesz urzędu ani zwykłego użytkownika. Zamiast „w tym roku” podajesz datę, bo o północy zmienia się rok.
+
+## Sprawdzenie przed każdym komentarzem
+1. **Fakt, pierwszy raz:** tabela niżej i plik źródłowy w skillu.
+2. **Fakt, drugi raz:** strona instytucji otwarta tego samego dnia w Chrome. Tylko portal albo blog to za mało. Gdy źródła się różnią albo strona nie działa, piszesz bez liczb i dat albo pomijasz post.
+3. **Tekst:** `python3 narzedzia/fakt.py sprawdz --mail grupa "tekst"`. Nowy fakt zapisujesz przez `fakt.py dodaj --mail grupa … --zrodlo URL`.
+4. **Ostatnie czytanie:** czy odpowiada na to pytanie, czy brzmi jak człowiek, czy piszesz jako Kapitałownia.
+5. Po publikacji odświeżasz stronę i sprawdzasz, że komentarz jest widoczny.
+
+## Fakty sprawdzone 31.12.2026
+| Program | Co wolno napisać | Źródło w skillu |
+|---|---|---|
+| Dotacja z urzędu pracy | tylko bezrobotni, bez firmy (także zawieszonej) przez ostatnie 12 miesięcy, kwotę i zakupy ustala urząd. W 2026 roku w 36 sprawdzonych urzędach pierwszy nabór ruszał od lutego do czerwca, najwięcej w marcu | `przepisy.md`, `analizy/2026-12-31_start_firmy_rynek.md` |
+| Urzędy z podanym terminem | Leszno od 14.01, Zabrze 22–26.02, Kielce 22–24.03 (planowane). WUP Łódź przyjmuje zgłoszenia bezrobotnych z łódzkiego od 21.12 | `nabory.md:7-37` |
+| Wsparcie w starcie | 11.01.2027 o 8.00 w śląskim, opolskim, małopolskim i podkarpackim. 0,25% rocznie, do 7 lat. Można mieć etat, jeśli średni przychód z 3 miesięcy nie przekracza przeciętnego wynagrodzenia. Umorzenie części tylko dla bezrobotnych. Inne województwa bez terminu, wielkopolskie i kujawsko-pomorskie niesprawdzone | `nabory.md:199-214`, `regulaminy/wws_regulamin_nr3_FERS.txt:430-446` |
+| LGD, premia na start | PROWENT do 12.01 (do 80 000 zł), Gryflandia do 12.01 (100 000–120 000 zł), Wrzosowa Kraina do 13.01 (50 000–90 614,19 zł, najwyżej 65% kosztów), Ziemia Chełmońskiego do 10.02 (50 000–100 000 zł). Tylko mieszkańcy obszaru LGD | `nabory.md`, tabela LGD z 31.12 |
+| Edukacja kulturalna | 50 000–300 000 zł, do 18.01. Fundacje, stowarzyszenia, firmy, samorządowe instytucje kultury. Osoba bez firmy nie. Uczestnicy sami tworzą. Kultura ludowa wyłączona. Bez środków trwałych. Właściciel jednoosobowej firmy nie zapłaci sobie z dotacji | `regulaminy/mkidn_2027_edukacja_kulturalna_regulamin.txt` |
+| Kultura ludowa i tradycyjna | 25 000–300 000 zł, do 18.01. Mistrz tradycji 20 000–30 000 zł | `regulaminy/mkidn_2027_kultura_ludowa_i_tradycyjna_regulamin.txt:239,283` |
+| Muzyka, Teatr, Film, Taniec | Muzyka i Teatr 50 000–300 000 zł, Film 25 000–300 000 zł, Taniec 25 000–150 000 zł na rok, do 18.01 | regulaminy `mkidn_2027_*` |
+| Gry wideo, Moda, Design, Nowe media | 25 000–400 000 zł, do 18.01, także dla firm | `kompendium_mkidn_kreatywne_2027.md` |
+| Lista błędów po złożeniu do 4 stycznia | wszystkie programy ministra kultury. Piszesz to komuś, kto ma już gotowy wniosek | `regulaminy/mkidn_2027_gry_wideo_regulamin.txt:589` |
+| FEnIKS dla POZ | do 7.01 godz. 23.59. Do 300 tys. zł (do 5 000 pacjentów), 450 tys. zł (5 001–10 000), 600 tys. zł (powyżej). Bez wkładu własnego. Sam sprzęt IT nie przejdzie. 3 dni robocze na uzupełnienia | `kompendium_feniks_poz.md:40,204` |
+| Aktywne Ligi Amatorskie | do 100 000 zł, do 20.01 godz. 16.15, tylko organizator ligi prowadzonej już w poprzednim roku, wkład co najmniej 5% | `regulaminy/msit_aktywni_2027_2028_program.txt:84-90` |
+| Zielony biznes i innowacje, PARP | 30.12.2026–31.03.2027 godz. 16.00. Nabór główny 300 tys.–2 mln euro, firmy prowadzone przez kobiety 50–300 tys. euro, dwa pełne lata obrotowe | `nabory.md:255-260`, potwierdzasz na parp.gov.pl |
+| Dofinansowanie szkoleń, KFS 2027 | Nowy Tomyśl 18–24.01, Leszno 25.01–2.02, Elbląg 8–19.02, Kielce 15–19.02 | `nabory.md`, KFS 31.12 |
+
+**Nie polecasz:** SPLOT 2.0, PROO, NOWEFIO i Fundacja PZU (nabory zamknięte), Aktywny Senior i Aktywni Lokalnie (jeszcze nieotwarte).
+
+## Wzory, przeszły kontrolę faktów 31.12
+Pokazują długość i ton. Każdy przerabiasz pod konkretne pytanie, żadnego nie wklejasz dwa razy.
+
+**Długie**
+> W 36 urzędach, które sprawdziliśmy, pierwszy nabór na start firmy w 2026 roku ruszał od lutego do czerwca, a najwięcej otworzyło się w marcu. Pieniądze są tylko dla osób zarejestrowanych jako bezrobotne, które przez ostatnie 12 miesięcy nie miały firmy, nawet zawieszonej. Kwotę i listę zakupów ustala urząd w swoim regulaminie, więc ten sam pomysł w jednym powiecie przejdzie, a w sąsiednim nie. W jakim powiecie ma działać firma? https://kapitalownia.pl/ocena-szans/
+
+> Firma też może złożyć wniosek w Edukacji kulturalnej, nie tylko fundacja. Przed pisaniem trzeba znać dwa ograniczenia. Właściciel jednoosobowej działalności nie zapłaci z dotacji sobie za prowadzenie zajęć. Nie kupi się z niej też środków trwałych, nawet tanich. Dotacja wynosi od 50 000 do 300 000 zł, a wnioski są przyjmowane do 18 stycznia. Jakie zajęcia są w planie? https://formularz.kapitalownia.pl/edukacja-kulturalna/?zrodlo=grupa-fb
+
+> W śląskim, opolskim, małopolskim i podkarpackim nabór na pożyczkę Wsparcie w starcie rusza 11 stycznia o 8.00. W grudniu 2025 roku w śląskim i opolskim taka sama pula rozeszła się w niecałe dwie godziny, więc biznesplan trzeba mieć gotowy wcześniej. Pożyczka jest na 0,25% i spłaca się ją do 7 lat. Umorzenie części dotyczy osób bezrobotnych, przy etacie oddaje się całość. Na co miałyby pójść pieniądze? https://kapitalownia.pl/ocena-szans/
+
+**Krótkie, pytanie człowieka**
+> Zawieszona firma też blokuje dotację z urzędu pracy, bo przez ostatnie 12 miesięcy nie może być żadnej działalności. Od kiedy jest zawieszona? https://kapitalownia.pl/ocena-szans/
+
+> Na ligę amatorską ministerstwo sportu daje do 100 000 zł, ale tylko organizacji, która prowadziła ją już w poprzednim roku. Wnioski są przyjmowane do 20 stycznia do 16.15. Jaka to dyscyplina? https://kapitalownia.pl/fundacje-i-stowarzyszenia/
+
+**Krótkie, pod postem agencji, bez linku**
+> Sam sprzęt komputerowy z oprogramowaniem nie przejdzie, bo nie może stanowić całości wydatków. Na uzupełnienia NFZ daje tylko 3 dni robocze, dlatego po złożeniu wniosku trzeba codziennie sprawdzać e-Doręczenia i ePUAP.
+
+> Kto złoży wniosek w programach ministra kultury do 4 stycznia, dostaje listę błędów formalnych i ma czas na poprawki do końca naboru, czyli do 18 stycznia.
+
+> Domy i ośrodki kultury są wyłączone z Infrastruktury kultury, bo mają osobny program, Infrastruktura domów kultury.
+
+## Zapis i raport
+- Po każdej publikacji zapisujesz godzinę, link i treść. Co kilka komentarzy dopisujesz je do `sprawy.md`, bez nazwisk, i wypychasz na `koordynacja-grupy`.
+- O 12.00 oznaczasz to zadanie jako ZROBIONE. Właścicielowi podajesz liczbę komentarzy, linki z treścią, kto odpisał, do ilu osób poszedł priv i gdzie Facebook coś zablokował.
+- Rozmowy na Messengerze po pierwszym privie prowadzi tylko session_01CZYHfPgv9UusvTnPrbwP29. W raporcie piszesz, komu trzeba odpisać.
+
+# ZASTĄPIONE 31.12.2026: komentarze w grupach z 30.12 (nie wykonywać, wszystko przeniesione do zadania wyżej)
 
 Właściciel 30.12: „teraz komentarze i osoby, którym nie odpisaliśmy z naszych postów na grupach, przy okazji znowu popublikujesz komentarze pod postami, prompt jak wczoraj. Stosuj się do wszystkich zasad, zawsze check twice.” Zgoda na publikację bez pytania o każdy komentarz i na jedną pierwszą wiadomość na priv do osób, które skomentowały NASZ post. Wykonuje tylko sesja z rozszerzeniem Chrome.
 
