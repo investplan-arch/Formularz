@@ -251,3 +251,11 @@ Wstęp na działanie może być płatny, ale najwyżej 15 zł za osobę. Wkładu
 - 1% i 40% na obrotowe: firmy z Kutna, Łasku, Opoczna, Ozorkowa, Radomska, Sieradza, Tomaszowa Mazowieckiego, Wielunia i Zduńskiej Woli albo projekt w regionalnej inteligentnej specjalizacji (§7).
 - Ten sam instrument mają też Łódzka Agencja Rozwoju Regionalnego, ARR Starachowice i Fundacja Rozwoju Gminy Zelów (lodzkie.pl, 22.05.2026). Ich stanu naboru nie sprawdzano. Poprzednia edycja w PFP zamknięta 15.11.2026.
 - PFP pomaga we wniosku bezpłatnie, więc przy cenie mówimy, co robimy ponad to (biznesplan, dane finansowe, komplet dokumentów).
+
+## Zielony biznes i innowacje, PARP, Fundusze Norweskie (sprawdzone 31.12.2026 w opisach naboru, strona PARP blokuje automaty)
+- Dwa nabory od 30.12.2026 do **31.03.2027 godz. 16.00**, wnioski tylko w LSI PARP. Partner norweski nieobowiązkowy, daje punkty.
+- **Nabór główny (GOZ), 50 mln euro:** dotacja 300 tys.–2 mln euro, MŚP z 2 pełnymi latami obrotowymi i co najmniej 1 mln zł przychodu w jednym z trzech ostatnich zamkniętych lat. Zaliczka do 40%.
+- **Firmy prowadzone przez kobiety, 8 mln euro:** dotacja 50–300 tys. euro, MŚP z 2 pełnymi latami obrotowymi. Kobieta prowadzi JDG albo jest wspólniczką i reprezentuje spółkę (wpis w rejestrze co najmniej 6 miesięcy przed wnioskiem, jedno źródło). Zaliczka do 80% (jedno źródło).
+- W obu projekt poprawia co najmniej dwie cechy środowiskowe, a maszyny i budowa tylko jako inwestycja początkowa (nowy zakład, większa zdolność, nowy produkt, zasadnicza zmiana procesu). Bez zakupu nieruchomości. Premie: cyfryzacja, branże GOZ (PKD 10 bez pasz, 13, 22, 23, 26, 27, sekcja F), partner z Norwegii.
+- Źródła: https://collect.pl/blog/2026/zielony-biznes-innowacje-parp-nabor, https://grsc.pl/zielony-biznes-innowacje-firmy-kobiet-parp-fundusze-norweskie-pl-biznes-01/, https://gf24.pl/50855/fundusze-norweskie-dla-firm-2027/. Przed rozmową z klientem sprawdź regulamin PARP w przeglądarce.
+- **Ceny w `wiedza.md` nie ma.** Zgłoszenia zbieramy, cenę ustala właściciel.
