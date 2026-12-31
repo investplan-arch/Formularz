@@ -40,7 +40,35 @@ Biznesplan i komplet dokumentów możemy przygotować za Ciebie.
 
 Jaka firma chodzi Ci po głowie?
 
-## 3. Grupy małopolskie i podkarpackie, osoby na etacie
+## 3. Grupy ogólnopolskie i lokalne, osoby na etacie (cała Polska)
+
+Pracujesz na etacie i chcesz otworzyć własną firmę?
+
+Dotacji z urzędu pracy nie dostaniesz, bo trzeba być zarejestrowanym jako osoba bezrobotna. Możesz za to złożyć wniosek o pożyczkę „Wsparcie w starcie”. Działa w całej Polsce i nie musisz zwalniać się z pracy, żeby się o nią starać.
+
+💰 do 186 340 zł na start firmy
+📉 0,25% rocznie, bez prowizji
+🗓️ do 7 lat na spłatę
+
+Możesz złożyć wniosek, jeśli
+✅ zarabiasz średnio nie więcej niż 9317 zł brutto miesięcznie, a liczą się trzy miesiące przed miesiącem złożenia wniosku
+✅ od co najmniej 12 miesięcy nie masz firmy, nawet zawieszonej
+
+Osoby bezrobotne mogą po roku prowadzenia firmy umorzyć część pożyczki. Jeśli pracujesz na etacie, spłacasz całość.
+
+Każdy region ma własny termin. 11 stycznia o 8.00 ruszają Śląskie, Opolskie, Małopolska i Podkarpacie. W pozostałych województwach terminy są ogłaszane osobno.
+
+Decyduje kolejność zgłoszeń. W listopadzie w Jeleniej Górze przyjmowanie wniosków skończyło się po 45 minutach, dlatego biznesplan trzeba mieć gotowy, zanim nabór ruszy.
+
+Napiszemy za Ciebie biznesplan i cały wniosek.
+
+📩 SPRAWDŹ, CZY SIĘ KWALIFIKUJESZ
+Sześć krótkich pytań i od razu widzisz wynik
+👉 https://kapitalownia.pl/ocena-szans/
+
+Jaką firmę chcesz otworzyć i w jakim województwie? Napisz w komentarzu, sprawdzimy, co z naborem u Ciebie.
+
+## 3a. Wersja lokalna, tylko grupy małopolskie i podkarpackie, osoby na etacie
 
 Pracujesz na etacie i chcesz otworzyć własną firmę w Małopolsce albo na Podkarpaciu?
 

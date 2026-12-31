@@ -196,6 +196,18 @@ Te programy nie są w ofercie Kapitałowni, ale warto o nich wspomnieć klientow
 - NIW-CRSO https://niw.gov.pl
 - PFRON „Siła możliwości” https://gmina.mielec.pl/pdf/konkurs-pfron-sila-mozliwosci-wsparcie-organizacji-dzialajacych-na-rzecz-osob-z-niepelnosprawnosciami.pdf
 
+## Wsparcie w starcie, pozostałe województwa, sprawdzone 31.12.2026 u pośredników
+
+- Data 11.01.2027 o 8.00 jest tylko w czterech: śląskie, opolskie, małopolskie, podkarpackie.
+- Dolnośląskie i lubuskie (PFP): wstrzymany. Nabór 16.11.2026 od 8.00, limit 12 wniosków na oddział, zawieszenie Jelenia Góra 8.45, Gorzów 8.47, Wrocław 9.15, online 10.10, Zielona Góra 11.10.
+- Pomorskie i zachodniopomorskie (PFP): wstrzymany od 15.09.2026, limit 10 wniosków na oddział.
+- Lubelskie, mazowieckie, podlaskie (LFR): ostatni nabór 29.09.2026, 8.30–9.20. LFR i SCREP mają nową umowę z BGK z 13.11.2026, a naboru z niej jeszcze nie ogłosiły. Warto pilnować tej strony.
+- Warmińsko-mazurskie (SCREP): ostatni 14.05.2026, zamknięty po 10 minutach, kolejny bez daty.
+- Łódzkie i mazowieckie (FARR): 16.11.2026, zamknięty o 8.30.
+- Świętokrzyskie i łódzkie (ARR Bielsko-Biała i konsorcjum): zamknięty 30.09.2026.
+- Wielkopolskie i kujawsko-pomorskie: NIE SPRAWDZONE u pośrednika (strona FRW blokuje dostęp z sesji), wyszukiwarka nie pokazała daty.
+- Portal bizplanner podaje nabór PFP od 8 stycznia. Na stronie PFP tego nie ma, nie powtarzać.
+
 ## Wsparcie w starcie, stan na 26.10.2026 (strony pośredników, część stron niespójna)
 
 **NOWY NABÓR, małopolskie i podkarpackie: od 11.01.2027 godz. 8.00** (Fundacja Rozwoju Regionu Rabka i Rzeszowska Agencja Rozwoju Regionalnego, po 4 440 000 zł, do wyczerpania środków; status bezrobotnego daje umorzenie; sprawdzone 25.12.2026 na https://frrr.pl/projekty/wsparcie-w-starcie-3.html, kopia w regulaminy/wws3_frrr_2027/). W pozostałych regionach stan z 26.10, sprawdź przed odpowiedzią. Wtedy: żaden pośrednik nie miał otwartego naboru. Nabory w 2026 zamykały się w kilkanaście minut do jednego dnia.
