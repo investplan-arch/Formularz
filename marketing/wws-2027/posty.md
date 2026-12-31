@@ -12,9 +12,9 @@ Chcesz otworzyć firmę w nowym roku, a brakuje Ci pieniędzy na start?
 🗓️ do 7 lat na spłatę, a przez pierwszy rok możesz płacić same odsetki
 ✂️ jeśli jesteś osobą bezrobotną, po roku prowadzenia firmy możesz umorzyć do 55 902 zł, najwyżej połowę pożyczki
 
-Nie musisz być w urzędzie pracy. Na etacie albo zleceniu też możesz się starać, jeśli z października, listopada i grudnia wychodzi Ci średnio do 9317 zł brutto miesięcznie. Przez ostatnie 12 miesięcy nie można było mieć firmy, nawet zawieszonej.
+Nie musisz być w urzędzie pracy. Jeśli pracujesz na etacie albo zleceniu, też możesz złożyć wniosek, o ile zarabiasz średnio nie więcej niż 9317 zł brutto miesięcznie. Liczą się zarobki z października, listopada i grudnia. Drugi warunek to brak firmy przez ostatnie 12 miesięcy, nawet zawieszonej.
 
-Decyduje kolejność zgłoszeń. W grudniu 2025 w Śląskiem i Opolskiem wnioski przekroczyły całą pulę w niecałe dwie godziny, dlatego biznesplan i dokumenty trzeba mieć gotowe przed 11 stycznia. Przygotowujemy je w całości.
+Decyduje kolejność zgłoszeń. W grudniu 2025 w Śląskiem i Opolskiem pieniędzy zabrakło po niecałych dwóch godzinach, dlatego biznesplan i dokumenty trzeba mieć gotowe przed 11 stycznia. Przygotowujemy je w całości.
 
 📩 SPRAWDŹ, CZY SIĘ KWALIFIKUJESZ
 Sześć krótkich pytań i od razu widzisz wynik. Zostaw pod nim maila, a odpiszemy, co dalej
@@ -26,7 +26,7 @@ Jaką firmę chcesz otworzyć i w jakim województwie? Napisz w komentarzu, podp
 
 Planujesz własną firmę w Śląskiem albo Opolskiem? 11 stycznia o 8.00 otwiera się nabór na pożyczki „Wsparcie w starcie”, do 186 340 zł na 0,25% rocznie.
 
-Do podziału jest 7,32 mln zł i liczy się kolejność. W grudniu 2025 przy takiej samej puli wnioski przekroczyły ją w niecałe dwie godziny.
+Do podziału jest 7,32 mln zł i liczy się kolejność. W grudniu 2025 kwota była taka sama i zabrakło jej po niecałych dwóch godzinach.
 
 Co zrobić już teraz
 1️⃣ Załóż konto w generatorze Fundacji Rozwoju Śląska. Można to zrobić przed startem, a na papierze przyjmą tylko po 10 wniosków w Katowicach i Opolu
@@ -42,17 +42,26 @@ Jaka firma chodzi Ci po głowie?
 
 ## 3. Grupy małopolskie i podkarpackie, osoby na etacie
 
-Masz etat i chcesz otworzyć własną firmę w Małopolsce albo na Podkarpaciu?
+Pracujesz na etacie i chcesz otworzyć własną firmę w Małopolsce albo na Podkarpaciu?
 
-Dotacja z urzędu pracy odpada, bo trzeba mieć status osoby bezrobotnej. Możesz za to starać się o pożyczkę „Wsparcie w starcie” i nie musisz rezygnować z pracy. To do 186 340 zł na 0,25% rocznie, ze spłatą do 7 lat.
+Dotacji z urzędu pracy nie dostaniesz, bo trzeba być zarejestrowanym jako osoba bezrobotna. Możesz za to złożyć wniosek o pożyczkę „Wsparcie w starcie” i dalej normalnie pracować.
 
-Najważniejsze są dwa warunki. Z października, listopada i grudnia wychodzi średnio do 9317 zł brutto miesięcznie, a przez ostatnie 12 miesięcy nie było firmy, nawet zawieszonej. Przy etacie nie ma umorzenia, więc spłaca się całość.
+💰 do 186 340 zł na start firmy
+📉 0,25% rocznie, bez prowizji
+🗓️ do 7 lat na spłatę
 
-Nabór rusza 11 stycznia o 8.00 w Fundacji Rozwoju Regionu Rabka i w Rzeszowskiej Agencji Rozwoju Regionalnego. Każda ma po 4,44 mln zł, a możesz złożyć tylko jeden wniosek, więc trzeba z góry wybrać, do której.
+Możesz złożyć wniosek, jeśli
+✅ zarabiasz średnio nie więcej niż 9317 zł brutto miesięcznie, a liczą się zarobki z października, listopada i grudnia
+✅ od co najmniej 12 miesięcy nie masz firmy, nawet zawieszonej
 
-Pomagamy wybrać i przygotowujemy biznesplan z całym wnioskiem.
+Osoby bezrobotne mogą po roku umorzyć część pożyczki. Jeśli pracujesz na etacie, spłacasz całość.
+
+Wnioski będą przyjmowane od 11 stycznia od 8.00 w Fundacji Rozwoju Regionu Rabka i w Rzeszowskiej Agencji Rozwoju Regionalnego. Możesz złożyć tylko jeden wniosek, w jednym z tych miejsc. Decyduje kolejność zgłoszeń, więc biznesplan trzeba mieć gotowy wcześniej.
+
+Napiszemy za Ciebie biznesplan i cały wniosek.
 
 📩 SPRAWDŹ, CZY SIĘ KWALIFIKUJESZ
+Sześć krótkich pytań i od razu widzisz wynik
 👉 https://kapitalownia.pl/ocena-szans/
 
-Na co poszłyby pieniądze w Twojej firmie?
+Jaką firmę chcesz otworzyć?
