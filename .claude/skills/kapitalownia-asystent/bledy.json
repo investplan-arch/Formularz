@@ -37,6 +37,13 @@
    "co_bylo_zle": "Najmniejsza dotacja w programie Zielony biznes i innowacje to 300 tys. euro (tylko nabór główny)",
    "poprawnie": "Podaj też nabór dla firm prowadzonych przez kobiety, gdzie dotacja wynosi od 50 tys. do 300 tys. euro",
    "chyba_ze": "(?i)(kobiet|50 ?(tys|000))"
+  },
+  {
+   "id": "pwst-filia-krakow",
+   "data": "2026-12-31",
+   "wzor": "PWST[^.]{0,20}fili\\w+ w Krakowie",
+   "co_bylo_zle": "PWST, filia w Krakowie (szkoła miała siedzibę w Krakowie, a filię we Wrocławiu)",
+   "poprawnie": "PWST im. Ludwika Solskiego w Krakowie, filia we Wrocławiu; uczelnię w notce sprawdzać w dwóch źródłach"
   }
  ]
 }
