@@ -12,7 +12,7 @@ Chcesz otworzyć firmę w nowym roku, a brakuje Ci pieniędzy na start?
 🗓️ do 7 lat na spłatę, a przez pierwszy rok możesz płacić same odsetki
 ✂️ jeśli jesteś osobą bezrobotną, po roku prowadzenia firmy możesz umorzyć do 55 902 zł, najwyżej połowę pożyczki
 
-Nie musisz być w urzędzie pracy. Na etacie albo zleceniu też się załapiesz, jeśli z października, listopada i grudnia wychodzi Ci średnio do 9317 zł brutto miesięcznie. Każdego obowiązuje jeden warunek, czyli brak firmy w ostatnich 12 miesiącach, także zawieszonej.
+Nie musisz być w urzędzie pracy. Na etacie albo zleceniu też możesz się starać, jeśli z października, listopada i grudnia wychodzi Ci średnio do 9317 zł brutto miesięcznie. Przez ostatnie 12 miesięcy nie można było mieć firmy, nawet zawieszonej.
 
 Decyduje kolejność zgłoszeń. W grudniu 2025 w Śląskiem i Opolskiem wnioski przekroczyły całą pulę w niecałe dwie godziny, dlatego biznesplan i dokumenty trzeba mieć gotowe przed 11 stycznia. Przygotowujemy je w całości.
 
@@ -46,7 +46,7 @@ Masz etat i chcesz otworzyć własną firmę w Małopolsce albo na Podkarpaciu?
 
 Dotacja z urzędu pracy odpada, bo trzeba mieć status osoby bezrobotnej. Możesz za to starać się o pożyczkę „Wsparcie w starcie” i nie musisz rezygnować z pracy. To do 186 340 zł na 0,25% rocznie, ze spłatą do 7 lat.
 
-Są dwa warunki. Z października, listopada i grudnia wychodzi średnio do 9317 zł brutto miesięcznie, a przez ostatnie 12 miesięcy nie było firmy, także zawieszonej. Przy etacie nie ma umorzenia, więc spłaca się całość.
+Najważniejsze są dwa warunki. Z października, listopada i grudnia wychodzi średnio do 9317 zł brutto miesięcznie, a przez ostatnie 12 miesięcy nie było firmy, nawet zawieszonej. Przy etacie nie ma umorzenia, więc spłaca się całość.
 
 Nabór rusza 11 stycznia o 8.00 w Fundacji Rozwoju Regionu Rabka i w Rzeszowskiej Agencji Rozwoju Regionalnego. Każda ma po 4,44 mln zł, a możesz złożyć tylko jeden wniosek, więc trzeba z góry wybrać, do której.
 
