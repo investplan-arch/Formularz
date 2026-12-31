@@ -4,6 +4,27 @@
 
 Najświeższe nabory urzędów pracy z całej Polski pobierasz skryptem `skrypty/nabory_pup.py` (opis w zrodla.md). Ten plik aktualizuj co kilka tygodni.
 
+## Aktualizacja 31.12.2026 (start firmy i KFS, przegląd stron wszystkich urzędów pracy)
+
+Sprawdzone 31.12.2026 bezpośrednio na stronach urzędów i pośredników. Terminy „planowane” urząd może zmienić, więc przed podaniem klientowi otwierasz stronę jeszcze raz.
+
+**Dotacje na start firmy, bezrobotni**
+
+| Gdzie | Termin | Dla kogo i ile | Źródło |
+|---|---|---|---|
+| WUP Łódź, XX nabór projektu „Aktywizacja zawodowa osób bezrobotnych 2023-2029” | OTWARTY od 21.12.2026, do 30 zgłoszeń albo zamknięcia (na stronie projektu „Nabór XX wciąż otwarty”) | bezrobotni mieszkający w łódzkim, do 6-krotności przeciętnego wynagrodzenia, formularz także mailem na dotacje@wup.lodz.pl, najpierw szkolenia, potem biznesplan. Kolejne edycje co kilka tygodni | wuplodz.praca.gov.pl/web/projekty-wlasne |
+| „Innowacyjny outplacement II”, ścieżka 2 (35 gmin Obszaru Transformacji w łódzkim) | do 7.01.2027 godz. 15:00 (przedłużony z 28.12), może zamknąć się wcześniej po 30 pozytywnych ocenach | osoby zwolnione do 6 miesięcy, przewidziane do zwolnienia albo zagrożone zwolnieniem, 53 168,27 zł i do 4 666 zł miesięcznie przez 12 miesięcy, 30 miejsc | innowacyjnyoutplacement.pl |
+| PUP Turek | 11.01 od 7.30 do 15.01.2027 do 15.30 | WYŁĄCZNIE uczestnicy projektu „Droga do zatrudnienia po węglu” | turek.praca.gov.pl |
+| PUP Leszno | od 14.01.2027, nabór ciągły do wyczerpania (planowany) | bezrobotni | leszno.praca.gov.pl |
+| PUP Zabrze | 22 do 26.02.2027 (planowany) | bezrobotni | zabrze.praca.gov.pl, plakat „Nabory 2027” |
+| MUP Kielce | 22 do 24.03.2027 (planowany) | bezrobotni | mupkielce.praca.gov.pl |
+
+Sosnowiec (17.12.2026) i Zakopane piszą, że nabory będą, bez dat. Staszów od 1.01.2027 przyjmuje wnioski tylko w ogłaszanych naborach, terminy na stronie. Ząbkowice Śląskie wstrzymały nabór z dniem 31.12.2026.
+
+**KFS 2027 (pracodawcy), terminy podane przez urzędy:** Nowy Tomyśl 18 do 24.01, Leszno 25.01 do 2.02, Elbląg 8 do 19.02, Kielce 15 do 19.02, Zabrze 1 do 5.03, Międzychód 1 do 5.03. Bez dokładnych dat: Łuków ogłosi w drugiej połowie stycznia, Staszów na przełomie stycznia i lutego, Oborniki, Rawicz, Szamotuły i Kamień Pomorski luty, Bydgoszcz luty albo marzec, Chojnice i Ryki I kwartał.
+
+**Kiedy urzędy ruszają (dane z 2026):** w próbie 54 urzędów (losowo po 4 na województwo, te z pełnym archiwum aktualności) dało się odczytać pierwszy nabór na start w 36. Luty 7, marzec 14, kwiecień 9, maj 5, czerwiec 1, styczeń 0. Szczegóły w `analizy/2026-12-31_start_firmy_rynek.md`.
+
 ## Aktualizacja 30.12.2026 (organizacje, styczeń do marca 2027)
 
 | Program | Termin | Dla kogo, kwota | Źródło |
@@ -167,7 +188,7 @@ Te programy nie są w ofercie Kapitałowni, ale warto o nich wspomnieć klientow
 ## Wsparcie w starcie, stan na 26.10.2026 (strony pośredników, część stron niespójna)
 
 **NOWY NABÓR, małopolskie i podkarpackie: od 11.01.2027 godz. 8.00** (Fundacja Rozwoju Regionu Rabka i Rzeszowska Agencja Rozwoju Regionalnego, po 4 440 000 zł, do wyczerpania środków; status bezrobotnego daje umorzenie; sprawdzone 25.12.2026 na https://frrr.pl/projekty/wsparcie-w-starcie-3.html, kopia w regulaminy/wws3_frrr_2027/). W pozostałych regionach stan z 26.10, sprawdź przed odpowiedzią. Wtedy: żaden pośrednik nie miał otwartego naboru. Nabory w 2026 zamykały się w kilkanaście minut do jednego dnia.
-- **Śląskie i opolskie (Fundusz Górnośląski), sprawdzone 29.12.2026:** na stronie fgsa.pl formularz wniosku ma być dostępny od 11.01.2027 godz. 8.00, a w innym miejscu tej samej strony wisi stary komunikat o wstrzymaniu naboru. Przed podaniem klientowi sprawdź jeszcze raz.
+- **Śląskie i opolskie (Fundusz Górnośląski), sprawdzone 31.12.2026:** nabór planowany od 11.01.2027 godz. 8.00. Strona fgsa.pl podaje „W związku z uzyskaniem kolejnych środków, planujemy przeprowadzić nabór wniosków” i formularz w generatorze od 8.00 tego dnia. Komunikat o wstrzymaniu na tej samej stronie dotyczy naboru z czerwca 2026.
 - **Świętokrzyskie, sprawdzone 29.12.2026:** ostatni nabór uzupełniający od 28.09.2026, zakończony po najwyżej dwóch dniach, nowego terminu brak (farr.pl).
 - Południe (śląskie, małopolskie, opolskie, podkarpackie, świętokrzyskie, łódzkie, FARR i partnerzy): nabór 28.09.2026 zamknięty 29.09. Fundusz Górnośląski (śląskie, opolskie) wstrzymany od 9.06.2026.
 - Lubelskie, mazowieckie, podlaskie (Lubelska Fundacja Rozwoju): 29.09.2026 od 8:30, wstrzymany o 9:20.
