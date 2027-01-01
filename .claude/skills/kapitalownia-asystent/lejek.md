@@ -111,7 +111,7 @@ Lista w `nie_odpisuj.json` (PSID, adresy e-mail, nazwy organizacji i powód). Bl
 Connector Gmaila zamienia każdy link i każdą domenę w treści maila (także kapitalownia.pl w stopce, także w HTML i bez https) na przekierowanie google.com/url. Dlatego w mailach nie ma żadnych linków ani domen, stopka to samo „Kapitałownia”. Dane do przelewu możesz podać w mailu, bo nie zawierają linku. Hook blokada_maili.py zatrzymuje mail z linkiem albo domeną.
 
 ## Wygląd maili z formularzy (7.11.2026)
-Odpowiedzi na zgłoszenia z formularza robisz w HTML według `szablon_maila.html` (granatowy nagłówek, tabela z kwotą i terminami, ramka „Kolejny krok”), z tym samym tekstem w `body`. Pierwszy mail bez ceny. Nadal bez linków i domen.
+Odpowiedzi na zgłoszenia z formularza robisz w HTML według `szablon_maila.html` (ciemny nagłówek na białym tle, tabela z kwotą i terminami, ramka „Kolejny krok”, bez teł, bo Gmail je wycina), z tym samym tekstem w `body`. Pierwszy mail bez ceny. Nadal bez linków i domen.
 
 ## Powracający z zagranicy (7.11.2026, poprawka właściciela)
 Przy Wsparciu w starcie nie pytasz powracającego z zagranicy o rejestrację w urzędzie pracy jako warunek. Jest uprawniony bez niej (regulamin PFP pkt 11 definicji). Rejestracja jako bezrobotny ma znaczenie tylko dla umorzenia części pożyczki. O urząd pytasz wyłącznie w kontekście umorzenia albo dotacji z PUP.

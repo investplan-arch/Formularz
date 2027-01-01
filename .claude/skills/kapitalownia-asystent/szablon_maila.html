@@ -1,11 +1,12 @@
 <!-- Szablon maila do klienta z formularza (polecenie właściciela 7.11.2026: „ładniejsze maile”).
      Wysyłasz jako htmlBody + ten sam tekst w body. Bez linków i domen (hook blokada_maili).
-     Podmieniasz: {{PODTYTUL}}, {{OCENA}}, wiersze tabeli, {{SEKCJA}}, {{KROK}}. Bez dwukropków i myślników w treści. -->
-<div style="margin:0;padding:24px 12px;background:#f4f1ec;font-family:Arial,Helvetica,sans-serif;color:#10192b;">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;margin:0 auto;background:#ffffff;border-radius:14px;overflow:hidden;">
-<tr><td style="background:#10192b;padding:22px 28px;">
-<div style="font-size:15px;font-weight:bold;letter-spacing:2px;color:#faf7f2;">KAPITAŁOWNIA</div>
-<div style="margin-top:6px;font-size:13px;color:#aab6cd;">{{PODTYTUL}}</div>
+     Podmieniasz: {{PODTYTUL}}, {{OCENA}}, wiersze tabeli, {{SEKCJA}}, {{KROK}}. Bez dwukropków i myślników w treści.
+     Bez teł (background, bgcolor), bo narzędzie Gmaila je wycina i jasny tekst znika na białym (sprawdzone w wysłanym mailu 1.01.2027). -->
+<div style="margin:0;padding:24px 12px;font-family:Arial,Helvetica,sans-serif;color:#10192b;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;margin:0 auto;">
+<tr><td style="padding:22px 28px;border-bottom:3px solid #2256ee;">
+<div style="font-size:15px;font-weight:bold;letter-spacing:2px;color:#10192b;">KAPITAŁOWNIA</div>
+<div style="margin-top:6px;font-size:13px;color:#5b6577;">{{PODTYTUL}}</div>
 </td></tr>
 <tr><td style="padding:28px 28px 8px;font-size:16px;line-height:1.6;">
 <p style="margin:0 0 14px;">Dzień dobry,</p>
@@ -22,7 +23,7 @@
 <p style="margin:0 0 20px;">{{SEKCJA}}</p>
 </td></tr>
 <tr><td style="padding:0 28px 28px;">
-<div style="background:#eef2fe;border-left:4px solid #2256ee;border-radius:8px;padding:16px 18px;font-size:16px;line-height:1.5;">
+<div style="border-left:4px solid #2256ee;border-radius:8px;padding:16px 18px;font-size:16px;line-height:1.5;">
 <b>Kolejny krok</b><br>{{KROK}}
 </div>
 <p style="margin:22px 0 0;font-size:16px;">Pozdrawiamy<br><b>Kapitałownia</b></p>
