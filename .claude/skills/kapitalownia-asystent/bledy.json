@@ -58,6 +58,14 @@
    "wzor": "obejmuje tylko Małopolskę i Podkarpacie",
    "co_bylo_zle": "Nabór WwS od 11 stycznia obejmuje tylko Małopolskę i Podkarpacie",
    "poprawnie": "Nabór 11.01.2027 o 8.00 obejmuje śląskie, opolskie, małopolskie i podkarpackie"
+  },
+  {
+   "id": "etat-tylko-pozyczka",
+   "data": "2027-01-01",
+   "wzor": "przy etacie (zostaje|jest) tylko|przy etacie zostaje pożyczka",
+   "co_bylo_zle": "Napisane, że przy etacie zostaje pożyczka, a premia LGD na start jest też dla pracujących",
+   "poprawnie": "Przy etacie możliwa jest pożyczka Wsparcie w starcie, a w niektórych gminach także bezzwrotna premia LGD",
+   "chyba_ze": "premi|LGD"
   }
  ]
 }

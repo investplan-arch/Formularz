@@ -32,6 +32,8 @@ Sosnowiec (17.12.2026) i Zakopane piszą, że nabory będą, bez dat. Staszów o
 
 Plany 26 kolejnych LGD do czerwca 2027 (najwięcej marzec i kwiecień) są w `analizy/2026-12-31_lgd_start_dg_2027.md`. Lista jest niepełna.
 
+**Wrzosowa Kraina leży w dolnośląskim i jest pod turystykę (ogłoszenie i regulamin przeczytane 1.01.2027).** Nabór wspiera firmy z usług turystycznych i okołoturystycznych oraz markę lokalną, więc zwykły sklep słabo pasuje. Warunki: zameldowanie od co najmniej roku na obszarze wiejskim LGD, przez ostatni rok bez firmy, numer EP. Praca na etacie nie wyklucza. Próg 10 z 25 punktów, przy remisie decyduje godzina złożenia. Pliki `regulaminy/lgd_wrzosowa_kraina_start_dg_2026_12_*.txt`. W dolnośląskim plan na luty ma też Kłodzka Wstęga Sudetów (1 do 15.02, w uzgodnieniach).
+
 **KFS 2027 (pracodawcy), terminy podane przez urzędy:** Nowy Tomyśl 18 do 24.01, Leszno 25.01 do 2.02, Elbląg 8 do 19.02, Kielce 15 do 19.02, Zabrze 1 do 5.03, Międzychód 1 do 5.03. Bez dokładnych dat: Łuków ogłosi w drugiej połowie stycznia, Staszów na przełomie stycznia i lutego, Oborniki, Rawicz, Szamotuły i Kamień Pomorski luty, Bydgoszcz luty albo marzec, Chojnice i Ryki I kwartał.
 
 **Kiedy urzędy ruszają (dane z 2026):** w próbie 54 urzędów (losowo po 4 na województwo, te z pełnym archiwum aktualności) dało się odczytać pierwszy nabór na start w 36. Luty 7, marzec 14, kwiecień 9, maj 5, czerwiec 1, styczeń 0. Szczegóły w `analizy/2026-12-31_start_firmy_rynek.md`.
