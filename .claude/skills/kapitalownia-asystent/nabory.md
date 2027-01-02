@@ -207,7 +207,7 @@ Te programy nie są w ofercie Kapitałowni, ale warto o nich wspomnieć klientow
 - Warmińsko-mazurskie (SCREP): ostatni 14.05.2026, zamknięty po 10 minutach, kolejny bez daty.
 - Łódzkie i mazowieckie (FARR): 16.11.2026, zamknięty o 8.30.
 - Świętokrzyskie i łódzkie (ARR Bielsko-Biała i konsorcjum): zamknięty 30.09.2026.
-- Wielkopolskie i kujawsko-pomorskie: NIE SPRAWDZONE u pośrednika (strona FRW blokuje dostęp z sesji), wyszukiwarka nie pokazała daty.
+- Wielkopolskie i kujawsko-pomorskie, sprawdzone 2.01.2027: ARR Starachowice (farr.pl, umowa od 10.07.2026, pula naboru 2 160 000 zł) miała nabór 9.09.2026, zamknięty o 8.01 po wyczerpaniu puli, status „Nabór zakończony”, nowej daty brak. Strona FRW blokuje dostęp z sesji.
 - Portal bizplanner podaje nabór PFP od 8 stycznia. Na stronie PFP tego nie ma, nie powtarzać.
 
 ## Wsparcie w starcie, stan na 26.10.2026 (strony pośredników, część stron niespójna)
