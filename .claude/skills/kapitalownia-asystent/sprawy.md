@@ -594,3 +594,4 @@ NIEOBSŁUŻONE, czeka na decyzję właściciela (stare komentarze, bez przycisku
 - 1.01 21.09 **Pożyczka ORFR, firma z opolskiego (formularz)**: pierwsza odpowiedź WYSŁANA, bez ceny. W poniedziałek 4.01 potwierdzić w ORFR, że nabór trwa.
 - 2.01 12.15 **Edukacja kulturalna, jednoosobowa firma ze śląskiego**: właściciel WYSŁAŁ też pierwszą wiadomość na Messengerze (po komentarzu pod naszym postem w grupie), z informacją o mailu i pytaniem o prowadzących, bez ceny. Czekamy na odpowiedź, nie pisać ponownie.
 - 2.01 13.50 **Start firmy, budowa dronów, wielkopolskie (formularz z 13.27)**: pierwsza odpowiedź jako SZKIC w Gmailu, bez ceny, czeka na zgodę właściciela. Droga zależy od statusu (bezrobotny, etat), nabór pożyczki w Wielkopolsce bez daty.
+- 2.01 14.20 **Pożyczka ORFR, firma z opolskiego**: odpowiedź z kosztami i ceną z wiedza.md gotowa jako SZKIC w wątku, czeka na zgodę właściciela. W poniedziałek 4.01 potwierdzić nabór w ORFR.
